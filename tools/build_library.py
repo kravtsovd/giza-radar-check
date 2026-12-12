@@ -103,6 +103,8 @@ def build(data):
             parts.append(f"Screened {row['words']:,} words of time-coded text.")
         elif row.get('listening'):
             parts.append("Audio checked without a text track.")
+        if row.get('audio_check'):
+            parts.append(row['audio_check'])
         if row['preview']:
             parts.append("Preview sheet available.")
         if row.get('sampled_frames'):
@@ -150,6 +152,7 @@ def build(data):
         raise ValueError('Media counts changed.')
     scope = (f"This screen lists {len(videos):,} unique video IDs. Some repeat a talk or fall outside the subject. "
              f"We screened {counts['captions']:,} caption tracks and checked {counts['listening']} more by ear. "
+             f"We also checked the original sound on {counts['sparse_tracks_rechecked']} unusually sparse tracks. "
              f"{counts['gap']} entries lacked playable content. "
              f"We checked {counts['frames']:,} selected frames from {counts['examined_s']} videos. "
              "A screen is not a full viewing. The 50 attributed statements are paraphrases from the earlier edition. "
