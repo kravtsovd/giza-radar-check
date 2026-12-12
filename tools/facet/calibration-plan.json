@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "title": "Can a west-face sinusoid calibration carry the 60 micrometre statement through the full decision rule?",
+  "inputs": "08bd6e8943f882673e4e818981db14321759050b5cebb4fb150d7b08b2fd5047",
+  "sources": [
+    "input.json",
+    "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/SIGILLO2.md",
+    "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/PASSO3_RISULTATI.md",
+    "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/PASSO2_CATENA.md"
+  ],
+  "prior": "We already know the report and the old October replay outside the target band. In the primary band the published decision rejects a candidate. Outside, the pooled northern sinusoid sensitivity was set by one of the two criteria. This is a retrospective calibration challenge. No independent physical excitation or fresh acquisition.",
+  "input_window": "2024-10-04 only. Use the measured 1 kHz Khufu tile, static synthetic tile and regions retained by the earlier original-code replay. Check digests. Rebuild the 2054 complete blocks of 16 samples by our own projection. Use north strips N1 to N4, both independently and pooled. Report the source operator's approximate gain 1.19332. The same nominal tile times, gamma and signs must apply in all arms. Exclude no sensor data beyond the existing tile definition.",
+  "targets": "The 100 micron peak, 3.3 Hz control in sections N2 and N3 must match both counts (20/20 each for P and M), per-phase P and M within 0.02, measured noise within 0.25 microns, primary pooled P=0.735 and M=1.38 within 0.02, and all four original decisions exactly. Reject our comparison if reproduction fails. Keep the original test band exclusions for the 3.3 Hz control, with 469 denominator points. Contrast S, the measured returns, with S+(m-1)R, S+mR, S+R and mS, for m=exp(i beta sin(2 pi f t+psi)), R the static modeled strip contribution after division by gamma. Compare directions and complex transfer at both signs at 3.3 Hz for these arms. Always rebuild the template.",
+  "inputs_peak_um": [
+    60,
+    100,
+    150
+  ],
+  "extra_frequencies_hz": [
+    2.06,
+    2.09,
+    2.3,
+    2.6
+  ],
+  "phase_count": 20,
+  "test": "At peak 60 micrometres apply the same S+(m-1)R rigid translation to every one of the 71 original frequency centers plus 2.06, 2.09, 2.30 and 2.60 Hz. At each frequency use the original 20 equally spaced phases starting at zero. Calculate the full four-part October rule. The spectrum is on the positive side. P>2.164 or M>2.850. Test 2 requires the N4 minus N2 excess to exceed the worst absolute difference across eight control windows. Test 3 uses the subinterval above 2.09 Hz. Test 4 requires upper-decile power in each half. The detector in this band uses Blackman and all 579 control bins without the step 2 notch. Retain every outcome, including the strip-level signed effects. Use the same 2054-block template even on half tests.",
+  "decision": "At each frequency require >=19 of 20 phases for a sensitivity statement at that frequency. Report two separate indicators. First test the simple criterion 1 alone, using either statistic as a success, also showing separated counts. Then require all four criteria at once. A band-wide claim on our finite grid requires passing at every tested frequency. A failed full test cannot by itself invalidate a limit inferred from the amplitude alone. A synthetic miss at a higher amplitude is more informative for the claimed bound. Repeat at 100 and 150 micrometres. The grid cannot guarantee coverage between its points. This is a finite phase survey, not an interval estimate.",
+  "assumptions": "The model moves a coherent, rigid body and need not satisfy the extra condition that motion grows with height. That condition can itself be a mismatch. Compare the same frequencies at 60 microns with mS as a common phase control. For an additional response check use a stripwise amplitude ramp of 1/4, 1/2, 3/4 and 1 times the nominal value from N1 to N4. Also test a ramp scaled to the same synthetic-image energy-weighted mean amplitude as the rigid injection. These are diagnostics on reconstructed blocks, not spatially resolved elastic simulations.",
+  "time": "Use the mean of all 32865 time samples as the phase origin, with the block sample times averaged within each block. Respect the recorded positive phase convention. Densely sampled time blocks are repeated measurements in one pass. No false-alarm probabilities or unconditional physical bounds."
+}

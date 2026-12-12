@@ -1,0 +1,26 @@
+{
+  "created": "2026-12-12 17:37:51 UTC",
+  "question": "How much apparent prediction comes from refitting the free level, and can the test recover a weak return embedded in these same data?",
+  "prior": {
+    "transfer-phase-plan.json": "89b1263441a1ed965d5cd9d94e534b2f007719dfd9674bd12f5b32671a8c1d38",
+    "reciprocal.json": "be854956b70cef3ca7e7cc29a8a0572646146c6eb3e086dace94d46717160167",
+    "shared-phase.json": "2ca786ec5cfb8e2e7fca486cff17afc393b4acd9e886f046c6bc59ffb2d688b2"
+  },
+  "sources": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/7",
+    "https://doi.org/10.1186/s13634-016-0390-7",
+    "https://doi.org/10.3390/rs14143416",
+    "motion-plan.json",
+    "transfer-phase-plan.json",
+    "blockfit.py",
+    "reciprocal.py",
+    "two_band.py"
+  ],
+  "known": "Both dates, the anomaly and nearby probes have been examined. This is diagnostic. The September King 12,500 Hz reciprocal gains are small but positive. The two RF estimates point in almost opposite directions. Neither date met the full rule. The wide-band time-only criterion passed 114 and 160 of 264 positions. Strong planted points transfer well. Their amplitudes dwarf the observed mean fields.",
+  "primary": "Keep 0.25 s blocks, actual timestamps, train/test halves, positions, 12,500 Hz, both bands. Keep the same trained pair. In each test block and band let c be that block's observed complex mean, and T=1+i X q the phase template. Compare SSE of c vs c*T before allowing another fit. The unrestricted template recovers an extra |T^H(y-cT)|^2/||T||^2 in every block. Report the free and fixed terms separately divided by the original residual sum. Check equality numerically against a direct complex regression at King. Fixed scoring must reduce error both ways across time and bands in addition to the original band consistency test. Count the 8 centers, 264 positions and both dates. Same carrier comparison for amplitude and the 16 detuned tones at King. Existing scores must reproduce. Flag any zero denominator as undefined.",
+  "nonlinear": "For the King position also use the exact exp(i X q) response with and without refitting c. The pair is still the old, first-order estimate. Analyze an alternative fit learned by direct carrier-weighted linear regression on centered trigonometric terms as a secondary check. Unknown constant phase and scatterer mixtures can invalidate a single component interpretation.",
+  "weak": "Use measured samples, modify only the block-coherent component. For all 8 centers on each date take the observed block mean separately in each of the three bands. Add c*[exp(i*k*d)-1] to each focused pulse with d=a*sin(2*pi*12500*t+p) in mm. Retain all other contributions. Peak a in 0.1,0.3,1,2. Phase p=0.37+2*pi*j/8 for j from 0 to 7. Compare against the very same samples with no modulation. This is a sensitivity challenge for an estimated coherent fraction of the return. It is not a sensitivity forecast for a real point target. Also inject across the entire focused sample instead of just the mean as a limiting case.",
+  "success": "Report full fixed transfer counts, and counts with recovery of both the injected direction (cosine >=0.8) and magnitude (ratio between 0.5 and 2 in the wide band). Report native and paired-change estimates separately. A level is reliably visible in this challenge only if at least 90% of the 128 known injections pass fixed transfer plus absolute recovery, with at most 10% of the 16 unmodified centers passing transfer, and at least 6 of the 8 King phases passing per date. Check the four-level order. Do not reinterpret a failure to measure as a physical exclusion.",
+  "countercheck": "Carrier matching may reward a left-over nuisance. At the same levels measure the response to pure real amplitude modulation 1+k*a*sin at the same phase and to one unpaired complex sideband of magnitude k*a. Both have zero introduced target displacement. An unpaired component may generate both amplitude and phase in the measured sum. For each, compare amplitude and phase prediction and record the same gate. Adding a tone is a mathematical control and is not a claim that these data contain a particular instrument effect.",
+  "scope": "No additional fits on burial sites. No interpretation of fitted phase as depth or of pixels as calibrated motion. No independence between observations or nominal p-values. Inputs are the same openly distributed Capella data and the clock arrays identified by the earlier hashes."
+}

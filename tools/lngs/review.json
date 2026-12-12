@@ -1,0 +1,1783 @@
+{
+  "title": "LNGS author display geometry transfer review",
+  "protocol_sha256": "5004defb3ea261a9657a19378d62ef46672f08874200b4001f7ca628900bf063",
+  "sources": {
+    "author_page": "https://www.harmonicsar.com/Tomographic_Doppler_Imaging.html",
+    "video": {
+      "file": "08.07.2022_12.58.36_REC.mp4",
+      "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/08.07.2022_12.58.36_REC.mp4",
+      "cache_query_fallback": "?audit=1",
+      "sha256": "d2d12ace00cdf9cf7c724c22d98e7e43d82c8532993064cae4dfcd1cee67ee9b"
+    },
+    "other_author_video": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_5.mp4",
+    "standalone_illustration": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Laboratory.png",
+    "facility_overview": "https://www.lngs.infn.it/en/lngs-overview/",
+    "instrument_description": "https://www.nature.com/articles/s41598-020-66426-7"
+  },
+  "command": "python3 replay.py --fetch",
+  "units": "Native video display pixels and unitless fractions.",
+  "score_definitions": {
+    "halls": "Minimum of the three centerline coverages.",
+    "visible_triangle": "Pooled coverage weighted by retained arclength. Only the scored subset is included.",
+    "road_context": "Centerline coverage for the illustrated road, outside the hall criterion."
+  },
+  "clean_repeat_delta_on_unmasked_raster": {
+    "mean_absolute_channel_difference": 0.1272503655910627,
+    "p95_absolute_channel_difference": 1.0,
+    "fraction_of_pixels_with_any_channel_delta_gt_16": 0.0
+  },
+  "pairs": [
+    {
+      "role": "primary",
+      "art_pts_s": 6.023278,
+      "clean_pts_s": 12.023278,
+      "art_rgb24_sha256": "d996ca3bc871d916d3cc0064fbc30224286ece6c07a17f6699d27d9daa993fb8",
+      "clean_rgb24_sha256": "9ad26c7d174392837e7e5f76c0801dd04bee4ed1b9229724c6d9d8f326739089",
+      "registration": {
+        "tiles": [
+          {
+            "tile_xyxy": [
+              500,
+              252,
+              570,
+              322
+            ],
+            "clean_sample_shift_xy_px": [
+              0.0001950571735033784,
+              0.00011925999107981975
+            ],
+            "magnitude_px": 0.00022862687157787414,
+            "integer_mse_best": 8.22673511505127,
+            "integer_mse_identity": 8.22673511505127
+          },
+          {
+            "tile_xyxy": [
+              510,
+              378,
+              585,
+              448
+            ],
+            "clean_sample_shift_xy_px": [
+              0.0026750202242784037,
+              0.01694863237843915
+            ],
+            "magnitude_px": 0.017158434447809463,
+            "integer_mse_best": 2.57104754447937,
+            "integer_mse_identity": 2.57104754447937
+          },
+          {
+            "tile_xyxy": [
+              642,
+              252,
+              712,
+              322
+            ],
+            "clean_sample_shift_xy_px": [
+              0.0026438518769678655,
+              -0.0099359454949845
+            ],
+            "magnitude_px": 0.010281681070070657,
+            "integer_mse_best": 8.131156921386719,
+            "integer_mse_identity": 8.131156921386719
+          },
+          {
+            "tile_xyxy": [
+              710,
+              350,
+              784,
+              423
+            ],
+            "clean_sample_shift_xy_px": [
+              0.0071093451577846495,
+              -0.0007111357882431413
+            ],
+            "magnitude_px": 0.007144823488501045,
+            "integer_mse_best": 4.186659336090088,
+            "integer_mse_identity": 4.186659336090088
+          },
+          {
+            "tile_xyxy": [
+              787,
+              254,
+              852,
+              324
+            ],
+            "clean_sample_shift_xy_px": [
+              -0.008183845801199885,
+              0.008703490070335293
+            ],
+            "magnitude_px": 0.011946801726915954,
+            "integer_mse_best": 8.314285278320312,
+            "integer_mse_identity": 8.314285278320312
+          },
+          {
+            "tile_xyxy": [
+              680,
+              463,
+              760,
+              518
+            ],
+            "clean_sample_shift_xy_px": [
+              -0.00298600020294095,
+              -0.007314626005681682
+            ],
+            "magnitude_px": 0.007900629773312894,
+            "integer_mse_best": 1.816136360168457,
+            "integer_mse_identity": 1.816136360168457
+          },
+          {
+            "tile_xyxy": [
+              780,
+              544,
+              853,
+              594
+            ],
+            "clean_sample_shift_xy_px": [
+              0.008044012041483457,
+              -0.0016371452139696688
+            ],
+            "magnitude_px": 0.008208920402534955,
+            "integer_mse_best": 0.8299543261528015,
+            "integer_mse_identity": 0.8299543261528015
+          }
+        ],
+        "max_shift_magnitude_px": 0.017158434447809463,
+        "gray_background_median_rgb": [
+          69.0,
+          69.0,
+          69.0
+        ],
+        "off_panel_witness_abs_rgb_delta_p95": 0.0,
+        "opaque_panel_witness_abs_rgb_delta_p95": 166.0,
+        "exposed_art_vs_clean": {
+          "mean_absolute_channel_difference": 1.3173887729644775,
+          "p95_absolute_channel_difference": 5.0,
+          "fraction_of_pixels_with_any_channel_delta_gt_16": 6.0510710395740045e-05
+        },
+        "eligible": true
+      },
+      "warm_fraction_in_valid_raster": 0.05070871418441374,
+      "traces": {
+        "hall_left": {
+          "illustrated_length_px": 104.89041900955492,
+          "full_path_samples": 105,
+          "center_visible_samples": 105,
+          "longest_contiguous_hit_samples": 8,
+          "longest_contiguous_hit_fraction_of_scored": 0.0761904761904762,
+          "hit_samples": 15,
+          "scored_samples": 105,
+          "fraction": 0.14285714285714285,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 112.95237731933594,
+            "p95_absolute_channel_difference": 224.0,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "hall_middle": {
+          "illustrated_length_px": 129.40247292845683,
+          "full_path_samples": 130,
+          "center_visible_samples": 130,
+          "longest_contiguous_hit_samples": 6,
+          "longest_contiguous_hit_fraction_of_scored": 0.046153846153846156,
+          "hit_samples": 6,
+          "scored_samples": 130,
+          "fraction": 0.046153846153846156,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 118.36154174804688,
+            "p95_absolute_channel_difference": 206.54998779296875,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "hall_right": {
+          "illustrated_length_px": 103.24727599312246,
+          "full_path_samples": 104,
+          "center_visible_samples": 104,
+          "longest_contiguous_hit_samples": 16,
+          "longest_contiguous_hit_fraction_of_scored": 0.15384615384615385,
+          "hit_samples": 35,
+          "scored_samples": 104,
+          "fraction": 0.33653846153846156,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 98.54166412353516,
+            "p95_absolute_channel_difference": 209.44998168945312,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "triangle_edge_left_to_apex": {
+          "illustrated_length_px": 67.11929677819934,
+          "full_path_samples": 68,
+          "center_visible_samples": 5,
+          "longest_contiguous_hit_samples": 0,
+          "longest_contiguous_hit_fraction_of_scored": null,
+          "hit_samples": 0,
+          "scored_samples": 0,
+          "fraction": null
+        },
+        "triangle_edge_apex_to_right": {
+          "illustrated_length_px": 52.61178575186362,
+          "full_path_samples": 53,
+          "center_visible_samples": 23,
+          "longest_contiguous_hit_samples": 3,
+          "longest_contiguous_hit_fraction_of_scored": 0.21428571428571427,
+          "hit_samples": 3,
+          "scored_samples": 14,
+          "fraction": 0.21428571428571427,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 110.42857360839844,
+            "p95_absolute_channel_difference": 171.65000915527344,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "triangle_base": {
+          "illustrated_length_px": 69.92138442565336,
+          "full_path_samples": 70,
+          "center_visible_samples": 70,
+          "longest_contiguous_hit_samples": 16,
+          "longest_contiguous_hit_fraction_of_scored": 0.3404255319148936,
+          "hit_samples": 16,
+          "scored_samples": 47,
+          "fraction": 0.3404255319148936,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 102.17730712890625,
+            "p95_absolute_channel_difference": 208.0,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "reference_road_in_art_only_context": {
+          "illustrated_length_px": 279.6140196771256,
+          "full_path_samples": 280,
+          "center_visible_samples": 252,
+          "longest_contiguous_hit_samples": 221,
+          "longest_contiguous_hit_fraction_of_scored": 0.9208333333333333,
+          "hit_samples": 221,
+          "scored_samples": 240,
+          "fraction": 0.9208333333333333,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 80.62222290039062,
+            "p95_absolute_channel_difference": 182.04998779296875,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        }
+      },
+      "triangle_vertices_xy_and_in_scored_domain": [
+        [
+          362,
+          236,
+          false
+        ],
+        [
+          421,
+          204,
+          false
+        ],
+        [
+          429,
+          256,
+          true
+        ]
+      ],
+      "full_triangle_assessable": false,
+      "controls": {
+        "author_scores": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.3116140974608881,
+          "road_context": 0.9208333333333334
+        },
+        "all_families": {
+          "halls": {
+            "eligible": 973,
+            "at_least_author_score": 295,
+            "at_least_author_on_every_hall": 80,
+            "majority_on_every_hall": 5
+          },
+          "visible_triangle": {
+            "eligible": 2208,
+            "at_least_author_score": 668
+          },
+          "road_context": {
+            "eligible": 618,
+            "at_least_author_score": 1
+          }
+        },
+        "near_grid_only": {
+          "halls": {
+            "eligible": 390,
+            "at_least_author_score": 228,
+            "at_least_author_on_every_hall": 64,
+            "majority_on_every_hall": 3
+          },
+          "visible_triangle": {
+            "eligible": 547,
+            "at_least_author_score": 164
+          },
+          "road_context": {
+            "eligible": 308,
+            "at_least_author_score": 1
+          }
+        },
+        "by_family": {
+          "hall_axis": {
+            "attempted": 8,
+            "groups": {
+              "halls": {
+                "eligible": 4,
+                "at_least_author_score": 3,
+                "at_least_author_on_every_hall": 3,
+                "majority_on_every_hall": 1
+              },
+              "visible_triangle": {
+                "eligible": 4,
+                "at_least_author_score": 1
+              },
+              "road_context": {
+                "eligible": 4,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "halls": {
+                "score": 0.5923076923076923,
+                "dx_dy_px": [
+                  -67.51030179175865,
+                  68.25217324001974
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  78,
+                  77,
+                  66
+                ]
+              },
+              "visible_triangle": {
+                "score": 0.36076267756020286,
+                "dx_dy_px": [
+                  -67.51030179175865,
+                  68.25217324001974
+                ],
+                "clockwise_deg": 0
+              },
+              "road_context": {
+                "score": 0.7000000000000001,
+                "dx_dy_px": [
+                  16.877575447939662,
+                  -17.063043310004936
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "hall_normal": {
+            "attempted": 8,
+            "groups": {
+              "halls": {
+                "eligible": 4,
+                "at_least_author_score": 4,
+                "at_least_author_on_every_hall": 0,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 4,
+                "at_least_author_score": 3
+              },
+              "road_context": {
+                "eligible": 3,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "halls": {
+                "score": 0.13333333333333333,
+                "dx_dy_px": [
+                  51.18912993001481,
+                  50.632726343818995
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  14,
+                  32,
+                  18
+                ]
+              },
+              "visible_triangle": {
+                "score": 0.8198225153190353,
+                "dx_dy_px": [
+                  34.12608662000987,
+                  33.755150895879325
+                ],
+                "clockwise_deg": 0
+              },
+              "road_context": {
+                "score": 0.8041666666666667,
+                "dx_dy_px": [
+                  17.063043310004936,
+                  16.877575447939662
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "grid_far_rotated": {
+            "attempted": 5984,
+            "groups": {
+              "halls": {
+                "eligible": 516,
+                "at_least_author_score": 50,
+                "at_least_author_on_every_hall": 12,
+                "majority_on_every_hall": 1
+              },
+              "visible_triangle": {
+                "eligible": 1451,
+                "at_least_author_score": 440
+              },
+              "road_context": {
+                "eligible": 262,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  -216,
+                  24
+                ],
+                "clockwise_deg": 45
+              },
+              "road_context": {
+                "score": 0.7708333333333335,
+                "dx_dy_px": [
+                  384,
+                  -144
+                ],
+                "clockwise_deg": -45
+              },
+              "halls": {
+                "score": 0.5333333333333333,
+                "dx_dy_px": [
+                  360,
+                  24
+                ],
+                "clockwise_deg": -45,
+                "hits_by_hall": [
+                  56,
+                  97,
+                  62
+                ]
+              }
+            }
+          },
+          "grid_far_unrotated": {
+            "attempted": 748,
+            "groups": {
+              "halls": {
+                "eligible": 56,
+                "at_least_author_score": 10,
+                "at_least_author_on_every_hall": 1,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 198,
+                "at_least_author_score": 57
+              },
+              "road_context": {
+                "eligible": 36,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  -168,
+                  120
+                ],
+                "clockwise_deg": 0
+              },
+              "halls": {
+                "score": 0.3769230769230769,
+                "dx_dy_px": [
+                  168,
+                  0
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  42,
+                  49,
+                  43
+                ]
+              },
+              "road_context": {
+                "score": 0.4583333333333334,
+                "dx_dy_px": [
+                  456,
+                  0
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "grid_near_rotated": {
+            "attempted": 896,
+            "groups": {
+              "halls": {
+                "eligible": 344,
+                "at_least_author_score": 199,
+                "at_least_author_on_every_hall": 56,
+                "majority_on_every_hall": 3
+              },
+              "visible_triangle": {
+                "eligible": 485,
+                "at_least_author_score": 140
+              },
+              "road_context": {
+                "eligible": 278,
+                "at_least_author_score": 1
+              }
+            },
+            "best": {
+              "road_context": {
+                "score": 0.9458333333333334,
+                "dx_dy_px": [
+                  0,
+                  24
+                ],
+                "clockwise_deg": -15
+              },
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  120,
+                  0
+                ],
+                "clockwise_deg": 30
+              },
+              "halls": {
+                "score": 0.5538461538461539,
+                "dx_dy_px": [
+                  -24,
+                  96
+                ],
+                "clockwise_deg": 45,
+                "hits_by_hall": [
+                  62,
+                  72,
+                  60
+                ]
+              }
+            }
+          },
+          "grid_near_unrotated": {
+            "attempted": 112,
+            "groups": {
+              "halls": {
+                "eligible": 46,
+                "at_least_author_score": 29,
+                "at_least_author_on_every_hall": 8,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 62,
+                "at_least_author_score": 24
+              },
+              "road_context": {
+                "eligible": 30,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  24,
+                  48
+                ],
+                "clockwise_deg": 0
+              },
+              "halls": {
+                "score": 0.45384615384615384,
+                "dx_dy_px": [
+                  -48,
+                  72
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  81,
+                  59,
+                  59
+                ]
+              },
+              "road_context": {
+                "score": 0.7625000000000001,
+                "dx_dy_px": [
+                  24,
+                  24
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "rotation_at_author_pivot": {
+            "attempted": 8,
+            "groups": {
+              "halls": {
+                "eligible": 3,
+                "at_least_author_score": 0,
+                "at_least_author_on_every_hall": 0,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 4,
+                "at_least_author_score": 3
+              },
+              "road_context": {
+                "eligible": 5,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "road_context": {
+                "score": 0.8125000000000001,
+                "dx_dy_px": [
+                  0,
+                  0
+                ],
+                "clockwise_deg": -15
+              },
+              "halls": {
+                "score": 0.0,
+                "dx_dy_px": [
+                  0,
+                  0
+                ],
+                "clockwise_deg": 15,
+                "hits_by_hall": [
+                  0,
+                  0,
+                  25
+                ]
+              },
+              "visible_triangle": {
+                "score": 0.7210157198725641,
+                "dx_dy_px": [
+                  0,
+                  0
+                ],
+                "clockwise_deg": 30
+              }
+            }
+          }
+        }
+      },
+      "sensitivity": {
+        "hue_le_145_radius_6": {
+          "hall_left": {
+            "hit_samples": 0,
+            "scored_samples": 105,
+            "fraction": 0.0
+          },
+          "hall_middle": {
+            "hit_samples": 0,
+            "scored_samples": 130,
+            "fraction": 0.0
+          },
+          "hall_right": {
+            "hit_samples": 2,
+            "scored_samples": 104,
+            "fraction": 0.019230769230769232
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 0,
+            "scored_samples": 14,
+            "fraction": 0.0
+          },
+          "triangle_base": {
+            "hit_samples": 0,
+            "scored_samples": 47,
+            "fraction": 0.0
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 107,
+            "scored_samples": 240,
+            "fraction": 0.44583333333333336
+          }
+        },
+        "hue_le_185_radius_3": {
+          "hall_left": {
+            "hit_samples": 4,
+            "scored_samples": 105,
+            "fraction": 0.0380952380952381
+          },
+          "hall_middle": {
+            "hit_samples": 4,
+            "scored_samples": 130,
+            "fraction": 0.03076923076923077
+          },
+          "hall_right": {
+            "hit_samples": 14,
+            "scored_samples": 104,
+            "fraction": 0.1346153846153846
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 0,
+            "scored_samples": 14,
+            "fraction": 0.0
+          },
+          "triangle_base": {
+            "hit_samples": 13,
+            "scored_samples": 47,
+            "fraction": 0.2765957446808511
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 213,
+            "scored_samples": 240,
+            "fraction": 0.8875
+          }
+        },
+        "hue_le_185_radius_6": {
+          "hall_left": {
+            "hit_samples": 15,
+            "scored_samples": 105,
+            "fraction": 0.14285714285714285
+          },
+          "hall_middle": {
+            "hit_samples": 6,
+            "scored_samples": 130,
+            "fraction": 0.046153846153846156
+          },
+          "hall_right": {
+            "hit_samples": 35,
+            "scored_samples": 104,
+            "fraction": 0.33653846153846156
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 3,
+            "scored_samples": 14,
+            "fraction": 0.21428571428571427
+          },
+          "triangle_base": {
+            "hit_samples": 16,
+            "scored_samples": 47,
+            "fraction": 0.3404255319148936
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 221,
+            "scored_samples": 240,
+            "fraction": 0.9208333333333333
+          }
+        },
+        "hue_le_185_radius_9": {
+          "hall_left": {
+            "hit_samples": 29,
+            "scored_samples": 105,
+            "fraction": 0.2761904761904762
+          },
+          "hall_middle": {
+            "hit_samples": 18,
+            "scored_samples": 130,
+            "fraction": 0.13846153846153847
+          },
+          "hall_right": {
+            "hit_samples": 53,
+            "scored_samples": 104,
+            "fraction": 0.5096153846153846
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 5,
+            "scored_samples": 14,
+            "fraction": 0.35714285714285715
+          },
+          "triangle_base": {
+            "hit_samples": 29,
+            "scored_samples": 47,
+            "fraction": 0.6170212765957447
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 232,
+            "scored_samples": 240,
+            "fraction": 0.9666666666666667
+          }
+        },
+        "hue_le_205_radius_6": {
+          "hall_left": {
+            "hit_samples": 40,
+            "scored_samples": 105,
+            "fraction": 0.38095238095238093
+          },
+          "hall_middle": {
+            "hit_samples": 58,
+            "scored_samples": 130,
+            "fraction": 0.4461538461538462
+          },
+          "hall_right": {
+            "hit_samples": 49,
+            "scored_samples": 104,
+            "fraction": 0.47115384615384615
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 6,
+            "scored_samples": 14,
+            "fraction": 0.42857142857142855
+          },
+          "triangle_base": {
+            "hit_samples": 31,
+            "scored_samples": 47,
+            "fraction": 0.6595744680851063
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 238,
+            "scored_samples": 240,
+            "fraction": 0.9916666666666667
+          }
+        }
+      },
+      "jitter_group_scores": {
+        "-1,-1": {
+          "halls": 0.06153846153846154,
+          "visible_triangle": 0.3443458418439085,
+          "road_context": 0.9291666666666668
+        },
+        "-1,0": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.3280309331771825,
+          "road_context": 0.9166666666666666
+        },
+        "-1,1": {
+          "halls": 0.038461538461538464,
+          "visible_triangle": 0.295299188794162,
+          "road_context": 0.9041666666666668
+        },
+        "0,-1": {
+          "halls": 0.06153846153846154,
+          "visible_triangle": 0.3443458418439085,
+          "road_context": 0.925
+        },
+        "0,1": {
+          "halls": 0.038461538461538464,
+          "visible_triangle": 0.2788823530778677,
+          "road_context": 0.9083333333333334
+        },
+        "1,-1": {
+          "halls": 0.06153846153846154,
+          "visible_triangle": 0.3280309331771825,
+          "road_context": 0.9291666666666668
+        },
+        "1,0": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.2788823530778677,
+          "road_context": 0.9166666666666666
+        },
+        "1,1": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.24615060869484726,
+          "road_context": 0.9125
+        }
+      }
+    },
+    {
+      "role": "repeat on the same display",
+      "art_pts_s": 7.023278,
+      "clean_pts_s": 14.023278,
+      "art_rgb24_sha256": "ffb531cd9bf151dc655858b0fec2553b3ab495af8a6ede362440c33f1ba9c1fa",
+      "clean_rgb24_sha256": "e3148ce272e120d38d11ffc76cb78cd121b934a43ffe59e6dc065feca0a2d215",
+      "registration": {
+        "tiles": [
+          {
+            "tile_xyxy": [
+              500,
+              252,
+              570,
+              322
+            ],
+            "clean_sample_shift_xy_px": [
+              0.0013327274277644466,
+              -0.0011256590678325512
+            ],
+            "magnitude_px": 0.0017444972724854821,
+            "integer_mse_best": 7.061224460601807,
+            "integer_mse_identity": 7.061224460601807
+          },
+          {
+            "tile_xyxy": [
+              510,
+              378,
+              585,
+              448
+            ],
+            "clean_sample_shift_xy_px": [
+              0.00437696397917181,
+              0.019497406613130576
+            ],
+            "magnitude_px": 0.01998265944044274,
+            "integer_mse_best": 2.2650158405303955,
+            "integer_mse_identity": 2.2650158405303955
+          },
+          {
+            "tile_xyxy": [
+              642,
+              252,
+              712,
+              322
+            ],
+            "clean_sample_shift_xy_px": [
+              0.0029092177066256824,
+              -0.006535328408113544
+            ],
+            "magnitude_px": 0.00715360503986908,
+            "integer_mse_best": 6.906734466552734,
+            "integer_mse_identity": 6.906734466552734
+          },
+          {
+            "tile_xyxy": [
+              710,
+              350,
+              784,
+              423
+            ],
+            "clean_sample_shift_xy_px": [
+              0.0061736655255068395,
+              0.004065491184595839
+            ],
+            "magnitude_px": 0.0073920473884342836,
+            "integer_mse_best": 3.750401020050049,
+            "integer_mse_identity": 3.750401020050049
+          },
+          {
+            "tile_xyxy": [
+              787,
+              254,
+              852,
+              324
+            ],
+            "clean_sample_shift_xy_px": [
+              -0.008855289761675213,
+              0.01425721831330525
+            ],
+            "magnitude_px": 0.01678345705736683,
+            "integer_mse_best": 7.2669596672058105,
+            "integer_mse_identity": 7.2669596672058105
+          },
+          {
+            "tile_xyxy": [
+              680,
+              463,
+              760,
+              518
+            ],
+            "clean_sample_shift_xy_px": [
+              -0.0012648031636001142,
+              -0.013096522401581628
+            ],
+            "magnitude_px": 0.013157455151273832,
+            "integer_mse_best": 1.6211363077163696,
+            "integer_mse_identity": 1.6211363077163696
+          },
+          {
+            "tile_xyxy": [
+              780,
+              544,
+              853,
+              594
+            ],
+            "clean_sample_shift_xy_px": [
+              0.01809992405064088,
+              0.02592161335935228
+            ],
+            "magnitude_px": 0.031615459664390756,
+            "integer_mse_best": 0.6600913405418396,
+            "integer_mse_identity": 0.6600913405418396
+          }
+        ],
+        "max_shift_magnitude_px": 0.031615459664390756,
+        "gray_background_median_rgb": [
+          69.0,
+          69.0,
+          69.0
+        ],
+        "off_panel_witness_abs_rgb_delta_p95": 0.0,
+        "opaque_panel_witness_abs_rgb_delta_p95": 158.0,
+        "exposed_art_vs_clean": {
+          "mean_absolute_channel_difference": 1.222104549407959,
+          "p95_absolute_channel_difference": 5.0,
+          "fraction_of_pixels_with_any_channel_delta_gt_16": 0.0
+        },
+        "eligible": true
+      },
+      "warm_fraction_in_valid_raster": 0.050763260630712764,
+      "traces": {
+        "hall_left": {
+          "illustrated_length_px": 104.89041900955492,
+          "full_path_samples": 105,
+          "center_visible_samples": 105,
+          "longest_contiguous_hit_samples": 8,
+          "longest_contiguous_hit_fraction_of_scored": 0.0761904761904762,
+          "hit_samples": 15,
+          "scored_samples": 105,
+          "fraction": 0.14285714285714285,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 106.76507568359375,
+            "p95_absolute_channel_difference": 212.0,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "hall_middle": {
+          "illustrated_length_px": 129.40247292845683,
+          "full_path_samples": 130,
+          "center_visible_samples": 130,
+          "longest_contiguous_hit_samples": 6,
+          "longest_contiguous_hit_fraction_of_scored": 0.046153846153846156,
+          "hit_samples": 6,
+          "scored_samples": 130,
+          "fraction": 0.046153846153846156,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 112.26153564453125,
+            "p95_absolute_channel_difference": 199.54998779296875,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "hall_right": {
+          "illustrated_length_px": 103.24727599312246,
+          "full_path_samples": 104,
+          "center_visible_samples": 104,
+          "longest_contiguous_hit_samples": 16,
+          "longest_contiguous_hit_fraction_of_scored": 0.15384615384615385,
+          "hit_samples": 35,
+          "scored_samples": 104,
+          "fraction": 0.33653846153846156,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 93.59294891357422,
+            "p95_absolute_channel_difference": 199.0,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "triangle_edge_left_to_apex": {
+          "illustrated_length_px": 67.11929677819934,
+          "full_path_samples": 68,
+          "center_visible_samples": 5,
+          "longest_contiguous_hit_samples": 0,
+          "longest_contiguous_hit_fraction_of_scored": null,
+          "hit_samples": 0,
+          "scored_samples": 0,
+          "fraction": null
+        },
+        "triangle_edge_apex_to_right": {
+          "illustrated_length_px": 52.61178575186362,
+          "full_path_samples": 53,
+          "center_visible_samples": 23,
+          "longest_contiguous_hit_samples": 3,
+          "longest_contiguous_hit_fraction_of_scored": 0.21428571428571427,
+          "hit_samples": 3,
+          "scored_samples": 14,
+          "fraction": 0.21428571428571427,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 104.28571319580078,
+            "p95_absolute_channel_difference": 158.9499969482422,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "triangle_base": {
+          "illustrated_length_px": 69.92138442565336,
+          "full_path_samples": 70,
+          "center_visible_samples": 70,
+          "longest_contiguous_hit_samples": 16,
+          "longest_contiguous_hit_fraction_of_scored": 0.3404255319148936,
+          "hit_samples": 16,
+          "scored_samples": 47,
+          "fraction": 0.3404255319148936,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 96.60993194580078,
+            "p95_absolute_channel_difference": 201.0,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        },
+        "reference_road_in_art_only_context": {
+          "illustrated_length_px": 279.6140196771256,
+          "full_path_samples": 280,
+          "center_visible_samples": 252,
+          "longest_contiguous_hit_samples": 221,
+          "longest_contiguous_hit_fraction_of_scored": 0.9208333333333333,
+          "hit_samples": 221,
+          "scored_samples": 240,
+          "fraction": 0.9208333333333333,
+          "art_on_off_at_scored_centers": {
+            "mean_absolute_channel_difference": 76.9013900756836,
+            "p95_absolute_channel_difference": 174.0,
+            "fraction_of_pixels_with_any_channel_delta_gt_16": 1.0
+          }
+        }
+      },
+      "triangle_vertices_xy_and_in_scored_domain": [
+        [
+          362,
+          236,
+          false
+        ],
+        [
+          421,
+          204,
+          false
+        ],
+        [
+          429,
+          256,
+          true
+        ]
+      ],
+      "full_triangle_assessable": false,
+      "controls": {
+        "author_scores": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.3116140974608881,
+          "road_context": 0.9208333333333334
+        },
+        "all_families": {
+          "halls": {
+            "eligible": 973,
+            "at_least_author_score": 295,
+            "at_least_author_on_every_hall": 79,
+            "majority_on_every_hall": 5
+          },
+          "visible_triangle": {
+            "eligible": 2208,
+            "at_least_author_score": 668
+          },
+          "road_context": {
+            "eligible": 618,
+            "at_least_author_score": 1
+          }
+        },
+        "near_grid_only": {
+          "halls": {
+            "eligible": 390,
+            "at_least_author_score": 228,
+            "at_least_author_on_every_hall": 63,
+            "majority_on_every_hall": 3
+          },
+          "visible_triangle": {
+            "eligible": 547,
+            "at_least_author_score": 164
+          },
+          "road_context": {
+            "eligible": 308,
+            "at_least_author_score": 1
+          }
+        },
+        "by_family": {
+          "hall_axis": {
+            "attempted": 8,
+            "groups": {
+              "halls": {
+                "eligible": 4,
+                "at_least_author_score": 3,
+                "at_least_author_on_every_hall": 3,
+                "majority_on_every_hall": 1
+              },
+              "visible_triangle": {
+                "eligible": 4,
+                "at_least_author_score": 1
+              },
+              "road_context": {
+                "eligible": 4,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "halls": {
+                "score": 0.5923076923076923,
+                "dx_dy_px": [
+                  -67.51030179175865,
+                  68.25217324001974
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  78,
+                  77,
+                  66
+                ]
+              },
+              "visible_triangle": {
+                "score": 0.36076267756020286,
+                "dx_dy_px": [
+                  -67.51030179175865,
+                  68.25217324001974
+                ],
+                "clockwise_deg": 0
+              },
+              "road_context": {
+                "score": 0.7000000000000001,
+                "dx_dy_px": [
+                  16.877575447939662,
+                  -17.063043310004936
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "hall_normal": {
+            "attempted": 8,
+            "groups": {
+              "halls": {
+                "eligible": 4,
+                "at_least_author_score": 4,
+                "at_least_author_on_every_hall": 0,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 4,
+                "at_least_author_score": 3
+              },
+              "road_context": {
+                "eligible": 3,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "halls": {
+                "score": 0.13333333333333333,
+                "dx_dy_px": [
+                  51.18912993001481,
+                  50.632726343818995
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  14,
+                  32,
+                  18
+                ]
+              },
+              "visible_triangle": {
+                "score": 0.8034056796027409,
+                "dx_dy_px": [
+                  34.12608662000987,
+                  33.755150895879325
+                ],
+                "clockwise_deg": 0
+              },
+              "road_context": {
+                "score": 0.8041666666666667,
+                "dx_dy_px": [
+                  17.063043310004936,
+                  16.877575447939662
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "grid_far_rotated": {
+            "attempted": 5984,
+            "groups": {
+              "halls": {
+                "eligible": 516,
+                "at_least_author_score": 50,
+                "at_least_author_on_every_hall": 12,
+                "majority_on_every_hall": 1
+              },
+              "visible_triangle": {
+                "eligible": 1451,
+                "at_least_author_score": 440
+              },
+              "road_context": {
+                "eligible": 262,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  -216,
+                  24
+                ],
+                "clockwise_deg": 45
+              },
+              "road_context": {
+                "score": 0.7708333333333335,
+                "dx_dy_px": [
+                  384,
+                  -144
+                ],
+                "clockwise_deg": -45
+              },
+              "halls": {
+                "score": 0.5333333333333333,
+                "dx_dy_px": [
+                  360,
+                  24
+                ],
+                "clockwise_deg": -45,
+                "hits_by_hall": [
+                  56,
+                  97,
+                  62
+                ]
+              }
+            }
+          },
+          "grid_far_unrotated": {
+            "attempted": 748,
+            "groups": {
+              "halls": {
+                "eligible": 56,
+                "at_least_author_score": 10,
+                "at_least_author_on_every_hall": 1,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 198,
+                "at_least_author_score": 57
+              },
+              "road_context": {
+                "eligible": 36,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  -168,
+                  120
+                ],
+                "clockwise_deg": 0
+              },
+              "halls": {
+                "score": 0.3769230769230769,
+                "dx_dy_px": [
+                  168,
+                  0
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  42,
+                  49,
+                  43
+                ]
+              },
+              "road_context": {
+                "score": 0.4583333333333334,
+                "dx_dy_px": [
+                  456,
+                  0
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "grid_near_rotated": {
+            "attempted": 896,
+            "groups": {
+              "halls": {
+                "eligible": 344,
+                "at_least_author_score": 199,
+                "at_least_author_on_every_hall": 55,
+                "majority_on_every_hall": 3
+              },
+              "visible_triangle": {
+                "eligible": 485,
+                "at_least_author_score": 140
+              },
+              "road_context": {
+                "eligible": 278,
+                "at_least_author_score": 1
+              }
+            },
+            "best": {
+              "road_context": {
+                "score": 0.9458333333333334,
+                "dx_dy_px": [
+                  0,
+                  24
+                ],
+                "clockwise_deg": -15
+              },
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  120,
+                  0
+                ],
+                "clockwise_deg": 30
+              },
+              "halls": {
+                "score": 0.5538461538461539,
+                "dx_dy_px": [
+                  -24,
+                  96
+                ],
+                "clockwise_deg": 45,
+                "hits_by_hall": [
+                  62,
+                  72,
+                  60
+                ]
+              }
+            }
+          },
+          "grid_near_unrotated": {
+            "attempted": 112,
+            "groups": {
+              "halls": {
+                "eligible": 46,
+                "at_least_author_score": 29,
+                "at_least_author_on_every_hall": 8,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 62,
+                "at_least_author_score": 24
+              },
+              "road_context": {
+                "eligible": 30,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "visible_triangle": {
+                "score": 1.0,
+                "dx_dy_px": [
+                  24,
+                  48
+                ],
+                "clockwise_deg": 0
+              },
+              "halls": {
+                "score": 0.45384615384615384,
+                "dx_dy_px": [
+                  -48,
+                  72
+                ],
+                "clockwise_deg": 0,
+                "hits_by_hall": [
+                  81,
+                  59,
+                  59
+                ]
+              },
+              "road_context": {
+                "score": 0.7625000000000001,
+                "dx_dy_px": [
+                  24,
+                  24
+                ],
+                "clockwise_deg": 0
+              }
+            }
+          },
+          "rotation_at_author_pivot": {
+            "attempted": 8,
+            "groups": {
+              "halls": {
+                "eligible": 3,
+                "at_least_author_score": 0,
+                "at_least_author_on_every_hall": 0,
+                "majority_on_every_hall": 0
+              },
+              "visible_triangle": {
+                "eligible": 4,
+                "at_least_author_score": 3
+              },
+              "road_context": {
+                "eligible": 5,
+                "at_least_author_score": 0
+              }
+            },
+            "best": {
+              "road_context": {
+                "score": 0.8125000000000001,
+                "dx_dy_px": [
+                  0,
+                  0
+                ],
+                "clockwise_deg": -15
+              },
+              "halls": {
+                "score": 0.0,
+                "dx_dy_px": [
+                  0,
+                  0
+                ],
+                "clockwise_deg": 15,
+                "hits_by_hall": [
+                  0,
+                  0,
+                  25
+                ]
+              },
+              "visible_triangle": {
+                "score": 0.7210157198725641,
+                "dx_dy_px": [
+                  0,
+                  0
+                ],
+                "clockwise_deg": 30
+              }
+            }
+          }
+        }
+      },
+      "sensitivity": {
+        "hue_le_145_radius_6": {
+          "hall_left": {
+            "hit_samples": 0,
+            "scored_samples": 105,
+            "fraction": 0.0
+          },
+          "hall_middle": {
+            "hit_samples": 0,
+            "scored_samples": 130,
+            "fraction": 0.0
+          },
+          "hall_right": {
+            "hit_samples": 2,
+            "scored_samples": 104,
+            "fraction": 0.019230769230769232
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 0,
+            "scored_samples": 14,
+            "fraction": 0.0
+          },
+          "triangle_base": {
+            "hit_samples": 0,
+            "scored_samples": 47,
+            "fraction": 0.0
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 107,
+            "scored_samples": 240,
+            "fraction": 0.44583333333333336
+          }
+        },
+        "hue_le_185_radius_3": {
+          "hall_left": {
+            "hit_samples": 5,
+            "scored_samples": 105,
+            "fraction": 0.047619047619047616
+          },
+          "hall_middle": {
+            "hit_samples": 4,
+            "scored_samples": 130,
+            "fraction": 0.03076923076923077
+          },
+          "hall_right": {
+            "hit_samples": 14,
+            "scored_samples": 104,
+            "fraction": 0.1346153846153846
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 0,
+            "scored_samples": 14,
+            "fraction": 0.0
+          },
+          "triangle_base": {
+            "hit_samples": 13,
+            "scored_samples": 47,
+            "fraction": 0.2765957446808511
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 213,
+            "scored_samples": 240,
+            "fraction": 0.8875
+          }
+        },
+        "hue_le_185_radius_6": {
+          "hall_left": {
+            "hit_samples": 15,
+            "scored_samples": 105,
+            "fraction": 0.14285714285714285
+          },
+          "hall_middle": {
+            "hit_samples": 6,
+            "scored_samples": 130,
+            "fraction": 0.046153846153846156
+          },
+          "hall_right": {
+            "hit_samples": 35,
+            "scored_samples": 104,
+            "fraction": 0.33653846153846156
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 3,
+            "scored_samples": 14,
+            "fraction": 0.21428571428571427
+          },
+          "triangle_base": {
+            "hit_samples": 16,
+            "scored_samples": 47,
+            "fraction": 0.3404255319148936
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 221,
+            "scored_samples": 240,
+            "fraction": 0.9208333333333333
+          }
+        },
+        "hue_le_185_radius_9": {
+          "hall_left": {
+            "hit_samples": 29,
+            "scored_samples": 105,
+            "fraction": 0.2761904761904762
+          },
+          "hall_middle": {
+            "hit_samples": 18,
+            "scored_samples": 130,
+            "fraction": 0.13846153846153847
+          },
+          "hall_right": {
+            "hit_samples": 53,
+            "scored_samples": 104,
+            "fraction": 0.5096153846153846
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 5,
+            "scored_samples": 14,
+            "fraction": 0.35714285714285715
+          },
+          "triangle_base": {
+            "hit_samples": 29,
+            "scored_samples": 47,
+            "fraction": 0.6170212765957447
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 232,
+            "scored_samples": 240,
+            "fraction": 0.9666666666666667
+          }
+        },
+        "hue_le_205_radius_6": {
+          "hall_left": {
+            "hit_samples": 40,
+            "scored_samples": 105,
+            "fraction": 0.38095238095238093
+          },
+          "hall_middle": {
+            "hit_samples": 58,
+            "scored_samples": 130,
+            "fraction": 0.4461538461538462
+          },
+          "hall_right": {
+            "hit_samples": 49,
+            "scored_samples": 104,
+            "fraction": 0.47115384615384615
+          },
+          "triangle_edge_left_to_apex": {
+            "hit_samples": 0,
+            "scored_samples": 0,
+            "fraction": null
+          },
+          "triangle_edge_apex_to_right": {
+            "hit_samples": 6,
+            "scored_samples": 14,
+            "fraction": 0.42857142857142855
+          },
+          "triangle_base": {
+            "hit_samples": 31,
+            "scored_samples": 47,
+            "fraction": 0.6595744680851063
+          },
+          "reference_road_in_art_only_context": {
+            "hit_samples": 238,
+            "scored_samples": 240,
+            "fraction": 0.9916666666666667
+          }
+        }
+      },
+      "jitter_group_scores": {
+        "-1,-1": {
+          "halls": 0.06153846153846154,
+          "visible_triangle": 0.3443458418439085,
+          "road_context": 0.9291666666666668
+        },
+        "-1,0": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.3280309331771825,
+          "road_context": 0.9166666666666666
+        },
+        "-1,1": {
+          "halls": 0.038461538461538464,
+          "visible_triangle": 0.295299188794162,
+          "road_context": 0.9041666666666668
+        },
+        "0,-1": {
+          "halls": 0.06153846153846154,
+          "visible_triangle": 0.3443458418439085,
+          "road_context": 0.925
+        },
+        "0,1": {
+          "halls": 0.038461538461538464,
+          "visible_triangle": 0.2788823530778677,
+          "road_context": 0.9083333333333334
+        },
+        "1,-1": {
+          "halls": 0.06153846153846154,
+          "visible_triangle": 0.3280309331771825,
+          "road_context": 0.9291666666666668
+        },
+        "1,0": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.2788823530778677,
+          "road_context": 0.9166666666666666
+        },
+        "1,1": {
+          "halls": 0.046153846153846156,
+          "visible_triangle": 0.24615060869484726,
+          "road_context": 0.9125
+        }
+      }
+    }
+  ],
+  "other_video_screening": "Video-1 inspected in a sparse contact sheet. Faint art remains visible in the sampled low-opacity frames. No transfer score was assigned to that video.",
+  "reading_notes": [
+    "The majority criterion applies to each hall individually. A high road score cannot substitute for a hall score.",
+    "The repeat uses the same raster displayed later in the clip. Compare the digital stability of its scores only.",
+    "Pose control denominators differ by test because each control must retain the same authored arcs without crossing excluded regions or image boundaries.",
+    "The road and the known demonstration were inspected before the protocol. The road coverage does not identify the source of the colored band.",
+    "Hue, tolerance and registration jitter checks probe this particular display only. Manual traces describe the artist's oblique rendering."
+  ],
+  "limitations": "The public chart is an encoded display with editing guides, unknown projection, and an author-chosen pose. A display match, or a failure to match, cannot establish the response of an unseen inversion or the physical position, dimensions or depth of the site.",
+  "selection": "Retrospective display-space test of the HarmonicSAR Gran Sasso Video-2 slider. The site, public claims, approximate alignment and footage were known before this protocol. Frame plateaus and art traces were chosen by visual inspection before computing coverage or controls. This is independent scoring of a demonstration at a known site."
+}

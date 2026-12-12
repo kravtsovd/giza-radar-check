@@ -1,0 +1,165 @@
+{
+  "utc": "2026-12-12 15:05:42 UTC",
+  "title": "Can the apparent 67 m and 37.5 m matches be read at that precision?",
+  "status": "Post hoc checks. The signed lower plan at a 10 m radius yields 67.051 m for mark 4 and 36.28 m for mark 3 using a provisional wall symbol. The 67 m ray is about 52 degrees to the west. Marks 5 and 7 raised footprint and first-surface concerns. The scans and both axes are already visible. Manual coordinates were estimated from 2x nearest-neighbor zoom. No subpixel measurement on these traces yet.",
+  "input_sha256": "d0ff5317c8d3132aa36051a6cca4ebcc582de434619325ed0b62884eff6ac753",
+  "sources": {
+    "report": "https://www.ldolphin.org/egypt/egypt2/index.html#ivd4",
+    "locations": "SRI, 1977, IV.D.4, sentences surrounding Figs 91, 92 and 96-97",
+    "figure_sha256": {
+      "92": "e207a3263ea16c729015e32ed722585bb8c60baf4c5f91b4937b5a2e3ad5d1b5",
+      "96": "03bc0a1859e7c310f444dfda5369cd9901c0e70c738dfdfe8ffa50e4a9850214",
+      "97": "fd95dda9a46fb241e2f905b92a11cb9773aaa3b83a06b97e9bcd993de200e64e"
+    },
+    "survey": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=143",
+    "plate": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=306",
+    "plan": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.13-PM.png",
+    "plan_hash": "dbe1bf6879c49457028f30efc88ad9cae2eb41974a39b064467bfba15db1a9e9",
+    "marks": "protocol.json#/coordinates",
+    "marks_file_sha256": "996e49de16755848eb6de7b6e36f4b345f22c73b2edafb3308e0ebe4e15f7041",
+    "diameter": "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=10923s",
+    "sign": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.34.50-PM.png",
+    "width": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.35.01-PM.png",
+    "velocity": "../plates/velocity_plan.json"
+  },
+  "panels": {
+    "north": {
+      "file": "fig096.jpg",
+      "ticks_time_ms": [
+        47,
+        114,
+        181,
+        248,
+        314,
+        382
+      ],
+      "ticks_range_m": [
+        46,
+        91,
+        136,
+        181,
+        226,
+        271,
+        315,
+        360
+      ],
+      "time_y": [
+        32,
+        38
+      ],
+      "range_y": [
+        338,
+        344
+      ],
+      "shaft_center_x": [
+        148,
+        188,
+        237,
+        325
+      ],
+      "shaft_y": [
+        [
+          124,
+          145
+        ],
+        [
+          148,
+          171
+        ],
+        [
+          165,
+          179
+        ],
+        [
+          165,
+          181
+        ]
+      ],
+      "trace_range_y": [
+        178,
+        219
+      ],
+      "trace_center_y": 198
+    },
+    "south": {
+      "file": "fig097.jpg",
+      "ticks_time_ms": [
+        36,
+        103,
+        170,
+        237,
+        303,
+        371
+      ],
+      "ticks_range_m": [
+        36,
+        81,
+        126,
+        171,
+        216,
+        260,
+        305,
+        350
+      ],
+      "time_y": [
+        37,
+        43
+      ],
+      "range_y": [
+        312,
+        317
+      ],
+      "shaft_center_x": [
+        112,
+        163,
+        202,
+        250,
+        334
+      ],
+      "shaft_y": [
+        [
+          96,
+          121
+        ],
+        [
+          95,
+          145
+        ],
+        [
+          117,
+          131
+        ],
+        [
+          117,
+          147
+        ],
+        [
+          117,
+          146
+        ]
+      ],
+      "trace_range_y": [
+        145,
+        206
+      ],
+      "trace_center_y": 175
+    }
+  },
+  "method": "For each face fit top and bottom tick scales independently and interpolate the two estimates at the trace center. Use 10 ms and 10 m major ticks and 1.5 m per ms from SRI. For labels use the centroid of the bright arrow shafts above their tips. Check per-column threshold and per-row centroid variants. Compare label and arrow offsets at every marked event. These are drawing offsets, not re-picked physical time breaks. Compute spatial width of the late dark-to-bright packet where possible. Do not assume a noise model.",
+  "symbology": {
+    "source": "Approximate coordinates estimated independently on a 2x view of Fig 92. The original picks remain the primary checks. Pair interpretation is provisional because the legend gives symbols for floor equipment.",
+    "south_candidates_y": [
+      148,
+      151,
+      153,
+      157
+    ],
+    "north_candidates_y": [
+      126,
+      130
+    ],
+    "initial_mapping": "Use the original 118-320 px chamber dimension. Repeat after a one-pixel shift either way. No new anchor based on the 67 m match."
+  },
+  "metrics": "Check the two favored rays with both label and arrow-derived apparent ranges. Explain dependence on 1, 3, 5 m tolerances, the nominal radius, a sensitivity of two pixels on the plan drawing and the transducer symbols. Recalculate two-return matches on the 1 m translation controls, first with an individual heading in each wall-fitted layout and then with angle caps of 15, 30, 45, 60, 90 degrees. Count one-to-one matches, not combinations sharing a return or a mark. Match all two-pair choices at the 5 unresolved southern readings to avoid conditioning on their positions. Use 1, 3, 5 m separately. Report if changing the heading convention or the echo reference changes the conclusion.",
+  "uncertainties": "Width sweep 9-11 m radius, ray unknown. Simple edge model with known travel speed and level. No calibrated directional beam diagram or independent response function at the echo depth. Compound model choices are not statistically independent."
+}

@@ -1,0 +1,317 @@
+{
+  "title": "Khafre groundwater and base elevation authorities",
+  "scope": "Public observations attributable to the Khafre pyramid footprint and foot, the Khafre causeway, the Khafre Valley Temple, and the Sphinx or Sphinx Temple. Nearby plateau geophysics is retained where its offset can be checked.",
+  "conclusion": {
+    "groundwater_beneath_pyramid_or_at_foot": null,
+    "evidence_limit": "No direct water-level observation with verified siting inside or immediately against the Khafre pyramid footprint was identified in the reviewed sources. Water levels at the Sphinx and Valley Temple constrain those sites only.",
+    "highest_priority_borehole": "The 2019 paper reports MW6 at ground elevation 65 m and water elevation 15 m, citing AECOM (2010). Its offset from Khafre cannot be verified from the publication.",
+    "approximate_base_elevation_m": 69,
+    "base_estimate_limit": "The 69 m main-pyramid estimate is a whole-metre topographic estimate. Independent court and surrounding-rock descriptions are about 70 m and 68 m, respectively. These represent different surfaces and do not define an uncertainty interval. No surveyed absolute accuracy for a specified Khafre base-plane point was established.",
+    "datum_limit": "The GPMP control network uses the historical Egyptian Alexandria mean sea level datum. The 2019 groundwater tables do not document a vertical tie to GPMP. A horizontal WGS 84 / UTM label supplies no vertical reference."
+  },
+  "independent_and_primary_authorities": [
+    {
+      "id": "sharafeldin_2019_profiles",
+      "source": "Sharafeldin et al., Shallow geophysical techniques to investigate the groundwater table at the Great Pyramids of Giza, Egypt",
+      "url": "https://doi.org/10.5194/gi-8-29-2019",
+      "pages": "32, 34-37, 39-42",
+      "observation_year": 2016,
+      "locations": [
+        {
+          "zone": "Pyramid footprint and foot",
+          "result": "Figure 4 shows no plotted geophysical profile crossing or immediately adjoining Khafre's footprint. Figure 12 shows no plotted piezometer on the footprint or at its foot."
+        },
+        {
+          "zone": "Plateau southeast of the pyramid",
+          "result": "The nearest southeastern plotted lines include GPR13 and ERI5. The labels and endpoint coordinates locate the profiles. The final paper does not give a Khafre-foot groundwater elevation from either line.",
+          "horizontal_crs": "WGS 84 / UTM zone 36N (EPSG:32636)",
+          "profiles": [
+            {
+              "label": "GPR13",
+              "start_east_north_m": [
+                320023,
+                3317224
+              ],
+              "end_east_north_m": [
+                319860,
+                3317087
+              ],
+              "approximate_minimum_map_offset_m": 390,
+              "source_locator": "Table 3, p. 35, and Figure 4, p. 32"
+            },
+            {
+              "label": "ERI5",
+              "start_east_north_m": [
+                320028,
+                3317179
+              ],
+              "end_east_north_m": [
+                319934,
+                3317112
+              ],
+              "approximate_minimum_map_offset_m": 430,
+              "source_locator": "Table 1 and Figure 4, p. 32"
+            }
+          ],
+          "distance_method": "Approximate plan-view minimum distance from the Table 1 or Table 3 endpoint segment to the visible footprint in Figure 4. The footprint was read against the UTM grid as an approximate rectangle with easting 319540-319755 m and northing 3317510-3317725 m. The values are map estimates rounded to tens of metres."
+        },
+        {
+          "zone": "Khafre causeway",
+          "result": "Section 4 names the Khafre causeway within a combined low-area discussion. Figure 4 and the accompanying text provide no separately identified water observation at the upper Khafre causeway. Figure 10 is a profile at Menkaure's causeway."
+        },
+        {
+          "zone": "Khafre Valley Temple area",
+          "geophysical_water_elevation_m": 15,
+          "result": "Approximately 15 m in the low Valley Temple survey area, interpreted jointly from SSR14, ERI2 and GPR5. Figure 7 and Section 4 group the profiles with the adjoining central field."
+        },
+        {
+          "zone": "Sphinx and Sphinx Temple",
+          "geophysical_water_elevation_m_section_4": [
+            15.5,
+            15.8
+          ],
+          "result": "Section 4 and Figure 6 use the combination of SSR13, ERI1 and GPR9 in front of the Sphinx and Sphinx Temple. Table 4 reports its interpreted comparisons by nearby piezometer group."
+        }
+      ],
+      "map_urls": [
+        "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f04.jpg",
+        "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f11.jpg",
+        "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f12.jpg"
+      ],
+      "map_limit": "Figure 11 follows the Sphinx-to-Menkaure profile sequence. The terrain to the west and southwest includes interpreted perched water. Neither that section nor the interpolated contours in Figure 12 provide a Khafre-foot or under-footprint observation."
+    },
+    {
+      "id": "el_arabi_2013_rigw",
+      "source": "El-Arabi et al., Assessment of Groundwater Movement at Giza Pyramids Plateau Using GIS Techniques",
+      "url": "https://www.aensiweb.com/old/jasr/jasr/2013/4711-4722.pdf#page=8",
+      "pages": "4716-4719, Table 2 and Figures 5-7 and 10",
+      "observation_year": 2012,
+      "zone": "Sphinx area",
+      "result": "RIGW field monitoring and sampling yielded local well records and piezometric maps. The text reports a groundwater elevation range of 12.65-16.4 m above mean sea level in the Sphinx study area.",
+      "example_records": [
+        {
+          "source_label": "Sphinx Institute well S1",
+          "coordinate_as_published": "29°58′30″ N, 31°08′21″ E",
+          "water_elevation_m_as_published": 13.55
+        },
+        {
+          "source_label": "Arab Contractor No. 2",
+          "coordinate_as_published": "29°58′33″ N, 31°08′21″ E",
+          "water_elevation_m_as_published": 14.74
+        }
+      ],
+      "limit": "Table 2 gives whole-arcsecond coordinates. It does not specify a horizontal datum or a vertical benchmark for these records. The measured network documents the low Sphinx area."
+    },
+    {
+      "id": "lehner_arce_sphinx_1981_1982",
+      "source": "Lehner, Documentation of the Sphinx, First International Symposium on the Great Sphinx",
+      "url": "https://gizapyramids.org/static/pdf%20library/lehner_sphinx_1992.pdf#page=24",
+      "pages": "58 and 69-70",
+      "zone": "Sphinx Temple",
+      "result": "Two Sphinx Temple drill holes were monitored in 1981-1982. The west-colonnade drill hole recorded 15.37-15.49 m and the 1978 SRI court drill hole recorded 15.346-15.50 m above sea level in the published table.",
+      "datum": "The author gives a conversion of +9.331 m from the arbitrary 1978 Sphinx survey datum to heights above mean sea level, using the tie to Great Pyramid survey pins. The water-level table is already expressed relative to sea level.",
+      "datum_url": "https://gizapyramids.org/static/pdf%20library/lehner_sphinx_1992.pdf#page=12",
+      "limit": "The measurement sites are at the Sphinx Temple. The published decimal places do not state an absolute accuracy."
+    },
+    {
+      "id": "aera_2008_2010_field_observations",
+      "source": "AERAgram 9(1) and AERA 2009-2010 Annual Report, Low Profile: AERA Helps Reduce the Water Table",
+      "url": "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/lehner_aeragram9_1_2008.pdf#page=7",
+      "pages": "AERAgram p. 7 and Annual Report pp. 22-23",
+      "annual_report_url": "https://aeraweb.org/wp-content/uploads/2022/08/AERA_2010.pdf#page=13",
+      "observations": [
+        {
+          "zone": "Khafre Valley Temple",
+          "result": "AERA observed groundwater pooling at the foot of the entrance ramps in the excavations in front of the Valley Temple in 2008."
+        },
+        {
+          "zone": "Sphinx sanctuary",
+          "result": "AERA helped survey five drill holes in the floor of the sanctuary in March 2008. Cairo University used them to monitor groundwater immediately under the Sphinx. The cited AERA account gives neither individual readings nor collar coordinates."
+        }
+      ],
+      "independence_limit": "The pooling is a first-hand field observation. The drilling description documents participation in the Cairo University monitoring effort. It does not supply a second set of piezometer readings."
+    },
+    {
+      "id": "aera_sphinx_runoff_2018_2019",
+      "source": "Sperber et al., Where the Water Disappears: A Ground-Penetrating Radar Survey near the Great Sphinx of Giza",
+      "url": "https://aeraweb.org/wp-content/uploads/2026/05/AERAgram25_1-2.pdf#page=19",
+      "pages": "19-23",
+      "zone": "Southeast corner of the Sphinx Temple",
+      "result": "The authors observed post-rain runoff entering a crevice. Their 2018-2019 GPR study interpreted features below the pavement. The observation concerns runoff and the survey reports no piezometric head."
+    },
+    {
+      "id": "nell_ruggles_pyramid_topographic_estimate",
+      "source": "Nell and Ruggles, The orientations of the Giza pyramids and associated structures",
+      "url": "https://arxiv.org/pdf/1302.5622v2#page=37",
+      "pages": "37, Table 12 and note 15",
+      "zone": "Khafre main pyramid and associated monuments",
+      "approximate_elevations_m": {
+        "main_pyramid": 69,
+        "causeway_top": 60,
+        "causeway_bottom": 22,
+        "valley_temple": 20,
+        "sphinx_temple": 24
+      },
+      "method": "The elevations are estimates from Goodman GPMP control heights and Google Earth. The authors' 2006 total-station survey independently measured orientations.",
+      "limit": "The vertical estimate is dependent on GPMP control and Google Earth. It is printed to whole metres without a specified point on the casing base, a separate vertical datum reconciliation, or a vertical uncertainty."
+    },
+    {
+      "id": "swelim_khafre_court",
+      "source": "Swelim, The Pyramid Court and Temenos Wall of Khafre",
+      "url": "https://gizamedia.rc.fas.harvard.edu/documents/swelim_fs_lauer.pdf#page=5",
+      "pages": "405",
+      "zone": "Khafre pyramid court",
+      "approximate_elevation_m_asl": 70,
+      "result": "The author places the artificially levelled area of the pyramid complex at approximately 70 m above sea level.",
+      "limit": "This field study describes the court and complex. The elevation statement gives no surveyed base mark, vertical benchmark, numerical accuracy or independent levelling chain."
+    },
+    {
+      "id": "goodman_gpmp_control",
+      "source": "Goodman, The GPMP Surveying and Mapping Control-Datums, Giza Reports volume 1",
+      "url": "https://www.academia.edu/36669448/Giza_Reports_Vol_1_Project_History_Survey_Ceramics_and_the_Main_Street_and_Gallery_III_4_Operations",
+      "pages": "85 (Figure 2.29), 95 and 98-101 (especially Table 3.1)",
+      "zone": "GPMP control network, south side of Khafre, and Khafre causeway",
+      "vertical_datum": "Historical mean sea level at Alexandria, realized through Survey of Egypt benchmark 472P at 61.724 m, on the north face of Khufu. The point is the top of the nipple on that benchmark.",
+      "vertical_loop_closure_m_less_than": 0.02,
+      "near_khafre_control_point": {
+        "station": "GII.4",
+        "elevation_m_above_alexandria_msl": 69.74,
+        "northing_gpmp_m": 99524.23,
+        "easting_gpmp_m": 499783.46,
+        "local_triangle_vertical_closure_m": 0.008,
+        "location_map_url": "https://aeraweb.org/wp-content/uploads/2022/08/aeragram18_2.pdf#page=20",
+        "limit": "This is a nearby survey-control station. Table 3.1 supplies no vertical offset from the station mark to a specified Khafre casing, pavement or foundation surface. Loop and triangle closure are internal checks, with no external vertical error assigned."
+      },
+      "causeway_control_point": {
+        "station": "GCF6",
+        "elevation_m_above_alexandria_msl": 46.49,
+        "northing_gpmp_m": 99597.12,
+        "easting_gpmp_m": 500103.86,
+        "local_triangle_vertical_closure_m": 0.022,
+        "location": "A control disk on a bedrock shoulder north of Khafre's causeway. This is a surface elevation."
+      },
+      "corroborating_project_account_url": "https://aeraweb.org/giza-meter-by-meter/"
+    },
+    {
+      "id": "enh_datum_definition",
+      "source": "Egypt National Report to the North Indian Ocean Hydrographic Commission, Tide gauge network",
+      "url": "https://legacy.iho.int/mtg_docs/rhc/NIOHC/NIOHC16/NIOHC16-06b-Egypt_National_Report.pdf#page=12",
+      "pages": "PDF p. 12",
+      "result": "Egypt's national height zero is historical mean sea level at Alexandria port, derived from daily high- and low-water observations during 1898-1906."
+    }
+  ],
+  "dependent_records_and_republications": [
+    {
+      "id": "aecom_mw6_via_sharafeldin",
+      "source": "AECOM Groundwater Modeling and Alternatives Evaluation (2010), as cited in Sharafeldin et al. (2019)",
+      "url": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019.pdf#page=14",
+      "pages": "42 for the observation, 41 for Figures 11-12",
+      "observation_type": "Borehole observation reported by a subsequent paper",
+      "zone": "High ground by reported collar elevation. The exact horizontal site is unverified.",
+      "collar_elevation_m_as_reported": 65,
+      "water_table_elevation_m_as_reported": 15,
+      "difference_below_reported_collar_m": 50,
+      "limit": "The sentence supplies no coordinates, offset, water-level reading date, screened interval, or vertical benchmark. Neither Figure 11 nor Figure 12 labels MW6. The original AECOM well log or map was not recovered. The difference is arithmetic at the same borehole."
+    },
+    {
+      "id": "cairo_university_piezometers_via_sharafeldin",
+      "source": "Cairo University values and AECOM attribution in Sharafeldin et al. (2019)",
+      "url": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-t04.png",
+      "pages": "36 (Table 4), 39 (Section 4), 41 (Figure 12)",
+      "map_url": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f12.jpg",
+      "table_4": [
+        {
+          "zone": "Khafre Valley Temple",
+          "piezometers": [
+            "PZ11",
+            "PZ14"
+          ],
+          "piezometer_water_elevation_m_range": [
+            14.1,
+            14.4
+          ],
+          "interpreted_geophysical_water_elevation_m": 15
+        },
+        {
+          "zone": "Sphinx Temple",
+          "piezometers": [
+            "PZ8"
+          ],
+          "piezometer_water_elevation_m": 15.7,
+          "interpreted_geophysical_water_elevation_m_range": [
+            15.3,
+            15.5
+          ]
+        },
+        {
+          "zone": "Sphinx",
+          "piezometers": [
+            "PZ12",
+            "PZ15",
+            "PZ16"
+          ],
+          "piezometer_water_elevation_m_range": [
+            15.3,
+            15.6
+          ],
+          "interpreted_geophysical_water_elevation_m_range": [
+            15,
+            15.5
+          ]
+        }
+      ],
+      "figure_12_readback": {
+        "PZ8": 15.7,
+        "PZ11": 15.6,
+        "PZ12": 15.7,
+        "PZ14": 15.5,
+        "PZ15": 15.3,
+        "PZ16": 15.6
+      },
+      "map_offsets": "Figure 12 places the nearest labelled piezometer in the Sphinx cluster about 0.5 km from the Khafre footprint. The Valley Temple pair is about 0.5-0.6 km from the footprint. These are straight-line scale-bar estimates, rounded to approximately 0.1 km, rather than surveyed distances.",
+      "limits": "The paper does not reconcile the figure and table readings. It attributes Table 4 to AECOM (2010), and Section 4 mentions 2018 for installation, while the 2017 preprint describes a Cairo University network installed in 2008. Exact dates and comparability of the figure and table readings are unverified. Keep the numerical series as published."
+    },
+    {
+      "id": "sharafeldin_2017_preprint",
+      "source": "Sharafeldin et al., Shallow Geophysical Techniques to Investigate the Groundwater Table at the Giza Pyramids Area, Giza, Egypt",
+      "url": "https://gi.copernicus.org/preprints/gi-2017-48/gi-2017-48.pdf#page=9",
+      "pages": "1, 3, 7, 9",
+      "same_campaign_as": "sharafeldin_2019_profiles",
+      "result": "The 2017 abstract and conclusions put interpreted water elevations southeast of Khafre at 22-40 m above sea level. The methods text associates ERI4 and ERI5 with 15-43 m. These are two passages of the earlier version describing geophysical interpretations on nearby profiles.",
+      "limit": "The preprint and final article share the 2016 campaign. The final article does not repeat the same Khafre-specific aggregate. Retain the preprint values as version-specific statements only."
+    },
+    {
+      "id": "hemeda_sustainability_2020",
+      "source": "Hemeda and Sonbol, Sustainability problems of the Giza pyramids",
+      "url": "https://doi.org/10.1186/s40494-020-0356-9",
+      "pages": "4 (surrounding rock elevations), 6 (Figure 4)",
+      "open_pdf_url": "https://stage.openvirtualworlds.org/worldheritage2024/wp-content/uploads/sites/7/2024/04/Sustainability-problems-of-the-Giza-pyramids_compressed-1.pdf#page=4",
+      "result": "The paper describes the rock base surrounding Khafre as about 68 m above sea level. The supporting Figure 3 includes a Giza Plateau topographic model. The groundwater section reproduces or modifies material from Sharafeldin et al. and El-Arabi et al.",
+      "limit": "The surrounding bedrock altitude has no specified base-plane point or vertical accuracy. The water cross-section is dependent on the 2019 campaign."
+    },
+    {
+      "id": "dash_corner_reconstruction",
+      "source": "Dash and AERA, Surveys at Giza on Google Earth",
+      "url": "https://www.dashfoundation.org/Surveys-at-Giza.htm",
+      "pages": "Unpaginated, Giza Pyramids Corners and Centers",
+      "result": "The readme documents reconstructed Khafre corner positions based on Petrie and credits elevations to a reconstruction drawing on Petrie and Maragioglio and Rinaldi. It does not contain a new independently levelled Khafre base value.",
+      "limit": "The named KMZ was not retrieved from the public download routes tested. No elevation or vertical accuracy was read back from it."
+    }
+  ],
+  "scope_checks": [
+    {
+      "id": "elgabry_salama_2026",
+      "source": "ElGabry et al., including Salama, Architectural and geotechnical aspects affecting earthquake resilience for the antique Egyptian Khufu pyramid",
+      "url": "https://www.nature.com/articles/s41598-026-49962-6.pdf#page=1",
+      "pages": "1 and 3-6, study scope and field methods",
+      "result": "This is an ambient-vibration study of Khufu and the nearby ground. The paper supplies no groundwater level or borehole record at Khafre."
+    },
+    {
+      "id": "aera_khafre_laser_survey_2025",
+      "source": "AERA publications register, The First Laser Survey of the Second Great Pyramid",
+      "url": "https://aeraweb.org/publications/reports/",
+      "pages": "AERAgram 26(1-2), pp. 3-6",
+      "result": "AERA lists the survey under a members-only issue. Its public listing gives no benchmark, base elevation or vertical uncertainty."
+    }
+  ]
+}

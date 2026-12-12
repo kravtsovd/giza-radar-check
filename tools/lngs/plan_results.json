@@ -1,0 +1,3153 @@
+{
+  "title": "Gran Sasso three-hall geometry check",
+  "verdict": {
+    "shape": "The scaled publications and the illustration agree on the broad three-axis shape. The middle axis lies between the two outer axes. Its direction and lateral placement are close under affine and projective transfer.",
+    "dimensions": "The scaled plans give useful approximate spans and separations. The illustration cannot supply a unique metric scale or a precise three-hall overlay. The middle hall endpoint match depends on what counts as the end at an open junction.",
+    "video_holdout": "For the fixed video traces, two plan figures and affine or projective fits give B endpoint RMS errors of 14.7 to 16.3 px using the first shoulder. Extending the open end gives 4.2 to 6.8 px. The alternate cap traces show the same pattern at 12.3 to 13.5 px and 3.8 to 4.7 px, respectively. These ranges are across named model and source choices.",
+    "baseline": "Simple interpolation between outer hall endpoints gives a roughly parallel B but misses its extent and offset, at 18.9 to 19.3 px RMS on the fixed video traces under affine or projective mapping. Swapping A and C is competitive in the first-shoulder projective fit. The axis test alone cannot resolve the handedness of the unlabeled picture.",
+    "artwork": "In both figures, affine and projective fits to the standalone cutaway show the same sensitivity to the open end. Transferring the standalone art directly to the video yields 6.6 to 6.9 px RMS on the fixed traces. That figure reflects landmark and depiction differences between two presentations of the same recognizable cutaway.",
+    "raster": "Predicted B points for both plan contours are inside the exposed color panel at the fixed pose. This confirms pixel availability only. The fit has no color data and gives no evidence of hall recovery from the raster."
+  },
+  "scope": "Three scientific hall axes only. Positions are figure or video pixels. Metres describe relative geometry read from the plan scale bars.",
+  "replay": "Run python3 plan.py from tools/lngs. The display coordinates come from the pinned protocol and manual traces. Two image digests document the archived manual reads. If the PNGs are present, their digests are checked. Add --predict to emit the held-out predictions without scoring.",
+  "coordinate_convention": "Zero-based pixel coordinates, x right, y down. Each axis is ordered from the page-lower or visually near end to the other end. Plan axes run page-up and are treated as parallel. The long wall sample at one cross-section represents plan width. No compass bearing is used.",
+  "sources_and_digitization": {
+    "plans": {
+      "haffke_2011": {
+        "source": "https://arxiv.org/pdf/1101.5298v3#page=1",
+        "doi": "https://doi.org/10.1016/j.nima.2011.04.027",
+        "figure": "Figure 1, PDF page 1, embedded JPEG 788 x 451",
+        "pdf_sha256": "000b93bdd31ccd789083134b4bd7b00797b8ad9abab6ac89a871a5945851c567",
+        "extract": "pdfimages -f 1 -l 1 -j source.pdf figure (figure-003.jpg)",
+        "figure_sha256": "c646a5ac3d2c9297e52e0c144173759cc0cc3ef0706b8fff05256322bcb9863b",
+        "scale_bar_xy": [
+          [
+            621,
+            269
+          ],
+          [
+            657,
+            269
+          ]
+        ],
+        "scale_bar_m": 25,
+        "wall_width_samples_x_and_y": [
+          [
+            270,
+            290,
+            335
+          ],
+          [
+            377,
+            399,
+            210
+          ],
+          [
+            484,
+            517,
+            176
+          ]
+        ],
+        "axes_xy": [
+          [
+            [
+              280,
+              365.5
+            ],
+            [
+              280,
+              233.5
+            ]
+          ],
+          [
+            [
+              388,
+              291
+            ],
+            [
+              388,
+              133
+            ]
+          ],
+          [
+            [
+              500.5,
+              271.5
+            ],
+            [
+              500.5,
+              127
+            ]
+          ]
+        ],
+        "continued_b_near_y": 316.5
+      },
+      "amoruso_1997": {
+        "source": "https://www.annalsofgeophysics.eu/index.php/annals/article/download/3841/3905#page=4",
+        "doi": "https://doi.org/10.4401/ag-3841",
+        "figure": "Figure 2, printed p. 998, PDF page 4 rendered at 200 dpi (1434 x 2023)",
+        "pdf_sha256": "17d3b33fcff2eb359dd07b1197c9d89c8b6168dc4a83bb42ec2f033c48850485",
+        "extract": "pdftoppm -f 4 -l 4 -r 200 -png -singlefile source.pdf page4",
+        "render_size_px": [
+          1434,
+          2023
+        ],
+        "label_note": "The A, B, C printed elsewhere in Figure 2 label instrument monuments. The three wide hall outlines are identified by their correspondence to the explicitly labeled Haffke plan.",
+        "scale_bar_xy": [
+          [
+            830,
+            271
+          ],
+          [
+            1009,
+            271
+          ]
+        ],
+        "scale_bar_m": 100,
+        "wall_width_samples_x_and_y": [
+          [
+            557,
+            584,
+            705
+          ],
+          [
+            702,
+            731,
+            480
+          ],
+          [
+            847,
+            891,
+            460
+          ]
+        ],
+        "axes_xy": [
+          [
+            [
+              570.5,
+              736.5
+            ],
+            [
+              570.5,
+              553.5
+            ]
+          ],
+          [
+            [
+              716.5,
+              635.5
+            ],
+            [
+              716.5,
+              420.5
+            ]
+          ],
+          [
+            [
+              869,
+              608.5
+            ],
+            [
+              869,
+              411.5
+            ]
+          ]
+        ],
+        "continued_b_near_y": 670
+      }
+    },
+    "length_crosscheck": {
+      "facility_overview": "https://www.lngs.infn.it/en/lngs-overview/",
+      "overview_nominal_length_width_m": [
+        100,
+        20
+      ],
+      "chapter": "https://doi.org/10.1007/978-3-319-68646-2_16",
+      "open_table_1_transcript": "https://www.academia.edu/36351777/Monitoring_and_maintenance_of_customized_structures_for_underground_environments_The_case_of_Gran_Sasso_National_Laboratory",
+      "table_1_hall_length_width_m_abc": [
+        [
+          100,
+          15
+        ],
+        [
+          126,
+          15
+        ],
+        [
+          100,
+          18
+        ]
+      ]
+    },
+    "art": {
+      "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Laboratory.png",
+      "author_context": "https://www.harmonicsar.com/Tomographic_Doppler_Imaging.html",
+      "source_sha256": "e587b67f4a92467926dba1108e1771592aca4c38463321c55f9d13b333f81731",
+      "size_px": [
+        632,
+        633
+      ],
+      "axes_xy_left_middle_right": [
+        [
+          [
+            251,
+            448
+          ],
+          [
+            343,
+            408
+          ]
+        ],
+        [
+          [
+            355,
+            469
+          ],
+          [
+            478,
+            415
+          ]
+        ],
+        [
+          [
+            453,
+            485
+          ],
+          [
+            549,
+            441
+          ]
+        ]
+      ],
+      "trace_description": "Manual centers of near and far rendered hall caps. Visible equipment and cutaway walls have height in an oblique drawing. The center on the visible cap is approximate."
+    },
+    "video": {
+      "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/08.07.2022_12.58.36_REC.mp4",
+      "input_files_sha256": {
+        "protocol.json": "5004defb3ea261a9657a19378d62ef46672f08874200b4001f7ca628900bf063",
+        "review.json": "bbc1f8eee93009d53873b9e6bac2d45c9bbe8b112bbeeb57cac15d07788988d5",
+        "inspection/v2-07.png": "75cce19bd8b323122ec8cb07401d5ed0918bb2d29c78f902a7624057abdbcf30",
+        "inspection/v2-13.png": "77ba12bdedc90d55f552d92b3d99493940e5b755fe43bb81880c39d2d1fc00eb"
+      },
+      "size_px": [
+        880,
+        616
+      ],
+      "protocol_axes_xy_left_middle_right": [
+        [
+          [
+            245,
+            332
+          ],
+          [
+            324,
+            263
+          ]
+        ],
+        [
+          [
+            296,
+            340
+          ],
+          [
+            387,
+            248
+          ]
+        ],
+        [
+          [
+            346,
+            351
+          ],
+          [
+            418,
+            277
+          ]
+        ]
+      ],
+      "cap_retrace_axes_xy_left_middle_right": [
+        [
+          [
+            249,
+            331
+          ],
+          [
+            319,
+            271
+          ]
+        ],
+        [
+          [
+            300,
+            336
+          ],
+          [
+            386,
+            253
+          ]
+        ],
+        [
+          [
+            348,
+            343
+          ],
+          [
+            419,
+            279
+          ]
+        ]
+      ],
+      "trace_description": "Existing opaque-frame traces are primary. The alternate manual read uses visible cap centers on v2-07.png. v2-13.png displays the underlying color panel with the illustration off."
+    }
+  },
+  "test_design": {
+    "holdout": "B is excluded from all fits. The left and right drawn halls are assigned to A and C before scoring. The fit uses both endpoints of each outer hall. This is a retrospective geometric holdout. B was visible in the supplied materials.",
+    "transforms": "Orientation-preserving similarity has 4 parameters. Affine has 6 and keeps parallel lines parallel. Projective has 8 with four exact anchors and can converge parallel lines. Outer residuals measure anchor fit only.",
+    "assumptions": "Use the first shoulder of the widened outline at junctions. Extend the open B end to the other visible shoulder as a sensitivity. Apply the independently published Table 1 lengths around the measured midpoints as a second sensitivity. Use the simple average of corresponding outer endpoints and interchange A and C as alternatives.",
+    "axis_tip_and_center_scores": "Compare ordered endpoints and their arithmetic mean in display space. Along and cross errors are signed relative to the observed near-to-far axis. An angular or lateral agreement can coexist with a large longitudinal miss.",
+    "jitter": "Fixed seed 2718 and 512 independent uniform perturbations, +/-2 source image pixels per coordinate and +/-3 target pixels per coordinate. All three halls are perturbed while A and C alone are refit. Quantiles describe this assumed tracing jitter and omit systematic projection and landmark uncertainty.",
+    "prediction_only_sha256_before_scoring": "3bfcad7576da9f5ae902a11098e7ab2af1fe00f5f449834a7316fdd72b3c1244",
+    "art_transfer": "The standalone-to-video comparison uses the same four outer landmarks as a positive comparison for the oblique rendering. It does not estimate camera or radar geometry."
+  },
+  "scaled_plan_geometry": {
+    "haffke_2011": {
+      "metres_per_figure_px": 0.694444,
+      "hall_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "shoulder_lengths_m": [
+        91.666667,
+        109.722222,
+        100.347222
+      ],
+      "continued_b_length_m": 127.430556,
+      "sampled_plan_widths_m": [
+        13.888889,
+        15.277778,
+        22.916667
+      ],
+      "adjacent_lateral_axis_spacings_m": [
+        75.0,
+        78.125
+      ],
+      "b_axis_midpoint_from_a_c_midpoint_page_up_m": 25.954861
+    },
+    "amoruso_1997": {
+      "metres_per_figure_px": 0.558659,
+      "hall_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "shoulder_lengths_m": [
+        102.234637,
+        120.111732,
+        110.055866
+      ],
+      "continued_b_length_m": 139.385475,
+      "sampled_plan_widths_m": [
+        15.083799,
+        16.201117,
+        24.581006
+      ],
+      "adjacent_lateral_axis_spacings_m": [
+        81.564246,
+        85.195531
+      ],
+      "b_axis_midpoint_from_a_c_midpoint_page_up_m": 27.653631
+    }
+  },
+  "image_axis_geometry": {
+    "standalone_art": {
+      "axis_lengths_px": [
+        100.31949,
+        134.331679,
+        105.60303
+      ],
+      "angles_from_pixel_x_toward_pixel_y_deg": [
+        -23.498566,
+        -23.702646,
+        -24.623565
+      ],
+      "angle_span_deg": 1.124999
+    },
+    "video_protocol": {
+      "axis_lengths_px": [
+        104.890419,
+        129.402473,
+        103.247276
+      ],
+      "angles_from_pixel_x_toward_pixel_y_deg": [
+        -41.134539,
+        -45.313089,
+        -45.784825
+      ],
+      "angle_span_deg": 4.650286
+    },
+    "video_cap_retrace": {
+      "axis_lengths_px": [
+        92.195445,
+        119.519873,
+        95.587656
+      ],
+      "angles_from_pixel_x_toward_pixel_y_deg": [
+        -40.601295,
+        -43.983022,
+        -42.031766
+      ],
+      "angle_span_deg": 3.381727
+    }
+  },
+  "limits": [
+    "Publication outlines are schematic. The two publications may share drawing ancestry, so they do not constitute independent surveys.",
+    "Metre estimates use the printed scale bars and single cross-sections. Differences from the more specific Potenza table can reflect drawing scale and the chosen hall boundary. The continued outline includes a junction; it is not a measured clear hall length.",
+    "A similarity fit gives outer residuals of about 22 pixels for the fixed video traces. Affine or projective deformation improves that fit, but the four-anchor projective model has no residual degrees of freedom on A and C.",
+    "Widths in the cutaway depend on height, perspective and the exposed wall surfaces. No pixel width from the cutaway was converted to metres.",
+    "This is a single, previously known illustration test. The predicted pose is conditioned on the authored art placement and the given endpoints. It cannot identify physical dimensions from the color panel or validate a detection method."
+  ],
+  "raster_scope": {
+    "description": "The plan is projected onto video pixels using opaque art anchors. At the fixed predicted pose, geometric footprint coverage checks the existing raster rectangle and editor exclusions on 200 equally spaced segment midpoints. It tests availability of pixels only. Color or ridge support is outside this replay.",
+    "prior_registration_readback": [
+      {
+        "role": "primary",
+        "eligible": true,
+        "max_tile_shift_px": 0.017158434447809463
+      },
+      {
+        "role": "repeat on the same display",
+        "eligible": true,
+        "max_tile_shift_px": 0.031615459664390756
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "similarity",
+      "outer_anchor_rms_px": 22.046783,
+      "predicted_b_xy": [
+        [
+          319.644759,
+          320.970886
+        ],
+        [
+          368.02313,
+          260.580465
+        ]
+      ],
+      "endpoint_rms_px": 26.828823,
+      "endpoint_distances_px": [
+        30.350977,
+        22.768173
+      ],
+      "axis_midpoint_error_px": 3.980398,
+      "midpoint_along_px": 3.933671,
+      "midpoint_cross_px": -0.608108,
+      "endpoint_cross_px": [
+        3.428593,
+        -4.644809
+      ],
+      "angle_error_deg": -5.988922,
+      "predicted_length_px": 77.378742,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.59797,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "affine",
+      "outer_anchor_rms_px": 3.472396,
+      "predicted_b_xy": [
+        [
+          310.173434,
+          326.570453
+        ],
+        [
+          396.102698,
+          244.893929
+        ]
+      ],
+      "endpoint_rms_px": 15.390675,
+      "endpoint_distances_px": [
+        19.525342,
+        9.618045
+      ],
+      "axis_midpoint_error_px": 14.275897,
+      "midpoint_along_px": 14.062347,
+      "midpoint_cross_px": 2.460011,
+      "endpoint_cross_px": [
+        0.632655,
+        4.287366
+      ],
+      "angle_error_deg": 1.766569,
+      "predicted_length_px": 118.553334,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.91616,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          12.951344,
+          15.673518,
+          18.328162
+        ],
+        "axis_midpoint_error_px": [
+          11.44472,
+          14.33383,
+          17.264113
+        ],
+        "angle_error_deg": [
+          -0.701438,
+          1.852218,
+          4.237093
+        ],
+        "length_ratio": [
+          0.878088,
+          0.917643,
+          0.959004
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          312.490354,
+          325.488771
+        ],
+        [
+          394.116457,
+          248.316472
+        ]
+      ],
+      "endpoint_rms_px": 16.328681,
+      "endpoint_distances_px": [
+        21.966054,
+        7.12349
+      ],
+      "axis_midpoint_error_px": 13.772914,
+      "midpoint_along_px": 13.346489,
+      "midpoint_cross_px": 3.400645,
+      "endpoint_cross_px": [
+        1.519219,
+        5.282071
+      ],
+      "angle_error_deg": 1.919637,
+      "predicted_length_px": 112.331582,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.868079,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          13.808201,
+          16.781284,
+          19.365176
+        ],
+        "axis_midpoint_error_px": [
+          10.322213,
+          13.911534,
+          17.292732
+        ],
+        "angle_error_deg": [
+          -0.518867,
+          2.032008,
+          4.570099
+        ],
+        "length_ratio": [
+          0.818069,
+          0.869328,
+          0.920515
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "similarity",
+      "outer_anchor_rms_px": 22.046783,
+      "predicted_b_xy": [
+        [
+          311.836857,
+          330.717441
+        ],
+        [
+          368.02313,
+          260.580465
+        ]
+      ],
+      "endpoint_rms_px": 20.680445,
+      "endpoint_distances_px": [
+        18.356796,
+        22.768173
+      ],
+      "axis_midpoint_error_px": 2.276833,
+      "midpoint_along_px": -2.276419,
+      "midpoint_cross_px": 0.043385,
+      "endpoint_cross_px": [
+        4.731579,
+        -4.644809
+      ],
+      "angle_error_deg": -5.988922,
+      "predicted_length_px": 89.867083,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.694477,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "affine",
+      "outer_anchor_rms_px": 3.472396,
+      "predicted_b_xy": [
+        [
+          296.305104,
+          339.752423
+        ],
+        [
+          396.102698,
+          244.893929
+        ]
+      ],
+      "endpoint_rms_px": 6.806657,
+      "endpoint_distances_px": [
+        0.392916,
+        9.618045
+      ],
+      "axis_midpoint_error_px": 4.993839,
+      "midpoint_along_px": 4.50009,
+      "midpoint_cross_px": 2.165089,
+      "endpoint_cross_px": [
+        0.042813,
+        4.287366
+      ],
+      "angle_error_deg": 1.766569,
+      "predicted_length_px": 137.686941,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.064021,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          4.707832,
+          7.480019,
+          10.275914
+        ],
+        "axis_midpoint_error_px": [
+          2.691161,
+          5.229402,
+          7.920793
+        ],
+        "angle_error_deg": [
+          -0.712031,
+          1.87606,
+          4.201924
+        ],
+        "length_ratio": [
+          1.019765,
+          1.065776,
+          1.11348
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          297.344467,
+          339.808245
+        ],
+        [
+          394.116457,
+          248.316472
+        ]
+      ],
+      "endpoint_rms_px": 5.127791,
+      "endpoint_distances_px": [
+        1.358073,
+        7.12349
+      ],
+      "axis_midpoint_error_px": 4.230922,
+      "midpoint_along_px": 2.930663,
+      "midpoint_cross_px": 3.051542,
+      "endpoint_cross_px": [
+        0.821014,
+        5.282071
+      ],
+      "angle_error_deg": 1.919637,
+      "predicted_length_px": 133.174932,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.029153,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          3.340329,
+          6.119074,
+          9.528483
+        ],
+        "axis_midpoint_error_px": [
+          1.610453,
+          4.527706,
+          8.071732
+        ],
+        "angle_error_deg": [
+          -0.477629,
+          2.036684,
+          4.503012
+        ],
+        "length_ratio": [
+          0.98043,
+          1.030002,
+          1.079846
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "similarity",
+      "outer_anchor_rms_px": 20.86851,
+      "predicted_b_xy": [
+        [
+          316.081595,
+          325.310299
+        ],
+        [
+          371.570916,
+          256.440271
+        ]
+      ],
+      "endpoint_rms_px": 21.544751,
+      "endpoint_distances_px": [
+        24.880872,
+        17.586779
+      ],
+      "axis_midpoint_error_px": 3.89555,
+      "midpoint_along_px": 3.857446,
+      "midpoint_cross_px": -0.543526,
+      "endpoint_cross_px": [
+        3.946941,
+        -5.033992
+      ],
+      "angle_error_deg": -5.828145,
+      "predicted_length_px": 88.442894,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.683471,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "affine",
+      "outer_anchor_rms_px": 2.150581,
+      "predicted_b_xy": [
+        [
+          304.822365,
+          331.560979
+        ],
+        [
+          399.952365,
+          241.470979
+        ]
+      ],
+      "endpoint_rms_px": 13.406026,
+      "endpoint_distances_px": [
+        12.208653,
+        14.504891
+      ],
+      "axis_midpoint_error_px": 13.211559,
+      "midpoint_along_px": 12.977187,
+      "midpoint_cross_px": 2.477477,
+      "endpoint_cross_px": [
+        0.337758,
+        4.617197
+      ],
+      "angle_error_deg": 1.871773,
+      "predicted_length_px": 131.018796,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.012491,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          304.610114,
+          330.39032
+        ],
+        [
+          394.994447,
+          245.250679
+        ]
+      ],
+      "endpoint_rms_px": 10.907565,
+      "endpoint_distances_px": [
+        12.902713,
+        8.45399
+      ],
+      "axis_midpoint_error_px": 10.349594,
+      "midpoint_along_px": 10.23181,
+      "midpoint_cross_px": 1.556966,
+      "endpoint_cross_px": [
+        -0.63639,
+        3.750322
+      ],
+      "angle_error_deg": 2.024589,
+      "predicted_length_px": 124.169586,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.959561,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "similarity",
+      "outer_anchor_rms_px": 21.615676,
+      "predicted_b_xy": [
+        [
+          319.232109,
+          321.379351
+        ],
+        [
+          367.796061,
+          260.721707
+        ]
+      ],
+      "endpoint_rms_px": 26.618533,
+      "endpoint_distances_px": [
+        29.773469,
+        23.035475
+      ],
+      "axis_midpoint_error_px": 3.571543,
+      "midpoint_along_px": 3.513326,
+      "midpoint_cross_px": -0.642229,
+      "endpoint_cross_px": [
+        3.422461,
+        -4.70692
+      ],
+      "angle_error_deg": -6.005317,
+      "predicted_length_px": 77.703328,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.600478,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "affine",
+      "outer_anchor_rms_px": 3.139376,
+      "predicted_b_xy": [
+        [
+          309.793908,
+          326.842071
+        ],
+        [
+          394.966596,
+          245.939764
+        ]
+      ],
+      "endpoint_rms_px": 14.681863,
+      "endpoint_distances_px": [
+        19.063132,
+        8.228683
+      ],
+      "axis_midpoint_error_px": 13.276973,
+      "midpoint_along_px": 13.061099,
+      "midpoint_cross_px": 2.384473,
+      "endpoint_cross_px": [
+        0.553838,
+        4.215108
+      ],
+      "angle_error_deg": 1.786043,
+      "predicted_length_px": 117.471571,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.9078,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          12.305245,
+          14.959118,
+          17.502308
+        ],
+        "axis_midpoint_error_px": [
+          10.627344,
+          13.354886,
+          16.103382
+        ],
+        "angle_error_deg": [
+          -0.660167,
+          1.893374,
+          4.256811
+        ],
+        "length_ratio": [
+          0.871865,
+          0.909448,
+          0.94892
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          311.699033,
+          325.691366
+        ],
+        [
+          392.702263,
+          249.168583
+        ]
+      ],
+      "endpoint_rms_px": 15.573664,
+      "endpoint_distances_px": [
+        21.24139,
+        5.820772
+      ],
+      "axis_midpoint_error_px": 12.556636,
+      "midpoint_along_px": 12.196068,
+      "midpoint_cross_px": 2.98748,
+      "endpoint_cross_px": [
+        1.099093,
+        4.875867
+      ],
+      "angle_error_deg": 1.942289,
+      "predicted_length_px": 111.432758,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.861133,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          13.18608,
+          16.019404,
+          18.386816
+        ],
+        "axis_midpoint_error_px": [
+          9.285775,
+          12.669232,
+          15.732797
+        ],
+        "angle_error_deg": [
+          -0.432338,
+          2.081498,
+          4.469984
+        ],
+        "length_ratio": [
+          0.815077,
+          0.862184,
+          0.910538
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "similarity",
+      "outer_anchor_rms_px": 21.615676,
+      "predicted_b_xy": [
+        [
+          311.439289,
+          331.112787
+        ],
+        [
+          367.796061,
+          260.721707
+        ]
+      ],
+      "endpoint_rms_px": 20.591106,
+      "endpoint_distances_px": [
+        17.814438,
+        23.035475
+      ],
+      "axis_midpoint_error_px": 2.686817,
+      "midpoint_along_px": -2.686798,
+      "midpoint_cross_px": 0.010012,
+      "endpoint_cross_px": [
+        4.726944,
+        -4.70692
+      ],
+      "angle_error_deg": -6.005317,
+      "predicted_length_px": 90.172002,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.696834,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "affine",
+      "outer_anchor_rms_px": 3.139376,
+      "predicted_b_xy": [
+        [
+          296.126663,
+          339.824069
+        ],
+        [
+          394.966596,
+          245.939764
+        ]
+      ],
+      "endpoint_rms_px": 5.820576,
+      "endpoint_distances_px": [
+        0.216784,
+        8.228683
+      ],
+      "axis_midpoint_error_px": 4.198252,
+      "midpoint_along_px": 3.640633,
+      "midpoint_cross_px": 2.09072,
+      "endpoint_cross_px": [
+        -0.033668,
+        4.215108
+      ],
+      "angle_error_deg": 1.786043,
+      "predicted_length_px": 136.32166,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.05347,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          4.054995,
+          6.610892,
+          9.218331
+        ],
+        "axis_midpoint_error_px": [
+          1.996609,
+          4.483073,
+          7.012075
+        ],
+        "angle_error_deg": [
+          -0.663772,
+          1.88209,
+          4.260618
+        ],
+        "length_ratio": [
+          1.012386,
+          1.05527,
+          1.100415
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          296.7763,
+          339.788694
+        ],
+        [
+          392.702263,
+          249.168583
+        ]
+      ],
+      "endpoint_rms_px": 4.155038,
+      "endpoint_distances_px": [
+        0.804545,
+        5.820772
+      ],
+      "axis_midpoint_error_px": 3.274453,
+      "midpoint_along_px": 1.937675,
+      "midpoint_cross_px": 2.639594,
+      "endpoint_cross_px": [
+        0.403321,
+        4.875867
+      ],
+      "angle_error_deg": 1.942289,
+      "predicted_length_px": 131.961339,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.019774,
+      "digitization_q05_q50_q95": {
+        "endpoint_rms_px": [
+          2.845448,
+          5.259662,
+          8.252635
+        ],
+        "axis_midpoint_error_px": [
+          1.172513,
+          3.632091,
+          6.827629
+        ],
+        "angle_error_deg": [
+          -0.422435,
+          2.088128,
+          4.479972
+        ],
+        "length_ratio": [
+          0.974402,
+          1.020851,
+          1.068314
+        ]
+      },
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "similarity",
+      "outer_anchor_rms_px": 23.179412,
+      "predicted_b_xy": [
+        [
+          317.978105,
+          323.024481
+        ],
+        [
+          369.120108,
+          258.81873
+        ]
+      ],
+      "endpoint_rms_px": 24.575809,
+      "endpoint_distances_px": [
+        27.770584,
+        20.898217
+      ],
+      "axis_midpoint_error_px": 3.69802,
+      "midpoint_along_px": 3.629614,
+      "midpoint_cross_px": -0.707993,
+      "endpoint_cross_px": [
+        3.687823,
+        -5.10381
+      ],
+      "angle_error_deg": -6.148431,
+      "predicted_length_px": 82.084608,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.634336,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "affine",
+      "outer_anchor_rms_px": 2.150581,
+      "predicted_b_xy": [
+        [
+          306.121898,
+          330.255887
+        ],
+        [
+          401.251898,
+          240.165887
+        ]
+      ],
+      "endpoint_rms_px": 15.196883,
+      "endpoint_distances_px": [
+        14.049931,
+        16.263146
+      ],
+      "axis_midpoint_error_px": 15.025611,
+      "midpoint_along_px": 14.818929,
+      "midpoint_cross_px": 2.48361,
+      "endpoint_cross_px": [
+        0.343891,
+        4.62333
+      ],
+      "angle_error_deg": 1.871773,
+      "predicted_length_px": 131.018796,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.012491,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          306.018742,
+          328.986855
+        ],
+        [
+          396.068716,
+          244.171558
+        ]
+      ],
+      "endpoint_rms_px": 12.62068,
+      "endpoint_distances_px": [
+        14.888403,
+        9.843708
+      ],
+      "axis_midpoint_error_px": 12.08929,
+      "midpoint_along_px": 11.987347,
+      "midpoint_cross_px": 1.566669,
+      "endpoint_cross_px": [
+        -0.621873,
+        3.755211
+      ],
+      "angle_error_deg": 2.027754,
+      "predicted_length_px": 123.703809,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.955962,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "similarity",
+      "outer_anchor_rms_px": 22.046783,
+      "predicted_b_xy": [
+        [
+          312.084463,
+          332.170809
+        ],
+        [
+          354.415537,
+          279.329191
+        ]
+      ],
+      "endpoint_rms_px": 34.37493,
+      "endpoint_distances_px": [
+        17.888717,
+        45.202494
+      ],
+      "axis_midpoint_error_px": 14.357054,
+      "midpoint_along_px": -14.155448,
+      "midpoint_cross_px": 2.397559,
+      "endpoint_cross_px": [
+        5.929672,
+        -1.134555
+      ],
+      "angle_error_deg": -5.988922,
+      "predicted_length_px": 67.706399,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.523223,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "affine",
+      "outer_anchor_rms_px": 3.472396,
+      "predicted_b_xy": [
+        [
+          295.655947,
+          341.483479
+        ],
+        [
+          370.844053,
+          270.016521
+        ]
+      ],
+      "endpoint_rms_px": 19.339867,
+      "endpoint_distances_px": [
+        1.522853,
+        27.308274
+      ],
+      "axis_midpoint_error_px": 14.357054,
+      "midpoint_along_px": -14.155448,
+      "midpoint_cross_px": 2.397559,
+      "endpoint_cross_px": [
+        0.798622,
+        3.996495
+      ],
+      "angle_error_deg": 1.766569,
+      "predicted_length_px": 103.734167,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.80164,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          296.576529,
+          341.702515
+        ],
+        [
+          372.115923,
+          270.166201
+        ]
+      ],
+      "endpoint_rms_px": 18.922304,
+      "endpoint_distances_px": [
+        1.797482,
+        26.699742
+      ],
+      "axis_midpoint_error_px": 13.914215,
+      "midpoint_along_px": -13.515618,
+      "midpoint_cross_px": 3.306578,
+      "endpoint_cross_px": [
+        1.607153,
+        5.006003
+      ],
+      "angle_error_deg": 1.87217,
+      "predicted_length_px": 104.036745,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.803978,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "similarity",
+      "outer_anchor_rms_px": 69.315945,
+      "predicted_b_xy": [
+        [
+          335.117816,
+          300.49983
+        ],
+        [
+          329.122704,
+          320.752463
+        ]
+      ],
+      "endpoint_rms_px": 76.593633,
+      "endpoint_distances_px": [
+        55.591968,
+        92.966135
+      ],
+      "axis_midpoint_error_px": 19.089481,
+      "midpoint_along_px": -18.416664,
+      "midpoint_cross_px": 5.023422,
+      "endpoint_cross_px": [
+        0.033412,
+        10.013432
+      ],
+      "angle_error_deg": 151.802708,
+      "predicted_length_px": 21.121328,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.163222,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "affine",
+      "outer_anchor_rms_px": 2.863588,
+      "predicted_b_xy": [
+        [
+          312.070481,
+          326.840938
+        ],
+        [
+          398.360671,
+          245.422218
+        ]
+      ],
+      "endpoint_rms_px": 16.839404,
+      "endpoint_distances_px": [
+        20.770683,
+        11.649455
+      ],
+      "axis_midpoint_error_px": 15.812308,
+      "midpoint_along_px": 15.239371,
+      "midpoint_cross_px": 4.217899,
+      "endpoint_cross_px": [
+        2.171594,
+        6.264205
+      ],
+      "angle_error_deg": 1.976901,
+      "predicted_length_px": 118.638126,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.916815,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          310.021967,
+          325.046693
+        ],
+        [
+          391.840468,
+          248.003367
+        ]
+      ],
+      "endpoint_rms_px": 14.893742,
+      "endpoint_distances_px": [
+        20.499194,
+        4.840469
+      ],
+      "axis_midpoint_error_px": 12.034244,
+      "midpoint_along_px": 11.946743,
+      "midpoint_cross_px": 1.448579,
+      "endpoint_cross_px": [
+        -0.546589,
+        3.443748
+      ],
+      "angle_error_deg": 2.034805,
+      "predicted_length_px": 112.383011,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.868477,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "standalone_art/same_hall_labels",
+      "model": "similarity",
+      "outer_anchor_rms_px": 26.863563,
+      "predicted_b_xy": [
+        [
+          309.674587,
+          322.159348
+        ],
+        [
+          376.368024,
+          282.974658
+        ]
+      ],
+      "endpoint_rms_px": 30.344265,
+      "endpoint_distances_px": [
+        22.478505,
+        36.554967
+      ],
+      "axis_midpoint_error_px": 8.701029,
+      "midpoint_along_px": -5.020966,
+      "midpoint_cross_px": 7.106181,
+      "endpoint_cross_px": [
+        -2.824037,
+        17.036398
+      ],
+      "angle_error_deg": 14.877387,
+      "predicted_length_px": 77.352792,
+      "observed_length_px": 129.402473,
+      "length_ratio": 0.597769,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "standalone_art/same_hall_labels",
+      "model": "affine",
+      "outer_anchor_rms_px": 2.853904,
+      "predicted_b_xy": [
+        [
+          296.013399,
+          344.432875
+        ],
+        [
+          394.00698,
+          252.20467
+        ]
+      ],
+      "endpoint_rms_px": 6.57372,
+      "endpoint_distances_px": [
+        4.432895,
+        8.171721
+      ],
+      "axis_midpoint_error_px": 5.565359,
+      "midpoint_along_px": -0.601996,
+      "midpoint_cross_px": 5.532705,
+      "endpoint_cross_px": [
+        3.126867,
+        7.938543
+      ],
+      "angle_error_deg": 2.049118,
+      "predicted_length_px": 134.568881,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.039925,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_protocol",
+      "plan_or_control": "standalone_art/same_hall_labels",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          296.674427,
+          344.81562
+        ],
+        [
+          392.690502,
+          254.270227
+        ]
+      ],
+      "endpoint_rms_px": 6.904441,
+      "endpoint_distances_px": [
+        4.862617,
+        8.467441
+      ],
+      "axis_midpoint_error_px": 6.391563,
+      "midpoint_along_px": -1.702786,
+      "midpoint_cross_px": 6.160568,
+      "endpoint_cross_px": [
+        3.86599,
+        8.455146
+      ],
+      "angle_error_deg": 1.992734,
+      "predicted_length_px": 131.975584,
+      "observed_length_px": 129.402473,
+      "length_ratio": 1.019885,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "similarity",
+      "outer_anchor_rms_px": 18.977393,
+      "predicted_b_xy": [
+        [
+          321.166952,
+          321.156045
+        ],
+        [
+          365.689854,
+          261.220149
+        ]
+      ],
+      "endpoint_rms_px": 23.963052,
+      "endpoint_distances_px": [
+        25.853101,
+        21.910565
+      ],
+      "axis_midpoint_error_px": 3.339496,
+      "midpoint_along_px": 2.608191,
+      "midpoint_cross_px": -2.085563,
+      "endpoint_cross_px": [
+        4.018385,
+        -8.189511
+      ],
+      "angle_error_deg": -9.410462,
+      "predicted_length_px": 74.663247,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.624693,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.400842,
+      "predicted_b_xy": [
+        [
+          312.06546,
+          324.095831
+        ],
+        [
+          392.498336,
+          253.280086
+        ]
+      ],
+      "endpoint_rms_px": 12.837277,
+      "endpoint_distances_px": [
+        16.949471,
+        6.504369
+      ],
+      "axis_midpoint_error_px": 10.951413,
+      "midpoint_along_px": 10.714893,
+      "midpoint_cross_px": 2.26374,
+      "endpoint_cross_px": [
+        -0.186792,
+        4.714273
+      ],
+      "angle_error_deg": 2.621271,
+      "predicted_length_px": 107.164907,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.896628,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          313.144041,
+          323.868405
+        ],
+        [
+          392.428951,
+          254.2033
+        ]
+      ],
+      "endpoint_rms_px": 13.467011,
+      "endpoint_distances_px": [
+        17.886906,
+        6.540592
+      ],
+      "axis_midpoint_error_px": 11.208587,
+      "midpoint_along_px": 10.836381,
+      "midpoint_cross_px": 2.864482,
+      "endpoint_cross_px": [
+        0.39858,
+        5.330383
+      ],
+      "angle_error_deg": 2.678287,
+      "predicted_length_px": 105.542995,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.883058,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "similarity",
+      "outer_anchor_rms_px": 18.977393,
+      "predicted_b_xy": [
+        [
+          313.981294,
+          330.829243
+        ],
+        [
+          365.689854,
+          261.220149
+        ]
+      ],
+      "endpoint_rms_px": 18.738813,
+      "endpoint_distances_px": [
+        14.906821,
+        21.910565
+      ],
+      "axis_midpoint_error_px": 3.51259,
+      "midpoint_along_px": -3.335767,
+      "midpoint_cross_px": -1.100432,
+      "endpoint_cross_px": [
+        5.988647,
+        -8.189511
+      ],
+      "angle_error_deg": -9.410462,
+      "predicted_length_px": 86.713327,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.725514,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.400842,
+      "predicted_b_xy": [
+        [
+          299.084205,
+          335.524955
+        ],
+        [
+          392.498336,
+          253.280086
+        ]
+      ],
+      "endpoint_rms_px": 4.656778,
+      "endpoint_distances_px": [
+        1.031673,
+        6.504369
+      ],
+      "axis_midpoint_error_px": 2.792972,
+      "midpoint_along_px": 2.076141,
+      "midpoint_cross_px": 1.868243,
+      "endpoint_cross_px": [
+        -0.977786,
+        4.714273
+      ],
+      "angle_error_deg": 2.621271,
+      "predicted_length_px": 124.460509,
+      "observed_length_px": 119.519873,
+      "length_ratio": 1.041337,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          299.795107,
+          335.597685
+        ],
+        [
+          392.428951,
+          254.2033
+        ]
+      ],
+      "endpoint_rms_px": 4.635902,
+      "endpoint_distances_px": [
+        0.451485,
+        6.540592
+      ],
+      "axis_midpoint_error_px": 3.137693,
+      "midpoint_along_px": 1.961127,
+      "midpoint_cross_px": 2.449306,
+      "endpoint_cross_px": [
+        -0.431771,
+        5.330383
+      ],
+      "angle_error_deg": 2.678287,
+      "predicted_length_px": 123.312915,
+      "observed_length_px": 119.519873,
+      "length_ratio": 1.031736,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "similarity",
+      "outer_anchor_rms_px": 18.067316,
+      "predicted_b_xy": [
+        [
+          317.901251,
+          325.430635
+        ],
+        [
+          368.928623,
+          257.189826
+        ]
+      ],
+      "endpoint_rms_px": 19.250361,
+      "endpoint_distances_px": [
+        20.788609,
+        17.578013
+      ],
+      "axis_midpoint_error_px": 3.216645,
+      "midpoint_along_px": 2.513686,
+      "midpoint_cross_px": -2.007034,
+      "endpoint_cross_px": [
+        4.826297,
+        -8.840365
+      ],
+      "angle_error_deg": -9.22951,
+      "predicted_length_px": 85.209159,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.712929,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.030776,
+      "predicted_b_xy": [
+        [
+          307.118695,
+          328.425505
+        ],
+        [
+          395.948695,
+          250.305505
+        ]
+      ],
+      "endpoint_rms_px": 10.350981,
+      "endpoint_distances_px": [
+        10.394652,
+        10.307125
+      ],
+      "axis_midpoint_error_px": 9.959267,
+      "midpoint_along_px": 9.706008,
+      "midpoint_cross_px": 2.23168,
+      "endpoint_cross_px": [
+        -0.506651,
+        4.970011
+      ],
+      "angle_error_deg": 2.653571,
+      "predicted_length_px": 118.294139,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.989745,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          305.904711,
+          328.002343
+        ],
+        [
+          393.278608,
+          251.316955
+        ]
+      ],
+      "endpoint_rms_px": 8.793148,
+      "endpoint_distances_px": [
+        9.941234,
+        7.470661
+      ],
+      "axis_midpoint_error_px": 8.177957,
+      "midpoint_along_px": 8.104358,
+      "midpoint_cross_px": 1.094693,
+      "endpoint_cross_px": [
+        -1.654181,
+        3.843567
+      ],
+      "angle_error_deg": 2.71059,
+      "predicted_length_px": 116.253372,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.97267,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "similarity",
+      "outer_anchor_rms_px": 18.642141,
+      "predicted_b_xy": [
+        [
+          320.787587,
+          321.553051
+        ],
+        [
+          365.467037,
+          261.395909
+        ]
+      ],
+      "endpoint_rms_px": 23.800546,
+      "endpoint_distances_px": [
+        25.31478,
+        22.183189
+      ],
+      "axis_midpoint_error_px": 3.028197,
+      "midpoint_along_px": 2.192665,
+      "midpoint_cross_px": -2.088588,
+      "endpoint_cross_px": [
+        4.040601,
+        -8.217778
+      ],
+      "angle_error_deg": -9.415251,
+      "predicted_length_px": 74.934204,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.62696,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.057551,
+      "predicted_b_xy": [
+        [
+          311.713965,
+          324.334692
+        ],
+        [
+          391.40296,
+          254.18863
+        ]
+      ],
+      "endpoint_rms_px": 12.326825,
+      "endpoint_distances_px": [
+        16.531678,
+        5.532162
+      ],
+      "axis_midpoint_error_px": 10.034315,
+      "midpoint_along_px": 9.795943,
+      "midpoint_cross_px": 2.174159,
+      "endpoint_cross_px": [
+        -0.259015,
+        4.607333
+      ],
+      "angle_error_deg": 2.627244,
+      "predicted_length_px": 106.164052,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.888254,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          312.386638,
+          324.054651
+        ],
+        [
+          390.921598,
+          255.065429
+        ]
+      ],
+      "endpoint_rms_px": 12.739864,
+      "endpoint_distances_px": [
+        17.208142,
+        5.337427
+      ],
+      "axis_midpoint_error_px": 9.964786,
+      "midpoint_along_px": 9.657564,
+      "midpoint_cross_px": 2.455284,
+      "endpoint_cross_px": [
+        0.006618,
+        4.90395
+      ],
+      "angle_error_deg": 2.685256,
+      "predicted_length_px": 104.5335,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.874612,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "similarity",
+      "outer_anchor_rms_px": 18.642141,
+      "predicted_b_xy": [
+        [
+          313.618094,
+          331.206174
+        ],
+        [
+          365.467037,
+          261.395909
+        ]
+      ],
+      "endpoint_rms_px": 18.715329,
+      "endpoint_distances_px": [
+        14.437218,
+        22.183189
+      ],
+      "axis_midpoint_error_px": 3.89841,
+      "midpoint_along_px": -3.738506,
+      "midpoint_cross_px": -1.105067,
+      "endpoint_cross_px": [
+        6.007643,
+        -8.217778
+      ],
+      "angle_error_deg": -9.415251,
+      "predicted_length_px": 86.95853,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.727565,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.057551,
+      "predicted_b_xy": [
+        [
+          298.926661,
+          335.590688
+        ],
+        [
+          391.40296,
+          254.18863
+        ]
+      ],
+      "endpoint_rms_px": 3.995273,
+      "endpoint_distances_px": [
+        1.148735,
+        5.532162
+      ],
+      "axis_midpoint_error_px": 2.1996,
+      "midpoint_along_px": 1.287083,
+      "midpoint_cross_px": 1.78372,
+      "endpoint_cross_px": [
+        -1.039894,
+        4.607333
+      ],
+      "angle_error_deg": 2.627244,
+      "predicted_length_px": 123.199679,
+      "observed_length_px": 119.519873,
+      "length_ratio": 1.030788,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          299.245954,
+          335.598116
+        ],
+        [
+          390.921598,
+          255.065429
+        ]
+      ],
+      "endpoint_rms_px": 3.822187,
+      "endpoint_distances_px": [
+        0.854457,
+        5.337427
+      ],
+      "axis_midpoint_error_px": 2.243651,
+      "midpoint_along_px": 0.921751,
+      "midpoint_cross_px": 2.045566,
+      "endpoint_cross_px": [
+        -0.812817,
+        4.90395
+      ],
+      "angle_error_deg": 2.685256,
+      "predicted_length_px": 122.024331,
+      "observed_length_px": 119.519873,
+      "length_ratio": 1.020954,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "similarity",
+      "outer_anchor_rms_px": 20.017742,
+      "predicted_b_xy": [
+        [
+          319.64794,
+          323.231702
+        ],
+        [
+          366.638592,
+          259.391688
+        ]
+      ],
+      "endpoint_rms_px": 21.963478,
+      "endpoint_distances_px": [
+        23.432264,
+        20.389159
+      ],
+      "axis_midpoint_error_px": 3.191522,
+      "midpoint_along_px": 2.317189,
+      "midpoint_cross_px": -2.19464,
+      "endpoint_cross_px": [
+        4.457045,
+        -8.846325
+      ],
+      "angle_error_deg": -9.661347,
+      "predicted_length_px": 79.269595,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.663234,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.030776,
+      "predicted_b_xy": [
+        [
+          308.326384,
+          327.296761
+        ],
+        [
+          397.156384,
+          249.176761
+        ]
+      ],
+      "endpoint_rms_px": 11.919671,
+      "endpoint_distances_px": [
+        12.04471,
+        11.793306
+      ],
+      "axis_midpoint_error_px": 11.581137,
+      "midpoint_along_px": 11.358846,
+      "midpoint_cross_px": 2.258171,
+      "endpoint_cross_px": [
+        -0.48016,
+        4.996502
+      ],
+      "angle_error_deg": 2.653571,
+      "predicted_length_px": 118.294139,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.989745,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          307.142257,
+          326.849062
+        ],
+        [
+          394.415125,
+          250.254972
+        ]
+      ],
+      "endpoint_rms_px": 10.32233,
+      "endpoint_distances_px": [
+        11.608251,
+        8.851526
+      ],
+      "axis_midpoint_error_px": 9.792167,
+      "midpoint_along_px": 9.727671,
+      "midpoint_cross_px": 1.122029,
+      "endpoint_cross_px": [
+        -1.624611,
+        3.86867
+      ],
+      "angle_error_deg": 2.711565,
+      "predicted_length_px": 116.117217,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.971531,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "similarity",
+      "outer_anchor_rms_px": 18.977393,
+      "predicted_b_xy": [
+        [
+          314.27123,
+          332.221954
+        ],
+        [
+          353.22877,
+          279.778046
+        ]
+      ],
+      "endpoint_rms_px": 31.693524,
+      "endpoint_distances_px": [
+        14.762847,
+        42.320412
+      ],
+      "axis_midpoint_error_px": 14.758472,
+      "midpoint_along_px": -14.641917,
+      "midpoint_cross_px": 1.851157,
+      "endpoint_cross_px": [
+        7.192111,
+        -3.489797
+      ],
+      "angle_error_deg": -9.410461,
+      "predicted_length_px": 65.330341,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.546607,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.400842,
+      "predicted_b_xy": [
+        [
+          298.560617,
+          336.981888
+        ],
+        [
+          368.939383,
+          275.018112
+        ]
+      ],
+      "endpoint_rms_px": 19.73446,
+      "endpoint_distances_px": [
+        1.742391,
+        27.854298
+      ],
+      "axis_midpoint_error_px": 14.758472,
+      "midpoint_along_px": -14.641917,
+      "midpoint_cross_px": 1.851157,
+      "endpoint_cross_px": [
+        -0.293059,
+        3.995373
+      ],
+      "angle_error_deg": 2.621272,
+      "predicted_length_px": 93.769293,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.78455,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          299.245907,
+          337.090413
+        ],
+        [
+          369.800974,
+          275.064078
+        ]
+      ],
+      "endpoint_rms_px": 19.377689,
+      "endpoint_distances_px": [
+        1.325766,
+        27.372102
+      ],
+      "axis_midpoint_error_px": 14.348682,
+      "midpoint_along_px": -14.139034,
+      "midpoint_cross_px": 2.44385,
+      "endpoint_cross_px": [
+        0.260926,
+        4.626775
+      ],
+      "angle_error_deg": 2.663689,
+      "predicted_length_px": 93.942981,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.786003,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "similarity",
+      "outer_anchor_rms_px": 64.756506,
+      "predicted_b_xy": [
+        [
+          335.411027,
+          299.449668
+        ],
+        [
+          330.464545,
+          324.580768
+        ]
+      ],
+      "endpoint_rms_px": 73.477414,
+      "endpoint_distances_px": [
+        50.890742,
+        90.597975
+      ],
+      "axis_midpoint_error_px": 20.199778,
+      "midpoint_along_px": -19.403581,
+      "midpoint_cross_px": 5.615342,
+      "endpoint_cross_px": [
+        -1.708614,
+        12.939298
+      ],
+      "angle_error_deg": 145.118048,
+      "predicted_length_px": 25.613275,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.214301,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "affine",
+      "outer_anchor_rms_px": 3.024407,
+      "predicted_b_xy": [
+        [
+          314.109322,
+          324.246913
+        ],
+        [
+          394.490638,
+          253.637412
+        ]
+      ],
+      "endpoint_rms_px": 14.312674,
+      "endpoint_distances_px": [
+        18.363225,
+        8.51453
+      ],
+      "axis_midpoint_error_px": 12.59282,
+      "midpoint_along_px": 11.990465,
+      "midpoint_cross_px": 3.848099,
+      "endpoint_cross_px": [
+        1.341269,
+        6.35493
+      ],
+      "angle_error_deg": 2.685923,
+      "predicted_length_px": 106.989988,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.895165,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          310.683003,
+          323.592252
+        ],
+        [
+          389.941926,
+          254.036832
+        ]
+      ],
+      "endpoint_rms_px": 11.930896,
+      "endpoint_distances_px": [
+        16.373111,
+        4.076003
+      ],
+      "axis_midpoint_error_px": 9.262644,
+      "midpoint_along_px": 9.209891,
+      "midpoint_cross_px": 0.987159,
+      "endpoint_cross_px": [
+        -1.509181,
+        3.483499
+      ],
+      "angle_error_deg": 2.713736,
+      "predicted_length_px": 105.451094,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.882289,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "standalone_art/same_hall_labels",
+      "model": "similarity",
+      "outer_anchor_rms_px": 20.989776,
+      "predicted_b_xy": [
+        [
+          311.045136,
+          322.689255
+        ],
+        [
+          375.459008,
+          282.573004
+        ]
+      ],
+      "endpoint_rms_px": 25.346065,
+      "endpoint_distances_px": [
+        17.296559,
+        31.395463
+      ],
+      "axis_midpoint_error_px": 8.135036,
+      "midpoint_along_px": -5.465246,
+      "midpoint_cross_px": 6.025769,
+      "endpoint_cross_px": [
+        -1.907447,
+        13.958984
+      ],
+      "angle_error_deg": 12.068826,
+      "predicted_length_px": 75.884521,
+      "observed_length_px": 119.519873,
+      "length_ratio": 0.634911,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "standalone_art/same_hall_labels",
+      "model": "affine",
+      "outer_anchor_rms_px": 0.790389,
+      "predicted_b_xy": [
+        [
+          299.153241,
+          339.409221
+        ],
+        [
+          390.920893,
+          259.409171
+        ]
+      ],
+      "endpoint_rms_px": 6.230267,
+      "endpoint_distances_px": [
+        3.512804,
+        8.080387
+      ],
+      "axis_midpoint_error_px": 5.315059,
+      "midpoint_along_px": -1.943405,
+      "midpoint_cross_px": 4.947022,
+      "endpoint_cross_px": [
+        1.865062,
+        8.028981
+      ],
+      "angle_error_deg": 2.902164,
+      "predicted_length_px": 121.742802,
+      "observed_length_px": 119.519873,
+      "length_ratio": 1.018599,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "video_cap_retrace",
+      "plan_or_control": "standalone_art/same_hall_labels",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          299.651509,
+          339.497416
+        ],
+        [
+          391.094168,
+          259.749165
+        ]
+      ],
+      "endpoint_rms_px": 6.47515,
+      "endpoint_distances_px": [
+        3.514735,
+        8.455872
+      ],
+      "axis_midpoint_error_px": 5.646102,
+      "midpoint_along_px": -1.850479,
+      "midpoint_cross_px": 5.334247,
+      "endpoint_cross_px": [
+        2.274542,
+        8.393952
+      ],
+      "angle_error_deg": 2.890945,
+      "predicted_length_px": 121.332368,
+      "observed_length_px": 119.519873,
+      "length_ratio": 1.015165,
+      "b_fraction_inside_clean_raster_excluding_guides": 1.0
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "similarity",
+      "outer_anchor_rms_px": 27.032116,
+      "predicted_b_xy": [
+        [
+          375.608554,
+          469.604781
+        ],
+        [
+          459.20767,
+          373.589085
+        ]
+      ],
+      "endpoint_rms_px": 35.306471,
+      "endpoint_distances_px": [
+        20.617426,
+        45.475439
+      ],
+      "axis_midpoint_error_px": 20.423266,
+      "midpoint_along_px": 9.033338,
+      "midpoint_cross_px": -18.316894,
+      "endpoint_cross_px": [
+        8.838198,
+        -45.471987
+      ],
+      "angle_error_deg": -25.251859,
+      "predicted_length_px": 127.309961,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.947728
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.124764,
+      "predicted_b_xy": [
+        [
+          369.341723,
+          457.478996
+        ],
+        [
+          476.654305,
+          409.473775
+        ]
+      ],
+      "endpoint_rms_px": 13.615591,
+      "endpoint_distances_px": [
+        18.396156,
+        5.687711
+      ],
+      "axis_midpoint_error_px": 10.718031,
+      "midpoint_along_px": 9.376276,
+      "midpoint_cross_px": -5.19246,
+      "endpoint_cross_px": [
+        -4.783908,
+        -5.601011
+      ],
+      "angle_error_deg": -0.398236,
+      "predicted_length_px": 117.560587,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.875152
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/shoulders",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          370.046179,
+          457.440575
+        ],
+        [
+          476.580973,
+          409.909955
+        ]
+      ],
+      "endpoint_rms_px": 13.927132,
+      "endpoint_distances_px": [
+        18.973872,
+        5.284146
+      ],
+      "axis_midpoint_error_px": 10.757603,
+      "midpoint_along_px": 9.585271,
+      "midpoint_cross_px": -4.883504,
+      "endpoint_cross_px": [
+        -4.535904,
+        -5.231104
+      ],
+      "angle_error_deg": -0.341448,
+      "predicted_length_px": 116.656857,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.868424
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "similarity",
+      "outer_anchor_rms_px": 27.032116,
+      "predicted_b_xy": [
+        [
+          362.116291,
+          485.100985
+        ],
+        [
+          459.20767,
+          373.589085
+        ]
+      ],
+      "endpoint_rms_px": 34.481146,
+      "endpoint_distances_px": [
+        17.603503,
+        45.475439
+      ],
+      "axis_midpoint_error_px": 13.936664,
+      "midpoint_along_px": -0.258378,
+      "midpoint_cross_px": -13.934269,
+      "endpoint_cross_px": [
+        17.603449,
+        -45.471987
+      ],
+      "angle_error_deg": -25.251859,
+      "predicted_length_px": 147.856822,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.100685
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.124764,
+      "predicted_b_xy": [
+        [
+          352.022287,
+          465.226674
+        ],
+        [
+          476.654305,
+          409.473775
+        ]
+      ],
+      "endpoint_rms_px": 5.265682,
+      "endpoint_distances_px": [
+        4.806741,
+        5.687711
+      ],
+      "axis_midpoint_error_px": 5.127707,
+      "midpoint_along_px": -0.110188,
+      "midpoint_cross_px": -5.126523,
+      "endpoint_cross_px": [
+        -4.652034,
+        -5.601011
+      ],
+      "angle_error_deg": -0.398236,
+      "predicted_length_px": 136.533973,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.016394
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/continued_b_end",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          352.447791,
+          465.292115
+        ],
+        [
+          476.580973,
+          409.909955
+        ]
+      ],
+      "endpoint_rms_px": 4.908379,
+      "endpoint_distances_px": [
+        4.501353,
+        5.284146
+      ],
+      "axis_midpoint_error_px": 4.826341,
+      "midpoint_along_px": -0.049779,
+      "midpoint_cross_px": -4.826085,
+      "endpoint_cross_px": [
+        -4.421065,
+        -5.231104
+      ],
+      "angle_error_deg": -0.341448,
+      "predicted_length_px": 135.927299,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.011878
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "similarity",
+      "outer_anchor_rms_px": 27.866736,
+      "predicted_b_xy": [
+        [
+          369.636473,
+          476.242971
+        ],
+        [
+          464.929458,
+          367.658964
+        ]
+      ],
+      "endpoint_rms_px": 36.597129,
+      "endpoint_distances_px": [
+        16.330553,
+        49.112247
+      ],
+      "axis_midpoint_error_px": 20.064315,
+      "midpoint_along_px": 8.77643,
+      "midpoint_cross_px": -18.043033,
+      "endpoint_cross_px": [
+        12.5157,
+        -48.601765
+      ],
+      "angle_error_deg": -25.027267,
+      "predicted_length_px": 144.468819,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.075464
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.414214,
+      "predicted_b_xy": [
+        [
+          362.763702,
+          460.403452
+        ],
+        [
+          481.203702,
+          407.483452
+        ]
+      ],
+      "endpoint_rms_px": 10.02342,
+      "endpoint_distances_px": [
+        11.583424,
+        8.170814
+      ],
+      "axis_midpoint_error_px": 9.745715,
+      "midpoint_along_px": 8.259771,
+      "midpoint_cross_px": -5.172536,
+      "endpoint_cross_px": [
+        -4.750447,
+        -5.594626
+      ],
+      "angle_error_deg": -0.372852,
+      "predicted_length_px": 129.72494,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.965706
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/table_1_lengths_at_shoulder_midpoints",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          358.870623,
+          459.562787
+        ],
+        [
+          476.15482,
+          407.298572
+        ]
+      ],
+      "endpoint_rms_px": 9.131248,
+      "endpoint_distances_px": [
+        10.200133,
+        7.919386
+      ],
+      "axis_midpoint_error_px": 8.628955,
+      "midpoint_along_px": 4.372074,
+      "midpoint_cross_px": -7.439343,
+      "endpoint_cross_px": [
+        -7.085176,
+        -7.793511
+      ],
+      "angle_error_deg": -0.316076,
+      "predicted_length_px": 128.402224,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.95586
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "similarity",
+      "outer_anchor_rms_px": 27.412697,
+      "predicted_b_xy": [
+        [
+          374.964686,
+          470.172405
+        ],
+        [
+          458.67347,
+          374.023774
+        ]
+      ],
+      "endpoint_rms_px": 35.01806,
+      "endpoint_distances_px": [
+        19.99908,
+        45.305252
+      ],
+      "axis_midpoint_error_px": 19.904468,
+      "midpoint_along_px": 8.292532,
+      "midpoint_cross_px": -18.094799,
+      "endpoint_cross_px": [
+        9.099111,
+        -45.28871
+      ],
+      "angle_error_deg": -25.253918,
+      "predicted_length_px": 127.482233,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.949011
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "affine",
+      "outer_anchor_rms_px": 0.765266,
+      "predicted_b_xy": [
+        [
+          368.827363,
+          457.620021
+        ],
+        [
+          475.134868,
+          410.074861
+        ]
+      ],
+      "endpoint_rms_px": 13.288451,
+      "endpoint_distances_px": [
+        17.908096,
+        5.697892
+      ],
+      "axis_midpoint_error_px": 9.82379,
+      "midpoint_along_px": 8.295998,
+      "midpoint_cross_px": -5.261488,
+      "endpoint_cross_px": [
+        -4.861547,
+        -5.661429
+      ],
+      "angle_error_deg": -0.393543,
+      "predicted_length_px": 116.455261,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.866923
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/shoulders",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          368.696015,
+          457.425838
+        ],
+        [
+          474.180163,
+          410.376054
+        ]
+      ],
+      "endpoint_rms_px": 13.370005,
+      "endpoint_distances_px": [
+        17.931594,
+        5.997669
+      ],
+      "axis_midpoint_error_px": 9.485747,
+      "midpoint_along_px": 7.777271,
+      "midpoint_cross_px": -5.430788,
+      "endpoint_cross_px": [
+        -5.09215,
+        -5.769425
+      ],
+      "angle_error_deg": -0.335972,
+      "predicted_length_px": 115.501462,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.859823
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "similarity",
+      "outer_anchor_rms_px": 27.412697,
+      "predicted_b_xy": [
+        [
+          361.532346,
+          485.600906
+        ],
+        [
+          458.67347,
+          374.023774
+        ]
+      ],
+      "endpoint_rms_px": 34.429838,
+      "endpoint_distances_px": [
+        17.839889,
+        45.305252
+      ],
+      "axis_midpoint_error_px": 13.764514,
+      "midpoint_along_px": -0.958141,
+      "midpoint_cross_px": -13.731126,
+      "endpoint_cross_px": [
+        17.826459,
+        -45.28871
+      ],
+      "angle_error_deg": -25.253918,
+      "predicted_length_px": 147.938684,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.101294
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "affine",
+      "outer_anchor_rms_px": 0.765266,
+      "predicted_b_xy": [
+        [
+          351.768717,
+          465.249361
+        ],
+        [
+          475.134868,
+          410.074861
+        ]
+      ],
+      "endpoint_rms_px": 5.337343,
+      "endpoint_distances_px": [
+        4.950604,
+        5.697892
+      ],
+      "axis_midpoint_error_px": 5.301778,
+      "midpoint_along_px": -1.047285,
+      "midpoint_cross_px": -5.197311,
+      "endpoint_cross_px": [
+        -4.733194,
+        -5.661429
+      ],
+      "angle_error_deg": -0.393543,
+      "predicted_length_px": 135.142268,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.006034
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/continued_b_end",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          351.375739,
+          465.151314
+        ],
+        [
+          474.180163,
+          410.376054
+        ]
+      ],
+      "endpoint_rms_px": 5.653304,
+      "endpoint_distances_px": [
+        5.286554,
+        5.997669
+      ],
+      "axis_midpoint_error_px": 5.639151,
+      "midpoint_along_px": -1.705115,
+      "midpoint_cross_px": -5.375184,
+      "endpoint_cross_px": [
+        -4.980943,
+        -5.769425
+      ],
+      "angle_error_deg": -0.335972,
+      "predicted_length_px": 134.46656,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.001004
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "similarity",
+      "outer_anchor_rms_px": 26.400118,
+      "predicted_b_xy": [
+        [
+          372.630774,
+          473.134218
+        ],
+        [
+          461.335603,
+          370.069381
+        ]
+      ],
+      "endpoint_rms_px": 36.224292,
+      "endpoint_distances_px": [
+        18.109002,
+        47.921422
+      ],
+      "axis_midpoint_error_px": 20.403923,
+      "midpoint_along_px": 8.642303,
+      "midpoint_cross_px": -18.483254,
+      "endpoint_cross_px": [
+        10.872868,
+        -47.839375
+      ],
+      "angle_error_deg": -25.579758,
+      "predicted_length_px": 135.981276,
+      "observed_length_px": 134.331679,
+      "length_ratio": 1.01228
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.414214,
+      "predicted_b_xy": [
+        [
+          364.325184,
+          459.619522
+        ],
+        [
+          482.765184,
+          406.699522
+        ]
+      ],
+      "endpoint_rms_px": 11.544638,
+      "endpoint_distances_px": [
+        13.226958,
+        9.571046
+      ],
+      "axis_midpoint_error_px": 11.304365,
+      "midpoint_along_px": 10.004665,
+      "midpoint_cross_px": -5.262637,
+      "endpoint_cross_px": [
+        -4.840547,
+        -5.684727
+      ],
+      "angle_error_deg": -0.372852,
+      "predicted_length_px": 129.72494,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.965706
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "amoruso_1997/table_1_lengths_at_shoulder_midpoints",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          360.453782,
+          458.770989
+        ],
+        [
+          477.660607,
+          406.543128
+        ]
+      ],
+      "endpoint_rms_px": 10.149145,
+      "endpoint_distances_px": [
+        11.592084,
+        8.46368
+      ],
+      "axis_midpoint_error_px": 9.686578,
+      "midpoint_along_px": 6.09725,
+      "midpoint_cross_px": -7.526842,
+      "endpoint_cross_px": [
+        -7.173767,
+        -7.879917
+      ],
+      "angle_error_deg": -0.315311,
+      "predicted_length_px": 128.316754,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.955223
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "similarity",
+      "outer_anchor_rms_px": 27.032116,
+      "predicted_b_xy": [
+        [
+          362.425387,
+          487.506867
+        ],
+        [
+          435.574613,
+          403.493133
+        ]
+      ],
+      "endpoint_rms_px": 34.131818,
+      "endpoint_distances_px": [
+        19.940925,
+        43.958178
+      ],
+      "axis_midpoint_error_px": 17.846568,
+      "midpoint_along_px": -17.430736,
+      "midpoint_cross_px": -3.830072,
+      "endpoint_cross_px": [
+        19.930634,
+        -27.590778
+      ],
+      "angle_error_deg": -25.251859,
+      "predicted_length_px": 111.396215,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.829262
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "affine",
+      "outer_anchor_rms_px": 1.124764,
+      "predicted_b_xy": [
+        [
+          352.050745,
+          466.502284
+        ],
+        [
+          445.949255,
+          424.497716
+        ]
+      ],
+      "endpoint_rms_px": 23.79489,
+      "endpoint_distances_px": [
+        3.864801,
+        33.428384
+      ],
+      "axis_midpoint_error_px": 17.846568,
+      "midpoint_along_px": -17.430736,
+      "midpoint_cross_px": -3.830072,
+      "endpoint_cross_px": [
+        -3.47259,
+        -4.187554
+      ],
+      "angle_error_deg": -0.398236,
+      "predicted_length_px": 102.865514,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.765758
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/even_interpolation_baseline",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          352.459481,
+          466.584162
+        ],
+        [
+          446.541531,
+          424.58675
+        ]
+      ],
+      "endpoint_rms_px": 23.386231,
+      "endpoint_distances_px": [
+        3.505782,
+        32.886791
+      ],
+      "axis_midpoint_error_px": 17.373494,
+      "midpoint_along_px": -17.006803,
+      "midpoint_cross_px": -3.550626,
+      "endpoint_cross_px": [
+        -3.233311,
+        -3.867941
+      ],
+      "angle_error_deg": -0.352925,
+      "predicted_length_px": 103.030164,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.766983
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "similarity",
+      "outer_anchor_rms_px": 92.368809,
+      "predicted_b_xy": [
+        [
+          408.153848,
+          426.855231
+        ],
+        [
+          377.323292,
+          499.293485
+        ]
+      ],
+      "endpoint_rms_px": 104.505273,
+      "endpoint_distances_px": [
+        67.834454,
+        131.305716
+      ],
+      "axis_midpoint_error_px": 31.760575,
+      "midpoint_along_px": -30.228694,
+      "midpoint_cross_px": 9.744751,
+      "endpoint_cross_px": [
+        -17.222287,
+        36.71179
+      ],
+      "angle_error_deg": 136.757809,
+      "predicted_length_px": 78.726259,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.586059
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "affine",
+      "outer_anchor_rms_px": 3.679209,
+      "predicted_b_xy": [
+        [
+          373.557987,
+          458.140282
+        ],
+        [
+          480.664327,
+          410.341305
+        ]
+      ],
+      "endpoint_rms_px": 15.670584,
+      "endpoint_distances_px": [
+        21.501915,
+        5.366757
+      ],
+      "axis_midpoint_error_px": 13.145415,
+      "midpoint_along_px": 12.835166,
+      "midpoint_cross_px": -2.839091,
+      "endpoint_cross_px": [
+        -2.48351,
+        -3.194673
+      ],
+      "angle_error_deg": -0.347409,
+      "predicted_length_px": 117.288151,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.873124
+    },
+    {
+      "target": "standalone_art",
+      "plan_or_control": "haffke_2011/swapped_outer_correspondence",
+      "model": "projective",
+      "outer_anchor_rms_px": 0.0,
+      "predicted_b_xy": [
+        [
+          365.018965,
+          456.544597
+        ],
+        [
+          471.443191,
+          409.125303
+        ]
+      ],
+      "endpoint_rms_px": 12.903886,
+      "endpoint_distances_px": [
+        15.98489,
+        8.803625
+      ],
+      "axis_midpoint_error_px": 9.327099,
+      "midpoint_along_px": 5.26931,
+      "midpoint_cross_px": -7.696047,
+      "endpoint_cross_px": [
+        -7.377191,
+        -8.014903
+      ],
+      "angle_error_deg": -0.313606,
+      "predicted_length_px": 116.510537,
+      "observed_length_px": 134.331679,
+      "length_ratio": 0.867335
+    }
+  ]
+}

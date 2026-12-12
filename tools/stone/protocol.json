@@ -1,0 +1,166 @@
+{
+  "title": "The front to back repeat in a known granite block",
+  "status": "Retrospective digitization of Fig. 6. The image, the nominal 1.34 m, the arrow labels and the roughly double-depth echo were visible before design. The contrast scan, control intervals and tolerances are fixed before numerical extraction. No inference of chance or unseen ground truth.",
+  "utc": "2026-12-12 15:51 UTC",
+  "paper": "https://doi.org/10.1038/s41598-026-54151-6",
+  "pdf": "https://www.nature.com/articles/s41598-026-54151-6.pdf",
+  "sha256": "7eff436df8e72338dd29ec61441d47aeca0c8a3ac6b34d5ba12116c6de8c76a6",
+  "figure6": {
+    "pdf_page": 10,
+    "command": "pdfimages -f 10 -l 10 -png ultra.pdf profile",
+    "rgb_sha256": "7b0b580aaf4893eea2bd380e133fbf6925573a006f44b0fc67aff4a33b2d974a",
+    "size": [
+      969,
+      1792
+    ],
+    "axis_pixels_at_0_and_3_5_m": {
+      "b": [
+        536,
+        892
+      ],
+      "c": [
+        975,
+        1330
+      ]
+    },
+    "clear_grey": "At each pixel require RGB maximum minus minimum at most 20. Exclude pixels within two pixels of stronger color by max filter. Repeat with limits 10 and 35 and exclusion radii one and three at limit 20.",
+    "regions": {
+      "monolith": [
+        368,
+        548
+      ],
+      "neighboring_stone": [
+        154,
+        334
+      ]
+    },
+    "models": "Within each horizontal region, take the median grayscale of retained pixels on each row. Interpolate a missing row only if both neighbors are present. Remove slow variation by subtracting the centered thirteen-row mean. Score the root mean square of the result over a centered seven-row interval. No depth compensation, gain fitting or contrast thresholds. Maximum contrast over 0.30..1.70 m predicts twice its depth. Compare with the maximum over 1.70..3.40 m using the same scoring. Report first versus the stated 1.34 m and record the second relative to twice 1.34 m as well as to twice the estimate.",
+    "criterion": "Accept the diagnostic repeat for a given panel if the first estimate is within 0.07 m and the second is within 0.14 m of twice that estimate. Require both panels for stability. Test the same depths and estimator in the neighboring band. Check 4 successive 45 px strips per band with identical scan intervals, and all +/-1 px endpoint choices. Reproduction here concerns a reported image. Apparent depth of a second echo need not be the location of a second object.",
+    "one_way_depth_m": 1.34,
+    "laser_agreement_m": 0.03,
+    "center_hz": 25000
+  },
+  "source": "Velocity calibration section, Table 1 (p. 7), Fig. 6 (p. 10), Fig. 9 (p. 15), Table 3 (p. 21). Velocities are near-surface measurements on the blocks. Depth estimates from ultrasound are interpretations of reflection times. The monolith is the one physical length check reported by the authors.",
+  "groups": "NW lower, NW upper, EW lower, EW upper, SW lower, SW upper, WW lower, WW upper. Columns are mean m/s, spread m/s, count. Compute weighted and unweighted means, reconstruct both conventional pooled standard deviations and bound errors due to integer display rounding. Convert time with d=v t/2 and seconds.",
+  "rows": [
+    [
+      3063,
+      73,
+      7
+    ],
+    [
+      3035,
+      37,
+      4
+    ],
+    [
+      3067,
+      101,
+      4
+    ],
+    [
+      3051,
+      25,
+      3
+    ],
+    [
+      3039,
+      128,
+      10
+    ],
+    [
+      3054,
+      93,
+      8
+    ],
+    [
+      2948,
+      46,
+      5
+    ],
+    [
+      3006,
+      75,
+      4
+    ]
+  ],
+  "adopted_m_s": 3035,
+  "stated_spread_m_s": 90,
+  "requested_relative_checks": [
+    0.03,
+    0.05
+  ],
+  "table3_check": "The longest interpreted lengths are 2.72 m in NW10 and NW11. Count how many Table 3 numerical depths exceed the 0.07 m absolute scale at the quoted spread and at 5 percent. Do not count dashes or treat drawings as independent length surveys.",
+  "wall_depths_m": {
+    "north": [
+      1.27,
+      1.85,
+      1.9,
+      0.75,
+      1.25,
+      1.79,
+      1.05,
+      1.55,
+      0.7,
+      2.72,
+      2.72,
+      1.7,
+      1.34
+    ],
+    "east": [
+      null,
+      1.05,
+      2,
+      1.4,
+      1.25,
+      2.3,
+      1.45,
+      1.95
+    ],
+    "south": [
+      null,
+      1.5,
+      2.15,
+      null,
+      0.8,
+      0.85,
+      1.8,
+      0.8,
+      1.45,
+      1.5,
+      1.45,
+      1.05,
+      2.3,
+      1.4,
+      1.8
+    ],
+    "west": [
+      1.94,
+      1.25,
+      2.3,
+      1.5,
+      1.25,
+      1.55,
+      1.47,
+      2.1,
+      1.5
+    ]
+  },
+  "north_upper_table3_m": [
+    1.55,
+    0.7,
+    2.72,
+    2.72,
+    1.7,
+    1.34
+  ],
+  "north_upper_figure9c_m": [
+    1.55,
+    2,
+    2.72,
+    2.72,
+    2,
+    1.34
+  ],
+  "limits": "These observations are from active contact ultrasound, deliberately at 25 kHz in granite. A SAR processing frequency or a presumed acoustic wavelength cannot be read out of this experiment. The vertical display and the color markings have been processed. Echo time inferred here is algebraic, not a new timing measurement."
+}

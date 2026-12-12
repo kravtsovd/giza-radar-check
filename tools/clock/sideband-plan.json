@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-12 17:47:29 UTC",
+  "title": "Test the amplitude veto at other frequencies and explain the lost phase",
+  "source": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7656785674",
+    "carrier-plan.json",
+    "motion-plan.json",
+    "https://doi.org/10.1186/s13634-016-0390-7"
+  ],
+  "known": "This is follow-up after the 12500 Hz perturbations. The two dates and all high-frequency candidates were used earlier for the native measurements. This comparison does not introduce independent scenes or archaeological observations.",
+  "prior": {
+    "carrier-plan.json": "f76f6054869bdc19d7e81fbf2c138450551efe41bd5a59219bb636398e3a65b6",
+    "carrier.json": "9d0924cccead88266c90ee355552bbc4862e121f3a8306cff268d54f1095cc28",
+    "carrier-probe.json": "24f095d4aa4b61396b0c47c300dd79c024a05556d5796b36b6bfc0c837c8df98"
+  },
+  "freq": [
+    10000,
+    11000,
+    12500,
+    22000,
+    25000
+  ],
+  "primary": "Keep the original 128 challenges at 1 mm on each of 10, 11, 22 and 25 kHz. Carry the exact fixed transfer rule, including the direction and magnitude check against injected motion. Veto a phase hit if real amplitude also transfers under the same fixed time and band rule. Count the passed unmodified centers and each of coherent rotation, whole rotation, real amplitude and single sideband. Call the improvement reproducible on a given frequency if the veto removes at least 80% of successful sideband imitations and keeps at least 90% of successful coherent rotations. Demand all four frequencies. Report all four levels. Use 12.5 kHz as a replay check and keep it out of that decision.",
+  "opposing_pair": "Test a second control on the same grid. Add two opposing complex tones to the coherent component. Use c*i*k*d*sin(2*pi*f*t+p), the linearized phase perturbation, with no target motion. Count retained imitations after the same veto. Also compute the absolute difference between a full phase rotation and this two-tone approximation as a fraction of coherent energy. This model is an algebraic rival at the sample level. Equal responses are not proof of particular static reflectors on site.",
+  "gradient": "At 12.5 kHz compare the local Jacobian of the fitted imaginary normalized pair under modulation of the entire sample versus modulation only of the mean. Differentiate the complex weighted numerator and denominator analytically at zero. Independently check by central differences with 0.0001 radians. Compare the predicted direction and magnitude recovery across 8 phases and all 16 centers to the earlier 0.1 mm and 1 mm paired recovery. Report off-diagonal terms, singular values and sign. A near-zero response should predict poor native sensitivity. Inspect all other frequencies for cross-frequency transfer.",
+  "limits": "Complex modulation applied after the radar processing is a mathematical check, not a physical model of each scattering site. A change in modulation transfer does not establish or exclude any motion in the real scene. Observed sample sets overlap."
+}

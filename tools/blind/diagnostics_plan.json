@@ -1,0 +1,18 @@
+{
+  "title": "Can one shared conversion error rescue the bottom forecasts?",
+  "utc": "2026-12-12 10:32:46 UTC",
+  "status": "Exploratory extension designed while anonymous radar measurements were running. The survey key is still closed. These diagnostics cannot alter protocol.json, the primary decision or the scoring rule.",
+  "input": "Use the sealed forecast and original survey references only. Missing forecasts use 25 in error comparisons and are misses. Keep every reference. Fit calibration within training buildings only. No spatial or date selection.",
+  "question": "If the absolute wavelength or the datum is wrong, can one common positive scale or offset trained on other buildings explain the depth errors? Is depth information still visible in the profile at the true depth? Are separate signals available at adjacent structures?",
+  "calibrations": [
+    "Unchanged primary rule",
+    "Add the training median truth minus prediction residual to the test prediction.",
+    "Multiply by the training weighted median of truth divided by forecast, with forecast as weight. This minimizes the sum of absolute errors through the origin.",
+    "Positive affine correction minimizing training sum of absolute errors. Exact finite candidate slopes from every distinct training pair plus zero, using the median residual at each slope. Tie breaks prefer a slope closer to one, then a smaller absolute intercept, then a smaller slope.",
+    "All-data best positive affine fit for an optimistic in-sample bound. It never counts as out-of-sample."
+  ],
+  "measures": "Mean absolute error, building-balanced mean absolute error, count within 3 m, distribution of fitted scales and comparison to the leave-building-out benchmark. Leave the whole building out on each fold. Also count hits for an order-preserving oracle with one interval of acceptable converted values per shaft, by finding the longest feasible nondecreasing sequence. Consider ties in the original predictions. Any monotone oracle is descriptive only.",
+  "profiles": "Use primary and separate per-date curves on the signed grid. Evaluate each target at the nearest sampled depth to its true bottom (lower row on an exact tie). Compare to the same shaft at every other surveyed bottom and to the same depth on every other shaft. Report the mean of the two midranks, then the median across shafts, and a second version using only comparisons between different buildings. Keep zero profiles as ties. Report out-of-grid sites separately. Also score the height of the strongest value within 3 m, using identical windows on controls. A high rank requires the true site and depth to be selective.",
+  "stability": "On pairs of dates compare the depths at the maximum and the cosine similarity of normalized response curves at the same location versus cross-building matches. Describe within-building pairs and shared radar pixels separately. Report under the previously frozen horizontal tolerance, without choosing a shifted point after opening depths. No causal claim.",
+  "interpretation": "No rescue or improvement here is a new blind success. A calibrated model requires a second genuinely new set of surveyed locations."
+}

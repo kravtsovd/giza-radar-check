@@ -1,0 +1,87 @@
+{
+  "utc": "2026-12-12 16:37:41 UTC",
+  "title": "Is a time-coherent vibrating point visible at fixed image locations?",
+  "motivation": "A public pair of products reproduced 16 of 16 complex chips after calibration. Their complex phase comparison was free to choose one constant per chip. A real tone needs more. This follow-up keeps phase through time, reads complete pulse trains, and tests isolated lines and controls. It does not presume that the authors' processing frequencies are real mechanical tones.",
+  "provenance": [
+    "native-transfer.json",
+    "native-transfer-plan.json",
+    "native-input.json",
+    "../../data/evidence/shaker/giza_line.json",
+    "../king/transfer_plan.json",
+    "../khafre/protocol.json",
+    "../stone/field.json",
+    "https://doi.org/10.1038/s41598-026-49962-6",
+    "https://doi.org/10.3390/rs14205231",
+    "https://github.com/kravtsovd/giza-radar-check/issues/7"
+  ],
+  "status": "Before extracting any complete trace with this map. The historic SLC King scores, uncalibrated apex negatives, first look comparisons and the field spectra are known. No equivalence between an image projection and a surveyed exposed reflector.",
+  "layout": "Sample the closest SLC pixel to each projected coordinate. Invert the two calibrated maps. Put each target among 32 comparisons at 8, 16, 24, 32 m around it. Reference points use equal height unless on a stated profile. The centers are hypotheses. The north stone sites and forecourt are coarse proxies from the building geometry. The field article gives no coordinates. Their H/V ratios and a single satellite line of sight measure different quantities.",
+  "Khufu": {
+    "origin": [
+      29.9791821388889,
+      31.1341978027778,
+      75.85817535
+    ],
+    "edge_m": 230.4,
+    "ideal_m": 146.5,
+    "top_m": 138.5,
+    "King": [
+      2.50698,
+      -11.01852,
+      0
+    ],
+    "stone_heights": [
+      20,
+      45,
+      70
+    ],
+    "forecourt_N_m": 150
+  },
+  "Khafre": {
+    "base": 86.9836387634,
+    "model_height": 136.4,
+    "source": "Use the mean of the four survey plan corners tied to the Khufu origin in ../khafre/protocol.json. The earlier separate model is 29.97611,31.13083 at 225 m."
+  },
+  "sites": [
+    "King",
+    "Khufu_tip",
+    "Khafre_tip",
+    "Khafre_early",
+    "Outer20",
+    "Outer45",
+    "Outer70",
+    "Forecourt"
+  ],
+  "reference": "Include 8 non-pyramid reference areas from native-plan.json at their original pixels. In each one pick the strongest native image magnitude within a centered rectangle +/- 100 rows and +/- 15 columns, a selection allowed to favor bright points. Also include the brightest native image point near each of the 8 group centers under the same rule. This is an equipment check only. Calibration recheck at -0.06 and +0.06 rad for the four held sites using one complex value. Phase through angle is a separate check.",
+  "measurement": "All SIGNAL=1 records per date. Range-compress with a Hann band of width 0.60 times processed bandwidth. Move the band center with projected range spatial frequency. Preserve complex values per pulse and apply amplitude weights. Use image-plane steering without fitting phase from observed target data. No other day or height may rescue a failure. Report the direct vacuum path response for each nominal center as a diagnostic. Its unknown electronic delay and map shift matter.",
+  "low_candidate": "The +43 m King model at acoustic wavelength 0.48 m implied a 2.2488953934747853 Hz phase rate in the earlier azimuth test. This is an index, not a measured tone. Test this value separately. Test the site band 2.0 to 2.6 Hz for the outer surface and a 0.45 to 0.75 Hz forecourt band for a descriptive field comparison. Report 2 Hz explicitly. Low frequencies cannot substitute for a failed absolute depth prediction.",
+  "high_candidate_hz": [
+    10000,
+    11000,
+    12500,
+    22000,
+    25000
+  ],
+  "primary_low_rule": "Compare the King center to all 32 neighbors on both dates over the full aperture. Use 0.05 s coherent bins, a constant angular trend in unwrapped phase, then a sinusoidal fit. Require trend-removed mean unit phasor >=0.7167326934, the weaker of two previous driven examples, frequency within 0.10 Hz of 2.2488953935, and at least 31 strict wins in concentration and in contrast at the nominal frequency. Compare against peak over 0.4-4 Hz in 0.01 Hz steps. Report every group. A failure rules out this isolated time-coherent interpretation at these locations only. The reference instrument and geometry differ.",
+  "high_rule": "Check a much stronger optional condition on each center. A coherent small phase modulation has two associated sidebands. Estimate the real and imaginary components of the normalized modulation across non-overlapping 0.25 s blocks using actual nonuniform times and complex-valued harmonic fits. A date passes only if the phase term exceeds the amplitude term, exceeds all 16 preselected detuned controls, beats at least 31 nearby positions and has consistent split-half phase (cosine >=0.8). Both dates must pass for the same site and candidate frequency. Report each gate. The comparison is descriptive, not a false-positive probability. No claim that the algorithm needs an actual tone here.",
+  "off_hz": [
+    -91,
+    -49,
+    -31,
+    -17,
+    -9,
+    -5,
+    -3,
+    -1,
+    1,
+    3,
+    5,
+    9,
+    17,
+    31,
+    49,
+    91
+  ],
+  "sensitivity": "For each nominal center, add a point to the already focused per-pulse time series. LOS 0.1 and 1.0 mm peak at 2.2488953934747853 Hz for the low test, 0.1 mm at the 12,500 Hz probe. Use +0 and +20 dB relative to the median absolute raw sample, start phase 0.37 rad, plus a stationary control. Require centered frequency within 0.10 Hz for low or positive phase cosine >=0.8 for high, estimated amplitude within 25%, and stationary difference below 25%. These are synthetic perturbations of measured data, not observations. They test detection after range compression, not sensitivity before focusing. No negative physical conclusion from an insensitive case.",
+  "scope": "The window and angle selection, the large history of tests on these scenes and unknown physical locations prevent statistical or archaeological conclusions from these scores alone."
+}

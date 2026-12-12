@@ -1,0 +1,54 @@
+{
+  "title": "Which east-face slice carries the chamber signal?",
+  "recorded": "2026-12-12 11:28:25 UTC",
+  "scope": "Paired check on previously published, deliberately aimed profiles. Prior work placed a rectangle on each intended image separately. Those brightness results are known. The two textures, their settings, the gallery illustration and the color scale were inspected before this plan. The paired difference and its neighborhoods have not been read. A positive requires location and slice specificity. No physical detection is assumed.",
+  "sources": {
+    "report": "https://archaeologicalrescue.org/biondi-validation/",
+    "file": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Khufu_X33_W1300_P2_Heights_3D2.html",
+    "sha256": "561ade2e5be4a805a6ef81c2e50836085bebe8fdd86183e99b9fceb10bac2d9e",
+    "context": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=2280s",
+    "distinction": "The early parallel-line statement in the recording discusses Capella data. The November Foundation interactive file refers to X33. These are separate products.",
+    "plate": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/3-views.jpg",
+    "plate_sha256": "a4b792f62cc3dcf9bb6e212804ea4e90e37ab509fc28ba3b0a3af281e5990300",
+    "survey": "https://pdfs.petrieproject.com/cu31924012038927.pdf",
+    "survey_sha256": "bced464c57b8c34df491368113c076896c1e43d54d1b08ccb5fb7ccb5b3fbfeb",
+    "survey_refs": "Petrie chapter VII, sections 40-43, 55 and 64. See digital pages 122 and 134 and dimensional review on 231. East and North are signed from the casing center, height above pavement. Approximate chamber sections at the intended northings. Queen uses the roof ridge and wall length."
+  },
+  "boxes_inches": {
+    "Queen": {
+      "east": [
+        81.53,
+        308
+      ],
+      "north": [
+        -103.85,
+        102
+      ],
+      "up": [
+        834.4,
+        1078.7
+      ],
+      "plane": "Center"
+    },
+    "King": {
+      "east": [
+        -107.7,
+        305.1
+      ],
+      "north": [
+        -537,
+        -330.6
+      ],
+      "up": [
+        1692.5500000000002,
+        1922.65
+      ],
+      "plane": "Minus11"
+    }
+  },
+  "read": "Use the exact normal, texture pixel centers and placement vertices in the interactive file. Black is disabled and contributes zero to displayed score. Invert all other RGB codes by matching the 256-entry Magma palette truncated at 8 bits. Treat color indices as ordered display bins. At color_max 0.05 report the midpoint under equal-width bins for reference only. Primary score uses index plus half (zero for black). Contrast this with occupancy, brightness, upper decile, maximum, rim alone and the local rim minus the interior. Do not infer a calibrated physical unit. Validate sample locations by inverting the affine map.",
+  "contrast": "Test whether the expected plane is brighter than the other at both positions. First compare mean scores in each rectangle. Retain both signs because dark regions may be relevant. Compare the same east and height footprint in the other plane even though its lateral offset does not guarantee a void-free control. For each common translation report the weaker of the two paired differences (and its opposite, the mean and the minimum absolute difference). Also compute the difference between unsigned local deviations on the intended slice and the wrong slice using a 1.5 m external rectangular collar. No peak picked at a chosen point or hand-adjusted registration.",
+  "controls": "Use the same complete rectangles, plus the 1.5 m outer collars on both planes. Translate them together by east and height offsets on -16,-14,...,16 m. Include only offsets for which all four outer collar corners for both rooms are in each viewer raster on both planes. Count ties against the target. Repeat for each room alone. The reference is specific if both intended slices exceed the swapped means and the weaker paired difference is beaten or tied by at most one in twenty other complete paired placements. Use the same comparison for the possible dark interpretation and report both, with no post hoc flip per room. No p-values. Spatial controls overlap.",
+  "sensitivity": "Check the nominal comparison using area of overlap between the displayed cells and the rectangles. Repeat basic comparison across scale factors .8,.9,.95,1,1.05,1.1,1.2 relative to the stated face depth and angles shifted by -3,0,+3 degrees. Report all settings including those without usable boxes. The geometry is a display choice. Also measure a vertical band of height 2 m centered at the stated reference elevation of 21.5 m for Queen or 43 m for King, each as wide as its chamber. Distinguish a band at the nominal floor from the full internal section.",
+  "limitation": "The Foundation illustration identifies approximate positions. It specifies no decision statistic. The manual here is a numerical test of an explicit reading, not an exact recovery of any hidden detection threshold. The other line is only 11 m away and the two lines may share radar information. The file itself warns that depth direction and vertical origin are provisional."
+}

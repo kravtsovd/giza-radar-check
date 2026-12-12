@@ -1,0 +1,44 @@
+{
+  "title": "A sixth verified open scene from the nine shaker tests",
+  "status": "Follow-up after five known controls. The paper frequency and the published SPOT estimates are known. Test 4 was missing from the earlier inventory. For this test only metadata were read before fixing these steps. The adjacent shifts and direct phase results for test 4 are unknown.",
+  "why": "This acquisition tested a 2 Hz carrier with a 0.2 Hz envelope. The public file name refers to 11:00:25. The embedded SICD and CPHD both start at 10:53:10 UTC. Table 2 says 10:53:09 UTC. The angle, range, pulse rate and site match. The catalog duration is inconsistent with the radar metadata.",
+  "sources": [
+    "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09.stac.v2.json",
+    "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09_SICD.nitf",
+    "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09_CPHD.cphd",
+    "https://doi.org/10.1109/ACCESS.2026.3652346"
+  ],
+  "before_selection": {
+    "test": 4,
+    "url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09_SICD.nitf",
+    "scene": "2025-02-24-11-00-25_UMBRA-09",
+    "bytes": 17888692411,
+    "xml_sha256": "af7bb263accdc21995fd5ab214cc18d98c7ee738f087a2114148e917894cd996",
+    "data": "Umbra CC BY 4.0",
+    "credit": "https://registry.opendata.aws/umbra-open-data/"
+  },
+  "projection": "Figure 7 coordinates at the processor scene-center ellipsoidal height. Compute via sarpy 2.1.1 project_ground_to_image_geo on the archived SICD XML. This reproduces the earlier test 5 crop center after rounding. The figure shows the study site, not the surveyed phase center.",
+  "point_lla": [
+    46.06814,
+    11.14684,
+    396.96432623189816
+  ],
+  "nominal_rc": [
+    13547.18996502,
+    42492.63926901
+  ],
+  "reference_day_rc": [
+    13545.32631972,
+    42831.28520667
+  ],
+  "reference_day_pixel": [
+    13642,
+    42859
+  ],
+  "select": "Use the strongest single full-aperture magnitude within 20 m of the rounded nominal pixel in the slant image. This repeats the previous Trento test 5 rule. Break ties by smaller row then column. Keep the chosen coordinates and chip hash before phase analysis. No selection by motion, frequency or fit.",
+  "transfer": "Compare the selected displacement in image metres with the earlier trial. Also give the strongest sample within 2 m of the unchanged displacement carried across from Trial 5. Report this position only as a check. It cannot replace the primary.",
+  "main": "Use exactly the fixed adjacent positive tone estimator in protocol.json. The 2 Hz carrier must beat at least 31 of 32 and be within 0.10 Hz of the strongest peak. Name the outcome even if the direct comparison fails. Report power rank, RMS and any modulation sidebands separately.",
+  "parallel": "Evaluate both the full direct phase estimator and the central time window fixed for earlier trials at the same selected pixel. Apply the same peak and location criterion to each independently. They cannot rescue the main estimator. Report joint 1.8/2.0/2.2 Hz fit on the full direct phase trace, with the three amplitudes in mm and their Euclidean RMS approximation. The ground value from Table 1 is 0.19 mm RMS.",
+  "ground_check": "Compare magnitudes with fitted components of the published ground plot, after removing a constant and time slope. No fitting of clock offsets. Sample times refer to each series' own axis. Timing, relative phases and gate decisions do not depend on the ground fit. Show any output of the published 80-pixel half-width line method for test 5 as secondary only.",
+  "limit": "The exact reflector location and the sensor time series are not directly provided. Clutter can be brighter than a moving target. Recovery supports a motion estimator under these conditions. No excavation or height is inferred."
+}

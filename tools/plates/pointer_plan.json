@@ -1,0 +1,18 @@
+{
+  "title": "Where is the feature indicated on the single blue slice?",
+  "utc": "2026-12-12 11:32:37 UTC",
+  "status": "Follow-up. We saw the cursor orbit, a pink patch above the King chamber and the earlier paired-slice scores. The indicated peak in the original numeric texture and the independent registration have not been measured. This is a check of a figure and a verbal interpretation.",
+  "sources": {
+    "video": "https://www.youtube.com/watch?v=cpmXyc-2UqM&t=4644s",
+    "video_id": "cpmXyc-2UqM",
+    "sha256": "194bd2fd2e46dc1c2ae352787aa4afb3018063fc6ee9e6275939bc595be2e20f",
+    "timestamp": "The English caption cue begins at 4644.441 s and continues at 4646.262 s. The next cue starts at 4649.142 s. Slide 95 describes the south slice alone. Sample across 4644.5 through 4649.0 seconds inclusive at 0.25 s spacing to avoid using only one cursor position.",
+    "model_references": "swap_plan.json",
+    "model_plan_sha256": "854355b7e14cc278fbe2b11ed1425ee69db321fc3c94f63c86af995468e9f775"
+  },
+  "frame": "1280 by 720 H264 at 30 frames/s. Use the first frame at or after each requested time. Per-pixel median before cursor motion on the patch, 4635 through 4643 every second. A second median on 4644.5 through 4649. Use the moving white pointer over the colored map crop at x=783 to 865 and y=335 to 428. Inspect its tip and use the median, ranges and raw measurements over time. Approximate feature region x=806..837 y=352..389. Use the peak and a half-peak centroid of red minus green over the first median. Screen semantics are separate from numerical registration.",
+  "axes": "Facing south, east to the left. Anchor at the 0 m end of the cyan line (590,514) and the end P72 (758,303). Compute the vertical scale by independent white reference lines of 21.5, 43 and 70 m at approximate image rows 464,414,351 and the pavement at 514. Use the stated surface model and check the horizontal scale against its projected base including a right edge near x=1123. Report a conservative envelope varying each anchor independently by three pixels, using the complete range of cursor positions as an alternative to the color center. The exact pixel statements concern the nominal display only.",
+  "check": "Use a separate correlation check outside the upper patch. Compare nonzero color variation in the video to the HTML on Minus11 and Center. Check at fixed axes and allow -4..4 horizontal and vertical pixels for both planes as a diagnostic only. Use red minus green or a red-plus-blue response after subtracting green. Leave reference heights and the cursor area out. Report both so an ambiguous slice match is visible.",
+  "feature": "Given the axes, take the brightest source cell in a radius of seven metres around the pink feature centroid. Compare the distance from the peak location and the mapped color center to the edge of the surveyed King chamber and to its center. Record nominal score at the peak and within the chamber. Record the maximum across the broader 43-70 m band. Also give minimum angle change and depth rescaling to put the strongest point of that patch anywhere in the physical interior box. Account for a possible roof structure independently.",
+  "limits": "A pointer has finite width and gestures can describe regions. The room has a distinct floor and ceiling. The 70 m guide does not mark the room ceiling. Distinguish the relieving spaces, roof blocks, passages and uncertain vertical registration. This does not establish what caused any radar signal."
+}

@@ -76,7 +76,7 @@ stage("shape","Test position and shape | Проверить положение �
 "Score translated plans, a 90° rotation, a signed wall-minus-center contrast, and a free height scan. | Сопоставить сдвинутые планы, поворот на 90°, разность между стеной и центром и свободный поиск высоты.",SURVEY),
 stage("validate","Test outside the training case | Проверить за пределами калибровки",
 "Separate acquisitions, a driven reflector and two independently surveyed underground directions provide distinct tests. | Есть отдельные съёмки, вибрирующий отражатель и два независимых измерения направления подземных объектов.",
-"The checked archives contain no unused surveyed target with all inputs for blind shaft depth validation. | Среди проверенных материалов нет неиспользованного объекта со всеми данными для слепой проверки глубины шахты.",
+"Depth at a known shaft mouth is testable. A joint blind trial also needs unrevealed coordinates and verified intact controls. | Глубину можно проверять при известном входе. Для совместного слепого теста нужны скрытые координаты и проверенные участки сплошной породы.",
 "Seal predicted coordinates, depth, uncertainty and a failure rule before opening a survey. Include matched empty-rock labels. | Зафиксировать координаты, глубину, погрешность и критерий неудачи до вскрытия плана. Включить проверенные участки сплошной породы.",TUNNEL)
 ]
 
@@ -180,6 +180,25 @@ def make_report():
             selected=recipe==EXPECTED["selected"], ranks_against_32={SCENES[i]:EXPECTED["acquisitions"][day]["scores"][key] for i,day in enumerate(DATES[:3])}))
     assert len(variants)==36 and sum(int(r["selected"]) for r in variants)==1
     rows={x["id"]:dict(x) for x in tests}
+    additions=json.loads((ROOT/"data"/"crosschecks.json").read_text(encoding="utf-8"))
+    scene_sets={"none":[],"all":SCENES,"long":LONG,"capella":C,"iceye":SCENES[2:3],
+                "october":C[1:],"september":C[:1],"pulse":C+U[:2]}
+    # retain the original scene order even when a new record tests only one stage.
+    recent={}
+    for entry in additions["tests"]:
+        item=dict(entry)
+        key=item["id"]
+        if key in rows or key in recent:
+            raise ValueError("Duplicate test "+key)
+        item["scene_ids"]=scene_sets[item.pop("scene_set")]
+        item["ru"]=item["ru_title"]
+        origins=[additions["links"].get(alias,alias) for alias in item["sources"]]
+        if any(not source.startswith("https://") for source in origins):
+            raise ValueError("Incomplete external citation in "+key)
+        item["sources"]=list(dict.fromkeys([*origins,*item["receipts"][1:]]))
+        item["url"]=item["receipts"][0]
+        recent[key]=item
+    rows={**recent,**rows}
     def mount(uid, asset_ids):
         rows[uid]["evidence_ids"]=asset_ids
     mount("directions",["osario-lidar","osario-iceye","teotihuacan-excavation","teotihuacan-umbra"])
@@ -196,7 +215,7 @@ def make_report():
         "gravity":["ground-constraint/result.json"],"line-average":["line-average/result.json","line-average/published_result.json"]}
     for row in rows.values():
         row.setdefault("evidence_ids",[])
-        row["receipts"]=["data/evidence/"+name for name in companion.get(row["id"],[])]
+        row.setdefault("receipts",["data/evidence/"+name for name in companion.get(row["id"],[])])
         if row["receipts"]:
             row["url"]=row["receipts"][0]
         for relative in [row["url"],*row["receipts"]]:
@@ -235,7 +254,7 @@ def make_report():
         "shape":[SURVEY,"https://youtu.be/OK3bjfxLM9s?t=2056"],"validate":[FIELD,TUNNEL,DEEP]}
     for row in stage_rows:
         row["sources"]=quotes[row["id"]]
-    return dict(version=1,as_of="2026-11-27",stages=stage_rows,tests=list(rows.values()),
+    return dict(version=2,as_of=additions["as_of"],stages=stage_rows,tests=list(rows.values()),
         independent_evidence=[dict(id=i,title=t,url=u) for i,t,u in external],
         execution=dict(source_level="Provider focused complex imagery",look_count=193,look_center_fraction=[0.25,0.75],
             look_width_fraction=0.5,look_taper="Hamming",pair_counts={"adjacent":192,"lag8":185,"fixed":192},
@@ -260,7 +279,7 @@ def make_report():
         next_test=dict(title="Predict a surveyed object before the reveal",ru_title="Дать прогноз до вскрытия геодезического плана",
             rule="Seal coordinates, signed depth, benchmark and uncertainty. Score once against the independent survey and matched intact material. Proposed tolerances are 10 m horizontally and the larger of 10 m or 10% vertically.",
             ru_rule="Зафиксировать координаты, знаковую глубину, высотный репер и погрешность. Сверить с независимым планом и проверенными участками сплошной породы. Предложенные допуски: 10 м по горизонтали и большее из 10 м или 10% по вертикали.",
-            status="Proposed; no blind site and depth result is available.",ru_status="Предложено. Результата слепой проверки одновременно места и глубины пока нет.",
+            status="The first depth test used known openings. Predicting both location and depth remains open.",ru_status="В первой проверке глубины входы были известны. Совместный прогноз места и глубины ещё предстоит проверить.",
             necessary_inputs=["identified complex acquisition","metric pre-color section","registered line endpoints","ground benchmark","independent velocity or wavelength","untouched surveyed labels"]))
 if __name__=="__main__":
     out=ROOT/"data"/"research.json"

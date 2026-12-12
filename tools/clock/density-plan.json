@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-12 18:00:54 UTC",
+  "title": "Does changing pulse density within the same look account for the 100 micron split?",
+  "source": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7656982679",
+    "apex-plan.json",
+    "apex-picks.json",
+    "apex-response.json"
+  ],
+  "known": "At +20 dB with respect to each block's own median pulse, stationary carrier at zero phase and a 2 Hz cosine of peak 100 microns, sparse passed 0/4, dense 4/4. Time and training coordinates differ. The original injections are known. The matched alternatives have not been measured here.",
+  "prior": {
+    "apex-response.json": "632a31830d49202acb9189880f7c73cf8424849ce74cd1294b7fe371c86e7e80",
+    "apex-plan.json": "87cbdd4e206cbd0c97eda18a79e3ea78d271c9459f0716440e50dc6a63178d24"
+  },
+  "primary": "Swap sampling schedules at the same 32 look centers in each original block. Dense to sparse and sparse to dense. Preserve each original position, all pulse IDs of original trials, original block's calibrated gain, original mean transmit time as motion reference, phase, 0.1 mm peak and 2 Hz. At each look use the other schedule's actual offset vector relative to its midpoint. Recenter based on the original endpoints. Within a calendar date the schedule offsets are fixed by the already selected first look. Round to the nearest index. No training selection repeated. Include the direct historical schedule as control. Use the semianalytic spectrum after explicit mixed-spectrum verification. Compare the primary small-motion rule unchanged. Claim a consistent direction only if the dense score improves the 2 Hz fit in at least 7/8 matched blocks and has at least four more successes. No statistical independence.",
+  "additional": "Within each dense schedule take all disjoint 8, 12, 16, 24, 32 and 48-pulse subgroups by selecting each offset modulo 96/N separately. Preserve the parent time reference, gain and geometry. Evaluate the complete dense schedule for comparison. Report pass fractions and R squared, with equal block weighting. Compare all eight initial carrier phases, starting from zero, with motion phase fixed. Look for sensitivity to changing the carrier contrast to 0, 6, 10, 14, 20 and 30 dB. The gain reference remains the one from the original block even after changing its sampling. Report separately the median echo change. No extrapolation to real stone.",
+  "gain_db": [
+    0,
+    6,
+    10,
+    14,
+    20,
+    30
+  ],
+  "pulses": [
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    96
+  ],
+  "conditions": "Each new sample must have SIGNAL=1 and the raw products must match the known file sizes. Record the byte hashes, verify the original rows against prior hashes and compare the original results within a tolerance of 1e-6. Three full spectrum checks per alternative block are required. The comparison changes the sampling pattern and Hamming weights together with the count."
+}

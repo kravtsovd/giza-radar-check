@@ -1,0 +1,10 @@
+{
+  "plan": "Exploratory tests fixed after seeing horizontal uncertainty but before any target displacements or depths.",
+  "utc": "2026-12-12 08:47:01 UTC",
+  "scope": "The 30 incoming coordinates have nominal horizontal uncertainties of 6 or 8 m. This is wider than the central 5 m score. Never use an offset chosen after viewing a label.",
+  "spatial": "Use all 35 samples from the locked stencil, including the flanks. Row centers are at N -5, 0, +5 m. Use no local reference subtraction. Obtain the positive W1300, b/a > .3 score without a run gate. Use mean profile within a horizontal disk of radius equal to the stated uncertainty, unweighted by brightness. Also record the maximum within the disk. Average over depth within 1.5 m and use the primary scene normalization and median combination. Do not interpret these 35 samples as independent. Score all targets irrespective of uncertainty.",
+  "vertical": "Report hits on 3 m and 5 m scales. The protocol compares depths below a local surface to rock-mouth measurements. Report the vertical offset that would minimize pooled absolute error, after all forecasts are sealed. A fitted offset cannot qualify as a new prediction.",
+  "geometry": "Project heights shifted +3 m and -3 m through each image model to assess location uncertainty, without optimizing against the radar. Describe how often target centers are within the same 128 or 24 pixel azimuth support and 128 or 32 range pixels on each pass. Evaluate dependency between separate shafts by group and distance. No assignment of a maximum to a different shaft after opening answers.",
+  "result": "These are diagnostic. Keep the first rule as the single primary even if secondary results are stronger.",
+  "initial_targets_sha256": "e21249d590b802f46d206ad484d64ce73831302fcc6753aba3e9f61593f71ab6"
+}

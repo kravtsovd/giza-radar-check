@@ -1,0 +1,50 @@
+{
+  "title": "LNGS author display geometry transfer protocol",
+  "scope": "Retrospective display-space test of the HarmonicSAR Gran Sasso Video-2 slider. The site, public claims, approximate alignment and footage were known before this protocol. Frame plateaus and art traces were chosen by visual inspection before computing coverage or controls. This is independent scoring of a demonstration at a known site.",
+  "frozen_before": "Registration estimates, RGB panel checks, mask coverage, or control search by this replay",
+  "sources": {
+    "author_page": "https://www.harmonicsar.com/Tomographic_Doppler_Imaging.html",
+    "video": {"file": "08.07.2022_12.58.36_REC.mp4", "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/08.07.2022_12.58.36_REC.mp4", "cache_query_fallback": "?audit=1", "sha256": "d2d12ace00cdf9cf7c724c22d98e7e43d82c8532993064cae4dfcd1cee67ee9b"},
+    "other_author_video": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_5.mp4",
+    "standalone_illustration": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Laboratory.png",
+    "facility_overview": "https://www.lngs.infn.it/en/lngs-overview/",
+    "instrument_description": "https://www.nature.com/articles/s41598-020-66426-7"
+  },
+  "frame_pairs": [
+    {"art_first_at_or_after_s": 6, "clean_first_at_or_after_s": 12, "role": "primary"},
+    {"art_first_at_or_after_s": 7, "clean_first_at_or_after_s": 14, "role": "repeat on the same display"}
+  ],
+  "coordinates": "Native 880 x 616 display pixels, zero-based x right and y down. Rectangles are half-open [x0,y0,x1,y1]. No resizing, physical scaling or perspective correction.",
+  "raster_bounds_xyxy": [169, 234, 879, 611],
+  "editor_exclusions_xyxy": [[602,234,609,611],[169,532,629,541],[182,521,213,552],[316,519,349,552],[587,340,625,379],[581,513,631,559]],
+  "registration_background_tiles_xyxy": [[500,252,570,322],[510,378,585,448],[642,252,712,322],[710,350,784,423],[787,254,852,324],[680,463,760,518],[780,544,853,594]],
+  "off_art_witness_xyxy": [275,100,385,145],
+  "off_gray_reference_xyxy": [680,100,790,145],
+  "registration_rule": "In exposed tiles, search integer shifts [-3,3] on each axis by mean squared RGB difference. Refine each axis by the local three-point quadratic at the best integer shift. A positive shift samples clean at art coordinate plus shift. Require Euclidean tile displacement at most 1 px in every tile, exposed RGB absolute difference p95 at most 8 at identity, and art-witness RGB difference p95 at most 5 from the median gray reference in the clean frame. Also report cross-repeat clean RGB variation. Score at identity when eligible, using tiles solely to check alignment. These are display-repeatability checks.",
+  "centerlines_xy": {
+    "hall_left": [[245,332],[324,263]],
+    "hall_middle": [[296,340],[387,248]],
+    "hall_right": [[346,351],[418,277]],
+    "triangle_edge_left_to_apex": [[362,236],[421,204]],
+    "triangle_edge_apex_to_right": [[421,204],[429,256]],
+    "triangle_base": [[429,256],[362,236]],
+    "reference_road_in_art_only_context": [[146,287],[368,457]]
+  },
+  "mask_construction": "Trace straight centerlines by eye only on the opaque illustration. The road is contextual and is excluded from the three-hall score. Sample each segment in equal-length midpoint bins at about 1 px (ceil segment length bins). Preserve that denominator for full-path visibility. Center-only visibility is valid after nearest-pixel rounding on the raster excluding editor marks. The score uses only authored samples with distance >9.5 px to an invalid pixel. Use this identical retained sample set at each competing pose, rejecting poses separately for each component set unless every one of its retained samples clears the same margin. Never treat a clipped arc as absent signal.",
+  "art_separation": "Use the opaque frame for the illustrated geometry and the opacity-off frame for the displayed feature mask. Summarize the RGB change at each scored trace and in the registration tiles. A change at a trace establishes that the painted layer changed that pixel, not whether a ridge aligns with it.",
+  "observable": {
+    "primary": "Warm render pixels: hue in [0,185] degrees, saturation >=0.65, HSV value >=0.45. Count a sample as supported if a warm pixel lies within Euclidean radius 6 px of the nearest rounded sample. Longest contiguous hit fraction uses the scored denominator and resets at an invalid sample. These are color-selected display features.",
+    "sensitivity": "At the authored pose and the same retained samples, use radii 3 and 9 px at hue 185 and hue cutoffs 145 and 205 at radius 6. Also use all eight 1-px grid jitters for the primary score; tolerate half-pixel rounding and a deliberately conservative 1 px registration bound. Digitization and unknown display rendering are separate uncertainties."
+  },
+  "criterion": "Describe each trace and all three halls together. The joint hall score is the minimum of three hit fractions; a majority on every hall requires joint score >=0.50. Count how many controls tie or exceed the joint score, componentwise match or exceed all three authored hall fractions, and reach the same majority criterion. Full triangle assessment requires >=0.80 scored fraction of each illustrated edge and all three vertices within the valid scored domain; otherwise report each visible edge and pooled visible-arc coverage and compare only that clipped subset. A visual match can remain common under these controls.",
+  "controls": {
+    "pivot_xy": [337,299],
+    "grid_translation_px": {"dx": [-480,480,24], "dy": [-240,240,24]},
+    "grid_angles_deg": [-90,-45,-30,-15,0,15,30,45,90],
+    "near_threshold_px": 144,
+    "parallel_translation_step_multipliers_px": [-96,-72,-48,-24,24,48,72,96],
+    "parallel_translation_directions": "Shift the unrotated mask along and perpendicular to the middle hall line. Test both signs. Report surviving competitors separately.",
+    "pose_families": "Parallel shifts, rotations about the authored pivot, and translated grid poses with near/far split and separate unrotated/rotated groups. Drop identity from controls. All equal-or-better counts are descriptive counts over a spatially correlated and selected image. No probability calculation."
+  },
+  "limits": "The public chart is an encoded display with editing guides, unknown projection, and an author-chosen pose. A display match, or a failure to match, cannot establish the response of an unseen inversion or the physical position, dimensions or depth of the site."
+}

@@ -1,0 +1,28 @@
+{
+  "created": "2026-12-12 16:51:14 UTC",
+  "prior": {
+    "low-results": "492c11d76871b311860990153027645f25d0193248b2c5ca37de19b3c38b337d",
+    "high-results": "be7926a4150a837f13686d5722701b6e5167e2d7e8bbce26adca35cc43b09f81",
+    "through-results": "eab409427419b24c755abad54d066de70e6fb27d894675f2d86698e33a81737e",
+    "motion-plan": "cb3ff74e564804ccccee32d591eaea5ef5f37cb8422d45fc723f6ec075fa84fe"
+  },
+  "question": "What explains the September King 12.5 kHz hit and the poor whole-aperture agreement?",
+  "known": "The 12.5 kHz template passed for King in September and failed in October. This follow-up is a diagnostic on already used records. No successful diagnostic can change the earlier two-date result.",
+  "provenance": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/7",
+    "https://doi.org/10.1186/s13634-016-0390-7",
+    "https://arxiv.org/abs/1703.09824",
+    "https://doi.org/10.3390/rs14205231",
+    "https://www.youtube.com/watch?v=Qf5FGp-FaQI&t=34s",
+    "motion-plan.json",
+    "through.py",
+    "pull.py",
+    "native-transfer-plan.json"
+  ],
+  "phase": "Form one unit complex correction per date and look from the sum of conjugate-pulse times image, using reference sites 0,2,4,6 and the brightest image point near each of these four only. An engineering pass requires pooled complex coherence at least 0.80 at the held four references per date and a median per-site gain at least 0.20. Check the bright points and monument centers separately. Recheck a common continuous steering correction if interpolation is feasible. The two products come from the same raw data. Never use a pyramid point in training.",
+  "primary": "For 12,500 Hz and King only. Retain the eight centers and 32 neighbors in each. Use the existing 0.25 s harmonic fits. With the measured relative phase quadratures from half one held fixed, predict the phase component of the complex samples in half two, and vice versa. A constant complex baseline per block is a nuisance parameter for both predictions. Compare the complex sum of squared errors after removing this baseline to its value without the two phase terms. Include amplitude modulation as a separate competitor. A transferable effect has strictly positive out-of-sample improvement in both directions. Inspect both halves, leave-one-block influence and power concentrations. Compare normalized modulation, absolute changes and matched controls to find failures from weak local carriers.",
+  "radio": "Starting with the same unmodified raw products, split the processed range-frequency interval used by the first test into two disjoint bands. In projected spatial frequency take widths 0.30 each, centers f0 plus or minus 0.15 times the processed RF bandwidth. Use matched Hann weighting, same map and actual pulse times. Test fixed 12,500 Hz. At each frequency compute the normalized quadrature pair from the previous study. Each side must agree within a factor of two in strength after dividing by RF frequency, with directional cosine at least 0.8. Both cross-band predictions must lower the squared prediction error. Compare a prediction using the same effect on both bands with a held-half, held-band transfer. All within one acquisition. These are correlated probes. These tests distinguish a specific shared phase pattern, not motion from every static interference model.",
+  "controls": "With the original center and level convention, insert single points with 0.1 or 1.0 mm peak phase modulation, and paired stationary controls. Repeat at 0 and 20 dB. Test both frequency-split and time transfer. Include one control with an opposite initial carrier phase and one with a quarter turn. A local failure does not tell us about real motion if controls are also insensitive.",
+  "also": "Report all 16 original detuned probes and all other original high candidates at King for context. An optional separate check of 4.32 and 8.64 Hz is motivated by a secondhand book report. Do not treat these frequencies as verified measured tones. Static mixtures made from displaced responses can mimic a phase pair. Explore physically plausible static mixtures on separate subsets.",
+  "bounds": "An assessment conditional on returned samples. No inversion of a hidden cavity, no probability from the pool of used sites, no identification of a single scatterer. No replacement of the decision made above."
+}

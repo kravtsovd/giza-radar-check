@@ -1,0 +1,26 @@
+{
+  "question": "Can the eight circled deep features be the projected feet of the eight green marks on a common horizontal plane?",
+  "created_utc": "2026-12-12 14:14:05 UTC",
+  "status": "Retrospective geometry check. All figures and the prior manual plan picks were known. No cross-image fit of the deep marks or numerical assignment to the lower wireframe has been made here.",
+  "input": {
+    "plan": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.13-PM.png",
+    "plan_sha256": "dbe1bf6879c49457028f30efc88ad9cae2eb41974a39b064467bfba15db1a9e9",
+    "coordinates": "../khafre/protocol.json#/coordinates",
+    "coordinates_sha256": "996e49de16755848eb6de7b6e36f4b345f22c73b2edafb3308e0ebe4e15f7041",
+    "deep": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.38.01-PM.png",
+    "deep_sha256": "e2ac06cb8033c08e2dc588919f7e7d9150f41e8d4188c0250e9e58b03763bc8c",
+    "wire": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.39.59-PM.png",
+    "wire_sha256": "52143098e188e692ef9573dc7a5b7af9720b6dd54cfdac466497f45d848021cf",
+    "bridge": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.50-PM.png",
+    "book": "https://pdfs.petrieproject.com/cu31924012038927.pdf",
+    "side_m": 215.26246,
+    "press": "https://fightingmonarch.com/wp-content/uploads/2025/04/official-khafre-project-press-release.pdf#page=5"
+  },
+  "stages": [
+    "Record hand picks on full PNG coordinates for the eight ellipse centers on the right color version. Recover the same texture in the earlier blue panel and the background of the dimensioned wireframe. Use any necessary intermediate slides. Test each transfer on multiple isolated features outside the marked ellipses. If registration fails or there are no credible ties, report a bound or stop at screen geometry.",
+    "Mark the four vertices of the lower square from the white wireframe. Also examine the base, including the rear edges, and check whether a simple affine or perspective projection is a reasonable representation. Use the wireframe, not the ellipse position, for calibration.",
+    "Map the known green leaders through the plan square into a unit square. For each of the eight square symmetries predict the screen locations under the lower quadrilateral projectivity and the best affine map of its vertices. Compare predicted and actual centers allowing arbitrary permutation. Give each hypothesis the best assignment for RMS and for worst match. Measure forward pixel errors and inverse horizontal errors separately, retaining the best symmetry and the full assignment for each. Check whether ellipse interiors instead of centers change the conclusion. Include a free translation, a free affine point fit and the prior 2 px perturbations as sensitivity checks, where identifiable."
+  ],
+  "decision": "Test the joint working assumptions of fixed vertical axes, a lower plane at the photographed wireframe base, the circled centers as axes, and a reliable cross-panel mapping. Report whether even 10 m (one nominal radius) and 20 m (one diameter) suffice for every center at the most favorable labeling. Do not interpret this rule as an error estimate for the drawing or the radar. A rendered perspective, different layers, sloping shafts, use of the marks for different parts of structures, or a misregistered graphic can defeat the premise. Failure does not imply physical absence. Success does not independently validate a depth.",
+  "receipt": "Save pixel tie points and checks separately from any fit to the eight targets. The same image in another interview is not a new measurement."
+}

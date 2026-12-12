@@ -1,0 +1,117 @@
+{
+  "title": "Osiris X50, reconstruct the December 6 sweep and test depth specificity",
+  "status": "After the initial 1772.85 and 1700 Hz checks. The figure and December 7 comments were already known. New tests at 850 Hz were not run.",
+  "observed_sources": {
+    "geometry": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAdg7YOk0bcN",
+    "seven_gates": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAdqQrME_6Kh",
+    "increment": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAdxoHd0kvUQ",
+    "dec4": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe-JgiCcL6x",
+    "dec6": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe5YuL-rcVL",
+    "canini_dec7": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe79pAD6Tjr",
+    "seyfzadeh_dec7": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe7MzC-H0JF",
+    "canini2_dec7": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe7lvek-h8L",
+    "seyfzadeh_dec8": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe8DGBTKbyQ",
+    "image4": "https://www.flickr.com/photos/manu_seyfzadeh/55689472546",
+    "image6": "https://www.flickr.com/photos/manu_seyfzadeh/55693921201"
+  },
+  "figure4": {
+    "pairs": 1701,
+    "shift_Hz": 2,
+    "leap_Hz": 1,
+    "W": 1300,
+    "b_over_a_min": 0.3,
+    "P": 10,
+    "layers": [
+      1426,
+      2,
+      3124
+    ],
+    "depth_m": [
+      0,
+      50
+    ],
+    "limit": "The Dec 7 author reply confirms P=10 for this earlier figure and 850 Hz for the sweep. Width for this earlier figure remains an inference."
+  },
+  "observed_sweep": {
+    "date": "2026-12-06",
+    "sha256": "6c9bd1412fa4ecaca55947a0da4580fac1a3a56dc9d9cc8614ebde0ee0009f16",
+    "columns": [
+      "B_Hz",
+      "peak_P",
+      "depth_m",
+      "max_adjR2",
+      "percent_positive",
+      "mean_pairwise_coherence",
+      "percent_overlap"
+    ],
+    "values": [
+      [
+        1,
+        135,
+        9.9,
+        0.0085,
+        7.4,
+        0.9989,
+        99.88
+      ],
+      [
+        88.57,
+        141,
+        12.5,
+        0.293,
+        14.6,
+        0.8952,
+        89.57
+      ]
+    ],
+    "P": 5,
+    "axis_threshold": 0.3,
+    "positions": [
+      120,
+      148
+    ],
+    "samples": 999,
+    "n_widths": 25,
+    "n_axis_gates": 20,
+    "declared_shifts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      30,
+      40,
+      60,
+      80,
+      88.57
+    ]
+  },
+  "method": {
+    "maintain": "Same X50, line, F1 flanks, registration and regression as design.json. Reconstruct 1701 R/O pairs centered at integer k in [-850,850], gap B centered at k. Each rectangular band has 850 one-Hz bins with exact fractional carrier k +/- B/2. Evaluate both DFT grids without rounding 88.57 Hz. W=1300. Also test 849 and 851-bin bands with rounded 89 Hz as sensitivity. Do not combine outcomes from different settings.",
+    "focus": "Primary 2 m layer boundary, speeds 1426 and 3124, fixed deep wavelength .0807481657 m and processing dt from metadata. Equivalent phase depth min(z,2)*3124/1426 + max(0,z-2) under a travel-time interpretation. Earlier single-layer map separate. P=5 and P=10 on full line. Cropped P120-148 gates as a sensitivity only.",
+    "sample": "999 equally spaced depths 0.10..50 m at .05 m, cluster metrics for P120..148. Inspect P124 near 40 m. A second pass uses .25..149.75 m at .5 for A/B/C ranks.",
+    "priorities": "First compute exact shifts 1,2,4,11,20,40,88.57 over all 149 positions. Aim for all 25 settings. Report P120..148 against 120 other windows, unfiltered and b/a>.30 P5 and P10. Controls at the ends of C1 and C2 and on randomized data. Neither a filter nor a new shift is independent evidence."
+  },
+  "decisions": {
+    "screenshot": "At each extreme require both location and depth peak within 2 positions and 2 metres, score within 20 percent, mean coherence within .01, fraction within 3 percentage points. Report each comparison. Compare 2Hz figure digitization with Spearman and one-pixel sensitivity. Screens are low-precision references.",
+    "localization": "Primary 88.57 Hz and 1 Hz leap. At BOTH P=5 and 10, require P120-148 to exceed the other 120 windows on the line and ALL 121 on each control and noise by raw mass between 1 and 50 m. Compare the strongest fully disjoint competitor. C1 may contain voids. No real geology can be attributed to random draws.",
+    "metric_depth": "Evaluate design.json template rule at 88.57 Hz P5 and P10. A true signal at the end or an isolated peak does not recover the three levels. The author describes tuning on these landmarks.",
+    "diagnostic": "Repeat two remote notches and phase-only test from design.json at 88.57 Hz. Use 1-layer apparent depth for the displacement test. Quantify change to the two-layer peak and cluster. Additional noise realizations and a held-out traverse are exploratory."
+  },
+  "locked_utc": "2026-12-12 07:52:13 UTC"
+}

@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-12 11:01:50 UTC",
+  "status": "Clarifications after a code review and before reading the new coordinates or opening the excavation file. No change in any primary rule.",
+  "prior": "https://github.com/kravtsovd/giza-radar-check/issues/2",
+  "missing": "As in trial 1, an abstention is a miss. For all loss and rank calculations substitute 25 m for the estimate. Its absolute error is the absolute value of 25 m minus the measured depth. This convention also applies to the displaced controls. It does not create a reported detection. A missing survey label is a separate error.",
+  "datum": "The metre score is a prediction benchmark against the preselected rock reference. A pass would not establish equality of the radar height model and the local rock mouth. No site-specific or fitted vertical adjustments will be made. Report this limitation even for a pass.",
+  "guards": "Require protocol, forecast wrapper, judge and data receipt hashes to match. Stop on duplicate coordinates, bad survey-area assignments, a missing aperture, missing controls, bad terrain or hash mismatch. If an input problem is irreparable, record the blocker and declare the trial inconclusive without replacing or removing observations. Forecast hash, source hashes and judge hash will be public before reading the field key. Publication timestamps show the order of commitments. They cannot prove negative facts about access.",
+  "independence": "Measure overlap of all 35 stencils separately from center overlap, including cross-building overlap. Check cross-trial distances and survey labels. Report the number of indexed permutations as well as repeated depth labels. No causal interpretation of the permutation frequency.",
+  "runtime": {
+    "Python": "3.12.13",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "rasterio": "1.5.2",
+    "pyproj": "3.8.0",
+    "vendor_path": "The reader modules iceye.py and slc_core.py come from tools/replay in this project and must be on PYTHONPATH. Run under POSIX local storage with one BLAS thread.",
+    "iceye_sha256": "b4e04406e4078fb30d0842c5ddc1dddc1980899158f19d7335841fbd9e8be55e",
+    "slc_core_sha256": "59af91569e4ba1d2853a5bbd718d4834439b27e07d15e8e00662053ebc3a3a96"
+  }
+}

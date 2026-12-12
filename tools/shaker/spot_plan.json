@@ -1,0 +1,131 @@
+{
+  "title": "Which implementation of SPOT reproduces the published marker velocities?",
+  "status": "Independent reconstruction check on public data. We know each scene, the stated settings, previous tone results, and the published reference velocities. We saw general plotted values and read the first and last marker times. Settings outside the paper are hypotheses. No exact source code match is assumed.",
+  "source": "https://doi.org/10.1109/ACCESS.2026.3652346, Eq. 2-6, text near Table 2, Tables 2-3, Figs. 10-13, 16-17. Use public Umbra SICD, archived identities and the new selection4.json.",
+  "test_fields": [
+    "number",
+    "patch_az_width_px",
+    "observing_time_s",
+    "eta",
+    "overlap",
+    "count",
+    "window_duration_s",
+    "speed_km_s",
+    "range_km",
+    "first_x_tick",
+    "x_step_s",
+    "first_y_tick",
+    "y_step_mm_s"
+  ],
+  "rows": [
+    [
+      2,
+      101,
+      5.41,
+      0.48,
+      0.38,
+      35,
+      0.24,
+      7.7,
+      716,
+      1,
+      1,
+      -40,
+      20
+    ],
+    [
+      3,
+      101,
+      5.95,
+      0.57,
+      0.38,
+      33,
+      0.28,
+      7.67,
+      795,
+      2,
+      1,
+      -20,
+      10
+    ],
+    [
+      4,
+      71,
+      16.01,
+      0.58,
+      0.23,
+      71,
+      0.29,
+      7.65,
+      749,
+      5,
+      5,
+      -8,
+      2
+    ],
+    [
+      5,
+      71,
+      15.93,
+      0.62,
+      0.31,
+      74,
+      0.31,
+      7.65,
+      745,
+      5,
+      5,
+      -8,
+      2
+    ],
+    [
+      8,
+      71,
+      7.98,
+      0.66,
+      0.41,
+      81,
+      0.17,
+      7.66,
+      1115,
+      1,
+      1,
+      -50,
+      50
+    ],
+    [
+      9,
+      131,
+      6.38,
+      0.69,
+      0.45,
+      66,
+      0.16,
+      7.7,
+      673,
+      2,
+      1,
+      -80,
+      20
+    ]
+  ],
+  "training": [
+    2,
+    3,
+    5
+  ],
+  "transfer": [
+    4,
+    8,
+    9
+  ],
+  "outcome": "Use the 360 red plotted raw SAR markers. No best lag, sign flip by date, or magnitude scaling from those values. An affine offset per event is allowed only through demeaning. Choose the shared recipe with lowest average error divided by marker RMS across training dates and break any tie by first listed alternative. Fix its switch list before using the transfer data. Full success needs normalized RMSE <=0.1 and r>=0.95 in each transfer. Directional agreement needs r>=0.7 and normalized error <=0.75 on each. Record all cases.",
+  "hypotheses": [
+    "Use native 3000-pixel azimuth strips at the six preselected centers. The one-dimensional FFT acts on separate rows. Retain the five relevant rows out of the 650-range-pixel crop. Use no intensity relocation. Anchor the 3000 sample width on the candidate with 1500 left samples.",
+    "Positive or opposite sense of the slant velocity conversion, fixed across dates. Process in the direction of the PolarAngPoly clock. Convert pixel lag to velocity using azimuth spacing and Table 2 speed divided by range.",
+    "Use 2400 occupied azimuth frequencies (80 percent of 3000) with end bins half-open or centered on the zero bin, plus a full-FFT diagnostic including padding. Use equal segment start times between the two edges. Segment width from stated duration, fractional duration from overlap and N, or the exact span of red point times and stated observation duration. Time span carries no velocity data.",
+    "Zero-pad each segmented FFT to original length. Measure the 5 by W centered patch. Take middle subaperture (earlier center or later center for even count). Compare magnitude and intensity. Use 2D circular DFT cross-correlation, optionally subtract a patch mean, or linear zero-padded correlation. Use integer maximum then DFT peak with 0.1 pixel resolution. Include a quadratic peak correction and edge-normalized cross-correlation alternatives if stated before scoring. No choosing the setting by agreement on transfer dates.",
+    "Report sign-by-clock, reversed time and unsigned correlation sweeps only as transparent diagnostics after scoring. Keep the initially selected outcome. The output points are the raw samples. No factor-20 sinc interpolation is used to compare them."
+  ],
+  "known_limit": "The apparent dwell from the processor polynomial can differ slightly from the rounded table. Original chip origin, bandpass edges, image weighting, direction convention, lag interpolation, peak detector and code are not specified precisely. A miss cannot invalidate the published calculation. Even exact recovery of a velocity requires a separate model to infer a buried target."
+}

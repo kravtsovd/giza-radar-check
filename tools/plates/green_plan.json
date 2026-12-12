@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12 21:32:40 UTC",
+  "purpose": "A channel-order check after fitting display curves. Independent of the functional form of the color ramp. Secondary analysis, not a blind trial.",
+  "prior": "The lower portions and all six channel fits have been seen. No enumerated inversion or disjoint witness search has been run.",
+  "sources": [
+    {
+      "event": "Malta, June 2025. Two recordings of one explanation. No second scientific trial.",
+      "url": "https://www.youtube.com/watch?v=qTLbRqFIWNQ&t=4182s",
+      "terms_s": [
+        4203,
+        4209
+      ],
+      "same_talk": "https://www.youtube.com/watch?v=toN5Cpe69wQ&t=4178s",
+      "same_terms_s": [
+        4183,
+        4189
+      ],
+      "finding": "The presenter identifies three orientations of vibrations and calls the colour coding the Pauli representation. The platform captions render the name as power. A manual listen to both recordings and an unprompted local re-transcription of each recover Pauli.",
+      "checks": "whisper.cpp, large v3 turbo q5_0, en, beam 5, no initial prompt. 24 second windows from 4188 s on Project Unity and 4167 s on Archaeoalchemy. One model, two audio tracks. Additional prospective listeners did not have sound and contribute no vote."
+    },
+    {
+      "event": "Cosmic Summit",
+      "url": "https://www.youtube.com/watch?v=6BBWf19RMAk&t=4258s",
+      "finding": "Acoustic polarization with horizontal, vertical or oblique orientation relative to a reference."
+    },
+    {
+      "event": "Florence",
+      "url": "https://www.youtube.com/watch?v=6PrqAi9Yf7M&t=5784s",
+      "finding": "Speaker distinguishes the orientation of vibrations from electric-field polarization."
+    },
+    {
+      "event": "Spoleto",
+      "url": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=10685s",
+      "finding": "Speaker describes selecting pixels moving along X, Y or 45 degrees. This could be selection by angle rather than coherent projection."
+    },
+    {
+      "event": "Reference convention",
+      "url": "https://eo4society.esa.int/wp-content/uploads/2026/04/SAR_Statistics_and_Polarimetry_Alberto-Alonso-Gonzalez.pdf#page=26",
+      "sha256": "27290b273c29f532e35d9f7f2c7f358e9db53e75c86ea0e2a5be71724d18d3e9",
+      "finding": "ESA-hosted course, slide 26. Coherent reciprocal Pauli decomposition. Red magnitude of difference, green magnitude of double cross channel and blue magnitude of sum. A common square-root-of-two scale is irrelevant to a fitted common gain."
+    }
+  ],
+  "inputs": "Use display_pair_plan.json only and register with display_results.json. Keep lower 52-96% by height and central 92% by width. The actual small images do not have a measured radiometric error model.",
+  "test": "If the oblique panel represented a cross amplitude and green were a fixed nondecreasing function of it, robust rank reversals should be absent. A pair is a contradiction if the entire first O interval lies below the second O interval but its green interval lies above. All four center uncertainties may vary independently. Require a strictly positive gap. Report one explicit counterexample if present.",
+  "measurement": "Every 12th screen pixel from ceil(margin) on the held composite grid. For each pixel get nominal indexed location by earlier alignment. Enclose the complete support including bilinear interpolation under independent shifts of both plots along either axis by up to 3 pixels. Expand each plot interval by 0.025 intensity units per side. Decode scalar values from nearest color on the plot's own color strip. Include all points, then separately keep points with maximum distance to strip <=50 raw RGB units and decoded values more than 0.005 from both ends. A colored pixel away from its true level may still be assigned the wrong value.",
+  "controls": "All 9 assignments. Report increasing and decreasing alternatives and radius 1,3,5 with margins 0.01,0.025,0.05. Use a disjoint set of witness pairs to bound the number of centers that must change. The matching count is a lower bound. No independence assumed. Include a self-map with identical channels as a built-in zero and a reversed order check.",
+  "limits": "One diagnostic for independently scaled displays of the same data under the stated pixel error model. The graph does not test acoustic polarization in general. A change of preprocessing, clipping, a nonlinear joint mapping, local normalization or different registration may explain violations."
+}

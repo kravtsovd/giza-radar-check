@@ -1,0 +1,21 @@
+{
+  "title": "Are the six lower Osiris features the same in both published pictures?",
+  "status": "Exploratory, selected after visually comparing the marked figures. Both annotations were public, so the bottom six can check a fixed extrapolation but are not blind discoveries.",
+  "time": "2026-12-12 10:17:10 UTC",
+  "input": {
+    "master": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/OS-MASTER-SCAN.jpeg",
+    "inverted": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/OS-MASTER-INVERSION.jpg",
+    "wide": "https://doi.org/10.5281/zenodo.18184072",
+    "account": "https://archaeologicalrescue.org/biondi-validation/",
+    "march": "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=13664s",
+    "may": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2700s",
+    "markers": "../osiris/rings_design.json",
+    "archaeology": "extension_plan.json"
+  },
+  "claim": "The later plot is said to display the same three known and six or more unknown levels. We test graphical agreement only. The master lacks coordinates. The nominal depths and horizontal coordinates of the second figure may have errors.",
+  "registration": "Fit separate horizontal and vertical scale plus translation to upper half only. Compare against lower rows. Use a colour order proxy from blue through green and yellow to brown. Test a matching upper pattern against 20-pixel shifts. Exclude inset, circles and arrow in the May training when possible. Use the raw right and left margins also as controls. One re-coloured or reprinted raster is one observation.",
+  "primary": "Fit a vertical affine map using only three May ring centres registered onto the original master and the first three ARF-F2 centres. Read the bottom six F2 marks over a fixed 101-pixel band at master column 450. Report errors to strongest peaks in the map of colour order. One peak per prediction via a one-to-one assignment without reuse, no vertical refit. Compare to F2 ring half-heights. Show misses and unmatched peaks.",
+  "peaks": "In the range 0-100 on the transferred ruler plus 5 on either end, extract peaks of prominence at least 0.20 in a 0-5 colour proxy after Gaussian smoothing 7 px, separated by at least 40 px. Loss is absolute distance, unmatched predicted centres cost 10 m. Peak matches at more than 10 m remain misses. Use all six lower targets. Compare loss and in-band count across 600 positions shifted by one pixel and 119 nonzero circular half-metre shifts of the targets within [40,100). Treat both as descriptive controls only. Do not infer probabilities.",
+  "sensitivity": "Also show alternative strip widths 51/151 px, centre offsets -30 and +30 px, prominence 0.1 and 0.35, green-independent red fraction, a smoothness control, master column minus row median and a constant spacing fit using the top three only. Transfer the physical midpoints and the accepted anchor ranges from the archaeological diagram. Compare the marked peaks to features on the unmarked P=1 and P=8 plots, at the marked columns and the drawn chamber footprints. The tests cannot infer absolute depth without a datum, physical calibration and independent section.",
+  "limits": "The author has not given us a numerical transfer function for either rendering. Any colour-to-strength assumptions are display proxies. Columns in two pictures cannot be assigned to the same ground position by shape alone."
+}

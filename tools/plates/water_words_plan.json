@@ -1,0 +1,83 @@
+{
+  "utc": "2026-12-12 17:33:42 UTC",
+  "stage": "Exploratory follow-up after water_results.json",
+  "primary": "c785f83bc02eb2596fbfdc4d3ae9c1928607c44dcf13130509416691aeb86364",
+  "archive_source": "gDcPBPx0Fv8.en-orig.json3.gz",
+  "archive_sha256": "4c2ef194d44dfd3c15bfe25a8ec6bf1807a03e1728c98276dff9e85c88c56189",
+  "source": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3196s",
+  "second": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3277s",
+  "known": "The original window rule failed due to range and coverage. Coarse samples near the deictic words cluster near 110 on the displayed scale. Word timing is from ASR, without a measured AV sync error. These hypotheses cannot repair the primary test or establish a physical elevation.",
+  "words": [
+    [
+      3195.04,
+      "inside"
+    ],
+    [
+      3196.88,
+      "start"
+    ],
+    [
+      3201.2,
+      "in"
+    ],
+    [
+      3277.44,
+      "start"
+    ],
+    [
+      3278.24,
+      "start"
+    ],
+    [
+      3279.76,
+      "start"
+    ]
+  ],
+  "method": "Sum absolute luma changes in a 25 by 31 box vs the median of still intervals. Estimate center of the moving marker from the centroid of absolute changes above 32 codes. Subtract a fixed center offset calibrated on the 3188 s frame, where the cursor center is (662,610). Exclude competing matches at a 36 px radius. Use every frame with at least 80 changed pixels, strongest box at least 1.4 times its competitor. Keep only points on panel b. Registration parameters determined at 0.2 s intervals in water_results. Check consistency against the high-pass tracker. Report all words for positions at first occurrence, plus 0.1 s median, quantiles within 0.5 s, and common time offsets from -1 s to 1 s in 0.1 s steps. Missed cursors are gaps.",
+  "windows": [
+    [
+      3187,
+      3203
+    ],
+    [
+      3273,
+      3282
+    ]
+  ],
+  "rectangles": [
+    [
+      480,
+      291,
+      1240,
+      1030
+    ],
+    [
+      564,
+      355,
+      1354,
+      977
+    ]
+  ],
+  "raw_ticks": [
+    [
+      351,
+      723.5
+    ],
+    [
+      454,
+      870
+    ]
+  ],
+  "edges": [
+    [
+      342,
+      723.5
+    ],
+    [
+      444,
+      870
+    ]
+  ],
+  "calibration": "Each screen has ticks and top raster boundary. Use the same label centers for main results, give the alternative implied by an origin at the visible top edge. For colors, use median of central area of the scale bar. First screen supplies 0.95 to 0.50 from rows 313 through 982, the 3285 s screen supplies 0.50 to 0.45 from 811 through 893. Map image colors by nearest RGB, filter beyond Euclidean color distance of 40, 60 or 100. Compare to the normalized red-blue measure. Report the strongest drop for adjacent moving averages 40,20,80 m. Do this over all columns and separately over left, middle, right thirds. A common horizontal interface should persist across the panel if the premise is a full-width drop.",
+  "ref3285_sha256": "b581f3eee01a6d6b5d290b6c4a5bf3f470c40fe71ba619e4da93cde9a13d67a5"
+}

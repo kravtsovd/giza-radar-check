@@ -644,17 +644,21 @@ RECORDS = [
     {'id': 'motion-trial-4',
      'group': 'm',
      'title': 'Driven corner reflector, trial 4',
-     'date': '2025-02-24T10:53:09Z',
+     'date': '2025-02-24T10:53:10Z',
      'platform': 'Umbra-09',
-     'product': 'Published radar and displacement curves',
-     'site': 'Glasgow or Trento; individual site unverified',
-     'access': 'Published curves only',
-     'url': 'https://strathprints.strath.ac.uk/95237/7/Vattulainen-etal-IEEE-Access-2026-Assessment-of-spaceborne-SAR-micro-motion-measurement.pdf',
-     'description': 'The replay used published curves. The open catalogue check did not identify a matching radar '
-                    'file. Ground comparison used published displacement curves.',
-     'rights_key': 'paper',
-     'date_kind': 'Paper-reported start UTC',
-     'related': ['motion-ground-curves']},
+     'product': 'SICD NITF',
+     'site': 'Villa Gherta, Trento, Italy',
+     'access': 'Open measurement',
+     'url': 'https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09.stac.v2.json',
+     'description': 'Both radar headers give the same start time. The paper gives one second earlier. '
+                    'The catalog time in the name is misleading. Its duration conflicts with the radar records. '
+                    'The fixed shift test missed 2 Hz. A separate diagnostic recovered 2.02 Hz.',
+     'rights_key': 'Umbra',
+     'date_kind': 'Start UTC inside the radar files',
+     'related': ['motion-ground-curves'],
+     'source_id': '2025-02-24-11-00-25_UMBRA-09',
+     'assets': [{'product': 'SICD', 'url': 'https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09_SICD.nitf'},
+                {'product': 'CPHD', 'url': 'https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09_CPHD.cphd'}]},
     {'id': 'motion-trial-5',
      'group': 'm',
      'title': 'Driven corner reflector, trial 5',
@@ -1115,7 +1119,7 @@ def build():
         if any(urlsplit(url).scheme != "https" or not urlsplit(url).hostname for url in urls):
             raise ValueError(f"Expected an HTTPS source for {item['id']}")
     return {
-        "as_of": "2026-11-27",
+        "as_of": "2026-12-12",
         "scope": "Giza radar scenes, historical acquisition records, ground surveys and external controls used in the evidence review. Each record labels the meaning of its date. One pass can have several products. Archive counts reflect the dated searches.",
         "items": output,
     }

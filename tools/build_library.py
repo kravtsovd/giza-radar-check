@@ -10,11 +10,6 @@ from urllib.parse import parse_qs, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / 'data' / 'library-sources.json'
 OUTPUT = ROOT / 'data' / 'library.json'
-SCOPE = ('This is the project’s named source set as of the date shown. It covers 72 video entries, including repeats, commentary and one unavailable playlist position. '
-         'The audit screened 62 English or Italian caption tracks for technical terms, covering 106,452 cues. One additional recording has a separate publisher transcript. '
-         'Eight other videos have metadata only. The 50 statements are attributed paraphrases with source clocks or document locations. '
-         'Twelve written source records and seven pinned repositories were reviewed, alongside named articles, measurements, films and code archives. '
-         'Book listings cover publisher information only. Source availability and scientific confirmation are separate questions.')
 
 
 def playback_id(url):
@@ -91,6 +86,74 @@ def build(data):
         items.append(dict(id='code-' + name.lower().replace('/', '-'), group='Code and model downloads',
                           title=name, url=f"https://github.com/{name}/tree/{repo['rev']}", access='Public source revision',
                           description=repo['scope'] + ' ' + repo['qualification']))
+    screening = json.loads((ROOT/'data/media/screening.json').read_text(encoding='utf-8'))
+    previous = {r['id']:r for r in items}
+    videos = screening['records']
+    urls = {'video-' + row['id'] for row in videos}
+    if len(videos) != screening['count'] or len(urls) != len(videos):
+        raise ValueError('Video IDs are not unique.')
+    if not {'video-' + row['id'] for row in data['recordings']} <= urls:
+        raise ValueError('Missing previously published video.')
+    counts = screening['totals']
+    # newer readings can extend metadata-only entries. Keep the original citation graph.
+    for row in videos:
+        ident='video-'+row['id']
+        parts=[]
+        if row.get('captions'):
+            parts.append(f"Screened {row['words']:,} words of time-coded text.")
+        elif row.get('listening'):
+            parts.append("Audio checked without a text track.")
+        if row['preview']:
+            parts.append("Preview sheet available.")
+        if row.get('sampled_frames'):
+            parts.append(f"Sampled {row['sampled_frames']} frames.")
+        if row['examined_s']:
+            sample=', '.join(map(clock, row['examined_s'][:6]))
+            parts.append(f"Checked {len(row['examined_s'])} frame times, starting at {sample}.")
+        if row.get('missed_s'):
+            missing=', '.join(map(clock,row['missed_s']))
+            parts.append(f"Full frames unavailable at {missing}.")
+        if row.get('gap'):
+            parts.append(row['gap']+'.')
+            if row.get('possible_edition'):
+                parts.append('A public edition matches the channel, title and runtime. Content identity remains unverified.')
+        label=row.get('gap') or ('Text screened' if row.get('captions') else 'Audio checked')
+        title=row['title'] or ('Unresolved video ID ' + row['id'])
+        line=', '.join(filter(None,[row['channel'],row['date']]))
+        text=(line+'. ' if line else '')+' '.join(parts)
+        if ident in previous:
+            entry = previous[ident]
+            if not row.get('gap') and entry['access']=='Public recording':
+                entry['description'] = text
+                source = next(r for r in data['recordings'] if r['id']==row['id'])
+                if source.get('source_character'):
+                    entry['description']+=' '+source['source_character']
+                entry['access']=label
+            elif row.get('gap'):
+                entry['description']+=' '+text
+        else:
+            entry=dict(id=ident,title=title,group='Recorded sources',url='https://youtu.be/'+row['id'],
+                       access=label,description=text)
+            items.append(entry)
+        if row.get('possible_edition'):
+            entry.setdefault('related',[]).append('video-'+row['possible_edition'])
+        entry['frame_seconds']=row['examined_s']
+        if row.get('date'):
+            entry['date']=row['date'][:4]+'-'+row['date'][4:6]+'-'+row['date'][6:8]
+    checks = Counter()
+    for r in videos:
+        for key in ['captions','listening','gap','preview','examined_s']:
+            checks[key]+=int(bool(r.get(key)))
+        checks['frames']+=len(r['examined_s'])
+        checks['words']+=r.get('words',0)
+    if any(counts[k]!=n for k,n in checks.items()):
+        raise ValueError('Media counts changed.')
+    scope = (f"This screen lists {len(videos):,} unique video IDs. Some repeat a talk or fall outside the subject. "
+             f"We screened {counts['captions']:,} caption tracks and checked {counts['listening']} more by ear. "
+             f"{counts['gap']} entries lacked playable content. "
+             f"We checked {counts['frames']:,} selected frames from {counts['examined_s']} videos. "
+             "A screen is not a full viewing. The 50 attributed statements are paraphrases from the earlier edition. "
+             "See the tests for newer evidence and readings in context.")
     ids = {i['id'] for i in items}
     if len(ids) != len(items):
         raise ValueError('Duplicate library ID')
@@ -102,7 +165,7 @@ def build(data):
             p = urlparse(i['url'])
             if p.scheme != 'https' or not p.hostname or p.hostname in {'localhost', 'drive.google.com', 'docs.google.com'} or p.username or p.password:
                 raise ValueError('Only public HTTPS source links belong here: ' + i['id'])
-    return dict(as_of=data['as_of'], scope=SCOPE, items=items)
+    return dict(as_of=screening['as_of'], scope=scope, items=items)
 
 
 def main():

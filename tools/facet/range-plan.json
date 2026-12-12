@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-12 18:55 UTC",
+  "sources": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/9",
+    "continuum-plan.json",
+    "continuum.json",
+    "calibration-plan.json",
+    "gram.py",
+    "response.py"
+  ],
+  "prior": "After the three sets of fixed-level injections and the 60 micrometre frequency sweep. These rechecks are conditional on the recorded four temporal products, block times, response scale and discrete detector weights. The original control RMS must be strictly positive. No statistical interpretation.",
+  "target": "Test M > 2.850 for one rigid modeled body throughout the closed box of peak amplitudes 60 to 150 micrometres, frequencies 2.06 to 2.60 Hz and arbitrary phases. Retain the real background, rebuild the reference, pool strips and keep the same Fourier bins as in the trial. Do not extend the result to the remaining three conditions.",
+  "method": "Bound the complex spectrum before normalization. Expand to total degree five in amplitude with analytic remainder. Resolve each term as a Laurent polynomial in initial phase. Interpolate each fixed amplitude coefficient in frequency on a dyadic rational grid of nine nodes per detector cell. Use Bernstein convexity in frequency and amplitude. Lower-bound the main ordinate by projection minus all other harmonics. Upper-bound the control norm and separately check it cannot vanish. Enclose the interpolation and amplitude errors and show how much margin remains for arithmetic. Verify the inputs by digest, including the first strip time vector.",
+  "check": "Compare against the 60, 100 and 150 micrometre test results and points between them. If the enclosure fails, split cells before considering a change to the physics. A low enclosure alone is not a counterexample. Any extension to continuous detection with numerical guarantees must explicitly say where the calculation starts. Do not presume exact measurement or calibration."
+}

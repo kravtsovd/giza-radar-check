@@ -1,0 +1,84 @@
+{
+  "title": "Can one top elevation account for the independent floor and wall echoes?",
+  "utc": "2026-12-12 15:10:47 UTC",
+  "status": "Conditional geometric falsification. The two southern return coincidences, the earlier station map and nominal ranges were already seen. I have estimated the fitted common floor depth near 19 m and the drop needed for one exact two-return fit near 14 m. No common-elevation fit, sensitivity sweep or distance threshold test has been scored. This is not a pre-registered detection.",
+  "sources": {
+    "report": "https://www.ldolphin.org/egypt/egypt2/index.html#ivd4",
+    "locations": "SRI, 1977, IV.D.4, sentences surrounding Figs 91, 92 and 96-97",
+    "figure_sha256": {
+      "92": "e207a3263ea16c729015e32ed722585bb8c60baf4c5f91b4937b5a2e3ad5d1b5",
+      "96": "03bc0a1859e7c310f444dfda5369cd9901c0e70c738dfdfe8ffa50e4a9850214",
+      "97": "fd95dda9a46fb241e2f905b92a11cb9773aaa3b83a06b97e9bcd993de200e64e"
+    },
+    "survey": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=143",
+    "plate": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=306",
+    "plan": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.13-PM.png",
+    "plan_hash": "dbe1bf6879c49457028f30efc88ad9cae2eb41974a39b064467bfba15db1a9e9",
+    "marks": "protocol.json#/coordinates",
+    "marks_file_sha256": "996e49de16755848eb6de7b6e36f4b345f22c73b2edafb3308e0ebe4e15f7041",
+    "diameter": "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=10923s",
+    "sign": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.34.50-PM.png",
+    "width": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.35.01-PM.png",
+    "velocity": "../plates/velocity_plan.json",
+    "additional_figures": [
+      "https://www.ldolphin.org/egypt/egypt2/fig092.jpg",
+      "https://www.ldolphin.org/egypt/egypt2/fig093.jpg",
+      "https://www.ldolphin.org/egypt/egypt2/fig094.jpg",
+      "https://www.ldolphin.org/egypt/egypt2/fig095.jpg",
+      "https://www.ldolphin.org/egypt/egypt2/fig096.jpg",
+      "https://www.ldolphin.org/egypt/egypt2/fig097.jpg"
+    ],
+    "text": [
+      "Petrie 1883, sections 74-75, horizontal passage and floor surface. https://pdfs.petrieproject.com/cu31924012038927.pdf#page=144",
+      "SRI IV.D.4. Ranges from walls and floor in the 3,000 m/s convention. Near the group at 21 m, only one absent placement was reported about 8 m north in the tunnel. The scan gives a pooled histogram and a separate plan."
+    ],
+    "earlier_model": "wall_plan.json and wall_trace_plan.json. SRI candidate floor station midpoints were read on Figure 92 and transferred affinely to the mapped chamber box. Assumed passage floor is 0.169 m higher than the surveyed room in the separate plate transfer. Also test equal levels and offsets of plus and minus 1 m."
+  },
+  "key_ambiguity": "The text gives no exact trace per station in this group. Eight chamber points are clear. Do not turn this into eleven measured 21.000 m observations. Treat proximity to 21 as a possible consistency condition. Report compatibility at multiple resolutions.",
+  "test": "Consider 8 vertical circular footprints, same radius and same top, extending downward. For a downward-looking colocated source and receiver the shortest one-way path to a top disk at drop h is the hypotenuse with legs h and max(0, horizontal center distance - radius). For a wall mark use the same disk and add sensor height to h. This is a prompt edge or diffraction model, not a specular horizontal-cap reflection unless the source is directly over the disk. No directivity, shafts above the receiver, lower ends, transport, bounces, or mode mixtures in this thought experiment.",
+  "floor": "For the eight clear station midpoints on the chamber floor, choose one shared nonnegative h minimizing the worst absolute apparent range difference from the 21 m group. Record closest mark and every predicted range, the h interval compatible with the 1, 2, 3, 4 and 5 m half widths, and the minimax solution after dropping each station. Compare to a zero-radius point and a fully extended horizontal interface. These are compatibility models only. The planar alternative predicts no tunnel dropout when the floor levels are equal.",
+  "tunnel": "Evaluate the missing tunnel observation at station 12, closest plotted point to the text's eight metres. Station 13 is a separate candidate. Test if one increasing range cutoff with equal receiver coupling can keep all room detections and exclude station 12. Report the elevation difference that would be needed for dropout by distance alone. Different conditions, disrupted rock, clutter and a different target can change that outcome.",
+  "walls": "Use marks 3 and 4 only with the original signed symbol, PP 37.5 and 67 m. Report the best possible residual after fitting h to the floor only. Give the minimum common half width to fit the eight clear room sources and the two south returns at once. Allow a single wall sensor from 0 to 5.24 m above the floor, outward azimuth unrestricted. Report separately with a fixed 1 m height. Repeat at the two raster arrows. The unknowns may be poorly determined. The 3 and 4 pairing was chosen after seeing the return pattern.",
+  "sweep": {
+    "orientation": [
+      1,
+      -1
+    ],
+    "nominal_r": 10,
+    "radius_m": [
+      0,
+      9,
+      10,
+      11
+    ],
+    "speed_m_s": [
+      2700,
+      2820,
+      3000,
+      3180,
+      3300
+    ],
+    "floor_band_m": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tunnel_lift_m": [
+      -1,
+      0,
+      0.1687009874608154,
+      1
+    ],
+    "tunnel_station": "12",
+    "second_station": "13",
+    "wall_source_height_m": [
+      0,
+      5.24
+    ],
+    "wall_nominal": 1,
+    "reference": 21
+  },
+  "limits": "A fit is a geometric possibility. No station-resolved echo table, top elevations, footprint accuracies, full ground model or calibrated receiver response are available. Neither a pass nor a failure speaks for cylinders of arbitrary heights and shapes."
+}

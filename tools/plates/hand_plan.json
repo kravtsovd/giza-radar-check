@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-12 20:28:09 UTC",
+  "kind": "Retrospective screen geometry. Do not turn a hand into a point reflector. Compare with men_rooms_results, rings_results and word_edge.json.",
+  "url": "https://www.youtube.com/watch?v=wH792ihvbhk&t=8888s",
+  "video_start": 8874,
+  "video_duration": 35,
+  "clip_sha256": "f062a07a97ce54ea5703bc548ef34ccfa7671f8f180bcabe30baf32a3ba5a3c8",
+  "key_png_sha256": "e57499df05e333515dda85626d9c3a41904a6c105b56303b931b264858d35a04",
+  "visual": "At 8893.72 on the nominal timeline (Italian noun for large rooms), extended fingers at about y=331 and y=349, palm and thumb down to y=383. The grey shadow is below and to the left. During the number around 8900.40 the speaker is back at a lectern. At 8893.2 some fingers are cropped left at x=1286. The visible extent alone may not identify the target. At 8888 the colour scale appears just before a short white margin and the edge of the screen. This favours the rightmost O plot. H,V also tested as alternatives. One separate image-only reading estimated a fingertip band y=325-360 bracketing the word and a height index near 1120 to 1300 with a rough allowance of 60 index units on each side.",
+  "hands": [
+    [
+      8893.64,
+      326,
+      355
+    ],
+    [
+      8893.72,
+      330,
+      352
+    ],
+    [
+      8893.84,
+      335,
+      359
+    ]
+  ],
+  "shadow": "Treat y=325 to 360 as the wider reading, with +/-12 px further for uncertain placement, perspective, and hand-to-screen distance. The hand is open. Compare to later motion and to y=383 for the thumb. A timing sensitivity uses only the indicated frames. No claim of frame-accurate alignment with the sound.",
+  "constraints": "Lower raster edge y=398-402 (allow 394-406), right edge x=1510 +/-6 at the word near y=200. The cropped stage inset excludes the left edge. Compare registered H,V,O intensity proxies from Lehto 3410.8 and the stage camera. Fit screen x/y extents, shear and right/bottom edges by maximizing normalised correlation over x=1290..1430 and y=166..294. Test x=1290..1430, y=297..320 on the three hand frames. Require r>0.35 and better than x and y reversal. This lower test is tiny and does not identify which orientation. Treat a failure as unresolved. Also bound the heights without fitting the printed texture, over all height extents from 275 to 330 px, any base and vertical shear allowed here and across x=1286..1515. Use the same text-label and alignment perturbations as men_rooms. The latter interval is a scenario only. Check if 600-650 overlaps even the wide reading and separately report gesture height if using the later spoken number alone (no pointing).",
+  "limits": [
+    [
+      252,
+      332
+    ],
+    [
+      275,
+      330
+    ],
+    [
+      1504,
+      1516
+    ],
+    [
+      394,
+      406
+    ],
+    [
+      -0.034,
+      0.034
+    ],
+    [
+      -0.025,
+      0.025
+    ]
+  ],
+  "source": "men_rooms_plan.json, display_pair_plan.json and the recording's native Italian ASR and audio. Independent check delineated c through e as possible alternatives. No interpretation of chambers or date of construction."
+}

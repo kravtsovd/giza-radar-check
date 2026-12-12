@@ -1,0 +1,789 @@
+{
+  "source": "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip",
+  "source_sha256": "0e8d92cf8323e911c03a9cd44dec7c7cd21016ae25727270f94ae20085cc443f",
+  "procedure": [
+    "PROTOCOLLO_INTERNO.md",
+    "ADDENDUM_GRIGLIA.md",
+    "regola_traslata/PROTOCOLLO.md"
+  ],
+  "translation_table": "regola_traslata/traslata.csv",
+  "support": "positive score, b/a > .30, at least P adjacent positions",
+  "dt_model": "16.193 / (0.746 * processing PRF)",
+  "wavelength_m": 0.0807,
+  "velocity_assumption": "single layer",
+  "grid_m": [
+    1.25,
+    1.75,
+    2.25,
+    2.75,
+    3.25,
+    3.75,
+    4.25,
+    4.75,
+    5.25,
+    5.75,
+    6.25,
+    6.75,
+    7.25,
+    7.75,
+    8.25,
+    8.75,
+    9.25,
+    9.75,
+    10.25,
+    10.75,
+    11.25,
+    11.75,
+    12.25,
+    12.75,
+    13.25,
+    13.75,
+    14.25,
+    14.75,
+    15.25,
+    15.75,
+    16.25,
+    16.75,
+    17.25,
+    17.75,
+    18.25,
+    18.75,
+    19.25,
+    19.75,
+    20.25,
+    20.75,
+    21.25,
+    21.75,
+    22.25,
+    22.75,
+    23.25,
+    23.75,
+    24.25,
+    24.75,
+    25.25,
+    25.75,
+    26.25,
+    26.75,
+    27.25,
+    27.75,
+    28.25,
+    28.75,
+    29.25,
+    29.75,
+    30.25,
+    30.75,
+    31.25,
+    31.75,
+    32.25,
+    32.75,
+    33.25,
+    33.75,
+    34.25,
+    34.75,
+    35.25,
+    35.75,
+    36.25,
+    36.75,
+    37.25,
+    37.75,
+    38.25,
+    38.75,
+    39.25,
+    39.75,
+    40.25,
+    40.75,
+    41.25,
+    41.75,
+    42.25,
+    42.75,
+    43.25,
+    43.75,
+    44.25,
+    44.75,
+    45.25,
+    45.75,
+    46.25,
+    46.75,
+    47.25,
+    47.75,
+    48.25,
+    48.75,
+    49.25,
+    49.75
+  ],
+  "local_positions": [
+    92,
+    148
+  ],
+  "statement": "These are reconstruction coordinates. A registration grid is not a calibration of physical depth.",
+  "cases": {
+    "raw": {
+      "banks": {
+        "A": {
+          "input_sha256": "32fa1411e18cbd80d0b3f0893a0459ed53a87f86a2dca3059c01bbeeb5ef0b9e",
+          "direct_grid": {
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.0539125955565396e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.029877598339226097,
+              "background": 0.0,
+              "above_zero": 11,
+              "quiet_above_zero": 0,
+              "position": 135,
+              "depth_m": 17.75,
+              "peak": 0.007373612839728594,
+              "depth_rows": 1,
+              "connected_share": 1.0,
+              "depth_extent": [
+                17.75,
+                17.75
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.7446056959961425,
+                "outside_at_least": 37
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "A_vera_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 12,
+                "union": 12,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 0.9986903845892812,
+              "background": 0.036406641988833144,
+              "above_zero": 314,
+              "quiet_above_zero": 36,
+              "position": 141,
+              "depth_m": 13.75,
+              "peak": 0.01041617151349783,
+              "depth_rows": 25,
+              "connected_share": 0.9059881753020886,
+              "depth_extent": [
+                9.75,
+                21.75
+              ],
+              "levels": [
+                0.00027508991479407996,
+                0.08132273238152266,
+                0.0
+              ],
+              "translations": {
+                "passing": 7,
+                "total": 102,
+                "offsets": [
+                  -10,
+                  -9,
+                  -4,
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    135,
+                    17.75
+                  ],
+                  [
+                    141,
+                    13.75
+                  ]
+                ],
+                "greatest_mass": 1.4046261558505648,
+                "outside_at_least": 5
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "A_vera_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 440,
+                "union": 440,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              }
+            }
+          }
+        },
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.164135620181696e-15,
+          "gates": {
+            "10": {
+              "passes": true,
+              "mass": 1.8194470566286327,
+              "background": 0.0,
+              "above_zero": 441,
+              "quiet_above_zero": 0,
+              "position": 135,
+              "depth_m": 13.25,
+              "peak": 0.011834602802991867,
+              "depth_rows": 27,
+              "connected_share": 1.0,
+              "depth_extent": [
+                9.25,
+                22.25
+              ],
+              "levels": [
+                0.0,
+                0.09275026348768733,
+                0.0
+              ],
+              "translations": {
+                "passing": 12,
+                "total": 102,
+                "offsets": [
+                  -17,
+                  -10,
+                  -9,
+                  -8,
+                  -7,
+                  -6,
+                  -5,
+                  -4,
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    128,
+                    13.25
+                  ],
+                  [
+                    135,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 1.8194470566286327,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/griglia_vera.npz",
+                "member": "G_vera_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 445,
+                "union": 445,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 4.656612873077393e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.5082696336321533e-06
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 1.9274180598090425,
+              "background": 0.04332654408062808,
+              "above_zero": 489,
+              "quiet_above_zero": 28,
+              "position": 135,
+              "depth_m": 13.25,
+              "peak": 0.011834602802991867,
+              "depth_rows": 30,
+              "connected_share": 0.9947929241502848,
+              "depth_extent": [
+                7.75,
+                22.25
+              ],
+              "levels": [
+                0.007730645884294063,
+                0.09275026348768733,
+                0.004104223367448867
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -10,
+                  -9,
+                  -8,
+                  -7,
+                  -6,
+                  -5,
+                  -4,
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    135,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 2.1406629737230105,
+                "outside_at_least": 10
+              },
+              "comparison": {
+                "source": "esiti/griglia_vera.npz",
+                "member": "G_vera_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 581,
+                "union": 581,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 4.656612873077393e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.5110417734831572e-06
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.4980018054066022e-15,
+          "gates": {
+            "10": {
+              "passes": true,
+              "mass": 104.89394452434499,
+              "background": 4.088622063398361,
+              "above_zero": 528,
+              "quiet_above_zero": 35,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.5007961988449097,
+              "depth_rows": 26,
+              "connected_share": 0.969945793146607,
+              "depth_extent": [
+                9.25,
+                21.75
+              ],
+              "levels": [
+                1.5433805249631405,
+                2.5079201124608517,
+                0.0
+              ],
+              "translations": {
+                "passing": 3,
+                "total": 102,
+                "offsets": [
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 105.83171900559682,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "B_vera_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 673,
+                "union": 673,
+                "jaccard": 1.0,
+                "r": 0.9999999999999998,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 119.5987599703949,
+              "background": 58.56662824633531,
+              "above_zero": 807,
+              "quiet_above_zero": 501,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.5007961988449097,
+              "depth_rows": 34,
+              "connected_share": 0.9437713613004528,
+              "depth_extent": [
+                5.75,
+                22.25
+              ],
+              "levels": [
+                1.9198643956333399,
+                2.8320576492697,
+                0.5360580440610647
+              ],
+              "translations": {
+                "passing": 1,
+                "total": 102,
+                "offsets": [
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 122.05246321926825,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "B_vera_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 1741,
+                "union": 1741,
+                "jaccard": 1.0,
+                "r": 0.9999999999999998,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 6.328271240363392e-15,
+          "gates": {
+            "10": {
+              "passes": true,
+              "mass": 104.94543068399071,
+              "background": 3.949857810512185,
+              "above_zero": 528,
+              "quiet_above_zero": 33,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.49998435378074646,
+              "depth_rows": 26,
+              "connected_share": 0.9699824257484564,
+              "depth_extent": [
+                9.25,
+                21.75
+              ],
+              "levels": [
+                1.5451291501522064,
+                2.5048685930669308,
+                0.0
+              ],
+              "translations": {
+                "passing": 3,
+                "total": 102,
+                "offsets": [
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 105.89940738593577,
+                "outside_at_least": 0
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 120.25548834842766,
+              "background": 58.584430364193395,
+              "above_zero": 812,
+              "quiet_above_zero": 504,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.49998435378074646,
+              "depth_rows": 34,
+              "connected_share": 0.9393427972047821,
+              "depth_extent": [
+                5.75,
+                22.25
+              ],
+              "levels": [
+                1.9404264241456985,
+                2.8244092976674438,
+                0.6127350211609155
+              ],
+              "translations": {
+                "passing": 1,
+                "total": 102,
+                "offsets": [
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 122.73064741778217,
+                "outside_at_least": 0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {
+        "2.0": {
+          "field": {
+            "azimuth": {
+              "total": {
+                "r": 0.8037503881151177,
+                "rms_coarse": 0.004110343920538295,
+                "rms_fine": 0.00397169374583404,
+                "rms_change": 0.002534754001011051,
+                "p95_change": 0.0045,
+                "maximum_change": 0.006,
+                "at_least_half_coarse_step": 1517
+              },
+              "context": {
+                "r": 0.7236794951666234,
+                "rms_coarse": 0.003668882150566498,
+                "rms_fine": 0.003379061632831683,
+                "rms_change": 0.0026331694498593,
+                "p95_change": 0.0047,
+                "maximum_change": 0.0061,
+                "at_least_half_coarse_step": 3479
+              },
+              "residual": {
+                "r": 0.995229426044518,
+                "rms_coarse": 0.0013382400718795482,
+                "rms_fine": 0.0013256908738397577,
+                "rms_change": 0.00013070830130570534,
+                "p95_change": 0.0002999999999999999,
+                "maximum_change": 0.0005000000000000004,
+                "at_least_half_coarse_step": 0
+              },
+              "ticks": 253449,
+              "zero_context_steps": [
+                219456,
+                3202
+              ],
+              "alignment_change_vs_total": 0.9994457489221228
+            },
+            "range": {
+              "total": {
+                "r": 0.9997417253863703,
+                "rms_coarse": 0.007498010978488349,
+                "rms_fine": 0.007523522728940691,
+                "rms_change": 0.00017259716160025564,
+                "p95_change": 0.0003999999999999993,
+                "maximum_change": 0.0020000000000000018,
+                "at_least_half_coarse_step": 0
+              },
+              "context": {
+                "r": 0.5285770411037705,
+                "rms_coarse": 0.0022203571591809185,
+                "rms_fine": 0.0025344701802645473,
+                "rms_change": 0.0023247482416969755,
+                "p95_change": 0.0044,
+                "maximum_change": 0.005,
+                "at_least_half_coarse_step": 1137
+              },
+              "residual": {
+                "r": 0.953122260025455,
+                "rms_coarse": 0.007308634147886108,
+                "rms_fine": 0.006836419884572659,
+                "rms_change": 0.0022152951496915694,
+                "p95_change": 0.004200000000000001,
+                "maximum_change": 0.0052,
+                "at_least_half_coarse_step": 373
+              },
+              "ticks": 253449,
+              "zero_context_steps": [
+                240954,
+                4067
+              ],
+              "alignment_change_vs_total": 0.6563415256070305
+            }
+          },
+          "support": {
+            "10": {
+              "cells": 5586,
+              "changed_support": 435,
+              "shared_positive": 11,
+              "union": 446,
+              "jaccard": 0.02466367713004484,
+              "r": 0.12513128972147367,
+              "largest_absolute_difference": 0.011834602802991867
+            },
+            "5": {
+              "cells": 5586,
+              "changed_support": 387,
+              "shared_positive": 317,
+              "union": 704,
+              "jaccard": 0.4502840909090909,
+              "r": 0.7101058749800297,
+              "largest_absolute_difference": 0.011834602802991867
+            }
+          }
+        },
+        "88.57": {
+          "field": {
+            "azimuth": {
+              "total": {
+                "r": 0.9955556613276633,
+                "rms_coarse": 0.029486544909528484,
+                "rms_fine": 0.02934456381381169,
+                "rms_change": 0.0027749976713147407,
+                "p95_change": 0.0046,
+                "maximum_change": 0.006099999999999994,
+                "at_least_half_coarse_step": 2505
+              },
+              "context": {
+                "r": 0.9935691406109539,
+                "rms_coarse": 0.025586168543221113,
+                "rms_fine": 0.02540597162117901,
+                "rms_change": 0.0028958989214319573,
+                "p95_change": 0.004799999999999999,
+                "maximum_change": 0.006299999999999997,
+                "at_least_half_coarse_step": 5489
+              },
+              "residual": {
+                "r": 0.9998842126224566,
+                "rms_coarse": 0.010407446435590795,
+                "rms_fine": 0.01040607488827412,
+                "rms_change": 0.00015827568900903013,
+                "p95_change": 0.00030000000000000165,
+                "maximum_change": 0.0006000000000000016,
+                "at_least_half_coarse_step": 0
+              },
+              "ticks": 253449,
+              "zero_context_steps": [
+                39400,
+                404
+              ],
+              "alignment_change_vs_total": 0.9993508115988244
+            },
+            "range": {
+              "total": {
+                "r": 0.999990837999763,
+                "rms_coarse": 0.05133747481983486,
+                "rms_fine": 0.051336985753721386,
+                "rms_change": 0.000219646663338979,
+                "p95_change": 0.0005000000000000004,
+                "maximum_change": 0.0019000000000000024,
+                "at_least_half_coarse_step": 0
+              },
+              "context": {
+                "r": 0.9851060842331977,
+                "rms_coarse": 0.01678723714251963,
+                "rms_fine": 0.01654542196886465,
+                "rms_change": 0.002883940681988052,
+                "p95_change": 0.004700000000000003,
+                "maximum_change": 0.0050000000000000044,
+                "at_least_half_coarse_step": 2469
+              },
+              "residual": {
+                "r": 0.9982915614517758,
+                "rms_coarse": 0.047094548892182835,
+                "rms_fine": 0.047008291337655654,
+                "rms_change": 0.0027511667417998145,
+                "p95_change": 0.0046,
+                "maximum_change": 0.005300000000000013,
+                "at_least_half_coarse_step": 1059
+              },
+              "ticks": 253449,
+              "zero_context_steps": [
+                60936,
+                645
+              ],
+              "alignment_change_vs_total": 0.6286565603270352
+            }
+          },
+          "support": {
+            "10": {
+              "cells": 5586,
+              "changed_support": 11,
+              "shared_positive": 662,
+              "union": 673,
+              "jaccard": 0.9836552748885586,
+              "r": 0.9980826697793621,
+              "largest_absolute_difference": 0.19074678421020508
+            },
+            "5": {
+              "cells": 5586,
+              "changed_support": 52,
+              "shared_positive": 1718,
+              "union": 1770,
+              "jaccard": 0.9706214689265537,
+              "r": 0.9980139380567152,
+              "largest_absolute_difference": 0.1416766345500946
+            }
+          }
+        }
+      }
+    }
+  }
+}

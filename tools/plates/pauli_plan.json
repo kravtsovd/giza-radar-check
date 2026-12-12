@@ -1,0 +1,51 @@
+{
+  "title": "Could the colour composite be recovered from the three plotted magnitudes?",
+  "utc": "2026-12-12 19:42:39 UTC",
+  "relation": "Exploratory extension of display.py. The former colour fits and brightness correlations have already been inspected, including the good VHO permutation on Menkaure. Use the previous six alignments unchanged. No new alignment optimization, edited pictures, or adjustments to target features.",
+  "data": {
+    "plan": "display_pair_plan.json",
+    "registration": "display_results.json",
+    "registration_sha256": "06fb82867d3a99efe366e4023d13473e3326d5b9b971375e2fc45dc2c5f85eb6"
+  },
+  "source_evidence": [
+    {
+      "event": "Malta, June 2025. Two recordings of one explanation. No second scientific trial.",
+      "url": "https://www.youtube.com/watch?v=qTLbRqFIWNQ&t=4182s",
+      "terms_s": [
+        4203,
+        4209
+      ],
+      "same_talk": "https://www.youtube.com/watch?v=toN5Cpe69wQ&t=4178s",
+      "same_terms_s": [
+        4183,
+        4189
+      ],
+      "finding": "The presenter identifies three orientations of vibrations and calls the colour coding the Pauli representation. The platform captions render the name as power. A manual listen to both recordings and an unprompted local re-transcription of each recover Pauli.",
+      "checks": "whisper.cpp, large v3 turbo q5_0, en, beam 5, no initial prompt. 24 second windows from 4188 s on Project Unity and 4167 s on Archaeoalchemy. One model, two audio tracks. Additional prospective listeners did not have sound and contribute no vote."
+    },
+    {
+      "event": "Cosmic Summit",
+      "url": "https://www.youtube.com/watch?v=6BBWf19RMAk&t=4258s",
+      "finding": "Acoustic polarization with horizontal, vertical or oblique orientation relative to a reference."
+    },
+    {
+      "event": "Florence",
+      "url": "https://www.youtube.com/watch?v=6PrqAi9Yf7M&t=5784s",
+      "finding": "Speaker distinguishes the orientation of vibrations from electric-field polarization."
+    },
+    {
+      "event": "Spoleto",
+      "url": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=10685s",
+      "finding": "Speaker describes selecting pixels moving along X, Y or 45 degrees. This could be selection by angle rather than coherent projection."
+    },
+    {
+      "event": "Reference convention",
+      "url": "https://eo4society.esa.int/wp-content/uploads/2026/04/SAR_Statistics_and_Polarimetry_Alberto-Alonso-Gonzalez.pdf#page=26",
+      "sha256": "27290b273c29f532e35d9f7f2c7f358e9db53e75c86ea0e2a5be71724d18d3e9",
+      "finding": "ESA-hosted course, slide 26. Coherent reciprocal Pauli decomposition. Red magnitude of difference, green magnitude of double cross channel and blue magnitude of sum. A common square-root-of-two scale is irrelevant to a fitted common gain."
+    }
+  ],
+  "limits": "The conventional scattering labels HH, VV and HV are a trial analogy. The project calls these outputs acoustic. It has not supplied three coherent complex-valued arrays, a cross channel, or the actual display function. Orientation selection is not necessarily projection. Unknown phase, channel gains, dynamic range, clipping and overlays can invalidate the proxy. No drawing can establish electromagnetic polarization, subsurface depth or a unique algorithm.",
+  "test": "Use the upper and lower windows and registration as in display.py. Treat axes H,V,O provisionally as amplitudes, and separately powers. Test Pauli magnitude orientation with H,V as the two co-channels and O as a cross channel, at fixed phases 0, pi/2, pi and fitted constant cosine. Test also an O measurement along 45 degrees as a projection of H,V. Do not assign a best phase at each test pixel. Fit one nonnegative gain on training alone. Report RGB and chromatic error against fixed identity (H,V,O), the VHO alternative and grey mean. As a flexible comparison, use separate monotone training curves per channel and common mean. Include alternative joint power and fourth-power display curves. Check a relative common-gain phase-independent constraint by allowing any phase. Treat actual responses as nonnegative and intervals as display consistency checks. Do not count screen pixels as trials.",
+  "additional": "For an ideal projected same-unit O, require |H-V| <= sqrt(2) O <= H+V. For the reciprocal coherent Pauli analogue test (R^2+B^2)/G^2=(H^2+V^2)/(2 O^2), and by Cauchy |(B^2-R^2)/(B^2+R^2)|<=2HV/(H^2+V^2). Include real-valued case and unconstrained complex phase as bounds. For ratio diagnostics restrict the test to lower pixels with RGB mean >=0.04 and each bar reading at least 0.02 away from both endpoints. Show bounds for quantization allowances 0 and 0.025 in unit coordinates. They are scenarios, not measured errors. Use the same rules for both pyramids. Tests on other displays are post hoc."
+}

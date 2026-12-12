@@ -1,0 +1,274 @@
+{
+  "title": "Can a single frequency in a station table be read back from the field spectra?",
+  "utc": "2026-12-12 16:29:20 UTC",
+  "pdf": "https://www.nature.com/articles/s41598-026-49962-6.pdf",
+  "doi": "https://doi.org/10.1038/s41598-026-49962-6",
+  "sha256": "8e5962692db7cd246d929e116673dd9ad3de0bd35170e09d51c1a0f524079b65",
+  "status": "Figure outlines, Table 1 and legends were read first. Report disagreements before inference. Primary raster rule defined before extracting lines. The illustrated curves are processed horizontal-to-vertical spectral ratios (H/V). They have no physical displacement units.",
+  "where": "Table 1 on PDF page 6, figures 5-11 on PDF pages 7-11. Retain the paper station numbers. The extraction order within a PDF page need not match vertical order.",
+  "boxes": "Figure, image index in pdfimages -f 7 -l 11, approximate top and bottom, left and right boundaries. First and last visible vertical axes span 0.1-10 Hz in log10. Horizontal Y borders span 0.1-50 except Fig. 6 with 0.1-10. Use median brightness away from labels to refine the borders by up to 17 px vertically. Verify y calibration against the periodic spacing of grid lines.",
+  "axes": [
+    [
+      5,
+      1,
+      10,
+      461,
+      [
+        [
+          106,
+          565
+        ],
+        [
+          683,
+          1130
+        ],
+        [
+          1247,
+          1706
+        ]
+      ]
+    ],
+    [
+      6,
+      0,
+      20,
+      477,
+      [
+        [
+          99,
+          560
+        ],
+        [
+          671,
+          1132
+        ],
+        [
+          1252,
+          1705
+        ]
+      ]
+    ],
+    [
+      7,
+      3,
+      15,
+      635,
+      [
+        [
+          149,
+          812
+        ],
+        [
+          987,
+          1673
+        ]
+      ]
+    ],
+    [
+      7,
+      3,
+      850,
+      1475,
+      [
+        [
+          152,
+          819
+        ],
+        [
+          983,
+          1670
+        ]
+      ]
+    ],
+    [
+      8,
+      2,
+      14,
+      460,
+      [
+        [
+          101,
+          554
+        ],
+        [
+          686,
+          1131
+        ],
+        [
+          1257,
+          1694
+        ]
+      ]
+    ],
+    [
+      9,
+      4,
+      12,
+      362,
+      [
+        [
+          85,
+          442
+        ],
+        [
+          551,
+          916
+        ],
+        [
+          1015,
+          1381
+        ],
+        [
+          1494,
+          1862
+        ]
+      ]
+    ],
+    [
+      9,
+      4,
+      529,
+      881,
+      [
+        [
+          315,
+          668
+        ],
+        [
+          771,
+          1129
+        ],
+        [
+          1228,
+          1590
+        ]
+      ]
+    ],
+    [
+      10,
+      5,
+      7,
+      305,
+      [
+        [
+          79,
+          407
+        ],
+        [
+          501,
+          817
+        ],
+        [
+          923,
+          1240
+        ],
+        [
+          1336,
+          1653
+        ]
+      ]
+    ],
+    [
+      10,
+      5,
+      402,
+      708,
+      [
+        [
+          86,
+          416
+        ],
+        [
+          501,
+          831
+        ],
+        [
+          925,
+          1255
+        ],
+        [
+          1343,
+          1659
+        ]
+      ]
+    ],
+    [
+      10,
+      5,
+      818,
+      1122,
+      [
+        [
+          93,
+          429
+        ],
+        [
+          506,
+          842
+        ],
+        [
+          929,
+          1263
+        ],
+        [
+          1340,
+          1670
+        ]
+      ]
+    ],
+    [
+      11,
+      7,
+      15,
+      483,
+      [
+        [
+          110,
+          600
+        ],
+        [
+          722,
+          1213
+        ],
+        [
+          1347,
+          1845
+        ]
+      ]
+    ],
+    [
+      11,
+      7,
+      666,
+      1136,
+      [
+        [
+          412,
+          900
+        ],
+        [
+          1032,
+          1543
+        ]
+      ]
+    ]
+  ],
+  "xrefs": {
+    "5": 208,
+    "6": 207,
+    "7": 222,
+    "8": 221,
+    "9": 236,
+    "10": 248,
+    "11": 269
+  },
+  "caption_corrections_hz": {
+    "12": 1.3,
+    "14": 2.1,
+    "15": 1.5,
+    "35": 2.6
+  },
+  "primary": "Measure the red H/V curve. For each column weight pixels by positive red excess over max(green,blue) after subtracting 12. If the other curves hide red leave it unmeasured, then bridge short gaps for drawing only. Also report stricter red thresholds and a combined-color center line. Box axes checked by alignment against the horizontal grid at 0.3, 1, 3 and 10. Hz estimates use a log axis and median smoothing of approximately three pixels. A peak is measured only near visible columns.",
+  "readout": "Report the tallest reading in 0.4-3 Hz and the nearest local maximum there. Inspect the local region up to 3.2 Hz. Separate reported modal peaks from dominant H/V amplitude. Allow 0.25 Hz as a descriptive match to the stated smoothing width, not an uncertainty or confidence interval. Use local prominence 0.03 in log10 H/V (about 7 percent) plus an unthresholded diagnostic. Report closest visible H/V, local prominence, table and captions. No claim of independent station errors, peaks may be manually assigned.",
+  "reliability": "Require a point within 3 columns of the peak and 65 percent coverage in 0.4-3.2 Hz. Also show the nearest unthresholded maximum and combined-color estimate. Inferred peaks can shift near overlapping curves. The global maximum is not the essential definition of the fundamental mode. No single line-of-sight radar measurement is equal to three-component H/V."
+}

@@ -1,0 +1,270 @@
+{
+  "title": "Does the King's Chamber setting pick other known positions and heights?",
+  "status": "Follow-up on reused scenes. The original King's Chamber outcome, its mirrors on larger crops, and earlier project reconstructions are known. These tests are conditional on that history. No inference from nominal rank alone.",
+  "methods": "Use the adjacent 192 shifts, along-track phase, wavelength 0.48 m and 25 percent covariance shrinkage. Compare each point on the pavement projection with four rings, eight directions each at 8, 16, 24 and 32 metres. Use 32 reference points 48 m from the pyramid center. All three objects use the same local geometry and King's processing settings. Only the target coordinates and height change. Ground plane follows the original transfer, despite poor direct projection performance.",
+  "primary": {
+    "Gallery": [
+      7.256779999999999,
+      19.882426600171982,
+      32.3098934864449
+    ],
+    "Void": [
+      7.538793268027068,
+      18.396881673554994,
+      63.04478463734746
+    ],
+    "Stack": [
+      2.50698,
+      -11.01852,
+      56.6
+    ]
+  },
+  "sentinel": {
+    "King": [
+      2.50698,
+      -11.01852,
+      43
+    ]
+  },
+  "controls": {
+    "ReflectE": [
+      -2.50698,
+      -11.01852,
+      43
+    ],
+    "ReflectN": [
+      2.50698,
+      11.01852,
+      43
+    ],
+    "ReflectBoth": [
+      -2.50698,
+      11.01852,
+      43
+    ],
+    "Khafre": [
+      2.50698,
+      -11.01852,
+      43
+    ],
+    "Menkaure": [
+      2.50698,
+      -11.01852,
+      43
+    ]
+  },
+  "secondary": {
+    "Void1": [
+      7.4403939718640295,
+      3.475697755227931,
+      64.20373774196024
+    ],
+    "Void2": [
+      7.695055578608258,
+      14.99910778545432,
+      66.24349520607875
+    ],
+    "Void3": [
+      7.5793295497719555,
+      24.292180390475604,
+      63.09114276153197
+    ],
+    "Void4": [
+      7.4403939718640295,
+      30.820540763062123,
+      58.64076283981886
+    ],
+    "GalleryQuarter": [
+      7.240269999999999,
+      9.157623300085993,
+      37.60524674322245
+    ],
+    "GalleryThreeQuarters": [
+      7.27329,
+      30.607229900257973,
+      27.01454022966735
+    ],
+    "GalleryPlus4": [
+      7.256779999999999,
+      19.882426600171982,
+      36.3098934864449
+    ],
+    "Davison": [
+      2.50698,
+      -11.01852,
+      51.3
+    ],
+    "Wellington": [
+      2.50698,
+      -11.01852,
+      54.05
+    ],
+    "Nelson": [
+      2.50698,
+      -11.01852,
+      56.6
+    ],
+    "Lady Arbuthnot": [
+      2.50698,
+      -11.01852,
+      59.2
+    ],
+    "Campbell": [
+      2.50698,
+      -11.01852,
+      62.55
+    ],
+    "StackFloor": [
+      2.50698,
+      -11.01852,
+      55.7
+    ],
+    "GalleryEWreflect": [
+      -7.256779999999999,
+      19.882426600171982,
+      32.3098934864449
+    ],
+    "VoidEWreflect": [
+      -7.538793268027068,
+      18.396881673554994,
+      63.04478463734746
+    ]
+  },
+  "units": "Each row is E, N, up in metres. The origin is the local base center. Only the Khafre and Menkaure rows use the alternative origins.",
+  "other_origins_lat_lon_hae": [
+    [
+      "Khafre",
+      29.97598509,
+      31.13073689,
+      85.969
+    ],
+    [
+      "Menkaure",
+      29.97250567,
+      31.12825519,
+      88.539
+    ]
+  ],
+  "coordinates": {
+    "Gallery": "Petrie pp. 66, 71-74. Halfway along the virtual floor. Interpolate the axis linearly from 284.4 to 287 inches east. Quarter stations run from high to low.",
+    "survey": {
+      "source": "https://pdfs.petrieproject.com/cu31924012038927.pdf",
+      "sha256": "bced464c57b8c34df491368113c076896c1e43d54d1b08ccb5fb7ccb5b3fbfeb",
+      "pages": "Printed pages 71-74, PDF 110-113. Section 45 gives the sloping length, axis angle and upper endpoint of the virtual floor. Use the linear floor approximation. Section 46 discusses the ceiling. The 9068.8-inch reference square appears in the chapter on the casing (PDF 84).",
+      "slope_in": 1883.6,
+      "angle_dms": [
+        26,
+        16,
+        40
+      ],
+      "upper_end_inches_east_south_up": [
+        284.4,
+        61.7,
+        1689
+      ],
+      "ref_side_inches": 9068.8,
+      "bounds": "Give the gallery envelope a generous half-width of 1.25 m and vertical headroom of 9.0 m. Allow floor error and clearance by repeating with a buffer of 3 and 5 metres. Axis drift of minutes over this length is a few cm. Use a square centered on the survey axis. The end step is treated as continuation of the floor."
+    },
+    "Void": "Mean of the four printed intersections from the Nagoya emulsion triangles. See triangulation.json.",
+    "Stack": "Center of the rough vertical interval for the middle (Nelson) chamber. Plan coordinates use the King's room. These chambers are above it. They do not offer a new plan location.",
+    "stack_height_bands": [
+      [
+        "Davison",
+        50.7,
+        51.9
+      ],
+      [
+        "Wellington",
+        53.4,
+        54.7
+      ],
+      [
+        "Nelson",
+        55.7,
+        57.5
+      ],
+      [
+        "Lady Arbuthnot",
+        57.9,
+        60.5
+      ],
+      [
+        "Campbell",
+        61,
+        64.1
+      ]
+    ],
+    "stack_sources": {
+      "petrie": {
+        "citation": "W. M. Flinders Petrie, The Pyramids and Temples of Gizeh, 1883, first edition",
+        "room_datum": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=122",
+        "room_beams": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=120",
+        "upper_spaces": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=130",
+        "locators": "Printed pp. 81-84, sections 53-56; pp. 91-94, sections 62-63. PDF pages 120-123 and 130-133. Printed p. 83 checked against the scan to resolve OCR punctuation."
+      },
+      "vyse_perring": {
+        "citation": "R. W. Howard Vyse, Operations Carried On at the Pyramids of Gizeh in 1837, vol. I (1840) and vol. II (1841), including the expedition's measures",
+        "caviglia_south": "https://lah.ru/wp-content/uploads/2018/04/Howard-Vyse-The-Pyramids-of-Gizeh-1.pdf#page=62",
+        "opening_wellington": "https://lah.ru/wp-content/uploads/2018/04/Howard-Vyse-The-Pyramids-of-Gizeh-1.pdf#page=289",
+        "independent_dimensions": "https://watchtowerdocuments.org/wp-content/documents/1840_Operations_Carried_Out_at_the_Pyramids_of_Gizeh_vol_02_Howa.pdf#page=164",
+        "locators": "Vol. I printed p. 20 and pp. 205-206. Vol. II Appendix p. 112, PDF page 164, verified visually. The expedition and its surveyor are one survey lineage."
+      },
+      "maragioglio_rinaldi": {
+        "citation": "Vito Maragioglio and Celeste Rinaldi, L'Architettura delle Piramidi Menfite, Part IV, 1965",
+        "transverse_sections": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav.pdf#page=8",
+        "longitudinal_sections": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav.pdf#page=9",
+        "text_catalog": "https://giza.fas.harvard.edu/pubdocs/550/full/",
+        "limits_text": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4.pdf#page=135",
+        "locators": "Tav. 7 figs. 1-2 and 10, Tav. 8 figs. 1-4. Testo printed pp. 132-134, descriptions of the access, bearing and buried geometry. The authors identify the sections as a composite of Perring, Petrie and their field survey or observations. Tav. 8 fig. 4 specifically derives from Perring and Petrie."
+      },
+      "upuaut": {
+        "citation": "Rudolf Gantenbrink, Upuaut Project field measurements, 1992 campaign, published 1999",
+        "inlets_and_outlets": "https://rombergintegrali.org/gizapiramitleri/g1/upuautproject/thefindings/findings.html",
+        "upper_south": "https://www.rombergintegrali.org/gizapiramitleri/g1/upuautproject/thefindings/theuppersouthshaft/uppersouth.html",
+        "upper_north_and_caviglia": "https://www.rombergintegrali.org/gizapiramitleri/g1/upuautproject/thefindings/theuppernorthshaft/uppernorth.html",
+        "locators": "Additional Measurements, King's Chamber inlets only; Upper Southern and Upper Northern Shafts, Blocks 1-6."
+      },
+      "smyth": {
+        "citation": "C. Piazzi Smyth, Life and Work at the Great Pyramid, vol. II, 1867",
+        "beam_bearings": "https://watchtowerdocuments.org/wp-content/documents/1867_Life_and_Work_at_the_Great_Pyramid_02_Smyth_bw.pdf#page=174",
+        "locators": "Printed pp. 111-113, PDF pages 173-175. The author did not enter the upper chambers and derived their drawings from the earlier expedition."
+      }
+    },
+    "outside_position": "Dash horizontal estimates transferred to the Khufu grid. Vertical levels follow survey differences and the project's local geoid. Approximate centers. Their controls have no chamber documented at the copied local coordinates. Both monuments contain other spaces.",
+    "outside_sources": {
+      "petrie": "https://archive.org/details/cu31924012038927/page/125/mode/1up",
+      "dash_centers": "https://www.academia.edu/32879091/Where_Precisely_are_the_Three_Pyramids_of_Giza",
+      "dash_gnss": "https://aeraweb.org/wp-content/uploads/2022/08/aeragram19_1.pdf#page=19",
+      "dash_paulson_leveling": "https://www.academia.edu/36742756/The_2015_Survey_of_the_Base_of_the_Great_Pyramid",
+      "goodman": "https://www.academia.edu/36669448/Giza_Reports_Vol_1_Project_History_Survey_Ceramics_and_the_Main_Street_and_Gallery_III_4_Operations",
+      "nell_ruggles": "https://doi.org/10.1177/0021828614533065",
+      "perring": "https://doi.org/10.11588/diglit.3558",
+      "egyptian_vertical_datum": "https://www.esa.gov.eg/files/01_Survey_Works.pdf#page=25",
+      "egm96": "https://earth-info.nga.mil/?action=wgs84&dir=wgs84",
+      "alvarez": "https://doi.org/10.1126/science.167.3919.832",
+      "scidep": "https://doi.org/10.1063/5.0273135",
+      "helal": "https://doi.org/10.1016/j.ndteint.2025.103331"
+    },
+    "outside_uncertainty": {
+      "horizontal": "Dash's pp. 4-5 paper estimate is better than 1 m for both reconstructed plans. Add the 0.65 m observed choice of WGS84 tie point and less than 0.1 m for local conversion/orientation. Round upward to a 2 m working radius. The historical survey and WGS84 anchor errors are shared, and this is not a fresh GNSS fix on either base.",
+      "vertical": "Nell and Ruggles cross-checks differ by 1.51 m and 1.08 m in absolute level from the adopted historical tie. The frozen Khafre protocol is about 1.02 m higher than this review. A working half-range of 2.5 m at each pyramid allows for those observed differences, rounding, the casing-plane definition and the lack of a verified direct local-to-EGM96 tie. This is a sensitivity envelope, not a measured uncertainty or a guarantee."
+    }
+  },
+  "crop": "Use exactly the original 131-point Khufu FFT bounds for the primary, sentinel and mirror comparisons. For each external control translate that 131-point template to its own base center. Verify even-patch rounding. If a secondary patch has less than 80 pixels to the FFT crop edge, use a single larger crop for all secondary points, including the reference. Never replace a primary crop silently.",
+  "transfer_dates": [
+    "20241004",
+    "20250602"
+  ],
+  "training_date": "20240916",
+  "replay_guard": "Recover ranks 31,32,31 for King in order and the saved offsets within 0.000001 m. A guard failure blocks interpretation.",
+  "rules": [
+    "A location passes when its strict focus rank reaches at least 31/32 and exceeds both image power and motion RMS ranks in each transfer scene. Report September separately.",
+    "Location transfer needs at least two of Gallery, Void and Stack. None of the five primary controls may pass both dates. Repeat without counting Stack, which shares a center with King.",
+    "The metric-height check is stricter. For the same two or more locations the largest focus at their own plan point, over signed labels from -75 to +75 m every 0.5 m excluding zero, must be within 3 m of the mapped height in each transfer scene. The original scan stopped at 44 m. The extended interval is fixed here to include these controls. The wavelength remains assumed.",
+    "For each pair of nearby locations (Gallery/Void, King/Stack), report the full two-by-two exact-label scores, including both heights in each point. The same-position pair is a test of resolving two components, not of exchanging their plans. Also report which 0.5 m height labels could pass each center's two-date rank rule.",
+    "Check resolvability with a noiseless injected atom at the scoring stage for every label and date. Require the profile maximum within 0.5 m and every label step in phase below pi for the tested atom. This isolates sampling and scoring from the earlier physical and image stages.",
+    "All secondary positions are diagnostics. No best-of-scan substitution, recipe selection, P value, or claim of statistically independent trials. The layout test and the height test have separate outcomes."
+  ],
+  "sensitivity": "Give the number of locations that repeat at a different signed height, screen all 300 heights with all the same rank and comparator gates unchanged. Count spatial overlap. Ties do not count as wins.",
+  "limits": "The same scenes were previously studied. Neighbors share measurements and references. The extended objects have no unique scattering point. Angle bins and rough architecture add position and height error. A miss at any sampled point cannot exclude a room, a physical effect, or another reconstruction."
+}

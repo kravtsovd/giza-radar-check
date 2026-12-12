@@ -1,0 +1,31 @@
+{
+  "title": "Can stationary echoes share the one-look signature of a vibrating civil survey reflector?",
+  "scope": "Analytic ambiguity under a particular observation model. Use the two real, driven Glasgow trials to measure the size of departures from the idealization. Empirical waveforms, plots and tone estimates are known. This is a diagnostic, outside the Giza pass criteria. All calculated responses are predictions, never attributed to measured structures.",
+  "sources": {
+    "identity": "https://dlmf.nist.gov/10.12.E1",
+    "images": "https://doi.org/10.1049/el.2019.4114",
+    "bridges": "https://doi.org/10.1155/stc/3858095",
+    "harmonics": "https://doi.org/10.1109/TAES.2026.3733933 Eq. 8",
+    "drive": "https://doi.org/10.1109/ACCESS.2026.3652346 Table 1",
+    "data": "sources.json, tests 2 and 3, original pixel and SICD metadata. SLC only, with no acquisition of new raw sensor traces.",
+    "giza": "../osiris/design.json, ../osiris/fixed_geometry.json, ../osiris/precision_map.py. The Giza illustration is for the replica."
+  },
+  "theory": "In a focused uniform aperture use k in cycles per azimuth metre and fixed slant spatial frequency kr. Stationary offset x has response exp(-2 pi i k x). The phase from a sine displacement d is exp(-2 pi i kr d sin(2 pi f t + phi)). With t = b k + a, use the Bessel series. Order n is equivalent to a fixed point at -n f b with complex coefficient J_n(-2 pi kr d) exp(i n (2 pi f a+phi)). Reflections are unrestricted in complex phase. No requirement that these specific points exist at a particular site.",
+  "tests": [
+    {
+      "trial": 2,
+      "f_hz": 2,
+      "radial_rms_mm": 1.65
+    },
+    {
+      "trial": 3,
+      "f_hz": 2,
+      "radial_rms_mm": 0.52
+    }
+  ],
+  "geometry": "Linear least squares t(k) on occupied azimuth bins from the 2048-point spatial FFT grid at row center. Use the actual PFA angle polynomial and Grid/Row/KCtr. Peak displacement = RMS times sqrt(2), nominal 2 Hz sinusoid. Angle coupling check uses 41 uniformly spaced midpoint range frequencies across PFA Krg limits. At each range k_r map k to t by inverting k=k_r tan(angle) and keep the in-bounds common support. Use k_r for the displacement scale. Compare with 81 nodes as a quadrature sensitivity. Test the fixed slant-direction change only. Draw no inference on full electromagnetic propagation from this first-order polar-format model.",
+  "analytic_checks": "For all 72 phases, equally spaced on the circle, compare the two complex spectra with 1, 2, 3, 4, 6 and 20 side orders each side. For linear time require a relative error below 1e-12 at order 20. State the non-linear mismatch on central frequency and the full polar grid, including loss relative to the vibration component. Keep the analytic identity separate from these non-linear approximations.",
+  "empirical": "Use the real, unweighted central azimuth row at the frozen bright pixel in each Glasgow trial. Measure the central 129 samples with a 0.33 Tukey taper and Fourier transform. Within occupied central frequencies discard 3.5 percent at either edge. Generate predicted finite chip amplitudes by inverse transforming the 2048-point spectrum, then applying the same crop and taper. Use (i) fixed single point, (ii) fixed Bessel comb of up to 20 orders each side, (iii) moving point using the nonlinear clock on the center row of the Fourier plane, and (iv) moving point averaged over 41 range frequencies. Radial grid is centered, no fitted fractional range or absolute range modulation. Also report the comparison with the linear clock directly. Search 21 subpixel azimuth offsets from -0.5 to +0.5 pixel and the same 72 phases for all moving and comb templates. Allow one constant complex gain by least squares. Use two complementary splits from 8 equal order blocks of kept frequencies, alternating training and scoring. Report sqrt(total held error energy / held observed energy), replacing no settings. Repeat the physical comparison at 1 and 3 Hz as controls at the same displacement. Blocks share information due to taper, frequency continuity, known motion and prior inspection. No p-values or blind validation.",
+  "giza_example": "Show nominal spacing in metres of the first stationary side scatterer for 2 Hz and for the phase rates of the 1-layer 0.0807 m replay at 13.25, 16.25, 43 and 648 m at point 135. Use dt=16.193/(0.746*PRF). These latter rates are steering labels. No claim about the actual vibration frequency, the depth of a shaft or a direct identification of depth with frequency.",
+  "outcome": "The narrowband identity follows from the generating function. An empirical ambiguity is informative here if on both dates the 2 Hz comb and central nonlinear moving explanation beat a lone fixed point and differ by at most 0.05 on the normalized error scale. Give each error, all failures, and the full range check. This is neither necessary nor sufficient for a static explanation in the real world. The two objects are known to be vibrating, which makes these controls informative."
+}

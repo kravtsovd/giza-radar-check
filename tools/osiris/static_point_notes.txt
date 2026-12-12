@@ -1,0 +1,219 @@
+Stationary reflectors in subband registration
+Analytical counterexamples only. Demonstration design recorded before running
+the 1,701-pair cases. Positions and complex weights are model choices.
+
+Predictions fixed before the first numerical run
+1. Evaluate one stationary point at k=0 and k=640 Hz with gaps 1, 2 and 88.57 Hz.
+   Magnitude registration and exact carrier removal should recover zero.
+2. For two fixed points the demodulated power difference follows a sine in
+   pair center. Its amplitude depends on the sine of half the inter-bank
+   phase separation, on range overlap and on the signed azimuth sidelobe.
+   Coincident azimuths, gap-phase multiples of 2 pi and vanishing overlap
+   have the corresponding nulls. Global carrier removal leaves mixed-point
+   interference. Exact removal of the secondary contribution restores the
+   one-point null after demodulation.
+3. Run three small, illustrative cases: a co-range 300 px secondary at 2 Hz,
+   the same azimuth spacing with a 3 px range offset at 88.57 Hz, and a
+   first-sidelobe secondary (187 px azimuth, 3 px range) at 2 Hz. All use
+   secondary amplitude 0.5 and phase pi/4. Co-range is the rank-one control.
+   The separated cases may produce both components. The input beat and the
+   evaluation phase are fixed analytically. The fitted score and b/a are
+   numerical outcomes, with no presumption they pass 0.30. There is no
+   sweep over fit frequencies or use of a field target.
+
+Exact model and phase convention
+--------------------------------
+Let p be the processing sampling frequency (105899.339 Hz), M=850,
+k=-850,...,850 Hz, g the within-pair gap, and c=k +/- g/2. All M frequencies
+are f=c+j-(M-1)/2 Hz, with integer j=0,...,M-1. Bank centers advance 1 Hz.
+The coordinates (n,r) are stored azimuth and range pixels relative to the
+chip center. A point at (m_j,r_j) has constant complex weight A_j and
+range profile H(r-r_j)=exp(-(r-r_j)^2/8). The Gaussian is a stipulated range
+response. The azimuth input is a Kronecker impulse, with no time variation.
+
+Using x50.spectrum's negative-exponent sign, the azimuth DFT evaluated
+at f is X(f,r)=sum_j A_j H(r-r_j) exp(-2*pi*i*f*m_j/p), in local coordinates.
+sweep.Looks sums X(f,r) exp(2*pi*i*f*n/p)/p over each bank. Multiplying by
+p/M gives the following identity (a common scalar leaves registration
+and coherence invariant):
+
+  D(u) = sin(pi*M*u/p)/(M*sin(pi*u/p)),
+  L_c(n,r) = sum_j A_j H(r-r_j) D(n-m_j) exp(2*pi*i*c*(n-m_j)/p).
+
+Use the continuous limit wherever the denominator vanishes. D is real
+and even. The finite geometric sum gives this formula for both integer
+and fractional bank starts. Moving the coordinate origin cancels
+between the forward and inverse exponents.
+
+Why the registration can shift
+------------------------------
+For any equally sized chips x and y, let X,Y be unnormalized 2-D DFTs,
+let N be the number of pixels and nu the signed fftfreq grid on both
+axes, and let T_d y be the periodic DFT interpolant evaluated at n+d.
+Parseval gives exactly
+
+  C(d) = <x,T_d y> = sum_n conj(x[n]) (T_d y)[n]
+       = (1/N) sum_nu Y[nu] conj(X[nu]) exp(2*pi*i*nu.dot(d)).
+
+The integer formula is a circular correlation. The fractional formula
+uses the same signed DFT bins as tracking.local. Positive d aligns a y
+point displaced toward increasing stored coordinates. A phase ramp
+multiplies samples and shifts the spectrum if its slope is on-grid.
+An off-grid ramp gives a Dirichlet interpolation of the spectrum. A
+spatial translation instead multiplies the DFT by a linear phase.
+The corresponding objectives differ.
+
+tracking.register uses the 128 x 128 circular peak, a local 0.01 px
+refinement, a DFT shift of y by the coarse estimate, and a second
+periodic correlation on the 24 x 32 core with 0.0001 px resolution.
+It adds coarse and residual estimates. The reported coherence is the
+core maximum divided by the core norm product. This statistic can
+stay near one even when the selected lag changes substantially.
+The forced grid is an alternative local refinement from integer
+maxima with the same crops. It is a numerical check of this procedure.
+There is no proof that these stages maximize a shared global objective.
+
+For an isolated point, L_+=exp(2*pi*i*g*(n-m)/p) L_-. Its amplitude is
+identical across looks. At zero lag the amplitude correlation and the
+correlation after exact ramp compensation saturate Cauchy-Schwarz.
+This includes relative compensation of the later look by
+exp(-2*pi*i*g*n/p), up to a constant phase from m. Both analyses return
+zero for this fixture. A flat or periodic texture can tie at other lags.
+Truncation and subpixel interpolation help determine the uncompensated
+answer. There is no general bias proportional to g.
+
+Two-point interference
+----------------------
+Set A_1=1, m_1=r_1=0 and A_2=B exp(i*phi) at (m,R) with B >= 0.
+Write U=D(n)H(r), V=D(n-m)H(r-R), theta=phi-2*pi*k*m/p and h=pi*g*m/p.
+After removal of the whole-chip carrier the pair is
+
+  F_- = U + B exp(i*(theta+h)) V,
+  F_+ = U + B exp(i*(theta-h)) V,
+  F_+ - F_- = -2*i*B exp(i*theta) sin(h) V,
+  |L_+|^2 - |L_-|^2 = 4*B*U*V*sin(theta)*sin(h).
+
+This is an exact pointwise power prediction, including sign. At k=0
+the power difference vanishes for phi=0 or pi, and its magnitude is
+maximal for phi=pi/2 at fixed m, R and g. Equal amplitudes at such
+phases can conceal different complex fields. Weak or disjoint range
+overlap suppresses the power cross term. Here the range product is
+exp(-R^2/16)*exp(-(r-R/2)^2/4), before chip truncation. A co-range pair
+has a common separable range profile and provides a zero-range-shift
+control. Different range profiles permit two nonzero shift components.
+The whole-chip carrier compensation leaves the factors exp(+/-i*h).
+An exact point model permits component subtraction or rephasing to a
+common center after separation. This needs information about the
+individual returns. It is not a general image correction.
+
+For g*m/p small, sin(h) is approximately pi*g*m/p. For larger products
+the dependence is bounded and oscillatory, with nulls at g*m/p integer.
+The signed azimuth sidelobes also modulate the effect. Away from
+removable singularities, |D(u)| <= min(1,1/(M*|sin(pi*u/p)|)).
+The first null at p/M=124.58746 px is for u at the null, not for every
+pixel of a finite chip when the separation equals that distance.
+No universal monotonic dependence of fitted shift on m or g follows.
+
+For an explicit amplitude control use the uncentered cosine
+<|L_-|,|L_+|>/(||L_-|| ||L_+||) over the full chip, and separately run
+the same registration on magnitude chips cast to complex. This avoids
+the tracker discarding the imaginary part of a fractional DFT
+interpolation when writing back a real array. For m=300 px, R=3 px,
+k=0 and phi=pi/2, the core power difference L2 norm is approximately
+0.009785, 0.01957 and 0.7796 for g=1, 2 and 88.57 Hz. The full-chip
+amplitude cosine is about 0.999999735, 0.999998939 and 0.998242120.
+At the wide gap, removing the common phase slopes leaves roughly
+(-1.14, +0.152) px in the test at this center. Subtracting the known
+secondary after carrier removal restores the zero shift.
+
+Prescribed harmonic, tests and bounds
+-------------------------------------
+The complex phase term of a fixed secondary has advance -2*pi*m/p per
+1 Hz center step. Real fitted sine and cosine span either sign, and
+integer center sampling aliases cycles modulo one. This beat predicts
+where to test for a fundamental, not its fitted amplitude or ellipse.
+Nonlinear peak selection, changing carrier and core edges can add
+harmonics and alter or destroy the fundamental. In focus.py with
+boundary=0, the default wavelength and a declared time conversion,
+the matching nominal label is z=S*m/(p*dt), with S and dt as listed in static_point.py.
+It is about 30.09 m at m=300 px and 18.76 m at 187 px. These are
+coordinate labels from the analytical setup. No physical depth enters
+the scene. A different time calibration, wavelength or depth mapping
+changes the label without changing the DFT data.
+
+The full cases use x50.spectrum on finite analytical arrays, the two
+exact fractional starts and sweep.Looks rank-one updates, and the current
+tracking.register for all 1,701 pairs. The closed form is checked on
+every produced chip. Direct DFT and direct bank sums are checked
+independently. At the prescribed phase, focus.fits uses W=1300 and
+402 possible starts. focus.direct checks the OLS score and ellipse at
+the reported windows, and focus.focus checks the single phase-matched
+depth label. Best-window scores therefore include window selection,
+even though the frequency is fixed. The scores are adjusted R squared
+under the release definition. b/a is for both pixel axes at equal
+weight. The additional harmonic_metric field uses X50 pixel sizes, 0.065632 m
+and 0.097620 m. All numerical results below refer to the pixel test.
+Check the metric sensitivity in static_point.json before comparing an axis gate.
+
+Sources and replay
+------------------
+- The scale uses the December X50 reconstruction in design.json.
+- tools/osiris/x50.py:179-191 (DFT), sweep.py:40-84 (bank grids and look
+  equation), sweep.py:85-119 (sliding looks and pairing), tracking.py:14-86
+  (signed DFT shifts and correlation), focus.py:19-66,75-98 (reference,
+  harmonic and axis gate), sweep_design.json (bank configuration).
+- Guizar-Sicairos, Thurman and Fienup, Optics Letters 33, 156-158 (2008),
+  DOI 10.1364/OL.33.000156. Correlation by the DFT product.
+  https://labsites.rochester.edu/fienup/wp-content/uploads/2019/07/MGS_OL08_EffRegistration.pdf
+- Julius O. Smith III, Spectral Audio Signal Processing, Rectangular Window.
+  https://www.dsprelated.com/freebooks/sasp/spectrum_analysis_windows.html
+
+From tools/osiris with the script alongside the release code:
+  OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 \
+    nice -n 15 python -B static_point.py > static_point.json
+--quick skips the three full traces. The import uses the same scene
+reader as the measured study. No acquisition is opened by this test.
+
+Scope: one analytical chip per case. The isolated-point baseline is
+a fixed analytical reference, without scene-derived flank correction.
+There is no spatial P5/P10 support test, layered-depth fit, acquisition
+calibration, scatterer attribution, or estimate of field false-positive
+rates. The results establish possible mechanisms under the model.
+
+Numerical results
+-----------------
+One point, center 0 Hz: +0.0021, +0.0044 and -7.2006 azimuth px at
+1, 2 and 88.57 Hz, respectively. The wide-gap estimate sums +3.75 px
+coarse and -10.9506 px residual with core coherence 0.999788.
+All three round to 0 px at center 640 Hz. The two search methods agree
+at the tested centers, as do the zero-shift amplitude and ramp controls.
+
+The DFT identity also gives a zero-lag stationarity test. For j on
+either axis, differentiate the finite sum for C(d) by inserting
+2*pi*i*nu_j in each term. Then d_j |C|^2 = 2 Re(conj(C)*d_j C).
+A nonzero partial derivative rules out zero as a local maximum.
+The script records normalized analytic derivatives and checks them
+against centered differences. The single-point wide-gap fixture
+fails stationarity in azimuth. The representative two-point fixture
+fails on both axes even after carrier removal.
+
+All results below use the analytic fundamental, with equal pixel scaling.
+
+  m,R (px)  g (Hz)   Best raw adjusted R^2 with b/a > 0.30   b/a
+  300,0      2       No qualifying windows                 0 (co-range)
+  300,3     88.57    0.02469                               0.30148
+  187,3      2       0.21124                               0.30185
+
+The 187,3 case still qualifies after subtracting the isolated-point
+registration trace: adjusted R^2 0.20780 and b/a 0.30028. The 300,3
+wide-gap case has no qualifying windows after that subtraction.
+In both cases magnitude-only and carrier-removed fits still have
+nonzero shifts and positive scores, but no qualifying ellipse.
+The passages near 0.30 are narrow. They demonstrate possibility for
+this registration and axis scaling. They do not establish a robust
+threshold crossing under changes of scene or calibration.
+
+The report includes 135 deterministic phase, range and gap checks.
+Their maximum absolute power-identity discrepancy is below 1e-15.
+The maximum absolute look discrepancy over all three full banks is
+below 8.1e-15 in normalized analytic amplitude units.
