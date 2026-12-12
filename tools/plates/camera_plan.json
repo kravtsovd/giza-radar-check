@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-12 14:32:42 UTC",
+  "question": "Does the published wireframe identify a unique lower level, even if we give it a full perspective camera?",
+  "status": "Diagnostic after the drawn dimension ratios, center overlays and a possible lower-plane-only solution were known. No camera fit using the apex plus the two planes and different depths has yet been performed.",
+  "sources": [
+    "termini_plan.json",
+    "termini_ties.json",
+    "termini_transfer.json",
+    "bracket_plan.json",
+    "termini_rescue_plan.json"
+  ],
+  "points": "Use the upper and lower quadrilaterals in termini_ties.json. Add the summit (700,92) on the white pyramid and sides 215.26246 m. Treat 137 m from the slide as apex height. This is generous to the idea that a single linear camera can represent the illustration. The upper rear corner in black and the lower front against black are uncertain. No shift of the published texture registration is fitted.",
+  "depths_m": [
+    100,
+    200,
+    300,
+    400,
+    450,
+    500,
+    550,
+    600,
+    625,
+    648,
+    675,
+    700,
+    750,
+    785,
+    800,
+    850,
+    900,
+    950,
+    1000,
+    1100,
+    1200,
+    1300,
+    1500,
+    2000
+  ],
+  "methods": "For each depth minimize the largest screen displacement of any of the nine vertices. Report both an unconstrained 3D projective camera with positive denominators, and a parallel projection. Then require eight projectively mapped leaders to lie inside their observed ellipse outlines and repeat with a full projective camera. Permit the four row or side reversals and eight axis orientations modeled by termini_rescue.py. Test bounds and construct feasible cameras, with actual array checks. The no-ellipse fit uses no assignment. For the ellipse variant, restrict the search to drawings with all vertex residuals at most 130 pixels.",
+  "interpretation": "If very different lower levels fit to similar residuals, the sketch cannot supply a precise independent scale at those drawing tolerances. If a sharp optimum is found, compare it to 648 under these assumptions. These cameras need not be calibrated radar projections. A fit is descriptive. The printed number and the raw algorithm are different sources of information."
+}

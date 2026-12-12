@@ -1,0 +1,138 @@
+{
+  "title": "What is recoverable from the Khufu figure alone?",
+  "utc": "2026-12-12 09:23:57 UTC",
+  "type": "Retrospective replication with new controls. We read the December 12 Canini report first. Figure RGB and label positions were inspected before choosing the crops.",
+  "source": "https://www.mdpi.com/2072-4292/14/20/5231#fig_body_display_remotesensing-14-05231-f024",
+  "source_number": "Remote Sensing 14 (2022) 5231, section 5 and Figures 23 to 27. Retraction https://www.mdpi.com/2072-4292/18/16/2679",
+  "prior": "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html",
+  "files": "Use original embedded bitmaps from journal PDF as listed in pdf_results.json, not a screenshot of a re-rendering. Origins at upper left, coordinates x then y, rectangles inclusive.",
+  "rectangles": {
+    "24": [
+      1572,
+      180,
+      2580,
+      1080
+    ],
+    "25": [
+      1649,
+      9,
+      2385,
+      676
+    ],
+    "26": [
+      2297,
+      9,
+      3361,
+      572
+    ],
+    "27": [
+      1189,
+      104,
+      2153,
+      785
+    ]
+  },
+  "left_overlay": [
+    0,
+    89,
+    1305,
+    1154
+  ],
+  "bar": [
+    2620,
+    181,
+    1080
+  ],
+  "bar2": [
+    1343,
+    164,
+    1064
+  ],
+  "ruler": {
+    "length_m": 50,
+    "endpoints": [
+      [
+        28,
+        982
+      ],
+      [
+        302,
+        982
+      ]
+    ],
+    "assumption": "Assume square drawing pixels in the left panel. Also anchor independent scales at 230.3 m width and 146.6 m ideal height as a sensitivity. Use similarity of the color patterns, the pyramid outline and the 50 m ruler, not the undisclosed sampling of the source volume."
+  },
+  "pyramid": {
+    "ideal_vertices": [
+      [
+        15,
+        865
+      ],
+      [
+        653,
+        60
+      ],
+      [
+        1290,
+        865
+      ]
+    ],
+    "visible_vertices": [
+      [
+        33,
+        865
+      ],
+      [
+        649,
+        100
+      ],
+      [
+        1272,
+        865
+      ]
+    ],
+    "note": "Apex of dashed outline is near the top title. Visible vertices approximate the truncated pyramid by a triangle."
+  },
+  "drawn_boxes": [
+    [
+      322,
+      243,
+      577,
+      413
+    ],
+    [
+      387,
+      374,
+      678,
+      564
+    ],
+    [
+      348,
+      460,
+      750,
+      725
+    ]
+  ],
+  "line23": [
+    [
+      412,
+      510
+    ],
+    [
+      641,
+      332
+    ],
+    [
+      870,
+      467
+    ]
+  ],
+  "tests": {
+    "colors": "Index pixels by nearest median color along the two bars. Mark invalid pixels over distance 60 on an RGB 0 to 255 scale. Compare inferred values against simple red-minus-blue intensity.",
+    "smoothing": "Detect negative dependence in first differences in each direction at lags 8 to 95, excluding endpoints, rectangular annotations and poor matches. Try derivative steps 1,3 and 5. Also use the uncalibrated red minus blue contrast. Split into four nonoverlapping quadrants to see if a single patch drives the effect. The prior gives lags 52 and 18. Compare each with neighboring lags and test whether scaled copies predict the lags in close views. Do not infer unique processing, propagation or a point response from smoothness.",
+    "zoom": "Match Fig. 25 to 27 to the published boxes in Fig. 24b. Start from graphically identified boxes, optimize independent affine scaling and translation near each box on alternate depth bands and score on the remaining bands. Compare flipped maps and neighboring regions. A match is similarity of displayed images only.",
+    "air": "Scale from the left overlay to the full right panel by proportional coordinates. Check with a small translation search on edges after removing broad gradients, referencing no chambers. Measure color above the faces, within the visible or ideal pyramid, and below its base. These are display values on a 0 to 1 bar, not decibels or a void probability.",
+    "echo": "Read mean and median gray in Fig. 23a along perpendicular bands excluding the yellow stroke. Normalize progress over both arms separately using equal halves. Also parameterize by cumulative distance. Compare Fig. 24b column means and column variation against gray level in direct and reversed order. North points left in Fig. 23 and right in Fig. 24. The reversed trace is primary. Report detrended, one-face and displaced-line comparisons separately.",
+    "claim": "Check all raster comparisons. The printed resolution, graphic smoothing width, wall geometry, and actual resolving power are four separate quantities."
+  }
+}

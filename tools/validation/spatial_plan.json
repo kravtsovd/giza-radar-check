@@ -1,0 +1,14 @@
+{
+  "title": "How much of any second-trial result follows the map?",
+  "time": "2026-12-12T12:23:50Z",
+  "primary": "https://github.com/kravtsovd/giza-radar-check/issues/2",
+  "role": "Secondary diagnostics, decided with the anonymous coordinates, number of buildings and radar supports visible, while measurement was running. No label, score or forecast of the new trial has been opened. These tests cannot change or replace the original decision.",
+  "main_sha256": "94e14cb3a86a4d8269e1a3865d8263590ec8ce2b7fdf15faa590bcea05f2faef",
+  "targets_sha256": "45cf00c5c66c6505013c46c62c6ecb1375c3ccc7fcb8e96f682e6b278579574f",
+  "input": "Use judge.py score rows after unsealing. Distances are inverse WGS84 distances. Each new shaft has an 8 m radius. The signed 25 m stand-in applies to losses and ranks. Missing predictions count as misses.",
+  "isolation": "Report all shafts, openings farther than 16 m from every other mouth, and openings farther than 16 m from every other building, including the two complementary subsets. Also report shafts whose two geographic decoys are both farther than 16 m from any original mouth. Without more than two members omit correlations. Keep all rows in the main trial.",
+  "thinning": "For each of 2,048 random permutations of the anonymous IDs (sorted inputs, NumPy default_rng(12122026)), keep the first opening. Then keep new openings if a different building and farther than 16 m from every retained point. Use the same sets for all comparisons. Repeat for separations above 32 m. Describe the 10th, 50th and 90th percentiles and signs over sets. These sets overlap. They are neither independent samples nor uncertainty intervals.",
+  "measures": "Group-balanced mean absolute error, raw Spearman correlation, hit share within 3 m and mean loss advantage over the average of the two shifted controls. Give north and south separately. For each subgroup, the benchmark remains the one for the full trial, excluding the target building.",
+  "map_only": "Prior to interpretation compare signed estimates with a location-only reference. Leave out the entire target building, take each other building's median reference depth and its minimum distance from the target opening to a member. Predict the median of the nearest five building medians, then repeat excluding buildings within 16 m. The baseline uses the other labels only to assess the forecast. No fit is transferred back into it.",
+  "gradient": "Take Spearman residuals after linearly projecting each rank on survey-area indicators, local easting and northing, then repeat with surface model height. Compare the controls as well. Repeat the prespecified restricted 19,999 permutations with the same index sequence to describe ordering after removing these trends. There are no new pass criteria. No physical depth calibration from coordinates is assumed."
+}

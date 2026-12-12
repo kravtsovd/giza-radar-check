@@ -1,0 +1,82 @@
+{
+  "task": "Does a common 22-position offset transfer? How specific are the displayed shapes to an absolute depth?",
+  "known": "This is a retrospective follow-up. The P8 and P1 plates and X50 previews have been seen. First-three circle centers differ from X33 placement by about -22 positions. On P8, raw screen means at this offset give the strongest horizontal match of the original 137 horizontal starts. X50 range-only and Dec 4 look different. These comparisons cannot validate an unseen acquisition.",
+  "sources": [
+    "https://www.flickr.com/photos/manu_seyfzadeh/55673984143",
+    "https://www.flickr.com/photos/manu_seyfzadeh/55672882447",
+    "https://www.flickr.com/photos/manu_seyfzadeh/55674531559",
+    "https://www.flickr.com/photos/manu_seyfzadeh/55689472546",
+    "https://archaeologicalrescue.org/wp-content/uploads/2026/11/F2.jpg",
+    "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAdeGIgH_eYz"
+  ],
+  "plates": [
+    [
+      "X33-P8",
+      19,
+      116,
+      1596,
+      118,
+      1368,
+      -0.5,
+      148.5,
+      100,
+      "B"
+    ],
+    [
+      "X33-P1",
+      18,
+      116,
+      1596,
+      118,
+      1368,
+      -0.5,
+      148.5,
+      100,
+      "B"
+    ],
+    [
+      "X33-short",
+      "55672882447",
+      31.5,
+      953,
+      47,
+      380,
+      -0.5,
+      148.5,
+      50,
+      "B"
+    ],
+    [
+      "X50-range",
+      "55674531559",
+      33,
+      1014,
+      6,
+      670,
+      0,
+      148,
+      100,
+      "A"
+    ],
+    [
+      "X50-Dec4",
+      "55689472546",
+      55.5,
+      869,
+      128,
+      440,
+      -0.5,
+      148.5,
+      50,
+      "A"
+    ]
+  ],
+  "procedures": "Convert the displayed color to a fraction of the magma scale at a screen resolution of 0.25 m. A blue/black screen does not prove there was no physical return. Reject neutral grey/white overprint and near-black JPEG artifacts, report small changes to threshold 6, 12, 18, 24. For each plot use B for X33, A for X50, also C for both. Use unweighted mean within each level then mean between levels. Report individual levels, absolute position, minus 22, plus 0, and best of all allowed horizontal positions. Also shift in z by 0.5 m steps where all levels fit, leaving a gap of 3 m from zero. Report depth ranks after optimizing position again at every depth and at fixed position for both offsets. Emphasize position 0 for X50 and minus 22 for X33. An overall match requires top 5 percent horizontally, top 5 percent vertically after horizontal search and every level above the median at its printed depth. Require both sensors separately. Scores and ranks are conditional and dependent.",
+  "geometry": "Evaluate if a 2D line-of-sight projection of positions with constant surface height error can reproduce 22 m at X33. Use the published bearings (X33 heading 348.9 degrees, X50 190.2, both right-looking), angles 20.81 and 35.48 and the GCF5-GCF6 direction. Model only, not a claim about X-band propagation in stone. Check a literal depth error per level as well. The actual X33 per-pixel transformation and digital heights are unavailable. Fitting a constant on X33 then applying its signed X50 counterpart is an additional control.",
+  "locked": "2026-12-12 08:19:32 UTC",
+  "hashes": {
+    "55672882447": "ff9a9f8d1f262dd911de19b9af0a937b1bac322bc84ee6d105e936ffd8253e0f",
+    "55674531559": "c900e15dafad216f1c0e112ce70a1179a4c7d1f23bea4bf6d216500d43284c13",
+    "55689472546": "a2628c87ea7940aca07e8cba3e2722195d1732f205fd7fafe2a366b737b08638"
+  }
+}

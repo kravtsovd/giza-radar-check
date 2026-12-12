@@ -1,0 +1,102 @@
+{
+  "study": "Visibility of four drawn spaces in the printed Figure 24.",
+  "asof": "2026-12-12 09:30:52 UTC",
+  "status": "Post publication audit. The reference comparison and the large-scale field were seen. No numerical chamber contrast has been computed. Do not call this an independent blind test.",
+  "inputs": [
+    "khufu_plan.json",
+    "pdf_results.json",
+    "section_results.json",
+    "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#immagini",
+    "https://www.mdpi.com/2072-4292/14/20/5231"
+  ],
+  "geometry": "Read from the original image in PDF p. 24, Figure 24a. These pixel polygons follow the schematic. The 50 m ruler spans 274 px. Rooms exclude much of the wall thickness. The Grand Gallery is confined to a central segment. No dimensions of held-out shafts are used.",
+  "polygons": {
+    "King": [
+      [
+        582,
+        598
+      ],
+      [
+        608,
+        598
+      ],
+      [
+        608,
+        626
+      ],
+      [
+        582,
+        626
+      ]
+    ],
+    "Queen": [
+      [
+        639,
+        725
+      ],
+      [
+        653,
+        716
+      ],
+      [
+        666,
+        725
+      ],
+      [
+        666,
+        748
+      ],
+      [
+        639,
+        748
+      ]
+    ],
+    "Gallery": [
+      [
+        697,
+        607
+      ],
+      [
+        829,
+        671
+      ],
+      [
+        829,
+        715
+      ],
+      [
+        697,
+        651
+      ]
+    ],
+    "Subterranean": [
+      [
+        624,
+        1015
+      ],
+      [
+        668,
+        1015
+      ],
+      [
+        668,
+        1028
+      ],
+      [
+        647,
+        1028
+      ],
+      [
+        647,
+        1035
+      ],
+      [
+        624,
+        1035
+      ]
+    ]
+  },
+  "registration": "Parameterize a four-coordinate rectangle mapping all of 24b to 24a. Use the full 24a image as a starting point. Allow up to 90 px difference per edge. Search for agreement on background color after removing a broad local mean and clipping bright edges. Exclude neighborhoods of every room. Fit on alternating 40 px strips. Check the remaining strips. Require higher bandpass agreement than identity by 0.10 and higher than a mirror. If neither, retain direct whole-panel projection as the only interpretable mapping. Include direct and best translated alignment from section.py as sensitivities. Inspect a ±4 pixel reading shift in each axis.",
+  "contrast": "Report mean display level over each polygon and under vertical translations 8 m up and down. Lower than both scores as a colder area. The test is descriptive. Count competitors with greater or equal difference from the mean of two neighbors. Also count using the minimum neighbor minus target. Test 24 translations at dx,dy in -2..2 times 4 m with 0,0 removed. At 8 m the subchamber lower edge can leave the frame. Use no extrapolation and report coverage. Keep any comparison with at least 75% of polygon samples inside both bounds and validity mask. Report others as missing. Recheck after excluding red outlines and fill their pixels only as a separate diagnostic. Strength, shape and unit of a void response remain unresolved.",
+  "sensitivity": "Also inspect 2 and 6 m translation spacings, 6 or 10 m band separations, offsets and nearest-color handling. Do not convert displayed intensities to decibels. This is a separate assessment of the published graphic. The earlier author's settings are not fully specified."
+}

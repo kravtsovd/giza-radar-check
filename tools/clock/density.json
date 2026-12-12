@@ -1,0 +1,3040 @@
+{
+ "plan": "0e3e23d9d8caece201b95293934f58add9ca514b8c9c156a4e612c46c0ea46fc",
+ "source": "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7656982679",
+ "code": "0572729c85af5ea0a4a3eda600e462ad104279073159c52a86f766a5d5944d07",
+ "summary": {
+  "eight": 0,
+  "ninety_six": 8,
+  "higher_R2": 8,
+  "passes": true,
+  "median_R2": [
+   0.33882835951351903,
+   0.9070425135723337
+  ],
+  "subsets": [
+   {
+    "pulses": 8,
+    "passed": 0,
+    "total": 96,
+    "average_fit": 0.3813470872620611,
+    "average_stationary": 0.028102398672133346
+   },
+   {
+    "pulses": 12,
+    "passed": 1,
+    "total": 64,
+    "average_fit": 0.5088778354610055,
+    "average_stationary": 0.022721993447953063
+   },
+   {
+    "pulses": 16,
+    "passed": 4,
+    "total": 48,
+    "average_fit": 0.5792289612658446,
+    "average_stationary": 0.017827430280965346
+   },
+   {
+    "pulses": 24,
+    "passed": 13,
+    "total": 32,
+    "average_fit": 0.6821767468814717,
+    "average_stationary": 0.01321078146856465
+   },
+   {
+    "pulses": 32,
+    "passed": 16,
+    "total": 24,
+    "average_fit": 0.7450090397304474,
+    "average_stationary": 0.009853410619263066
+   },
+   {
+    "pulses": 48,
+    "passed": 16,
+    "total": 16,
+    "average_fit": 0.804987389452805,
+    "average_stationary": 0.009147472493861808
+   },
+   {
+    "pulses": 96,
+    "passed": 8,
+    "total": 8,
+    "average_fit": 0.9077771467556152,
+    "average_stationary": 0.004824703867474805
+   }
+  ],
+  "contrast": [
+   {
+    "db": 0,
+    "total": 64,
+    "passed": {
+     "8": 0,
+     "96": 0
+    }
+   },
+   {
+    "db": 6,
+    "total": 64,
+    "passed": {
+     "8": 0,
+     "96": 0
+    }
+   },
+   {
+    "db": 10,
+    "total": 64,
+    "passed": {
+     "8": 0,
+     "96": 1
+    }
+   },
+   {
+    "db": 14,
+    "total": 64,
+    "passed": {
+     "8": 0,
+     "96": 33
+    }
+   },
+   {
+    "db": 20,
+    "total": 64,
+    "passed": {
+     "8": 0,
+     "96": 64
+    }
+   },
+   {
+    "db": 30,
+    "total": 64,
+    "passed": {
+     "8": 62,
+     "96": 64
+    }
+   }
+  ],
+  "max_fft_error": 1.0004049207430432e-11
+ },
+ "blocks": [
+  {
+   "id": "capella-0-0",
+   "gain": 1.657697315545853,
+   "tx_origin": 7.687447786021872,
+   "groups": {
+    "8": {
+     "original": true,
+     "observed_median": 0.16576973155458574,
+     "primary": {
+      "amplitude_mm": 0.07939280029400238,
+      "R2": 0.33907201166170453,
+      "best_hz": 1.9750000000000014,
+      "within_width": true,
+      "coherence": 0.9972576664153716,
+      "expected_mm": 0.09602670180689178,
+      "stationary_mm": 0.03134662385472947,
+      "passes": false,
+      "historical": false,
+      "ray": 0.25820493057139265,
+      "fail_amp": false,
+      "fail_stationary": true,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "24dcc5fe7dfafe07bfdc6e85b1c416f22d2d4470c91cf5e00daf49e00f177e27",
+     "raw": "c80497642f1d1e82400df5ae07d760d9558389068463048d5c7588d5bbbf8427"
+    },
+    "96": {
+     "original": false,
+     "observed_median": 0.16709923184925218,
+     "primary": {
+      "amplitude_mm": 0.09449854262427528,
+      "R2": 0.91642639835731,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9964539358962875,
+      "expected_mm": 0.09666621227517955,
+      "stationary_mm": 0.0031506988142655182,
+      "passes": true,
+      "historical": true,
+      "ray": 0.2582082045350617,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "2ae62c932c7260e7966d60c0529a2db341b074966d3e0303527a6eed7720ff71",
+     "raw": "8ebf1fa25cf47439a958171ca02d26d0409d359cb892337ca909b0cbbef7fb38"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.4204968485494799,
+      0.6482788905702425,
+      0.345561320103979,
+      0.44092936043498276,
+      0.2745848680258317,
+      0.4072822647279767,
+      0.30192823199409957,
+      0.3647004141713871,
+      0.39241890689960457,
+      0.3811192132910771,
+      0.34317299170447013,
+      0.3029376166959039
+     ],
+     "stationary": [
+      0.010826488106488374,
+      0.03813230617987243,
+      0.014372988282114696,
+      0.025642043661524838,
+      0.01416081925542426,
+      0.027847525386341703,
+      0.024978929966872225,
+      0.015504057057364245,
+      0.028566975882529305,
+      0.020026101775585073,
+      0.022435770310323264,
+      0.012370714513944234
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 0,
+     "total": 8,
+     "R2": [
+      0.3165594051327554,
+      0.7730997505904387,
+      0.5827046536841665,
+      0.45699069454067176,
+      0.40462604678407255,
+      0.5030026463018235,
+      0.34163081389410777,
+      0.5145757570704097
+     ],
+     "stationary": [
+      0.023610015275601127,
+      0.02823325177261697,
+      0.014941680065351516,
+      0.003123402803849616,
+      0.015798152267347085,
+      0.022690077067115646,
+      0.02783295124992095,
+      0.017290429990027584
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 1,
+     "total": 6,
+     "R2": [
+      0.5235618323569101,
+      0.732241004112518,
+      0.5916249520254153,
+      0.6000092422474808,
+      0.5112027708790021,
+      0.5618642808999017
+     ],
+     "stationary": [
+      0.007652373286580938,
+      0.013358188733698073,
+      0.018276971774645278,
+      0.01197102626357901,
+      0.015091650423633333,
+      0.01640179299660667
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 1,
+     "total": 4,
+     "R2": [
+      0.6791668540862583,
+      0.7501021571323059,
+      0.6486415665256138,
+      0.6214250892404496
+     ],
+     "stationary": [
+      0.005126386498170398,
+      0.02026320267865259,
+      0.017700698486719634,
+      0.010456631322817413
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 3,
+     "total": 3,
+     "R2": [
+      0.7810621951291279,
+      0.8612421267767176,
+      0.7693039749076319
+     ],
+     "stationary": [
+      0.009379574918354363,
+      0.0018083529236762872,
+      0.002280502357718665
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.7869310332668447,
+      0.8302658905297067
+     ],
+     "stationary": [
+      0.011064172930175128,
+      0.004979852669759537
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.91642639835731
+     ],
+     "stationary": [
+      0.0031506988142655182
+     ]
+    }
+   ],
+   "contrast": {
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 5.058074964033839e-12,
+   "median_ratio": 1.0080201631636754,
+   "mean_time_difference_ms": 0.49190649131869435
+  },
+  {
+   "id": "capella-0-1",
+   "gain": 1.9520060361148808,
+   "tx_origin": 23.576309306355206,
+   "groups": {
+    "8": {
+     "original": true,
+     "observed_median": 0.19520060361148783,
+     "primary": {
+      "amplitude_mm": 0.12261091783177241,
+      "R2": 0.46828730159963683,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9977617225258327,
+      "expected_mm": 0.09602917836648973,
+      "stationary_mm": 0.027409105054365487,
+      "passes": false,
+      "historical": false,
+      "ray": 0.25829019092670197,
+      "fail_amp": false,
+      "fail_stationary": true,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "de6fa9fc42b249228c734e0ae3138051bafdf887df984a3d69e4cba07dcbc731",
+     "raw": "125b90a8e7c0b1977bcbcd704d341f4e65578ab401a3d000a9c27c0a091d12c2"
+    },
+    "96": {
+     "original": false,
+     "observed_median": 0.18402365487774042,
+     "primary": {
+      "amplitude_mm": 0.09011957599552425,
+      "R2": 0.8625775013454784,
+      "best_hz": 1.9750000000000014,
+      "within_width": true,
+      "coherence": 0.996697102649976,
+      "expected_mm": 0.0966682789092266,
+      "stationary_mm": 0.006421135021654049,
+      "passes": true,
+      "historical": true,
+      "ray": 0.25829327160628834,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "2a622d045fca2a02ab5f4ef153bfeb2dac3e17e024d22dc94cef049b63bb492a",
+     "raw": "75c08fb1a9740801ae0c3b823ca5a7004b933e0c9deacde9f2d41a480b18235f"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.3620342971682339,
+      0.3141487028327128,
+      0.2655147751381314,
+      0.4847579136048521,
+      0.4604246923676547,
+      0.3163969974858254,
+      0.32871642688767333,
+      0.593710468923826,
+      0.14362304037497597,
+      0.41852714896749754,
+      0.13742267425999477,
+      0.36066789860039994
+     ],
+     "stationary": [
+      0.04885161994716383,
+      0.02717290291948277,
+      0.018604740698012368,
+      0.023611429209262225,
+      0.04262029578490388,
+      0.02599053978358324,
+      0.006687247982955128,
+      0.04810859915033759,
+      0.04351979954568549,
+      0.016099104895820393,
+      0.0457310488523614,
+      0.053028777578179344
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 0,
+     "total": 8,
+     "R2": [
+      0.5540786801330363,
+      0.5761363379572059,
+      0.3900758101262809,
+      0.5994313957725443,
+      0.3152569074927727,
+      0.33191331132525703,
+      0.5014760086755907,
+      0.5468403099087304
+     ],
+     "stationary": [
+      0.003813967210652372,
+      0.01236365753407474,
+      0.02504073207966196,
+      0.031159081974133456,
+      0.024736142096410046,
+      0.030411750677526318,
+      0.02511882002744308,
+      0.007589076470634506
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 0,
+     "total": 6,
+     "R2": [
+      0.6975913150732254,
+      0.5961861526851064,
+      0.429183848054868,
+      0.5954932222877336,
+      0.532818518694509,
+      0.519570574211284
+     ],
+     "stationary": [
+      0.025776078644772313,
+      0.028937449874010125,
+      0.02993474532079084,
+      0.020436162670064536,
+      0.019086609562510477,
+      0.011785569221049364
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 1,
+     "total": 4,
+     "R2": [
+      0.545657484994011,
+      0.5165695936434924,
+      0.5457273923259313,
+      0.8303998564276804
+     ],
+     "stationary": [
+      0.01426480087047054,
+      0.011660899016767616,
+      0.018005559101921288,
+      0.016059833917274027
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 2,
+     "total": 3,
+     "R2": [
+      0.7637051909489724,
+      0.7827599621152874,
+      0.621384576413833
+     ],
+     "stationary": [
+      0.004152032390775439,
+      0.005590938526611317,
+      0.018436041770894095
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.706947235424226,
+      0.786031640536882
+     ],
+     "stationary": [
+      0.015517859110747755,
+      0.00311991888717684
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.8625775013454784
+     ],
+     "stationary": [
+      0.006421135021654049
+     ]
+    }
+   ],
+   "contrast": {
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 1,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       true,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 5.712155425842786e-12,
+   "median_ratio": 0.9427412183827405,
+   "mean_time_difference_ms": 0.49145658680416204
+  },
+  {
+   "id": "capella-1-0",
+   "gain": 1.6666003791176243,
+   "tx_origin": 7.876734416917706,
+   "groups": {
+    "8": {
+     "original": true,
+     "observed_median": 0.166660037911761,
+     "primary": {
+      "amplitude_mm": 0.09424831488377185,
+      "R2": 0.4395658394103227,
+      "best_hz": 1.9750000000000014,
+      "within_width": true,
+      "coherence": 0.9973262274046001,
+      "expected_mm": 0.09602567085751773,
+      "stationary_mm": 0.05717317350440628,
+      "passes": false,
+      "historical": false,
+      "ray": 0.25823150120768745,
+      "fail_amp": false,
+      "fail_stationary": true,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "2f1f3f68644f4b2fa2d2ac5ec170e68729e7a66d5fad40465f5b0ba7e7403899",
+     "raw": "8cde59a559c4a066f00a6769b7b872cd628975cc03f264b24997151eacab57c7"
+    },
+    "96": {
+     "original": false,
+     "observed_median": 0.17340164938049718,
+     "primary": {
+      "amplitude_mm": 0.09748927362708011,
+      "R2": 0.8892468631713247,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.996049016004634,
+      "expected_mm": 0.09666695734071873,
+      "stationary_mm": 0.006072380004715013,
+      "passes": true,
+      "historical": true,
+      "ray": 0.25823163481380845,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "0bfbc66dfa8697647a4ec440dc5022fa82466d2044033ee2c4280dca71f530e7",
+     "raw": "c1025ad2366bb4fb17006d19d5d4bc6c37024431d39c3815fa7c8aca5c370dd2"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.3172534941373335,
+      0.47130514058300155,
+      0.4391616044662181,
+      0.28222762816291125,
+      0.44259823034961976,
+      0.33028044314666294,
+      0.4388329397349032,
+      0.48535081249336975,
+      0.22304198033736578,
+      0.42585137690113084,
+      0.21817607183547993,
+      0.2517056969032496
+     ],
+     "stationary": [
+      0.00657400659247496,
+      0.048942976483191215,
+      0.032909114158282335,
+      0.0070018188687874655,
+      0.01563516777199666,
+      0.011037350232584136,
+      0.013989299410097024,
+      0.04193744014398085,
+      0.02135006477068007,
+      0.03215970358273936,
+      0.019828434504931665,
+      0.03863908624960617
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 1,
+     "total": 8,
+     "R2": [
+      0.6088537955378434,
+      0.4289557475287852,
+      0.4163268686853627,
+      0.5042519629856784,
+      0.28677885913321954,
+      0.6647367827585667,
+      0.7193781501495136,
+      0.5279942801376869
+     ],
+     "stationary": [
+      0.010445666701286433,
+      0.042209050604838504,
+      0.026553282040281977,
+      0.008458113315728981,
+      0.0153118611604367,
+      0.022105147137823234,
+      0.02226931769757671,
+      0.006805610770777357
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 1,
+     "total": 6,
+     "R2": [
+      0.6475171948848478,
+      0.7080017661046463,
+      0.535262047033404,
+      0.5351405624474459,
+      0.48760529996350443,
+      0.43812521254278736
+     ],
+     "stationary": [
+      0.008696479216249567,
+      0.00951381944607528,
+      0.008903729727697192,
+      0.016243051457048078,
+      0.0071896017300982175,
+      0.018301313055843316
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 2,
+     "total": 4,
+     "R2": [
+      0.6448499005892776,
+      0.7013264042731073,
+      0.7490443177810551,
+      0.6896752434955247
+     ],
+     "stationary": [
+      0.005941426076130686,
+      0.021628121970705017,
+      0.007371912499020608,
+      0.001076778195879699
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 2,
+     "total": 3,
+     "R2": [
+      0.6847370260705885,
+      0.7497316489382402,
+      0.7899754986026128
+     ],
+     "stationary": [
+      0.004953843946770528,
+      0.004722016332246988,
+      0.014501842555048923
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.8264614076744083,
+      0.8258202382276938
+     ],
+     "stationary": [
+      0.0015038777554915769,
+      0.010196448143028013
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.8892468631713247
+     ],
+     "stationary": [
+      0.006072380004715013
+     ]
+    }
+   ],
+   "contrast": {
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 1,
+      "phase_mask": [
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 3.2652330107217434e-12,
+   "median_ratio": 1.0404512776620485,
+   "mean_time_difference_ms": 0.4393814756937786
+  },
+  {
+   "id": "capella-1-1",
+   "gain": 2.292805497142316,
+   "tx_origin": 24.265638747438537,
+   "groups": {
+    "8": {
+     "original": true,
+     "observed_median": 0.22928054971423134,
+     "primary": {
+      "amplitude_mm": 0.06579156918817264,
+      "R2": 0.18612080963573197,
+      "best_hz": 1.5250000000000008,
+      "within_width": false,
+      "coherence": 0.997160796782737,
+      "expected_mm": 0.0960297187903403,
+      "stationary_mm": 0.030655775549830244,
+      "passes": false,
+      "historical": false,
+      "ray": 0.25836166517673054,
+      "fail_amp": true,
+      "fail_stationary": true,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "291c302c659a2fd8eea75990379ec5cac070885b370a8e7a090fd2685ec314ba",
+     "raw": "da2d88fe6d08c8d2244d029c0c2e480fd0a86feafb0f51f370d41d6d2ba4fb40"
+    },
+    "96": {
+     "original": false,
+     "observed_median": 0.22258816027065714,
+     "primary": {
+      "amplitude_mm": 0.09529314402970937,
+      "R2": 0.9471294149991063,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9963091799781287,
+      "expected_mm": 0.0966703523018852,
+      "stationary_mm": 0.0037092138671131307,
+      "passes": true,
+      "historical": true,
+      "ray": 0.25836154405306533,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "8172ebd4346503924a58166340c7ce309beb693b38b63069faa738279ec0ca8c",
+     "raw": "a2595041d94b5079a213d3ce9268b9df4190d3232f456484525f0f3d7f9102be"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.29525421155990395,
+      0.540593557884087,
+      0.44328304620015946,
+      0.3533246900018534,
+      0.29156017641772425,
+      0.4352796273796157,
+      0.24707533953758865,
+      0.5161106284456981,
+      0.3486178773076416,
+      0.3754433599841944,
+      0.376788241027065,
+      0.13066223334110505
+     ],
+     "stationary": [
+      0.045561868786440404,
+      0.04951152260204887,
+      0.01804947526173637,
+      0.014032193468720528,
+      0.012981213167841758,
+      0.03155198694131246,
+      0.02723610893329198,
+      0.027846564395963825,
+      0.038605064260467406,
+      0.021904782000613948,
+      0.030689894888459496,
+      0.053379009404960105
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 0,
+     "total": 8,
+     "R2": [
+      0.30259427513184944,
+      0.5263271690930493,
+      0.28715179723385154,
+      0.5433915948463859,
+      0.25850826992071285,
+      0.6191425855650734,
+      0.6724662606445322,
+      0.4747570122046134
+     ],
+     "stationary": [
+      0.036661543334691585,
+      0.022422959883335265,
+      0.0482562771084394,
+      0.007657947506255367,
+      0.02826602751545581,
+      0.026454515247914253,
+      0.06029167391970068,
+      0.00848851770529249
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 0,
+     "total": 6,
+     "R2": [
+      0.4806669678850993,
+      0.6335551256080566,
+      0.5727367176465483,
+      0.5631194114506238,
+      0.5014574089260817,
+      0.6224792380147506
+     ],
+     "stationary": [
+      0.032517681522408914,
+      0.027345025217528175,
+      0.029276230277607663,
+      0.00790451008992982,
+      0.010136245911445591,
+      0.012934818789707493
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 2,
+     "total": 4,
+     "R2": [
+      0.5963866997033525,
+      0.7085469452207789,
+      0.6960513072872064,
+      0.7560248867920685
+     ],
+     "stationary": [
+      0.03161207995809825,
+      0.018806035131268977,
+      0.008810025843834278,
+      0.0024530320246396
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 2,
+     "total": 3,
+     "R2": [
+      0.6875328978232638,
+      0.730604940530682,
+      0.78877135547832
+     ],
+     "stationary": [
+      0.018976904334641467,
+      0.017603071471461333,
+      0.008161020020235095
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.7282771030263664,
+      0.7997154259606782
+     ],
+     "stationary": [
+      0.01955919414330325,
+      0.01031838668568742
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.9471294149991063
+     ],
+     "stationary": [
+      0.0037092138671131307
+     ]
+    }
+   ],
+   "contrast": {
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 6,
+      "phase_mask": [
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 2.1103176838615598e-12,
+   "median_ratio": 0.9708113511943538,
+   "mean_time_difference_ms": 0.4391133107688461
+  },
+  {
+   "id": "capella-dense-0-0",
+   "gain": 1.6747288267848328,
+   "tx_origin": 12.774432804903816,
+   "groups": {
+    "96": {
+     "original": true,
+     "observed_median": 0.16747288267847915,
+     "primary": {
+      "amplitude_mm": 0.09907620317727622,
+      "R2": 0.9017088739086339,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9967477203218797,
+      "expected_mm": 0.09667958190014746,
+      "stationary_mm": 0.004343030746288785,
+      "passes": true,
+      "historical": true,
+      "ray": 0.25873252516335743,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "86b94f0cc18d96b88207fa8fdfb985880b50bb3638fe11b4871ae010aad59b58",
+     "raw": "0ceedbf3cc69056da6eb46a46df82bca22d664e103b28f082669dd021b591040"
+    },
+    "8": {
+     "original": false,
+     "observed_median": 0.17235817601600792,
+     "primary": {
+      "amplitude_mm": 0.08287714634223693,
+      "R2": 0.3385847073653335,
+      "best_hz": 1.9500000000000013,
+      "within_width": true,
+      "coherence": 0.9976649576316259,
+      "expected_mm": 0.09604150957674999,
+      "stationary_mm": 0.038742934387843896,
+      "passes": false,
+      "historical": false,
+      "ray": 0.2587295173609018,
+      "fail_amp": false,
+      "fail_stationary": true,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "8139f2cf4caf47e52e5686f411af587019b4fd3696ac705d7b608f0d1d2a1c4d",
+     "raw": "183bbd685cf38f262ffbbcf522d68f1017215e2bee0cc343294d3d48280f7b0a"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.3691563364230247,
+      0.40364250746092833,
+      0.48910758902267626,
+      0.3284861104147514,
+      0.36682105330926373,
+      0.4965000371415348,
+      0.584351701838646,
+      0.5949135252666798,
+      0.5352966800690848,
+      0.28246363247218786,
+      0.3478028244696295,
+      0.26107800039368145
+     ],
+     "stationary": [
+      0.044310296581161895,
+      0.030096518797404534,
+      0.02837580895864408,
+      0.03376012350286739,
+      0.009225204582366631,
+      0.056095255409091556,
+      0.031774699292158724,
+      0.0391936260706669,
+      0.045345106957466214,
+      0.0035756934118788162,
+      0.0236829447443892,
+      0.02778739106837344
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 0,
+     "total": 8,
+     "R2": [
+      0.6002978045566132,
+      0.4568400447557107,
+      0.6298412034895159,
+      0.6180077703412549,
+      0.3365115640409848,
+      0.6718526465615535,
+      0.6075395601864712,
+      0.3287341026634375
+     ],
+     "stationary": [
+      0.03178083614819073,
+      0.028317147507061984,
+      0.02441704405614253,
+      0.01880165450568257,
+      0.04497848664650897,
+      0.02871032385734468,
+      0.03282691571630988,
+      0.032313540432444714
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 0,
+     "total": 6,
+     "R2": [
+      0.6686730163859218,
+      0.6306667359146089,
+      0.6356620213987983,
+      0.42991137959221426,
+      0.6200295854495901,
+      0.5711341858661215
+     ],
+     "stationary": [
+      0.011670323392026257,
+      0.01559681828652649,
+      0.024793388084412515,
+      0.014089012089367187,
+      0.008016283679715313,
+      0.026032152141011577
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 2,
+     "total": 4,
+     "R2": [
+      0.5937636919421636,
+      0.7493970475908762,
+      0.74674452878989,
+      0.6770320400985268
+     ],
+     "stationary": [
+      0.007742342401402002,
+      0.024637163700715916,
+      0.023690011297458614,
+      0.005295160448463155
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 2,
+     "total": 3,
+     "R2": [
+      0.6930545070454668,
+      0.7419661343249198,
+      0.8187837671372118
+     ],
+     "stationary": [
+      0.007574759964213399,
+      0.0076290619019512085,
+      0.008643649476813927
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.8014541057865077,
+      0.8061257260659597
+     ],
+     "stationary": [
+      0.007969534894480582,
+      0.01217741276823223
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.9017088739086339
+     ],
+     "stationary": [
+      0.004343030746288785
+     ]
+    }
+   ],
+   "contrast": {
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 5,
+      "phase_mask": [
+       true,
+       false,
+       true,
+       true,
+       false,
+       false,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 7.942879815772344e-12,
+   "median_ratio": 1.0291706529403195,
+   "mean_time_difference_ms": -0.47180302777682925
+  },
+  {
+   "id": "capella-dense-0-1",
+   "gain": 1.9396698433502153,
+   "tx_origin": 28.67608711494201,
+   "groups": {
+    "96": {
+     "original": true,
+     "observed_median": 0.19396698433502163,
+     "primary": {
+      "amplitude_mm": 0.09586709622869656,
+      "R2": 0.9310430951184008,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9962432734152656,
+      "expected_mm": 0.09664420675906714,
+      "stationary_mm": 0.003053028049031277,
+      "passes": true,
+      "historical": true,
+      "ray": 0.25734092894485977,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "7f535fc6ad7f07a30b8636b83e0f2b1d02a5a88ad33e3d4fe5473abe2e66231c",
+     "raw": "caee85e798adbf3ecdbe47dbbad1cbead66b9369d8a23ce5a7eb2d1016616df2"
+    },
+    "8": {
+     "original": false,
+     "observed_median": 0.20369439734241762,
+     "primary": {
+      "amplitude_mm": 0.1263804407691113,
+      "R2": 0.4826666688128497,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9974461770907758,
+      "expected_mm": 0.095999818107618,
+      "stationary_mm": 0.0331834664139612,
+      "passes": false,
+      "historical": false,
+      "ray": 0.2573393753102597,
+      "fail_amp": true,
+      "fail_stationary": true,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "2a0cdbc9b040cd8155471bba836ace13355a1c1e81a6a87cb402c17b0397fe0a",
+     "raw": "d6d325ef85d16cdf6bc080bfe7b7bdbe1ac9b6c6c04dd876384e3dc88b8b711f"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.2731750534182563,
+      0.3195974532743202,
+      0.3866236731742766,
+      0.3007489965629204,
+      0.5166623187279005,
+      0.2863005294849321,
+      0.5221192737715359,
+      0.2814067027380983,
+      0.3304595632690809,
+      0.5040040629440643,
+      0.44209593557726945,
+      0.3437596548530043
+     ],
+     "stationary": [
+      0.01703813096697015,
+      0.016589914689382885,
+      0.014520130829456024,
+      0.026553710987678017,
+      0.020153986580472048,
+      0.03344651392119126,
+      0.04952144461157749,
+      0.03223536005333662,
+      0.018071707674445013,
+      0.02226850800864482,
+      0.02703243342771445,
+      0.003980178536126488
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 0,
+     "total": 8,
+     "R2": [
+      0.4298821023189615,
+      0.6154609986818916,
+      0.464238065598207,
+      0.5333813495507891,
+      0.6783873297591618,
+      0.45934324234743473,
+      0.6919461393790546,
+      0.590047950745882
+     ],
+     "stationary": [
+      0.0077970917255332645,
+      0.0055949628425161655,
+      0.011712134510022457,
+      0.033748215486404,
+      0.019292936512974382,
+      0.01948529548184687,
+      0.014976140228976564,
+      0.012826200729112473
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 2,
+     "total": 6,
+     "R2": [
+      0.7105461146588501,
+      0.5670375619892218,
+      0.7027449431271927,
+      0.6230920972386464,
+      0.6413179123046028,
+      0.57490068935461
+     ],
+     "stationary": [
+      0.023512715017437336,
+      0.014366549119462346,
+      0.013958204624804033,
+      0.018177714241934307,
+      0.010444261338632322,
+      0.017313335449424695
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 2,
+     "total": 4,
+     "R2": [
+      0.7280602215775736,
+      0.6906720765621756,
+      0.7720232555527611,
+      0.6607413794061716
+     ],
+     "stationary": [
+      0.008528254601489264,
+      0.010500509340609442,
+      0.004661096660111163,
+      0.01679434336110509
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 3,
+     "total": 3,
+     "R2": [
+      0.8272942786172363,
+      0.733961049941906,
+      0.7633948844616852
+     ],
+     "stationary": [
+      0.011264050105653662,
+      0.01231562942345118,
+      0.00441066134390117
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.90151683096884,
+      0.8269507861641592
+     ],
+     "stationary": [
+      0.0034454298152443246,
+      0.006541339146990573
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.9310430951184008
+     ],
+     "stationary": [
+      0.003053028049031277
+     ]
+    }
+   ],
+   "contrast": {
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 3,
+      "phase_mask": [
+       true,
+       false,
+       false,
+       true,
+       true,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 1.0004049207430432e-11,
+   "median_ratio": 1.0501498388539914,
+   "mean_time_difference_ms": -0.47407273263644356
+  },
+  {
+   "id": "capella-dense-1-0",
+   "gain": 1.5565634284287089,
+   "tx_origin": 13.124653515632984,
+   "groups": {
+    "96": {
+     "original": true,
+     "observed_median": 0.15565634284287183,
+     "primary": {
+      "amplitude_mm": 0.1015254904615805,
+      "R2": 0.9069485432743167,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9966631290977406,
+      "expected_mm": 0.0966837781599593,
+      "stationary_mm": 0.006562350080369396,
+      "passes": true,
+      "historical": true,
+      "ray": 0.2589034478275642,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "c4ff3d7cf1fa7d463541a57bc7b63ba6a0593e235b0c7ebebcc65715e6209307",
+     "raw": "7d23493bb8ace30afeeafc5bbad6651cc3a3ff2dd1ab6550fa3fe7daf2f92357"
+    },
+    "8": {
+     "original": false,
+     "observed_median": 0.15079752993929033,
+     "primary": {
+      "amplitude_mm": 0.07995244867780393,
+      "R2": 0.29869244905363557,
+      "best_hz": 2.0000000000000013,
+      "within_width": true,
+      "coherence": 0.9974411197498854,
+      "expected_mm": 0.0960423509052997,
+      "stationary_mm": 0.016253291135824837,
+      "passes": false,
+      "historical": false,
+      "ray": 0.25890733906506236,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "cce77fe492670da16f1a19f05a4b1ffd806b005645cf6f4facecdaf47aca7354",
+     "raw": "5a0605a5d0459167e895f3b455405541d4990243f02c8c77eba125ead220722e"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.38176674089358265,
+      0.36439291704336707,
+      0.49182035038134453,
+      0.591995358973406,
+      0.3671470611043499,
+      0.505652381527544,
+      0.4643377681510851,
+      0.6492308272026233,
+      0.5038265215989214,
+      0.46653277954557026,
+      0.09447968329512424,
+      0.3384255547936196
+     ],
+     "stationary": [
+      0.018727899819048766,
+      0.009420181884240075,
+      0.030886769544430717,
+      0.04178283738674013,
+      0.013912231001536622,
+      0.022710316436950064,
+      0.014185879694875107,
+      0.04354106967686184,
+      0.0255521148049469,
+      0.02669941303517628,
+      0.047298456793814024,
+      0.03633680756342366
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 0,
+     "total": 8,
+     "R2": [
+      0.6176527955487161,
+      0.5264629264323744,
+      0.4898124469269153,
+      0.6943223458634289,
+      0.4641880918218907,
+      0.3523280604068495,
+      0.5518010679204441,
+      0.5253352576316701
+     ],
+     "stationary": [
+      0.025135094618778706,
+      0.012826086448535768,
+      0.017961888411778693,
+      0.02518382275876354,
+      0.00888221653139892,
+      0.039632145551672465,
+      0.0032026919397186216,
+      0.0434214675606509
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 0,
+     "total": 6,
+     "R2": [
+      0.6220479330180332,
+      0.672629769438611,
+      0.615555158938822,
+      0.6853765816164572,
+      0.3546997792160461,
+      0.5773706520978734
+     ],
+     "stationary": [
+      0.015115565710996141,
+      0.019239005029445908,
+      0.025906678903890267,
+      0.028560381583342908,
+      0.028980302703254898,
+      0.027409914519714522
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 1,
+     "total": 4,
+     "R2": [
+      0.7096443312452362,
+      0.6274983666041442,
+      0.6288496239033802,
+      0.7472369703322954
+     ],
+     "stationary": [
+      0.008749424078464926,
+      0.012972303414790956,
+      0.010012011543466742,
+      0.029950979897703116
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 2,
+     "total": 3,
+     "R2": [
+      0.7489462631931927,
+      0.6598890249651377,
+      0.8340058237355359
+     ],
+     "stationary": [
+      0.014391457104369197,
+      0.00669813883793624,
+      0.009895517522838666
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.8217864446000054,
+      0.8132808793242748
+     ],
+     "stationary": [
+      0.009194216805553442,
+      0.01941016735959606
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.9069485432743167
+     ],
+     "stationary": [
+      0.006562350080369396
+     ]
+    }
+   ],
+   "contrast": {
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 1,
+      "phase_mask": [
+       false,
+       false,
+       true,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 6,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       false,
+       false,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 2.0381583919870886e-12,
+   "median_ratio": 0.968784998960908,
+   "mean_time_difference_ms": -0.45608929861096215
+  },
+  {
+   "id": "capella-dense-1-1",
+   "gain": 1.7629811472664452,
+   "tx_origin": 29.529871470757982,
+   "groups": {
+    "96": {
+     "original": true,
+     "observed_median": 0.17629811472664592,
+     "primary": {
+      "amplitude_mm": 0.10041533348013418,
+      "R2": 0.9071364838703507,
+      "best_hz": 2.0250000000000012,
+      "within_width": true,
+      "coherence": 0.9965816738463265,
+      "expected_mm": 0.09663958298930808,
+      "stationary_mm": 0.005285794356361278,
+      "passes": true,
+      "historical": true,
+      "ray": 0.25716654726764304,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": false
+     },
+     "ids_sha256": "6fe57e054bcb22ac7053f8b9c5d6b6ebe0828e8b7c38288bbdce2652a159a8ed",
+     "raw": "62d99d870103f42bec1e1817d194c4b6e0dbd27594d3e83c7a5ded5fbc125a58"
+    },
+    "8": {
+     "original": false,
+     "observed_median": 0.17641227878415078,
+     "primary": {
+      "amplitude_mm": 0.10116223068443556,
+      "R2": 0.2623591183375449,
+      "best_hz": 2.0750000000000015,
+      "within_width": true,
+      "coherence": 0.9972529504927121,
+      "expected_mm": 0.09598973557021794,
+      "stationary_mm": 0.004644488326609207,
+      "passes": false,
+      "historical": false,
+      "ray": 0.2571706390589502,
+      "fail_amp": false,
+      "fail_stationary": false,
+      "fail_coherence": false,
+      "fail_fit": true
+     },
+     "ids_sha256": "ff6f87b75fb896169f30e6dcf2056697b768a4df3759014463105630f276b30b",
+     "raw": "773c49b94f3fe0e80ee2142fe117b6cce1daf294ed5a7a67065bd58251381b8d"
+    }
+   },
+   "subsets": [
+    {
+     "n": 8,
+     "passed": 0,
+     "total": 12,
+     "R2": [
+      0.49385561595925653,
+      0.26911102267624265,
+      0.3337762754383926,
+      0.49133101470557483,
+      0.4382661128649997,
+      0.41851576410085545,
+      0.15619533149278308,
+      0.37194800916192683,
+      0.2260101516954054,
+      0.42432463370515483,
+      0.3508412880776335,
+      0.359829624772661
+     ],
+     "stationary": [
+      0.05878895909890016,
+      0.016601828314595335,
+      0.02842380131064306,
+      0.053901068222412356,
+      0.05977429428540778,
+      0.03892785871544987,
+      0.04390025964775748,
+      0.014706200984364754,
+      0.02942765084643842,
+      0.018663852761758866,
+      0.025227063981870322,
+      0.007553793442352446
+     ]
+    },
+    {
+     "n": 12,
+     "passed": 0,
+     "total": 8,
+     "R2": [
+      0.5088059730533672,
+      0.35178846395793706,
+      0.4442056695916671,
+      0.6623545693360775,
+      0.5112717853717064,
+      0.7009163531032705,
+      0.40792550536106564,
+      0.4966843412534604
+     ],
+     "stationary": [
+      0.02449731354312528,
+      0.03167728658125056,
+      0.003090896087523343,
+      0.03661644313639357,
+      0.03982812831765977,
+      0.035876409962828495,
+      0.02039625089206952,
+      0.011989811727573822
+     ]
+    },
+    {
+     "n": 16,
+     "passed": 0,
+     "total": 6,
+     "R2": [
+      0.5482134575144533,
+      0.5379343817514968,
+      0.45064063331307835,
+      0.750910747715405,
+      0.48471017163206265,
+      0.5101699651920717
+     ],
+     "stationary": [
+      0.027257598352621374,
+      0.008018800966836872,
+      0.006381646541343258,
+      0.029250935928219354,
+      0.020024450497571532,
+      0.013929490070765117
+     ]
+    },
+    {
+     "n": 24,
+     "passed": 2,
+     "total": 4,
+     "R2": [
+      0.6619396399652099,
+      0.7238699415988008,
+      0.676492484417466,
+      0.7560946011023089
+     ],
+     "stationary": [
+      0.014694517093038808,
+      0.007548781981278654,
+      0.008165578239056979,
+      0.01756510534254332
+     ]
+    },
+    {
+     "n": 32,
+     "passed": 0,
+     "total": 3,
+     "R2": [
+      0.7791789507585383,
+      0.6035738775458355,
+      0.6653569980687919
+     ],
+     "stationary": [
+      0.028195692621786856,
+      0.009123690058602875,
+      0.005773404952360707
+     ]
+    },
+    {
+     "n": 48,
+     "passed": 2,
+     "total": 2,
+     "R2": [
+      0.8071737715031753,
+      0.8110597121851518
+     ],
+     "stationary": [
+      0.005462078893885778,
+      0.005899669892436423
+     ]
+    },
+    {
+     "n": 96,
+     "passed": 1,
+     "total": 1,
+     "R2": [
+      0.9071364838703507
+     ],
+     "stationary": [
+      0.005285794356361278
+     ]
+    }
+   ],
+   "contrast": {
+    "96": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 1,
+      "phase_mask": [
+       true,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ],
+    "8": [
+     {
+      "db": 0,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 6,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 10,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 14,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 20,
+      "passed": 0,
+      "phase_mask": [
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false,
+       false
+      ]
+     },
+     {
+      "db": 30,
+      "passed": 8,
+      "phase_mask": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true,
+       true
+      ]
+     }
+    ]
+   },
+   "fft_max_error": 1.7216157590777447e-12,
+   "median_ratio": 1.0006475625543805,
+   "mean_time_difference_ms": -0.4589939652746011
+  }
+ ],
+ "note": "Changing pulse count also changes pulse placement and weighting. These positions share data. This controlled perturbation says nothing about whether any actual target moves."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Can eight drawn shaft axes enter two 80 m square roofs?",
+  "utc": "2026-12-12 11:12:58 UTC",
+  "status": "Geometric consistency check after inspecting the March slides, audio and distances between the marked points. The pairwise distances are known. Exhaustive partitions, optimal angle and error bounds have not been computed.",
+  "sources": {
+    "plan": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.13-PM.png",
+    "plan_sha256": "dbe1bf6879c49457028f30efc88ad9cae2eb41974a39b064467bfba15db1a9e9",
+    "release": "https://fightingmonarch.com/wp-content/uploads/2025/04/official-khafre-project-press-release.pdf#page=5",
+    "diameter": "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=10923s",
+    "procedure": "https://www.youtube.com/watch?v=5pw7Htm-dFs&t=3658s",
+    "baseline": "https://pdfs.petrieproject.com/cu31924012038927.pdf",
+    "section": "Petrie, Chapter VIII, section 66. Use 8474.9 inches for one idealized side of Khafre.",
+    "marks": "../khafre/protocol.json#/coordinates",
+    "marks_sha256": "996e49de16755848eb6de7b6e36f4b345f22c73b2edafb3308e0ebe4e15f7041"
+  },
+  "geometry": "Four-corner projective mapping of the green leader ends. Keep their locations as read by the earlier project. They point to visual features, not surveyed axes. Apply a roof sensitivity by mapping the visible intersection of the yellow diagonals (489,283 pixels) to the center, linearly on each triangle. This is a diagnostic for elevated features, not an assertion about the projection.",
+  "question": "If these points locate fixed vertical cylindrical axes, can each full 20 m horizontal cross-section fit through one of two faces of side 80 m? Give the claim every advantage. Each cube is level, each has its own free position and horizontal rotation. Cubes can even overlap. Allow all 127 unlabeled bipartitions of eight axes, both nonempty, also report the 35 four-plus-four partitions. Compare the long parallel rows alone, the two adjacent four-shaft groups, and the numerical optimum.",
+  "test": "Minimize the larger of the widths of the two rotated square bounds enclosing center points in each group. Both widths are maximized over points at fixed angle. Add one diameter to enclose entire circles. Independently report the centers-only test and the weaker condition of any contact, without interpreting a sufficient width as proof of real structures. Use exhaustive angle grid 0.01 degrees with analytic error at most max distance times half the angular step in radians. Check by a separate exact support-function algorithm.",
+  "robustness": "Show a lower bound for the pointwise lateral displacement needed, in metres and as a mean inclination over 648 m. Show limits for a free diameter at ratio 4 to 1, and for a fixed 80 m face. Report global rigid transformations, the alternate roof and a two-pixel digitization perturbation bound. A change in the physical map or an inclined shaft can remove an apparent inconsistency.",
+  "limits": "A conditional failure concerns the literal placement, axis mapping and full roof clearance jointly. The endpoints could drift, the sides could be wider or tilted, the legend approximate, or the shafts could connect by passageways. The drawing does not document that every mouth is centered on a green leader end or every cross-section passes entirely through a level square."
+}

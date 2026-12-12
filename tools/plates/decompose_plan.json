@@ -1,0 +1,18 @@
+{
+  "name": "Why the vertical dip moves in Figure 24b",
+  "known": "On the independently released valid pixels, global centering of vertical differences gives its most negative lag at 22. Subtracting each row pair's own mean gives 18. Horizontal differences prefer 52. Reported directions and the maps are known. The sizes of three contributions, spatial support and effect of partial row removal have not been computed here.",
+  "date": "2026-12-12",
+  "sources": [
+    "paired_plan.json",
+    "paired_results.json",
+    "paired_outlines_results.json",
+    "package24.json",
+    "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html",
+    "https://doi.org/10.3390/rs14205231",
+    "https://doi.org/10.3390/rs18162679"
+  ],
+  "test": "Use the independent field on its own fixed mask and the denominator at lag zero. Set X to first differences minus the global mean on valid transitions, zero elsewhere. Write X = H + M, where M is each transition's mean across valid points on that line, set to zero elsewhere. H is the within-line residual. Split the numerator into HH, MM and both cross terms. Report each divided by the same sum of X squared. Test whether the 18-versus-22 reversal in vertical differences is accounted for by MM alone. A positive answer requires the HH+MM sum to favor 22 over 18 and the MM contrast to be larger than the combined cross terms in magnitude. Confirm closure within 1e-10. Repeat for horizontal at 52 versus its next best lag. Report fractions of energy. Identify other minima over the original search windows.",
+  "stress": "Repeat after leaving out each of 12 nonoverlapping adjacent strips along the direction of measurement and another 12 across it. Recompute the global mean and the per-line means. Never delete and rejoin rows. Do not create new neighbors across the gap. Also subtract 0 to 100 percent of the transition-specific means in 0.05 increments on the full field. Report preferred lags. These are dependent perturbations of a single image.",
+  "test_input": "Validate both archived revisions using uncompressed member digests. Never import third-party code. Reproduce recorded registration and the 16 controlled contrasts on either package with no image or numerical field redistributed. If the archive changes, fail closed.",
+  "limits": "All distances are offsets in plotted pixels. Marks, resampling, masking and reconstruction can all affect them. No frequency, spatial resolution or acoustic wavelength follows solely from this decomposition."
+}

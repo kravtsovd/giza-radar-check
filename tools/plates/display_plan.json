@@ -1,0 +1,260 @@
+{
+  "study": "Can a reader recover the metric scale from the June 21, 2026 screen?",
+  "type": "Retrospective analysis. The slides were inspected. Coordinates and rules precede numerical comparison.",
+  "url": "https://www.youtube.com/watch?v=wH792ihvbhk",
+  "basis": "Native 1920 by 1080 AVC frames at 25 fps. Select the frame 0.8 seconds from the beginning of a three-second extraction, starting at the stated time. Numbers are pixel centers in the cropped slide, x right, y down from zero. No color or contrast enhancement. Slight encoding or time changes can shift results.",
+  "crop_origin": [
+    158,
+    152
+  ],
+  "order": "Polarimetric display, horizontal, vertical and oblique panels. Bounds left,top,right,bottom inclusive. The three lower plots have pixel labels. The upper right has manually transcribed metre labels. Each pair in ticks is a row and the nominal positive downward distance. Marker rows bound a circle drawn on the horizontal plot. Plate names refer to speech, not independently registered geography.",
+  "plates": [
+    {
+      "second": 8848,
+      "name": "Khafre",
+      "speech": [
+        8760,
+        8868
+      ],
+      "rgb": [
+        678,
+        23,
+        898,
+        329
+      ],
+      "panels": [
+        [
+          68,
+          372,
+          296,
+          685
+        ],
+        [
+          376,
+          371,
+          598,
+          685
+        ],
+        [
+          683,
+          369,
+          902,
+          685
+        ]
+      ],
+      "bar": [
+        621,
+        371,
+        686
+      ],
+      "ticks": [
+        [
+          28,
+          0
+        ],
+        [
+          173,
+          650
+        ],
+        [
+          312,
+          1200
+        ]
+      ],
+      "marks": {
+        "A": [
+          542,
+          583,
+          625
+        ],
+        "B": [
+          633,
+          662,
+          689
+        ]
+      }
+    },
+    {
+      "second": 8879,
+      "name": "Menkaure",
+      "speech": [
+        8856,
+        8904
+      ],
+      "rgb": [
+        682,
+        34,
+        910,
+        334
+      ],
+      "panels": [
+        [
+          51,
+          390,
+          292,
+          687
+        ],
+        [
+          362,
+          389,
+          600,
+          683
+        ],
+        [
+          682,
+          387,
+          917,
+          680
+        ]
+      ],
+      "bar": [
+        614,
+        389,
+        686
+      ],
+      "ticks": [
+        [
+          41,
+          0
+        ],
+        [
+          192,
+          650
+        ],
+        [
+          337,
+          1200
+        ]
+      ],
+      "marks": {}
+    },
+    {
+      "second": 9003,
+      "name": "Sphinx discussion, first slide",
+      "speech": [
+        9000,
+        9058
+      ],
+      "rgb": [
+        567,
+        46,
+        691,
+        317
+      ],
+      "panels": [
+        [
+          112,
+          383,
+          248,
+          671
+        ],
+        [
+          309,
+          382,
+          435,
+          671
+        ],
+        [
+          497,
+          382,
+          624,
+          671
+        ]
+      ],
+      "bar": [
+        448,
+        380,
+        672
+      ],
+      "ticks": [
+        [
+          49,
+          0
+        ],
+        [
+          185,
+          650
+        ],
+        [
+          316,
+          1200
+        ]
+      ],
+      "marks": {
+        "B": [
+          490,
+          535,
+          580
+        ],
+        "A": [
+          613,
+          643,
+          672
+        ]
+      }
+    }
+  ],
+  "comparison": "Read each color using median RGB from the middle of its slide's vertical bar, then nearest color. Compute normalized field similarity after cropping 2 percent from each border. Resample each plot onto a common 120 x 240 grid. Measure rank similarity, linear correlation, and residual correlation after removing a 5-grid-point Gaussian smooth. Also compare column flips and circular displacements outside +/-3 columns. Report all three pairings, bounds shifted by one pixel, and correlation to the composite brightness. A high correlation documents shared image structure. It cannot count independent acquisitions, nor identify how the images were formed.",
+  "scale": "Interpolate top and bottom labels, predict the middle label, and report discrepancy. Bounds under +/-2 px per label center are a reading diagnostic. For the circles transfer relative row position from the horizontal panel to the composite assuming the same full extent. Apply both endpoint and piecewise interpolation. Also anchor zero at the top of the image and 1200 at its bottom as a sensitivity check. This is conditional graphics arithmetic. There are no numerical per-voxel labels here.",
+  "spiral": {
+    "second": 8770,
+    "crop_origin": [
+      435,
+      342
+    ],
+    "panels": [
+      [
+        473,
+        27,
+        565,
+        354
+      ],
+      [
+        580,
+        29,
+        672,
+        354
+      ]
+    ],
+    "comment": "Panels d and e have a colored background and only e has ink loops. Estimate a median horizontal offset by matching their colors away from the drawing in the outer quarter on each side. Compare similarity inside and outside the center band, allowing no nonlinear warp. Test whether low channel maxima at the same spatial positions occur in d too. Do not try to recover physical morphology from this graphic. Check periodicity separately."
+  },
+  "geometry": {
+    "second": 11434,
+    "origin": [
+      168,
+      195
+    ],
+    "vertices": {
+      "left": [
+        149,
+        171
+      ],
+      "corner1": [
+        388,
+        201
+      ],
+      "upper": [
+        387,
+        252
+      ],
+      "cross": [
+        366,
+        275
+      ],
+      "lower": [
+        347,
+        300
+      ],
+      "corner2": [
+        347,
+        345
+      ],
+      "right": [
+        550,
+        366
+      ]
+    },
+    "labels": "A joins left and corner1, B right and corner2, C and D connect each corner to upper and lower, E and F reach the crossing, G and H join the crossing to left and right. Resolve acute angles from these drawn segments. Perturb both coordinates by at most three pixels, uniformly, seed 11586, 10000 draws. Bounds describe click sensitivity. No probability of a monument follows from these ratios."
+  },
+  "locked_utc": "2026-12-12 09:13:35 UTC"
+}

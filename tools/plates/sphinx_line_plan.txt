@@ -1,0 +1,74 @@
+# Registration plan
+
+Scope: public map JPEGs 25, 28 and 33 only. Verify their SHA-256 values against
+sphinx_plan.json. Use 28 as the reference. All coordinates are image pixels,
+with origin at the top left, x right and y down.
+
+1. Inspect the maps visually. Identify common, distributed map details.
+   Exclude foreground overlays and matches on ambiguous repeated features.
+   Use local grayscale template correlation around visually identified details,
+   if useful, to improve image-to-image correspondence. Freeze the control
+   points and a spatially distributed holdout subset before fitting or
+   calculating line geometry.
+2. Fit a similarity transform from each nonreference image to 28. Check
+   held-out errors in 28 pixels. Compare with an affine fit and leave-one-out
+   fits to check sensitivity. Prefer similarity when both models agree to
+   the scale of the holdout errors. State any extrapolation or weak support.
+3. Extract the red straight strokes from each source map with fixed color
+   masks and a fitted centerline. Determine the visible endpoints along that
+   line. After mapping to 28, order each segment by x (then y), report
+   endpoints, the smaller undirected pairwise angles, and intersections of
+   the infinite lines. For each intersection report signed fractions along
+   both segments, where 0 and 1 denote the two endpoints. Flag extensions and
+   poorly conditioned crossings. Compare the results across registration
+   models, omitted controls and plausible color thresholds. Treat these
+   ranges as sensitivity checks.
+4. Report the controls, held-out errors, hashes, provenance and limitations.
+   Draw conclusions only about the visible strokes on the maps.
+
+## Controls frozen after visual inspection
+
+The script constants record the reference pixel centers and fold assignment.
+The shared patches span architecture, terrain edges and tracks. The approximate
+template warps below come from visual landmark differences and can only
+initialize local searches. They are never used as registration estimates.
+For each frame, warp a grayscale reference patch around each control into the
+approximate source scale and orientation, then use normalized correlation in
+a bounded window. Repeat at two patch sizes as a sensitivity check. Fit
+nothing to holdouts. Report all controls and their correlations and errors,
+including weak matches. Treat the holdouts as spatial checks within the
+shared imagery. The images can share a basemap.
+
+Approximate reference-to-source Jacobians (x,y order):
+25 [[0.595, 0.002], [-0.003, 0.495]] with reference (1246,1064) at (2243,1761).
+33 [[1.277, 0.137], [-0.102, 1.176]] with reference (1246,1064) at (880,954).
+Search radii are 31 and 58 source pixels, respectively. Reference patch
+half-widths are 31 (primary) and 45 (sensitivity). Use source patch sizes
+scaled by the approximate Jacobian. Suppress the red overlay before correlation by inpainting strongly red pixels
+and their immediate neighbors inside each map panel. Retain correlation
+peaks near the search edge as diagnostics. If a fit
+is poor, inspect the controls and record any exclusions or changes.
+
+Primary fit controls (reference x,y):
+(1030,575), (1450,870), (1824,728), (2140,988), (2400,725),
+(1020,1475), (1425,1640), (1520,1995), (2440,1690).
+
+Holdouts (reference x,y):
+(1260,750), (1970,1255), (2570,1290), (1448,1760), (2400,1920).
+
+Check projected endpoint and intersection support against the fit-control
+convex hull. For a pairwise crossing, flag angles below 5 degrees and
+report the intersection sensitivity even when the angle threshold is met.
+
+Choose similarity only if its primary holdout RMS is at most 1.25 times
+the affine RMS. Use red minus green and red minus blue thresholds of
+75, 95 and 115 with a red channel floor of 150. Use 95 for the baseline.
+
+## Registration check before stroke measurement
+
+Both similarity fits were rejected by the fixed holdout rule. Retain the affine
+fits for stroke estimates and sensitivity ranges. Include similarity geometry
+only as a diagnostic of using the wrong map model. No controls were removed.
+With the larger window, one holdout on the right of frame 25 lands at the
+search border. Keep it in validation and flag that residual.
+

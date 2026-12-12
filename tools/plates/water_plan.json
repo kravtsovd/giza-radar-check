@@ -1,0 +1,57 @@
+{
+  "utc": "2026-12-12 17:28:29 UTC",
+  "source": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3195s",
+  "second": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3275s",
+  "context": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3295s",
+  "clip": [
+    3125,
+    3425
+  ],
+  "sha256": "ae0547491586659640194196f141799b6c507d7a45d183f04b0061fcaa0cee6e",
+  "ref_sha256": "35ec9f6d35329241e299802c9572495dcdc8e86bab49227ed74d9cfe60f3ba28",
+  "known": "Reference frames 3188 and 3285 and another download at 3274.8 have been inspected. Screen position and magnification change. Cues overlap. The cursor points near several color changes. The speaker expresses an opinion and reserves judgment on water inside the shafts.",
+  "samples": [
+    3180,
+    3210,
+    3260,
+    3290
+  ],
+  "interval": 0.2,
+  "timed_cues": [
+    {
+      "onset": 3195.04,
+      "following": 3198.559,
+      "end": 3201.2
+    },
+    {
+      "onset": 3275.2,
+      "following": 3280.64,
+      "end": 3284.24
+    }
+  ],
+  "registration": "Read heights relative to the 0 and -600 marks beside panel b in the 3188 s frame. Use these label centers as in relabel_plan. Use the high contrast part of the panel to estimate the transform at each time. Match at unit scale and approximately 1.12x. Require pattern correlation >=0.80. Freeze gesture estimates only where the pointer is actually over b. No shift adjustment based on an intended depth.",
+  "ticks": [
+    [
+      0,
+      351
+    ],
+    [
+      -600,
+      723.5
+    ]
+  ],
+  "panel": [
+    610,
+    342,
+    1058,
+    1012
+  ],
+  "template_box": [
+    621,
+    521,
+    1046,
+    743
+  ],
+  "tracking": "The cursor changes slightly in size and crosses different colors. Use a high pass template from (662,610) at 3188 s, a 4-way cross. Follow its center on the b plot, within 5 native px of the arrow tip. Require template score >=0.58 and at least 0.10 above the strongest other match >24 px away. Compare to a horizontal mirror. Check a sample visually. Report the caption interval and the shorter onset-to-next-cue interval separately. Report sensitivity to a +/-1s shift. Include trajectories through the following descent. A sweep is not one pick.",
+  "decision": "Give min, median and max display depth in both caption windows. For an explicitly repeatable visual reference require >=50% coverage for both onset windows, a span <=40 m in each and median difference <=20 m. Failing this rule cannot reject an aquifer or a structure. Check that any claimed shift in energy is actually in the displayed raster by measuring mean red minus blue for each row, reporting the largest reduction (compare adjacent 40 m means, and repeat at 20 m and 80 m) across the image and under the two gesture spans. Report distance to 648 m. Pixel display values after a color map are not calibrated seismic energy, depth or groundwater."
+}

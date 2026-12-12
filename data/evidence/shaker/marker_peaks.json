@@ -1,0 +1,145 @@
+{
+  "scope": "After scoring. Unweighted Lomb-Scargle on the red points and the fixed predictions, 0.10 Hz to the marker Nyquist rate by 0.01 Hz. The step is grid spacing. It is finer than the data resolution. The extra timing and sign search is exploratory.",
+  "training": {
+    "mean_normalized_rmse": 1.0010965310744935,
+    "worst_normalized_rmse": 1.214013905380692,
+    "worst_r": -0.06419039536534601,
+    "success": false,
+    "direction": false
+  },
+  "transfer": {
+    "mean_normalized_rmse": 1.198300346146917,
+    "worst_normalized_rmse": 1.5000418663210227,
+    "worst_r": -0.2228950598350004,
+    "success": false,
+    "direction": false
+  },
+  "tests": {
+    "2": {
+      "markers": 35,
+      "frequency_max_hz": 3.28,
+      "paper": {
+        "hz": 2.0,
+        "power_fraction": 0.799688247362516
+      },
+      "replay": {
+        "hz": 2.03,
+        "power_fraction": 0.7332868534305053
+      },
+      "gap_hz": 0.029999999999999805,
+      "r": -0.06419039536534601,
+      "rmse_ratio": 1.214013905380692,
+      "rms_ratio": 0.6271490070375829,
+      "best_free_r_lag_steps_reversed": [
+        -0.7303557197352392,
+        -3,
+        true
+      ]
+    },
+    "3": {
+      "markers": 33,
+      "frequency_max_hz": 2.82,
+      "paper": {
+        "hz": 1.99,
+        "power_fraction": 0.48011664857075725
+      },
+      "replay": {
+        "hz": 2.02,
+        "power_fraction": 0.644183148479877
+      },
+      "gap_hz": 0.030000000000000027,
+      "r": 0.6004307561880686,
+      "rmse_ratio": 0.8011079575447816,
+      "rms_ratio": 0.5525658147575456,
+      "best_free_r_lag_steps_reversed": [
+        0.6004307561880685,
+        0,
+        false
+      ]
+    },
+    "4": {
+      "markers": 71,
+      "frequency_max_hz": 2.22,
+      "paper": {
+        "hz": 2.01,
+        "power_fraction": 0.3219622354099584
+      },
+      "replay": {
+        "hz": 2.01,
+        "power_fraction": 0.12351740254303188
+      },
+      "gap_hz": 0.0,
+      "r": -0.2228950598350004,
+      "rmse_ratio": 1.0432751102403366,
+      "rms_ratio": 0.14872997073457128,
+      "best_free_r_lag_steps_reversed": [
+        -0.29534449950873015,
+        2,
+        false
+      ]
+    },
+    "5": {
+      "markers": 74,
+      "frequency_max_hz": 2.33,
+      "paper": {
+        "hz": 1.98,
+        "power_fraction": 0.18149780287344447
+      },
+      "replay": {
+        "hz": 2.29,
+        "power_fraction": 0.23940682622261744
+      },
+      "gap_hz": 0.31000000000000005,
+      "r": 0.4181366937843855,
+      "rmse_ratio": 0.988167730298007,
+      "rms_ratio": 0.029146002518833928,
+      "best_free_r_lag_steps_reversed": [
+        -0.4475190562326277,
+        -1,
+        false
+      ]
+    },
+    "8": {
+      "markers": 81,
+      "frequency_max_hz": 5.11,
+      "paper": {
+        "hz": 3.98,
+        "power_fraction": 0.19627737904527698
+      },
+      "replay": {
+        "hz": 1.43,
+        "power_fraction": 0.06613834556227859
+      },
+      "gap_hz": 2.55,
+      "r": -0.1857748610941093,
+      "rmse_ratio": 1.0515840618793921,
+      "rms_ratio": 0.18884673226817558,
+      "best_free_r_lag_steps_reversed": [
+        0.2682081404905298,
+        3,
+        false
+      ]
+    },
+    "9": {
+      "markers": 66,
+      "frequency_max_hz": 5.23,
+      "paper": {
+        "hz": 2.48,
+        "power_fraction": 0.25624619688970074
+      },
+      "replay": {
+        "hz": 2.48,
+        "power_fraction": 0.3290833342884013
+      },
+      "gap_hz": 0.0,
+      "r": -0.20771091400136343,
+      "rmse_ratio": 1.5000418663210227,
+      "rms_ratio": 0.9295091282556917,
+      "best_free_r_lag_steps_reversed": [
+        0.3092860497857575,
+        -2,
+        false
+      ]
+    }
+  }
+}

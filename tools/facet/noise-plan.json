@@ -1,0 +1,84 @@
+{
+  "utc": "2026-12-12 19:56:55 UTC",
+  "title": "Narrowband motion on the actual west-face test band",
+  "sources": {
+    "method": "See input.json for sources, script archive and fingerprints. See calibration-plan.json for the block operator and primary statistical rule.",
+    "results": {
+      "url": "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/PASSO3_RISULTATI.md",
+      "sha256": "1be82a36b14c1a23d7aac6f499b94b93d13985e8d6525aa8bb4725ae9c256fd9"
+    },
+    "generator": "codice/passo2zd_cheope.py in codice_cphd_capella.zip",
+    "generator_sha256": "fe66aabf1c45d72a4c4d986d3181467d3f596de145c77692613eb86c87802a2d",
+    "reference_table_sha256": "37b28a96d6f49a91e3635f9d7b742ecfd0b2c923e1a9b6d337f8af80470f01a5",
+    "old_step_2_seal": {
+      "sha256": "8540dd236c0784e6eebdb57937794985b2daff73e76326d136db06c288042876",
+      "url": "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/SIGILLO2.json"
+    }
+  },
+  "previous": "We have already seen the original off-band windows and the fixed-tone response. The trial asks how the off-band noise calibration translates to in-band motion on the reconstructed tile. It is a retrospective study of sensitivity, not a new observation. Retain the same signal definition S+(m-1)R, fixed gamma, all four north strips, weights rebuilt after each perturbation, 2054 blocks, actual positive sign and control windows. Compare with mS and stripwise ramp as sensitivity analyses.",
+  "noise": "f grid from 0.05 to below 12 in steps of 1/(8 N dt). Unit-rms realizations from real part of a complex Gaussian series with response 1/(f0^2-f^2+i f0 f/Q), each centered. At 3.3 Hz use reference Qs, and Q times 3.3/2.3 for same bandwidth. Default_rng seed round(f0*1000)*100+Q, plus 50 on the matched convention, drawing the full real vector then the full imaginary vector. For the target at 2.30 use both sets at their now identical Q. A in micrometres refers to peak of an equivalent pure sinusoid. RMS = A/sqrt(2). Not the actual peak. Use the same generated waveform across all four strips unless a contrast specifically says otherwise.",
+  "validation": "At 150 on the pooled 3.3c off-band control, each combination must reproduce all four marginal 20/20 counts (P > 2.237, M > 2.873, P > 2.164, M > 2.850). Require pooled median P and M within 0.025 and pre-window fraction within 0.003 of the archived out-of-band replay. No target conclusions if this fails. Compare a generated case by direct and temporal products within 1e-8 in normalized history and require the two primary counts agree exactly. Reuse the exact time basis and threshold definitions from response.py.",
+  "off_P_M_fraction": [
+    [
+      20,
+      0,
+      11.674,
+      6.74,
+      0.752
+    ],
+    [
+      20,
+      50,
+      14.304,
+      8.17,
+      0.841
+    ],
+    [
+      10,
+      0,
+      8.483,
+      5.53,
+      0.583
+    ],
+    [
+      10,
+      50,
+      11.595,
+      6.71,
+      0.722
+    ],
+    [
+      5,
+      0,
+      7.005,
+      4.51,
+      0.402
+    ],
+    [
+      5,
+      50,
+      7.363,
+      5.15,
+      0.511
+    ]
+  ],
+  "primary": "Center 2.30 Hz, 150 micrometres rigid. Treat Q=20,10,5 as separate conditions, matched width seed offset 50 primary and offset 0 as a replication. For the first rule require P>2.164 or M>2.850 on a given draw. Report both separately and their union, and the original full four-part rule. At least 19 of 20 per condition is success. Do not reinterpret failure of a growth check on a rigid motion as failure of the first spectral test. Evaluate pooled means without testing the data twice.",
+  "replication": "In addition use 50 batches of 20 continuous streams from seeds 732020, 732010, 732005 respectively. Report the success fraction, number of batches having >=19, and Wilson 95% descriptive intervals over the independent model draws. State whether the intervals exclude 95%. This tests simulator sensitivity on one acquisition, not the ground. No pooled probability over Q.",
+  "target_Hz": 2.3,
+  "Qs": [
+    20,
+    10,
+    5
+  ],
+  "equivalent_um": 150,
+  "other_um": [
+    60,
+    100,
+    200,
+    300
+  ],
+  "batch_count": 50,
+  "seed_add": 732000,
+  "n": 20,
+  "stress": "Run first two seed groups for 60,100,200,300, and 150 at 2.06,2.09,2.6 Hz as boundary cases with fixed Q. Reuse the same seeds within comparisons of amplitude and spatial model. At 2.3 and 150 compare a common mS and a 1:2:3:4 ramp peaking at the stated amplitude in N4. Compare these to the nominal uniform rigid case. Report every stress test separately."
+}

@@ -1,0 +1,158 @@
+{
+  "title": "Do the north and south acoustic returns fit a first reflection from a drawn shaft?",
+  "utc": "2026-12-12 15:01:17 UTC",
+  "status": "Historical post hoc consistency test. The 63 m and 67 m range coincidences with axis 7 are known. I have estimated two radius corrections by hand. No scan across marks, controls or error grid yet. No probability of discovery is estimated.",
+  "source": {
+    "report": "https://www.ldolphin.org/egypt/egypt2/index.html#ivd4",
+    "locations": "SRI, 1977, IV.D.4, sentences surrounding Figs 91, 92 and 96-97",
+    "figure_sha256": {
+      "92": "e207a3263ea16c729015e32ed722585bb8c60baf4c5f91b4937b5a2e3ad5d1b5",
+      "96": "03bc0a1859e7c310f444dfda5369cd9901c0e70c738dfdfe8ffa50e4a9850214",
+      "97": "fd95dda9a46fb241e2f905b92a11cb9773aaa3b83a06b97e9bcd993de200e64e"
+    },
+    "survey": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=143",
+    "plate": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=306",
+    "plan": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.13-PM.png",
+    "plan_hash": "dbe1bf6879c49457028f30efc88ad9cae2eb41974a39b064467bfba15db1a9e9",
+    "marks": "protocol.json#/coordinates",
+    "marks_file_sha256": "996e49de16755848eb6de7b6e36f4b345f22c73b2edafb3308e0ebe4e15f7041",
+    "diameter": "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=10923s",
+    "sign": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.34.50-PM.png",
+    "width": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.35.01-PM.png",
+    "velocity": "../plates/velocity_plan.json"
+  },
+  "frame": "Metres along the base edges, e positive east and n positive north of the footprint center. z positive up from base. E offset from west equals e + half-side, S offset from north equals half-side - n. Georeference via GPMP bilinear interpolation, allowing small extrapolation outside the base.",
+  "side_m": 215.3,
+  "alternate_side_m": 215.26245999999998,
+  "box": {
+    "e": [
+      1.45956603756912,
+      15.623876037569119
+    ],
+    "n": [
+      1.0986455485893405,
+      6.073235548589341
+    ],
+    "floor_z": -3.5427207366771154
+  },
+  "wall_marks": {
+    "chamber_nw_ne_se_sw_px": [
+      [
+        361,
+        320
+      ],
+      [
+        361,
+        118
+      ],
+      [
+        434,
+        118
+      ],
+      [
+        434,
+        320
+      ]
+    ],
+    "clear_interior_labels_tx_rx_midpoint_px": {
+      "1": [
+        402,
+        242
+      ],
+      "2": [
+        403,
+        202
+      ],
+      "5": [
+        412,
+        165
+      ],
+      "6": [
+        429,
+        206
+      ],
+      "7": [
+        426,
+        245
+      ],
+      "8": [
+        367,
+        242
+      ],
+      "9": [
+        367,
+        210
+      ],
+      "10": [
+        369,
+        317
+      ]
+    },
+    "passage_labels_tx_rx_midpoint_px": {
+      "12": [
+        241,
+        163
+      ],
+      "13": [
+        310,
+        163
+      ]
+    },
+    "wall_symbols_xy_for_sensitivity_only": {
+      "north": [
+        363,
+        126
+      ],
+      "south": [
+        431,
+        151
+      ]
+    }
+  },
+  "ranges_m": {
+    "north": [
+      22.5,
+      32,
+      43,
+      63
+    ],
+    "south": [
+      17.25,
+      28.5,
+      37.5,
+      48,
+      67
+    ]
+  },
+  "direct_candidate_ranges_m": {
+    "north": [
+      32
+    ],
+    "south": [
+      17.25,
+      28.5,
+      37.5,
+      48,
+      67
+    ]
+  },
+  "primary_mode_m_s": 3000,
+  "shear_m_s": 2020,
+  "range_scale": [
+    0.9,
+    1,
+    1.1
+  ],
+  "radii_m": [
+    0,
+    5,
+    9,
+    10,
+    11,
+    12.5
+  ],
+  "normal_test": "Signed and mirrored marks without fitting. Use full wall and candidate wall symbols. A source on a wall aims along its outward normal. Reproduce nearest normal-to-axis mismatch at all reported returns. The 22.5 m and 43 and 63 m northern returns are attributed to a fault or probable multiples in SRI, and are excluded from a second subset. All south echoes are unresolved. Include first contact along a perpendicular beam, even though reflection need not return to the source.",
+  "first_return_test": "In a homogeneous medium a colocated source and receiver see the normal specular return from the nearest surface at distance d-r from a vertical circular cylinder of radius r extending to that elevation. d is the horizontal axis distance. Test the entire wall interval along with the Fig 92 marks. Include only directions toward that wall. Report every range, both signs, the 10 m scenario and radius sensitivity, tolerance bands at 0 and 10%, and implied speeds and angles. Compare tangency, an edge deeper than the source, P/P, S/S and P/S travel times. Wider paths, discontinuities, reflectors with noncircular shape and unknown media can change the result.",
+  "controls": "Translate all axes together in 1 m increments east and north within the 215.3 m square. Keep all eight 10 m-radius circles inside and require no overlap with the known chamber footprint for this control. Score smallest absolute range discrepancy and distinct matched directions within 1, 3 and 5 m, both with and without fault echoes, nearest of any eight. Repeat for the single symbol per wall. Record fraction of comparison layouts that meet or exceed actual matches. These are descriptive alternatives. Known plan registration and transducer positions are uncertain. Use original mappings at every step.",
+  "scope": "A first-arrival distance is a special case. A scattering edge or a delayed pulse can correspond to a longer path. A mark is an annotation, and the diameter is conditional. The conversion from a drawing to a material boundary is unproven. Report scale 3000 m/s is not an independent path velocity. No direct depth determination."
+}

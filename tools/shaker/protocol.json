@@ -1,0 +1,36 @@
+{
+  "title": "Can the fixed shift estimator find a real surface vibration?",
+  "status": "Follow-up on public data. Standalone phase results were already known for the archived reflector candidates. The fixed shift evaluation has no prior scores for this analysis. This tests measurement of motion, not depth.",
+  "question": "When a surface point is driven at a measured 2 Hz, does the setting used at Khufu distinguish that tone from tones found nearby?",
+  "sources": "sources.json fixes five public Umbra products, their processor clocks and previously identified pixels. See Tables 1-3 of Vattulainen et al., IEEE Access (2026). Selection by brightness or past response is a limitation. Re-download larger chips and check all pixels in the earlier chips.",
+  "ground": "Table 1 radial RMS in mm. Trial 2 is 1.65, trial 3 is 0.52, trial 5 is 0.10, trial 8 is 0.66 and trial 9 is 1.98. The paper selected settings and timing shifts by correlation. Here no fit to a ground clock is performed.",
+  "primary": [
+    2,
+    3
+  ],
+  "secondary": [
+    5,
+    8,
+    9
+  ],
+  "grid": "Fit positive frequencies 0.50 to 5.00 Hz in 0.01 Hz steps. Use actual elapsed center times derived from the image metadata. The 2 Hz test uses the exact frequency, without choosing a sign or frequency on the data.",
+  "geometry": "Use calibrated image axes in metres (azimuth then range), not geographic circle distances. Round the 65 center and peer points by floor plus one, centered on the archived candidate's exact pixel. No spatial offsets are to be chosen by score.",
+  "layout": "Use the target plus 8 points on each of 8, 16, 24 and 32 m circles. Use 32 more on the 48 m circle for reference. A peer may be moving. These are observed comparison points. Report the peak pixel magnitude, local power and RMS ranks separately.",
+  "primary_branch": "Use the public Umbra replay's two-dimensional angle to time mapping, half-interval Hamming windows, 193 centers, original 128 by 128 coarse patch and 24 by 32 fine patch. Use the adjacent azimuth shift in metres plus i times the range shift in metres. Subtract the complex median of 32 references and apply the 25 percent shrinkage calculation. Score the normalized complex match to exp(+i 2 pi f t) after column centering. No depth or assumed wavelength enters this test.",
+  "decision": [
+    "The main branch must peak within 0.10 Hz of 2.00 and beat at least 31 of 32 peer frequency scores at exactly +2 Hz in both single-tone acquisitions.",
+    "Report frequency recovery and spatial discrimination separately, with every rank. Also show the original King power and RMS comparison gate but do not use it to reject detection of a deliberately bright target.",
+    "An injected 2 Hz atom after registration must peak within 0.01 Hz in every acquisition. It tests scoring and clock sampling, not physical recovery.",
+    "Failure applies to this estimator and these candidate pixels. No inference of impossibility. Success on those moving reflectors is a positive control, not a subsurface test."
+  ],
+  "diagnostics": [
+    "Show the negative complex sign, an unweighted positive match, and the gain for both quadratures fitted to both shift axes after removing a constant and linear trend. No substitution for the positive main branch.",
+    "Show the unwrapped complex phase of the pairwise correlation and unwrapped phase at the central pixel of each filtered look, using a real sinusoid and affine detrend.",
+    "Direct phase check on the same input uses a centered 129-pixel azimuth trace, 0.33 Tukey taper and 3.5 percent edge cut per side in frequency. Convert to elapsed time through the same angle polynomial at central range wavenumber. Fit a real tone plus an affine trend. Report the one-line sampling limit.",
+    "For a paired comparison, repeat the direct phase fit restricted to the span of the adjacent pair centers. Compute effective window span and for each channel give the number of translated peers whose largest peak is within 0.10 Hz of 2 Hz.",
+    "Record the normalized Fourier gain of the ideal continuous Hamming averaging window at 2 Hz and of the adjacent finite difference. This is a scalar linear illustration. Image tracking is nonlinear.",
+    "Use test 5 as a descriptive 2 Hz amplitude-modulated case. Use test 8 as a two-tone 2 and 4 Hz case. Report both 4 Hz gain and both-tone fit. Test 9 is a frequency sweep. Give apparent peaks and time-local comparisons only. Its maximum frequency differs between Table 1 (4 Hz) and Figure 17 (5 Hz).",
+    "Do not replace archived target pixels or calibration trials after readout. A secondary phase comparison with a local reference is descriptive."
+  ],
+  "reference_work": "U. S. public Umbra SICD products used under CC BY 4.0. Profile baseline follows the public phase reanalysis for trials 8 and 9. Complex shift extraction follows tools/replay/umbra.py and tools/replay/measure.py. Motion to reference uses tools/king/king_recheck.py. Known data and prior fits are retained for comparison."
+}

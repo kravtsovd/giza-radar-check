@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-12 17:54:51 UTC",
+  "name": "Khafre apex, established eight spots and +20 dB convention",
+  "picks": "19a4517766f5258f53c8dc5435e7f9a8bdbb2eecd9363852d85c96694ca47e5c",
+  "source": [
+    "apex-picks.json",
+    "https://github.com/kravtsovd/giza-radar-check/issues/7",
+    "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/README_EN.md",
+    "https://nsgreg.nga.mil/doc/view?i=5388"
+  ],
+  "known": "An earlier 2 mm control at these coordinates passed the old gate in 8/8. The archived 2 mm and stationary scores are known. The largest 2 Hz stationary peak was 0.05717 mm so a relative stationary ceiling of one quarter must already fail at 0.2 mm or below in at least one block. A different 5-height grid at 0.1 mm passed only 19/40. No sensitivity at the smaller levels at the archived picks has been computed in this study.",
+  "input": "Use the eight existing test-pulse lists, two dates, two disjoint sparse windows and two denser windows per date. Keep the 2026-11-27 picks, code sign and pulse combination unchanged. Use FX before range compression with the same physical two-way delay. Verify all signal row fingerprints. Reproduce the 2 mm result to 1e-6 mm. Add a point at 10 times median absolute range-filtered real pulse amplitude at that particular pick in each block. Compensate AmpSF. Compare with a same-gain stationary point on the same raw pulses. The imposed phase at TX time is a cosine relative to the block mean time.",
+  "origin": [
+    29.97611,
+    31.13083
+  ],
+  "primary_mm": [
+    2,
+    1,
+    0.5,
+    0.2,
+    0.1
+  ],
+  "primary_hz": 2,
+  "gain_db": 20,
+  "decision": "For each level evaluate the historical tone fit and the largest peak in the same 0.5 to 3.5 Hz grid at 0.025 Hz. Primary criterion extends the November small-signal ladder without loosening its relative thresholds. Recovered peak between 0.75 and 1.25 times input, median within-look pulse coherence >=0.65, prescribed tone R squared >=0.70, best grid frequency within one block Rayleigh width of the input, same-gain stationary peak <=0.25 of input. Report unconditionally all levels and minimum passing 8/8 without interpolation. Separately evaluate the old absolute 2 mm criterion as written, with its 0.5 mm error relative to look-averaged ideal and 0.5 mm stationary allowance held fixed at every level. These absolute tolerances exceed the smallest inputs. Also report sparse and dense separately.",
+  "validation": "Use the exact Hann-weighted two-bin transform of each mixed frequency-domain row, or the exact analytic sum with independent literal FFT verification including a mixed spectrum at every level and at the first, middle and final pulse per block. Bound relative complex error at 2e-7 of imposed amplitude. Reject the experiment on fingerprint or baseline mismatch.",
+  "sensitivity": "After the initial comparison keep the same input convention. Include 0.06 and 0.15 mm. Probe the endpoints 2.06 and 2.60 Hz and a middle point 2.30 Hz along with 2 Hz. Sweep eight initial phases separated by pi/4. Count eight-block passes per phase. Look for changes under a different choice of starting phase. Compare the level used here against other gains as a distinct follow-up only.",
+  "limits": "Plots and tones are quality checks on a hypothetical point and assumed position. The target can be distributed. The two passes share sites. The raw injection and matched filter use the same geometry. This does not measure actual motion, an absolute detection limit at the apex, or a depth."
+}

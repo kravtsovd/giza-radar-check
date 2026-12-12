@@ -1,0 +1,80 @@
+{
+  "name": "Can the image shown for the Osiris extension calibrate 200 m?",
+  "asof": "2026-12-12 10:09:18 UTC",
+  "scope": "Exploratory read of a broadcast. The claim and slide are known. No axis units or visible ticks are assumed. A drawing can be an illustration or a nonlinear coordinate. This tests the use of one linear ruler only.",
+  "sources": {
+    "image": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2700s",
+    "claim": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2696s",
+    "qualification": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2903s",
+    "delay": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2944s",
+    "survey": "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf#page=13",
+    "elasticity": "https://sepwww.stanford.edu/data/media/public/docs/sep102/jim1/paper_html/node2.html"
+  },
+  "survey": "G. Castel, section in Hawass (2007), Fig. 2 p. 382 and Figs. 3-8. Depth below Ground Level on the section. Use the main roof, main floor and threshold of the first two rooms. For the last room use its main roof to the deepest drawn debris. Local higher marks extended in a stress test. No known terminal depth beyond the debris.",
+  "claimed_m": 200,
+  "screen": [
+    1920,
+    1080
+  ],
+  "crop": [
+    990,
+    38,
+    1696,
+    1080
+  ],
+  "circles_x_top_bottom": [
+    [
+      492,
+      83,
+      186
+    ],
+    [
+      492,
+      207,
+      309
+    ],
+    [
+      462,
+      308,
+      429
+    ]
+  ],
+  "x_halfwidth": 16,
+  "search_each_side": 13,
+  "spot_box": [
+    395,
+    842,
+    465,
+    887
+  ],
+  "y_landmark_m": [
+    [
+      7.64,
+      11.19
+    ],
+    [
+      21.21,
+      24.73
+    ],
+    [
+      30.6,
+      35.45
+    ]
+  ],
+  "alt_third_m": [
+    28.44,
+    35.45
+  ],
+  "ruler": "Fit m = a + b * row by least squares on three midpoints only. Compare held-out dark patch and bottom. In parallel require intersection with every bounded interval for some affine line with any intercept and nonnegative slope. Include +/- 5px and +/- 15px, entire ring interiors, or higher roof. For the target use the full range of the dark patch including a few pixels around the arrow. Allow the 200 m reading at any height on or above the very last row in the most permissive check.",
+  "spot_extremes_y": [
+    832,
+    892
+  ],
+  "further_tests": "Try 200 m anywhere at or below last chamber. If vertical coordinate is proportional to travel time and curvature due only to a faster lower layer, compute required velocity ratio from the three top rooms. Test a nonlinear delay interpretation separately. No material calibration inferred from a picture.",
+  "conditional_speeds_m_s": [
+    1426,
+    3124,
+    6000
+  ],
+  "speed_source": "The 1426 and 3124 are example speeds used by the replication, see tools/osiris/sweep_design.json. 6000 is the Khufu paper assumption. None has been measured here."
+}

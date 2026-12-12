@@ -1,0 +1,376 @@
+{
+  "title": "Fiscante echography and bridge vibration controls",
+  "review_date": "2026-12-12",
+  "decision": "The public Fiscante et al. (2022) experiment does not provide a calibrated depth result. The Glasgow bridge experiment validates a limited measurement of exposed surface motion. It does not validate the Fiscante depth inversion or provide a depth error for Giza.",
+  "scope": "Retrospective checks of published figures and the numerical tables cited below.",
+  "sources": {
+    "fiscante_2022": {
+      "doi": "10.1109/IGARSS46834.2022.9883213",
+      "repository": "https://strathprints.strath.ac.uk/82820/",
+      "conference_program": "https://www.igarss2022.org/view_paper.php?PaperNum=2787",
+      "pdf": "https://strathprints.strath.ac.uk/82820/1/Fiscante_etal_IGARSS_2022_Towards_3D_synthetic_aperture_radar_echography.pdf",
+      "sha256": "ccd79fc8bfc7e97735597c9d21e8baada7daa92b399c232fd076c08eb0ead740",
+      "locator": "Author accepted manuscript, PDF pp. 1-4 (proceedings pp. 955-958). PDF p. 2, section 2.1, equations (2)-(5), and section 3. Figs. 1-5 on PDF p. 3, Figs. 6-8 and references on PDF p. 4. No data table."
+    },
+    "morandi_2020": {
+      "doi": "10.3390/rs12233852",
+      "publisher": "https://www.mdpi.com/2072-4292/12/23/3852",
+      "repository": "https://strathprints.strath.ac.uk/74720/",
+      "locator": "Section 3.5 (Study Case 5), Figs. 25-34, and section 4, Fig. 35. The captions identify Fig. 30 with P1 and Fig. 31 with P2.",
+      "figure_31": "https://mdpi-res.com/remotesensing/remotesensing-12-03852/article_deploy/html/images/remotesensing-12-03852-g031.png",
+      "figure_31_sha256": "72206bb63606d4d9e66f873f34d2149560275b79554a40450f0bbade65e75d2c"
+    },
+    "morandi_independent": {
+      "doi": "10.1002/eqe.3964",
+      "publisher": "https://onlinelibrary.wiley.com/doi/full/10.1002/eqe.3964",
+      "locator": "Orgnoni et al. (2023), sections 4.2.2-4.3, Tables 10 and 12, experimental columns. References 34 and 35 identify the CESI 2016 and Gentile 2017 source reports. Section 4.2.2 describes the CESI survey as 2015, while Table 10 and the cited report use 2016.",
+      "access": "Public publisher text via web. Direct HTTP returned 403. The exact source tables were read there. This audit did not obtain the original campaign waveforms or appendices 5-P and 5-R."
+    },
+    "italian_transport_ministry": {
+      "pdf": "https://www.mit.gov.it/sites/default/files/media/notizia/2018-09/Comm_Isp_Mit%20Relaz_Viadotto_Polcevera_%20parte1.pdf#page=37",
+      "sha256": "93fa7ca6e2cc23a549f3ca044ad2476c410e3aea06e19a40207ac62ade0e3804",
+      "locator": "PDF and printed pp. 37-38. Excerpts of the 2017 Politecnico di Milano report GEN001A. Page 37 includes System 9 global mode sketches at 2.778 and 3.047 Hz."
+    },
+    "aicap_1993": {
+      "pdf": "https://www.associazioneaicap.com/wp-content/uploads/2019/09/PISA-1993-parte2-13Mb.pdf#page=112",
+      "sha256": "38f8b51e8d7b8b89f69861c3cc363271e32c0eab89516fe4ddb4e1cf046c1c3f",
+      "locator": "Camomilla, Donferri, Gennari Santori and Materazzi, PDF pp. 107, 112-113, 116, printed pp. 429, 434-435, 438. The scanned printed p. 434 identifies pylon 11."
+    },
+    "glasgow_bridge_2026": {
+      "doi": "10.1155/stc/3858095",
+      "publisher": "https://onlinelibrary.wiley.com/doi/10.1155/stc/3858095",
+      "pdf": "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf",
+      "sha256": "cb13ef4a63a332d11472a5be35519e29c73aefbe0dd396859c176f451972401e",
+      "locator": "PDF pagination matches printed pages. Section 2.4 and Table 3 (p. 11), section 2.5 and Table 5 (p. 14), Figs. 17(d), 18 and 19(d) (pp. 17-19), Data Availability (p. 20)."
+    },
+    "instrument": {
+      "url": "https://space.oscar.wmo.int/instruments/view/csg_sar",
+      "locator": "WMO OSCAR instrument characteristics, X-band at 9.60 GHz"
+    },
+    "patent": {
+      "url": "https://patents.google.com/patent/WO2024008365A1/en",
+      "locator": "Description [0006]-[0008], equations (22)-(24) and Figs. 0.4-0.5"
+    }
+  },
+  "fiscante_building": {
+    "case_identity": "The DOI in the project points to one flat-roofed reinforced-concrete industrial building. The Morandi bridge discussion on p. 2 continues the introduction's summary of reference [7]. The bridge does not appear among the experiment's eight figures.",
+    "measurement": "The satellite recorded complex X-band electromagnetic backscatter in one COSMO-SkyMed Second Generation spotlight acquisition, at roughly 0.8 m image resolution. The authors formed about 1000 strongly overlapping Doppler subapertures from the same image, tracked shifts and used these to build complex inputs to a proposed sonic inversion. The paper shows the full-band SLC magnitude, derived shift magnitude and phase, a selected 100 Hz panel and four magnitude slices. It provides no independent measurement of mechanical motion, transmitted acoustic source, or subsurface echo travel time for this case.",
+    "reference_geometry": "The authors describe a building about 4 m high and interpret features as an entrance, a corridor, walls, a ceiling and a floor. The paper gives no building name, scene ID, dated acquisition, floor plan, survey, registered section, depth origin or height-pixel scale. Targeted searches on the title and DOI plus dataset, code, SLC and floor-plan terms found no matched public input. The acknowledgement names ASI as the data provider. About 4 m is an author-reported dimension with unknown error and provenance.",
+    "figure_replay": "In Figs. 5-7 the median leading edge of the upper bright band lies between 74.57 and 76.73 height plot pixels across three color cuts. Fig. 8 gives 85.60 plot pixels with the same rule. Axis anchors were read to roughly a raster pixel in the 150 dpi render, or about two figure-axis units. The reported 10th-90th percentiles describe the visible crossing spread over columns, with empty columns excluded. Panel scales, the selected plotting region and feature attribution are not independent reference measurements. The figure audit cannot compute a signed error in metres.",
+    "formula_replay": "The assumed 2000 km/h converts to 555.56 m/s. Applying delta = v/(2 B_D) gives 0.278 m for the stated 1 kHz sweep and 0.139 m for the stated approximately 2 kHz stepped span. Substituting the approximately 12 kHz half-band window or 24 kHz full radar Doppler band gives 0.023 m or 0.012 m respectively. These are substitutions into the printed expression, with different interpretations of bandwidth. They supply neither a measured point-spread function nor a bound on accuracy.",
+    "reproducibility_gaps": [
+      "Figs. 2 and 3 plot the magnitude and phase of the same named derived quantity, but the vertical axes have matching numeric ranges labeled kHz and Hz respectively.",
+      "As printed, Eq. (3) uses real exp(2 pi z f), without an imaginary factor or a defined metre-to-delay conversion. The displayed orientation puts z down the rows despite the stated K by F dimensions. A reader must choose a corrected phase model, a frequency mapping and a grid before rerunning the inversion.",
+      "Moving the window center in the radar Doppler spectrum does not by itself transmit or measure an acoustic sweep. The roughly 1200-fold coregistration oversampling is an estimation grid setting. It does not measure localization accuracy.",
+      "The choice of one site, the 100 Hz panel, sections and visual labels is retrospective in the available record. No frozen selection rule, held-out survey or matched negative comparison is documented. The replay's selection of ridge and color thresholds was also retrospective."
+    ],
+    "references_crosscheck": [
+      {
+        "refs": "[1]",
+        "url": "https://www.lps.ens.fr/M3/wp-content/uploads/2016/Echography-Using-Correlation-Techniques-Choice-of-Coding-Signal.pdf#page=1",
+        "role": "Active coded ultrasound and echo correlation."
+      },
+      {
+        "refs": "[2]",
+        "url": "https://iris.unirc.it/handle/20.500.12318/5658",
+        "role": "A mechanically scanned ophthalmic probe."
+      },
+      {
+        "refs": "[3]",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17091838/",
+        "role": "Active pulse-echo measurements."
+      },
+      {
+        "refs": "[4]",
+        "url": "https://doi.org/10.1109/TMI.2017.2715880",
+        "role": "Line detection in lung ultrasound. Bristol's record includes David Bull, omitted in the Fiscante reference."
+      },
+      {
+        "refs": "[5]",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32872996/",
+        "role": "Multi-frequency lung ultrasound."
+      },
+      {
+        "refs": "[6]",
+        "url": "https://strathprints.strath.ac.uk/74281/",
+        "role": "Mosul dam. Reported GNSS agreement applies to persistent-scatterer InSAR deformation estimates."
+      },
+      {
+        "refs": "[7]",
+        "url": "https://www.mdpi.com/2072-4292/12/23/3852",
+        "role": "Prior structural micro-motion case studies including Morandi."
+      },
+      {
+        "refs": "[8]",
+        "url": "https://www.mdpi.com/2072-4292/11/7/766",
+        "role": "SAR pixel tracking and ship motion."
+      },
+      {
+        "refs": "[9]",
+        "url": "https://www.mdpi.com/2072-4292/11/14/1637",
+        "role": "SAR pixel tracking of maritime targets."
+      }
+    ],
+    "related_title": "Forlingieri, Biondi, Fiscante et al. (2024), DOI 10.1109/JSTARS.2024.3421998, is a separate gauge-checked river stage study. It uses radar geometry and water/bridge scattering. See https://pureportal.strath.ac.uk/en/publications/enhancements-of-river-water-level-monitoring-method-using-cosmo-s/."
+  },
+  "morandi_bridge": {
+    "published_observation": "Biondi et al. retrospectively compared SAR scenes from 21 January 2016 and 5 July 2018. The paper examines pylon 9 and selects pixels on the stay already known to have failed. It derives time series and spectra from subaperture tracking. Published body text around Fig. 29 is inconsistent about a point label. This audit follows the explicit P2 caption of Fig. 31.",
+    "raster_result": "The tallest blue peak in the publisher's Fig. 31(a) is at about 198 Hz. Changing the color threshold leaves the result unchanged at this precision. The top three raster rows span 196.2-199.8 Hz. A two-raster-pixel axis reading allowance adds about 1.8 Hz. These are plot-reading limits, not sensor or frequency error. The paper describes a maximum at about 210 Hz.",
+    "independent_observations": "CESI and Gentile used accelerometers on the same balanced system before collapse. The four matched global frequencies in Table 10 differ by 0.004-0.053 Hz between campaigns. Gentile's four reported local modes of the southern stays in Table 12 span 1.831-2.891 Hz. The Ministry report independently establishes the ground study and illustrates the low-Hz modal scale. The AICAP 1993 contact study provides 0.73, 1.44 and 1.95 Hz for a different stay at pylon 11, and analyzed 0-10 Hz.",
+    "comparison_boundary": "The Fig. 31(a) peak is about 68.5 times the largest of the four published local stay modes, as a scale comparison only. The studies do not share a synchronized waveform or a demonstrated match of peak and mode. Their low-mode tables neither validate nor exclude a separate high-frequency signal. No public ground reference matched to the SAR observations was established, so there is no physical frequency error or blinded crack-detection score for the Morandi panel.",
+    "optical_observations": "The authors match six selected roadway vibration changes to six photographed joints in Figs. 32-34 and show longitudinal cracks in Fig. 35. Optical photos can check surface landmarks or visible cracks. They supply no timing reference, measured vibration frequencies, crack depth, unselected comparison population or blind registration."
+  },
+  "glasgow_bridge": {
+    "measurement": "Lotti et al. tracked small image offsets between radar subapertures to estimate exposed deck velocity along the radar line of sight. The ground system used ten accelerometers at 2048 Hz during the campaigns. Its reference was integrated, projected onto the radar line of sight and interpolated to SAR pixel locations using modes from the ground modal survey. The ground sensors are physically independent of radar. The interpolated reference inherits assumptions about motion direction and mode shapes.",
+    "replayed_frequency": "Vector digitization of Fig. 19(d) gives 1.59458 Hz for SAR and 1.60875 Hz for the simultaneous ground comparison. The absolute difference is 0.01417 Hz. The figure's 0.01 Hz label agrees after rounding, whereas section 3.2 says 0.03 Hz. Nominal frequency resolution is about 0.060 Hz from 1/16.54 s. Fig. 17(d) gives 1.704 vs 1.785 Hz and a 0.082 Hz difference, agreeing with its 0.08 Hz label. Prose gives 0.10 Hz and the acquisition window gives about 0.133 Hz resolution. These are peak separations, not confidence intervals or resolved discrimination of two close modes. Independent longer ground modal analysis lists 1.566 Hz in Table 3, which differs from the rounded 1.58 Hz quoted in section 3.3.3.",
+    "replayed_velocity": "On the common plotted time interval, Fig. 18(a-c) gives 1.089, 1.020 and 0.970 mm/s RMSE with no refitted lag or gain. The paper's rounded values are 1.1, 1.0 and 1.0 mm/s. A zero-velocity baseline on the same ground traces gives 0.522, 0.540 and 0.543 mm/s RMSE. The selected traces show a spectral match but lose to zero on pointwise squared error. This does not generalize to other pixels or the first acquisition.",
+    "selection": "Authors chose a bright, flexible bridge, target pixels with consistent reflectivity and vibration signatures, and processing settings suited to expected amplitudes. Only representative velocity plots were published. Synchronous contact observations are real independent measurements, but no blinded selection or holdout is documented. Lotti et al. use a related surface tracking technique, with Carmine Clemente as a shared coauthor, and do not run Fiscante's sonic inversion. The paper's native data are restricted under its data availability statement."
+  },
+  "transfer_to_giza": {
+    "supported": "An exposed surface can encode low-frequency motion in a short satellite radar pass when backscatter and motion geometry are favorable. That capability can be checked with an independent simultaneous motion sensor.",
+    "depth_requirements": "A usable depth result requires a measured or identified excitation and propagation mode, a physically calibrated relation from surface response to travel time or wavenumber, and error measured against independently surveyed depth. Site speed and propagation geometry are necessary to set a metre scale. Even ideal two-way phase measures z/v under a single-speed model. Unknown excitation phase, dispersion, attenuation, boundaries and surface scatterer geometry can all change the response. Similar image patterns can therefore map to different depths.",
+    "decision_boundary": "These documents provide no measured depth residual, penetration-to-depth calibration, false-positive rate or detection probability for a sealed site. A suitable depth control would conceal known depths and empty locations until the estimator, registration and scoring rule are frozen."
+  },
+  "replay": {
+    "script": "bridges.py",
+    "command": "python3 bridges.py",
+    "dependencies": "Python 3.11 or later, NumPy, Pillow, curl, Poppler (pdfimages and pdftocairo, verified with Poppler 26.02.0).",
+    "notes": "The script verifies the three exact public analysis inputs with SHA-256, uses bounded downloads and writes only temporary files under its own folder. It reads published raster and vector plots, not native SAR or accelerometer data. Ground frequencies for the Morandi comparison are transcribed from the two experimental columns. No PDFs are included with this review."
+  },
+  "computed_results": {
+    "fiscante_nominal_resolution_m_by_bandwidth_hz": {
+      "1000": 0.277778,
+      "2000": 0.138889,
+      "12000": 0.023148,
+      "24000": 0.011574
+    },
+    "fiscante_ridges": [
+      {
+        "figure": 5,
+        "green_cap": 80,
+        "median_height_plot_px": 76.73,
+        "p10_p90_height_plot_px": [
+          74.83,
+          98.06
+        ],
+        "columns_with_crossing": 338,
+        "columns_checked": 467
+      },
+      {
+        "figure": 5,
+        "green_cap": 140,
+        "median_height_plot_px": 75.78,
+        "p10_p90_height_plot_px": [
+          73.88,
+          80.53
+        ],
+        "columns_with_crossing": 353,
+        "columns_checked": 467
+      },
+      {
+        "figure": 5,
+        "green_cap": 200,
+        "median_height_plot_px": 74.83,
+        "p10_p90_height_plot_px": [
+          73.31,
+          81.96
+        ],
+        "columns_with_crossing": 387,
+        "columns_checked": 467
+      },
+      {
+        "figure": 6,
+        "green_cap": 80,
+        "median_height_plot_px": 76.46,
+        "p10_p90_height_plot_px": [
+          73.62,
+          80.25
+        ],
+        "columns_with_crossing": 371,
+        "columns_checked": 467
+      },
+      {
+        "figure": 6,
+        "green_cap": 140,
+        "median_height_plot_px": 75.51,
+        "p10_p90_height_plot_px": [
+          73.62,
+          79.3
+        ],
+        "columns_with_crossing": 387,
+        "columns_checked": 467
+      },
+      {
+        "figure": 6,
+        "green_cap": 200,
+        "median_height_plot_px": 74.57,
+        "p10_p90_height_plot_px": [
+          72.2,
+          78.35
+        ],
+        "columns_with_crossing": 400,
+        "columns_checked": 467
+      },
+      {
+        "figure": 7,
+        "green_cap": 80,
+        "median_height_plot_px": 75.67,
+        "p10_p90_height_plot_px": [
+          72.35,
+          79.45
+        ],
+        "columns_with_crossing": 307,
+        "columns_checked": 467
+      },
+      {
+        "figure": 7,
+        "green_cap": 140,
+        "median_height_plot_px": 75.67,
+        "p10_p90_height_plot_px": [
+          71.41,
+          79.45
+        ],
+        "columns_with_crossing": 334,
+        "columns_checked": 467
+      },
+      {
+        "figure": 7,
+        "green_cap": 200,
+        "median_height_plot_px": 74.72,
+        "p10_p90_height_plot_px": [
+          71.41,
+          78.5
+        ],
+        "columns_with_crossing": 349,
+        "columns_checked": 467
+      },
+      {
+        "figure": 8,
+        "green_cap": 80,
+        "median_height_plot_px": 85.6,
+        "p10_p90_height_plot_px": [
+          81.83,
+          92.47
+        ],
+        "columns_with_crossing": 173,
+        "columns_checked": 475
+      },
+      {
+        "figure": 8,
+        "green_cap": 140,
+        "median_height_plot_px": 85.6,
+        "p10_p90_height_plot_px": [
+          82.16,
+          90.78
+        ],
+        "columns_with_crossing": 208,
+        "columns_checked": 475
+      },
+      {
+        "figure": 8,
+        "green_cap": 200,
+        "median_height_plot_px": 85.6,
+        "p10_p90_height_plot_px": [
+          81.71,
+          93.18
+        ],
+        "columns_with_crossing": 254,
+        "columns_checked": 475
+      }
+    ],
+    "morandi_figure_31a_maximum": [
+      {
+        "color_threshold": 15,
+        "peak_hz": 198.003,
+        "top_three_raster_rows_hz": [
+          196.198,
+          199.807
+        ]
+      },
+      {
+        "color_threshold": 30,
+        "peak_hz": 198.003,
+        "top_three_raster_rows_hz": [
+          196.198,
+          199.807
+        ]
+      },
+      {
+        "color_threshold": 45,
+        "peak_hz": 198.003,
+        "top_three_raster_rows_hz": [
+          197.101,
+          198.905
+        ]
+      }
+    ],
+    "morandi_pylon_9_contact_controls": {
+      "cesi_global_hz": [
+        0.713,
+        0.723,
+        0.79,
+        1.563
+      ],
+      "gentile_global_hz": [
+        0.703,
+        0.728,
+        0.737,
+        1.567
+      ],
+      "paired_absolute_differences_hz": [
+        0.01,
+        0.005,
+        0.053,
+        0.004
+      ],
+      "gentile_local_stay_hz": [
+        1.831,
+        1.904,
+        2.695,
+        2.891
+      ],
+      "plot_peak_to_highest_listed_local_mode_ratio": 68.49
+    },
+    "glasgow_bridge_spectra": [
+      {
+        "figure": "17(d)",
+        "radar_hz": 1.70357,
+        "ground_hz": 1.78549,
+        "absolute_difference_hz": 0.08192,
+        "one_over_acquisition_time_hz": 0.13333,
+        "text_residual_hz": 0.1
+      },
+      {
+        "figure": "19(d)",
+        "radar_hz": 1.59458,
+        "ground_hz": 1.60875,
+        "absolute_difference_hz": 0.01417,
+        "one_over_acquisition_time_hz": 0.06046,
+        "text_residual_hz": 0.03
+      }
+    ],
+    "glasgow_bridge_velocity": [
+      {
+        "figure": "18(a)",
+        "rmse_mm_s": 1.0889,
+        "zero_velocity_baseline_rmse_mm_s": 0.5216,
+        "correlation": 0.3541,
+        "common_duration_s": 15.6678
+      },
+      {
+        "figure": "18(b)",
+        "rmse_mm_s": 1.0195,
+        "zero_velocity_baseline_rmse_mm_s": 0.5397,
+        "correlation": 0.4537,
+        "common_duration_s": 15.6678
+      },
+      {
+        "figure": "18(c)",
+        "rmse_mm_s": 0.9697,
+        "zero_velocity_baseline_rmse_mm_s": 0.5434,
+        "correlation": 0.41,
+        "common_duration_s": 15.6678
+      }
+    ]
+  }
+}

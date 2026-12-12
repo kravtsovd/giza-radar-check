@@ -1,0 +1,44 @@
+{
+  "title": "Osiris 200 m claim under a time axis",
+  "asof": "2026-12-12 10:11:27 UTC",
+  "purpose": "Post hoc counterexample. The previous extension read rejects a single uniform scale at the arrow. Can a nonlinear display support 200, and if yes, is this unique?",
+  "input": "extension_results.json",
+  "scope": "Assume rows linear in elapsed time along one vertical path. Rays are straight. Scale and time zero are not visible. This is a conditional interpretation, not a claim that the authors display time.",
+  "model": "Sum of layer thickness traversed divided by its speed. Use any common positive conversion factor from time to pixels. Do not infer amplitude or independent reflections. Normalize slopes by the bottom-layer slope, which makes the endpoint objective linear.",
+  "sources": {
+    "intervals": "https://gi.copernicus.org/articles/8/29/2019/#section6",
+    "paper": "https://doi.org/10.5194/gi-8-29-2019",
+    "datum": "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf#page=13",
+    "interview": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2944s",
+    "elasticity": "https://sepwww.stanford.edu/data/media/public/docs/sep102/jim1/paper_html/node2.html"
+  },
+  "limits": "Regional shallow refraction ranges from Sharafeldin et al. (2019), section on results and Conclusions. The speeds are not a co-located log. Last layer is extrapolated below the investigation. Arbitrary combinations need not exist on site. A common factor two cancels after fitting scale.",
+  "regional_bounds": [
+    [
+      500,
+      1000
+    ],
+    [
+      1200,
+      2500
+    ],
+    [
+      2800,
+      3800
+    ]
+  ],
+  "layer_h_m": [
+    [
+      3,
+      6
+    ],
+    [
+      8,
+      30
+    ]
+  ],
+  "step_m": 1,
+  "search": "Integer layer thickness pairs, continuous speed and scale ranges within each. Case A keeps ground visible. Case B pins it to first row. Room depths can fall anywhere in the three measured intervals. Rows fixed to ring centres, arrow to centre of spot. No claims of a continuous global bound across layer boundaries.",
+  "example": "Chosen after looking. Set break depths 6 m, 36 m, speeds 1000,1250,3750. Anchor first room 8 m, target 200 m. Test other rooms inside their boxes. Vary bottom speed only. Compute time for a direct and a returning ray.",
+  "conditional": "All chambers above the lower break see identical delay as the speed below them varies. Also test the uniform and published replica's 2 m top-layer choices."
+}

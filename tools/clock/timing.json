@@ -1,0 +1,1701 @@
+{
+  "schema": 1,
+  "source": "fetch.py + sources.json + pulses.json",
+  "question": "Can an ideal stable tone and its lower alias give identical complex samples at these pulse times?",
+  "statistic": "Absolute normalized inner product for frequency separation d, abs(mean(exp(2 pi i d t))). 1 means identical up to complex scaling.",
+  "conventions": "Only SIGNAL=1. Bounce time near the reference location estimated as half the sum of TxTime and RcvTime. TX reported separately. Signed local aliases use one fixed integer per candidate. A sign change is allowed.",
+  "scope": "Tests the clock only. No echo samples, transfer function, signal power, projected vibration or depth estimated. One ideal scatterer with known phase history. Full-aperture peak search is local to each rounded harmonic. It does not exclude other frequencies, time-varying tones or a continuum of aliases.",
+  "timing_note": "Compare positions without fitting an offset. The pulse-center hypothesis uses the earliest nominal PRF schedule time plus half the listed pulse duration. Orbit checks only within the recorded state vectors. No inference about how the vendor processor used UTC.",
+  "inputs": {
+    "capella-cphd-sep": {
+      "url": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/9/16/CAPELLA_C13_SP_CPHD_HH_20240916215711_20240916215743/CAPELLA_C13_SP_CPHD_HH_20240916215711_20240916215743.cphd",
+      "count": 311079,
+      "valid": 311079,
+      "start": 0,
+      "end": 311078,
+      "duration_s": 31.847118544,
+      "average_hz": 9767.85386628352,
+      "effective_interval_rate_hz": {
+        "min": 9710.497695252036,
+        "median": 9775.808133355358,
+        "max": 9796.750091691376
+      },
+      "block_definition": "TX rate changes above 0.2 Hz",
+      "block_count": 60,
+      "blocks": [
+        {
+          "first": 0,
+          "last": 4857,
+          "dt": 0.50007672,
+          "pulses": 4858,
+          "mean_tx_hz": 9712.509712509713
+        },
+        {
+          "first": 4857,
+          "last": 9716,
+          "dt": 0.5000234933333334,
+          "pulses": 4860,
+          "mean_tx_hz": 9717.543405027207
+        },
+        {
+          "first": 9716,
+          "last": 14577,
+          "dt": 0.49997005333333333,
+          "pulses": 4862,
+          "mean_tx_hz": 9722.582317863624
+        },
+        {
+          "first": 14577,
+          "last": 19441,
+          "dt": 0.5000191999999999,
+          "pulses": 4865,
+          "mean_tx_hz": 9727.62645914397
+        },
+        {
+          "first": 19441,
+          "last": 24307,
+          "dt": 0.49996528000000007,
+          "pulses": 4867,
+          "mean_tx_hz": 9732.675837010122
+        },
+        {
+          "first": 24307,
+          "last": 29176,
+          "dt": 0.5000398079999999,
+          "pulses": 4870,
+          "mean_tx_hz": 9737.22476111342
+        },
+        {
+          "first": 29176,
+          "last": 34046,
+          "dt": 0.49990874666666674,
+          "pulses": 4871,
+          "mean_tx_hz": 9741.77793941913
+        },
+        {
+          "first": 34046,
+          "last": 38919,
+          "dt": 0.5000087839999998,
+          "pulses": 4874,
+          "mean_tx_hz": 9745.828785279904
+        },
+        {
+          "first": 38919,
+          "last": 43794,
+          "dt": 0.500006,
+          "pulses": 4876,
+          "mean_tx_hz": 9749.883001403985
+        },
+        {
+          "first": 43794,
+          "last": 48671,
+          "dt": 0.500003045333334,
+          "pulses": 4878,
+          "mean_tx_hz": 9753.940591999155
+        },
+        {
+          "first": 48671,
+          "last": 53550,
+          "dt": 0.500025941333333,
+          "pulses": 4880,
+          "mean_tx_hz": 9757.493755204003
+        },
+        {
+          "first": 53550,
+          "last": 58431,
+          "dt": 0.5000226559999996,
+          "pulses": 4882,
+          "mean_tx_hz": 9761.557684298217
+        },
+        {
+          "first": 58431,
+          "last": 63313,
+          "dt": 0.49996887466666706,
+          "pulses": 4883,
+          "mean_tx_hz": 9764.607853348602
+        },
+        {
+          "first": 63313,
+          "last": 68197,
+          "dt": 0.4999913600000001,
+          "pulses": 4885,
+          "mean_tx_hz": 9768.168793956758
+        },
+        {
+          "first": 68197,
+          "last": 73083,
+          "dt": 0.5000397546666662,
+          "pulses": 4887,
+          "mean_tx_hz": 9771.22309656575
+        },
+        {
+          "first": 73083,
+          "last": 77970,
+          "dt": 0.5000117760000009,
+          "pulses": 4888,
+          "mean_tx_hz": 9773.76980817346
+        },
+        {
+          "first": 77970,
+          "last": 82858,
+          "dt": 0.49995767466666763,
+          "pulses": 4889,
+          "mean_tx_hz": 9776.827614975475
+        },
+        {
+          "first": 82858,
+          "last": 87748,
+          "dt": 0.5000318400000001,
+          "pulses": 4891,
+          "mean_tx_hz": 9779.377249256766
+        },
+        {
+          "first": 87748,
+          "last": 92639,
+          "dt": 0.5000297546666665,
+          "pulses": 4892,
+          "mean_tx_hz": 9781.417914340866
+        },
+        {
+          "first": 92639,
+          "last": 97530,
+          "dt": 0.4998993279999997,
+          "pulses": 4892,
+          "mean_tx_hz": 9783.969943644339
+        },
+        {
+          "first": 97530,
+          "last": 102424,
+          "dt": 0.5001015466666665,
+          "pulses": 4895,
+          "mean_tx_hz": 9786.012526096036
+        },
+        {
+          "first": 102424,
+          "last": 107317,
+          "dt": 0.49992107199999936,
+          "pulses": 4894,
+          "mean_tx_hz": 9787.545022707118
+        },
+        {
+          "first": 107317,
+          "last": 112212,
+          "dt": 0.5000209866666676,
+          "pulses": 4896,
+          "mean_tx_hz": 9789.589098313561
+        },
+        {
+          "first": 112212,
+          "last": 117108,
+          "dt": 0.5000447999999995,
+          "pulses": 4897,
+          "mean_tx_hz": 9791.12271540471
+        },
+        {
+          "first": 117108,
+          "last": 122004,
+          "dt": 0.49999257600000035,
+          "pulses": 4897,
+          "mean_tx_hz": 9792.1453937748
+        },
+        {
+          "first": 122004,
+          "last": 126901,
+          "dt": 0.5000163466666656,
+          "pulses": 4898,
+          "mean_tx_hz": 9793.679811961369
+        },
+        {
+          "first": 126901,
+          "last": 131798,
+          "dt": 0.4999641120000007,
+          "pulses": 4898,
+          "mean_tx_hz": 9794.703024604281
+        },
+        {
+          "first": 131798,
+          "last": 136696,
+          "dt": 0.5000400853333336,
+          "pulses": 4899,
+          "mean_tx_hz": 9795.214711106462
+        },
+        {
+          "first": 136696,
+          "last": 141594,
+          "dt": 0.4999878399999993,
+          "pulses": 4899,
+          "mean_tx_hz": 9796.238244514121
+        },
+        {
+          "first": 141594,
+          "last": 166085,
+          "dt": 2.499910661333333,
+          "pulses": 24492,
+          "mean_tx_hz": 9796.750091436335
+        },
+        {
+          "first": 166085,
+          "last": 170984,
+          "dt": 0.5000899200000006,
+          "pulses": 4900,
+          "mean_tx_hz": 9796.238244514094
+        },
+        {
+          "first": 170984,
+          "last": 175881,
+          "dt": 0.4999118773333322,
+          "pulses": 4898,
+          "mean_tx_hz": 9795.726451073633
+        },
+        {
+          "first": 175881,
+          "last": 180779,
+          "dt": 0.5000400853333353,
+          "pulses": 4899,
+          "mean_tx_hz": 9795.214711106428
+        },
+        {
+          "first": 180779,
+          "last": 185676,
+          "dt": 0.49999022933333137,
+          "pulses": 4898,
+          "mean_tx_hz": 9794.191391558752
+        },
+        {
+          "first": 185676,
+          "last": 190573,
+          "dt": 0.5000424639999999,
+          "pulses": 4898,
+          "mean_tx_hz": 9793.168285803826
+        },
+        {
+          "first": 190573,
+          "last": 195469,
+          "dt": 0.49999257600000035,
+          "pulses": 4897,
+          "mean_tx_hz": 9792.1453937748
+        },
+        {
+          "first": 195469,
+          "last": 200364,
+          "dt": 0.499968773333336,
+          "pulses": 4896,
+          "mean_tx_hz": 9790.611456320767
+        },
+        {
+          "first": 200364,
+          "last": 205259,
+          "dt": 0.5000470933333325,
+          "pulses": 4896,
+          "mean_tx_hz": 9789.077999373514
+        },
+        {
+          "first": 205259,
+          "last": 210152,
+          "dt": 0.4999471679999985,
+          "pulses": 4894,
+          "mean_tx_hz": 9787.0341371751
+        },
+        {
+          "first": 210152,
+          "last": 215045,
+          "dt": 0.5000254559999995,
+          "pulses": 4894,
+          "mean_tx_hz": 9785.501800532342
+        },
+        {
+          "first": 215045,
+          "last": 219936,
+          "dt": 0.4999514986666682,
+          "pulses": 4892,
+          "mean_tx_hz": 9782.94897213813
+        },
+        {
+          "first": 219936,
+          "last": 224827,
+          "dt": 0.5000558399999981,
+          "pulses": 4892,
+          "mean_tx_hz": 9780.907668231648
+        },
+        {
+          "first": 224827,
+          "last": 229716,
+          "dt": 0.4999817333333354,
+          "pulses": 4890,
+          "mean_tx_hz": 9778.357235984315
+        },
+        {
+          "first": 229716,
+          "last": 234604,
+          "dt": 0.5000098133333317,
+          "pulses": 4889,
+          "mean_tx_hz": 9775.8081334724
+        },
+        {
+          "first": 234604,
+          "last": 239491,
+          "dt": 0.500037840000001,
+          "pulses": 4888,
+          "mean_tx_hz": 9773.260359655962
+        },
+        {
+          "first": 239491,
+          "last": 244376,
+          "dt": 0.49998951999999974,
+          "pulses": 4886,
+          "mean_tx_hz": 9770.204783492267
+        },
+        {
+          "first": 244376,
+          "last": 249259,
+          "dt": 0.49994107200000215,
+          "pulses": 4884,
+          "mean_tx_hz": 9767.151117362046
+        },
+        {
+          "first": 249259,
+          "last": 254141,
+          "dt": 0.500020949333333,
+          "pulses": 4883,
+          "mean_tx_hz": 9763.59091855864
+        },
+        {
+          "first": 254141,
+          "last": 259021,
+          "dt": 0.4999982933333307,
+          "pulses": 4881,
+          "mean_tx_hz": 9760.033314247097
+        },
+        {
+          "first": 259021,
+          "last": 263899,
+          "dt": 0.49997548800000047,
+          "pulses": 4879,
+          "mean_tx_hz": 9756.478301592248
+        },
+        {
+          "first": 263899,
+          "last": 268776,
+          "dt": 0.5000550666666683,
+          "pulses": 4878,
+          "mean_tx_hz": 9752.925877763297
+        },
+        {
+          "first": 268776,
+          "last": 273650,
+          "dt": 0.4999554239999995,
+          "pulses": 4875,
+          "mean_tx_hz": 9748.869131180792
+        },
+        {
+          "first": 273650,
+          "last": 278523,
+          "dt": 0.5000607626666671,
+          "pulses": 4874,
+          "mean_tx_hz": 9744.815758016726
+        },
+        {
+          "first": 278523,
+          "last": 283393,
+          "dt": 0.4999866666666648,
+          "pulses": 4871,
+          "mean_tx_hz": 9740.259740259777
+        },
+        {
+          "first": 283393,
+          "last": 288261,
+          "dt": 0.5000149973333343,
+          "pulses": 4869,
+          "mean_tx_hz": 9735.707980684336
+        },
+        {
+          "first": 288261,
+          "last": 293126,
+          "dt": 0.4999403733333345,
+          "pulses": 4866,
+          "mean_tx_hz": 9731.160473323622
+        },
+        {
+          "first": 293126,
+          "last": 297989,
+          "dt": 0.4999942080000004,
+          "pulses": 4864,
+          "mean_tx_hz": 9726.11266728913
+        },
+        {
+          "first": 297989,
+          "last": 302850,
+          "dt": 0.500047829333333,
+          "pulses": 4862,
+          "mean_tx_hz": 9721.070095396108
+        },
+        {
+          "first": 302850,
+          "last": 307708,
+          "dt": 0.4999983146666658,
+          "pulses": 4859,
+          "mean_tx_hz": 9716.032749507738
+        },
+        {
+          "first": 307708,
+          "last": 311078,
+          "dt": 0.34704709333333383,
+          "pulses": 3371,
+          "mean_tx_hz": 9710.4976953752
+        }
+      ],
+      "clock_tie": {
+        "metadata": {
+          "relative_path": "CAPELLA_C13_SP_SLC_HH_20240916215711_20240916215743_extended.json",
+          "url": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/9/16/CAPELLA_C13_SP_SLC_HH_20240916215711_20240916215743/CAPELLA_C13_SP_SLC_HH_20240916215711_20240916215743_extended.json",
+          "sha256": "1826640092384b7980e03f5fa30fe0d352517b7c655a0907f2e98ec7688d4a37"
+        },
+        "collection_start": "2024-09-16T21:57:11.063460090Z",
+        "stop": "2024-09-16T21:57:42.910579579Z",
+        "tx_reference": "2024-09-16T21:57:42.000000Z",
+        "s_image_to_xml": 30.93653991,
+        "first_scheduled_pulse": "2024-09-16T21:57:11.057966608Z",
+        "half_duration_s": 1.0208e-05,
+        "s_image_to_pulse_center": -0.005483274,
+        "Tx": {
+          "from_xml": {
+            "n": 295071,
+            "error_m": {
+              "min": 224817.93213276705,
+              "median": 224824.7779490057,
+              "max": 224831.51180670285
+            }
+          },
+          "from_image": {
+            "n": 311079,
+            "error_m": {
+              "min": 39.842161471268895,
+              "median": 39.843651360662456,
+              "max": 39.84545337346924
+            }
+          },
+          "from_pulse_center": {
+            "n": 311079,
+            "error_m": {
+              "min": 1.98991496613692e-05,
+              "median": 0.0006469873129642626,
+              "max": 0.0013996288987691847
+            }
+          },
+          "pulse_center_remaining_along_ns": {
+            "min": -19.607025480967728,
+            "median": 88.92489380281994,
+            "max": 192.49894174929528
+          }
+        },
+        "Rcv": {
+          "from_xml": {
+            "n": 295018,
+            "error_m": {
+              "min": 224817.93210988492,
+              "median": 224824.77671501433,
+              "max": 224831.50935764782
+            }
+          },
+          "from_image": {
+            "n": 311079,
+            "error_m": {
+              "min": 39.842161471188284,
+              "median": 39.84365093542788,
+              "max": 39.84545337303366
+            }
+          },
+          "from_pulse_center": {
+            "n": 311079,
+            "error_m": {
+              "min": 1.9897722635649886e-05,
+              "median": 0.0006469777123127162,
+              "max": 0.0013996286498614383
+            }
+          },
+          "pulse_center_remaining_along_ns": {
+            "min": -19.60704745332461,
+            "median": 88.92254243234053,
+            "max": 192.49895473064586
+          }
+        },
+        "slc_listed_prf_count": 57,
+        "slc_prf_range_hz": {
+          "min": 9710.497695375214,
+          "median": 9770.204783492261,
+          "max": 9796.750091436334
+        },
+        "distance_to_nearest_listed_prf_hz": {
+          "min": 0.0,
+          "median": 4.249159246683121e-08,
+          "max": 3.34968717652373e-07
+        }
+      },
+      "tones": [
+        {
+          "tone_hz": 10000.0,
+          "nearest_harmonic": 1,
+          "constant_rate_alias_hz": 232.1461337164801,
+          "same_harmonic_local_alias_hz": {
+            "min": 203.24990856366458,
+            "median": 227.75827188914354,
+            "max": 289.5023046248007
+          }
+        },
+        {
+          "tone_hz": 11000.0,
+          "nearest_harmonic": 1,
+          "constant_rate_alias_hz": 1232.14613371648,
+          "same_harmonic_local_alias_hz": {
+            "min": 1203.2499085636646,
+            "median": 1227.7582718891435,
+            "max": 1289.5023046248007
+          }
+        },
+        {
+          "tone_hz": 12500.0,
+          "nearest_harmonic": 1,
+          "constant_rate_alias_hz": 2732.14613371648,
+          "same_harmonic_local_alias_hz": {
+            "min": 2703.2499085636646,
+            "median": 2727.7582718891435,
+            "max": 2789.5023046248007
+          }
+        },
+        {
+          "tone_hz": 22000.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": 2464.29226743296,
+          "same_harmonic_local_alias_hz": {
+            "min": 2406.499817127329,
+            "median": 2455.516543778287,
+            "max": 2579.0046092496013
+          }
+        },
+        {
+          "tone_hz": 25000.0,
+          "nearest_harmonic": 3,
+          "constant_rate_alias_hz": -4303.56159885056,
+          "same_harmonic_local_alias_hz": {
+            "min": -4390.250274309008,
+            "median": -4316.7251843325685,
+            "max": -4131.4930861256
+          }
+        }
+      ],
+      "ambiguity": [
+        {
+          "harmonic": 1,
+          "central_hz": 9767.85386628352,
+          "half_width_hz": 240,
+          "grid_hz": 0.003814697265625,
+          "grid_points": 125829,
+          "grid_coherence": 0.0961814967573097,
+          "grid_error": 4.5977111007289295e-14,
+          "taylor_bound": 7.046872418312012e-11,
+          "representative_separation_hz": 9796.66287393251,
+          "coherence": 0.09618180836035863,
+          "unexplained_power_fraction": 0.9907490597405313,
+          "local_tx_coherence": {
+            "min": 0.9999999999999999,
+            "median": 1.0,
+            "max": 1.0
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9999961058782949,
+            "median": 0.9999999938887767,
+            "max": 0.9999999986512231
+          },
+          "tx_at_midpoint_winner": 0.09633160739033417,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.02733656437595094
+        },
+        {
+          "harmonic": 2,
+          "central_hz": 19535.70773256704,
+          "half_width_hz": 240,
+          "grid_hz": 0.003814697265625,
+          "grid_points": 125829,
+          "grid_coherence": 0.08413996637032746,
+          "grid_error": 2.7314261963340414e-13,
+          "taylor_bound": 7.046872418312012e-11,
+          "representative_separation_hz": 19593.42455854811,
+          "coherence": 0.08414018792868103,
+          "unexplained_power_fraction": 0.9929204287753263,
+          "local_tx_coherence": {
+            "min": 0.9999999999999999,
+            "median": 1.0,
+            "max": 1.0
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9999844235781681,
+            "median": 0.9999999755551061,
+            "max": 0.9999999946048924
+          },
+          "tx_at_midpoint_winner": 0.08421079808929395,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.018334121438742593
+        },
+        {
+          "harmonic": 3,
+          "central_hz": 29303.56159885056,
+          "half_width_hz": 240,
+          "grid_hz": 0.003814697265625,
+          "grid_points": 125829,
+          "grid_coherence": 0.07608004011517812,
+          "grid_error": 1.0394463068053028e-14,
+          "taylor_bound": 7.046872418312012e-11,
+          "representative_separation_hz": 29390.202074926376,
+          "coherence": 0.07608055337121462,
+          "unexplained_power_fraction": 0.9942117493987298,
+          "local_tx_coherence": {
+            "min": 0.9999999999999999,
+            "median": 1.0,
+            "max": 1.0
+          },
+          "local_midpoint_coherence": {
+            "min": 0.999964953294585,
+            "median": 0.9999999449989894,
+            "max": 0.9999999878610077
+          },
+          "tx_at_midpoint_winner": 0.07616029264510844,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.008257003070909577
+        }
+      ]
+    },
+    "capella-cphd-oct": {
+      "url": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/10/4/CAPELLA_C13_SP_CPHD_HH_20241004001939_20241004002012/CAPELLA_C13_SP_CPHD_HH_20241004001939_20241004002012.cphd",
+      "count": 335149,
+      "valid": 335141,
+      "start": 0,
+      "end": 335148,
+      "duration_s": 32.868616773333336,
+      "average_hz": 10196.595807825694,
+      "effective_interval_rate_hz": {
+        "min": 10121.457489519253,
+        "median": 10206.30341285505,
+        "max": 10235.274851470664
+      },
+      "block_definition": "TX rate changes above 0.2 Hz",
+      "block_count": 64,
+      "blocks": [
+        {
+          "first": 0,
+          "last": 5062,
+          "dt": 0.500044608,
+          "pulses": 5063,
+          "mean_tx_hz": 10123.096857790737
+        },
+        {
+          "first": 5062,
+          "last": 10127,
+          "dt": 0.4999897866666668,
+          "pulses": 5066,
+          "mean_tx_hz": 10130.206926360146
+        },
+        {
+          "first": 10127,
+          "last": 15196,
+          "dt": 0.5000602293333332,
+          "pulses": 5070,
+          "mean_tx_hz": 10136.778937124942
+        },
+        {
+          "first": 15196,
+          "last": 20267,
+          "dt": 0.49996003200000017,
+          "pulses": 5072,
+          "mean_tx_hz": 10142.810775722164
+        },
+        {
+          "first": 20267,
+          "last": 25342,
+          "dt": 0.5000296,
+          "pulses": 5076,
+          "mean_tx_hz": 10149.39915556999
+        },
+        {
+          "first": 25342,
+          "last": 30419,
+          "dt": 0.4999558826666668,
+          "pulses": 5078,
+          "mean_tx_hz": 10154.896013864816
+        },
+        {
+          "first": 30419,
+          "last": 35500,
+          "dt": 0.5000516959999999,
+          "pulses": 5082,
+          "mean_tx_hz": 10160.949439115593
+        },
+        {
+          "first": 35500,
+          "last": 40583,
+          "dt": 0.49997743466666655,
+          "pulses": 5084,
+          "mean_tx_hz": 10166.458819064146
+        },
+        {
+          "first": 40583,
+          "last": 45669,
+          "dt": 0.5000283946666668,
+          "pulses": 5087,
+          "mean_tx_hz": 10171.422371704455
+        },
+        {
+          "first": 45669,
+          "last": 50757,
+          "dt": 0.4999536639999995,
+          "pulses": 5089,
+          "mean_tx_hz": 10176.94311767261
+        },
+        {
+          "first": 50757,
+          "last": 55848,
+          "dt": 0.5000040800000001,
+          "pulses": 5092,
+          "mean_tx_hz": 10181.916915557968
+        },
+        {
+          "first": 55848,
+          "last": 60941,
+          "dt": 0.49998320533333374,
+          "pulses": 5094,
+          "mean_tx_hz": 10186.342152441997
+        },
+        {
+          "first": 60941,
+          "last": 66036,
+          "dt": 0.49996215999999993,
+          "pulses": 5096,
+          "mean_tx_hz": 10190.77123756726
+        },
+        {
+          "first": 66036,
+          "last": 71134,
+          "dt": 0.5000390293333332,
+          "pulses": 5099,
+          "mean_tx_hz": 10195.204175955632
+        },
+        {
+          "first": 71134,
+          "last": 76234,
+          "dt": 0.5000448000000004,
+          "pulses": 5101,
+          "mean_tx_hz": 10199.086161879888
+        },
+        {
+          "first": 76234,
+          "last": 81335,
+          "dt": 0.4999524106666673,
+          "pulses": 5102,
+          "mean_tx_hz": 10202.971105185818
+        },
+        {
+          "first": 81335,
+          "last": 86438,
+          "dt": 0.4999851359999994,
+          "pulses": 5104,
+          "mean_tx_hz": 10206.303412987874
+        },
+        {
+          "first": 86438,
+          "last": 91543,
+          "dt": 0.5000177333333333,
+          "pulses": 5106,
+          "mean_tx_hz": 10209.637898175879
+        },
+        {
+          "first": 91543,
+          "last": 96650,
+          "dt": 0.5000502026666673,
+          "pulses": 5108,
+          "mean_tx_hz": 10212.974562884676
+        },
+        {
+          "first": 96650,
+          "last": 101757,
+          "dt": 0.49991401599999996,
+          "pulses": 5108,
+          "mean_tx_hz": 10215.756783262505
+        },
+        {
+          "first": 101757,
+          "last": 106867,
+          "dt": 0.5000714133333339,
+          "pulses": 5111,
+          "mean_tx_hz": 10218.54051991933
+        },
+        {
+          "first": 106867,
+          "last": 111977,
+          "dt": 0.4999351466666653,
+          "pulses": 5111,
+          "mean_tx_hz": 10221.325774095101
+        },
+        {
+          "first": 111977,
+          "last": 117089,
+          "dt": 0.500021760000001,
+          "pulses": 5113,
+          "mean_tx_hz": 10223.555070883294
+        },
+        {
+          "first": 117089,
+          "last": 122202,
+          "dt": 0.5000104959999998,
+          "pulses": 5114,
+          "mean_tx_hz": 10225.78534031414
+        },
+        {
+          "first": 122202,
+          "last": 127316,
+          "dt": 0.5000264639999994,
+          "pulses": 5115,
+          "mean_tx_hz": 10227.45868106694
+        },
+        {
+          "first": 127316,
+          "last": 132430,
+          "dt": 0.4999446400000007,
+          "pulses": 5115,
+          "mean_tx_hz": 10229.132569558087
+        },
+        {
+          "first": 132430,
+          "last": 137546,
+          "dt": 0.5000583039999995,
+          "pulses": 5109,
+          "mean_tx_hz": 10230.807006056648
+        },
+        {
+          "first": 137546,
+          "last": 142662,
+          "dt": 0.5000037333333331,
+          "pulses": 5117,
+          "mean_tx_hz": 10231.923601637112
+        },
+        {
+          "first": 142662,
+          "last": 147778,
+          "dt": 0.4999491626666668,
+          "pulses": 5117,
+          "mean_tx_hz": 10233.040440975821
+        },
+        {
+          "first": 147778,
+          "last": 152895,
+          "dt": 0.5000195946666679,
+          "pulses": 5118,
+          "mean_tx_hz": 10233.598952079443
+        },
+        {
+          "first": 152895,
+          "last": 163130,
+          "dt": 1.0000277333333312,
+          "pulses": 10236,
+          "mean_tx_hz": 10234.716157205263
+        },
+        {
+          "first": 163130,
+          "last": 173365,
+          "dt": 0.9999731466666688,
+          "pulses": 10236,
+          "mean_tx_hz": 10235.274851247317
+        },
+        {
+          "first": 173365,
+          "last": 178482,
+          "dt": 0.499965013333334,
+          "pulses": 5118,
+          "mean_tx_hz": 10234.716157205226
+        },
+        {
+          "first": 178482,
+          "last": 183599,
+          "dt": 0.49999230399999917,
+          "pulses": 5118,
+          "mean_tx_hz": 10234.157524152628
+        },
+        {
+          "first": 183599,
+          "last": 188716,
+          "dt": 0.5000195946666643,
+          "pulses": 5118,
+          "mean_tx_hz": 10233.598952079516
+        },
+        {
+          "first": 188716,
+          "last": 193833,
+          "dt": 0.5000741760000018,
+          "pulses": 5118,
+          "mean_tx_hz": 10232.481990831659
+        },
+        {
+          "first": 193833,
+          "last": 198948,
+          "dt": 0.4999059999999993,
+          "pulses": 5116,
+          "mean_tx_hz": 10231.923601637121
+        },
+        {
+          "first": 198948,
+          "last": 204064,
+          "dt": 0.5000855893333345,
+          "pulses": 5117,
+          "mean_tx_hz": 10230.248799650784
+        },
+        {
+          "first": 204064,
+          "last": 209178,
+          "dt": 0.49997191466666635,
+          "pulses": 5115,
+          "mean_tx_hz": 10228.574545851297
+        },
+        {
+          "first": 209178,
+          "last": 214291,
+          "dt": 0.4999559573333343,
+          "pulses": 5114,
+          "mean_tx_hz": 10226.900839969436
+        },
+        {
+          "first": 214291,
+          "last": 219404,
+          "dt": 0.5000377653333317,
+          "pulses": 5114,
+          "mean_tx_hz": 10225.227681736415
+        },
+        {
+          "first": 219404,
+          "last": 224515,
+          "dt": 0.4999512053333355,
+          "pulses": 5112,
+          "mean_tx_hz": 10222.997655525827
+        },
+        {
+          "first": 224515,
+          "last": 229626,
+          "dt": 0.5000602399999998,
+          "pulses": 5112,
+          "mean_tx_hz": 10220.768601798858
+        },
+        {
+          "first": 229626,
+          "last": 234735,
+          "dt": 0.5000007999999987,
+          "pulses": 5110,
+          "mean_tx_hz": 10217.983651226185
+        },
+        {
+          "first": 234735,
+          "last": 239842,
+          "dt": 0.4999412533333327,
+          "pulses": 5108,
+          "mean_tx_hz": 10215.200217924285
+        },
+        {
+          "first": 239842,
+          "last": 244949,
+          "dt": 0.5000774400000019,
+          "pulses": 5108,
+          "mean_tx_hz": 10212.418300653557
+        },
+        {
+          "first": 244949,
+          "last": 250053,
+          "dt": 0.49994700799999947,
+          "pulses": 5105,
+          "mean_tx_hz": 10209.08199934663
+        },
+        {
+          "first": 250053,
+          "last": 255156,
+          "dt": 0.5000123519999988,
+          "pulses": 5104,
+          "mean_tx_hz": 10205.747877204465
+        },
+        {
+          "first": 255156,
+          "last": 260257,
+          "dt": 0.5000068213333329,
+          "pulses": 5102,
+          "mean_tx_hz": 10201.86081941347
+        },
+        {
+          "first": 260257,
+          "last": 265356,
+          "dt": 0.5000011413333354,
+          "pulses": 5100,
+          "mean_tx_hz": 10197.976721418428
+        },
+        {
+          "first": 265356,
+          "last": 270453,
+          "dt": 0.49999531199999936,
+          "pulses": 5098,
+          "mean_tx_hz": 10194.09557984017
+        },
+        {
+          "first": 270453,
+          "last": 275548,
+          "dt": 0.5000165066666646,
+          "pulses": 5096,
+          "mean_tx_hz": 10189.663605238888
+        },
+        {
+          "first": 275548,
+          "last": 280640,
+          "dt": 0.49993934933333506,
+          "pulses": 5093,
+          "mean_tx_hz": 10185.235482644324
+        },
+        {
+          "first": 280640,
+          "last": 285731,
+          "dt": 0.5000855360000003,
+          "pulses": 5092,
+          "mean_tx_hz": 10180.258442827662
+        },
+        {
+          "first": 285731,
+          "last": 290818,
+          "dt": 0.49993679466666663,
+          "pulses": 5088,
+          "mean_tx_hz": 10175.286264720247
+        },
+        {
+          "first": 290818,
+          "last": 295903,
+          "dt": 0.49998431999999937,
+          "pulses": 5086,
+          "mean_tx_hz": 10170.31894120201
+        },
+        {
+          "first": 295903,
+          "last": 300986,
+          "dt": 0.500058762666665,
+          "pulses": 5084,
+          "mean_tx_hz": 10164.805377859731
+        },
+        {
+          "first": 300986,
+          "last": 306065,
+          "dt": 0.49993612800000164,
+          "pulses": 5080,
+          "mean_tx_hz": 10159.297789336768
+        },
+        {
+          "first": 306065,
+          "last": 311142,
+          "dt": 0.500037114666668,
+          "pulses": 5078,
+          "mean_tx_hz": 10153.246331293632
+        },
+        {
+          "first": 311142,
+          "last": 316216,
+          "dt": 0.5000393173333322,
+          "pulses": 5075,
+          "mean_tx_hz": 10147.20207814701
+        },
+        {
+          "first": 316216,
+          "last": 321286,
+          "dt": 0.4999425600000009,
+          "pulses": 5071,
+          "mean_tx_hz": 10141.165017037138
+        },
+        {
+          "first": 321286,
+          "last": 326354,
+          "dt": 0.5000696959999935,
+          "pulses": 5069,
+          "mean_tx_hz": 10134.587319604478
+        },
+        {
+          "first": 326354,
+          "last": 331418,
+          "dt": 0.499999104000004,
+          "pulses": 5065,
+          "mean_tx_hz": 10128.018149408443
+        },
+        {
+          "first": 331418,
+          "last": 335148,
+          "dt": 0.36852400000000074,
+          "pulses": 3731,
+          "mean_tx_hz": 10121.457489878521
+        }
+      ],
+      "clock_tie": {
+        "metadata": {
+          "relative_path": "CAPELLA_C13_SP_SLC_HH_20241004001939_20241004002012_extended.json",
+          "url": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/10/4/CAPELLA_C13_SP_SLC_HH_20241004001939_20241004002012/CAPELLA_C13_SP_SLC_HH_20241004001939_20241004002012_extended.json",
+          "sha256": "a878a0c1a23f6a4148d6fe64c365c8e470487c53b24bfe6023685876568f3598"
+        },
+        "collection_start": "2024-10-04T00:19:39.678111280Z",
+        "stop": "2024-10-04T00:20:12.546729020Z",
+        "tx_reference": "2024-10-04T00:20:12.000000Z",
+        "s_image_to_xml": 32.32188872,
+        "first_scheduled_pulse": "2024-10-04T00:19:39.673037339Z",
+        "half_duration_s": 9.770666666666666e-06,
+        "s_image_to_pulse_center": -0.005064170333333334,
+        "Tx": {
+          "from_xml": {
+            "n": 306058,
+            "error_m": {
+              "min": 234799.79647504637,
+              "median": 234800.33897500724,
+              "max": 234800.72263344063
+            }
+          },
+          "from_image": {
+            "n": 335141,
+            "error_m": {
+              "min": 36.7830390632157,
+              "median": 36.783835905065644,
+              "max": 36.78458261696743
+            }
+          },
+          "from_pulse_center": {
+            "n": 335141,
+            "error_m": {
+              "min": 7.779054261836482e-06,
+              "median": 0.0004087374825383771,
+              "max": 0.0011341611718905056
+            }
+          },
+          "pulse_center_remaining_along_ns": {
+            "min": -52.59520197193452,
+            "median": 55.63124223340651,
+            "max": 155.87977365115023
+          }
+        },
+        "Rcv": {
+          "from_xml": {
+            "n": 306006,
+            "error_m": {
+              "min": 234799.7967251214,
+              "median": 234800.33906861977,
+              "max": 234800.72263212744
+            }
+          },
+          "from_image": {
+            "n": 335141,
+            "error_m": {
+              "min": 36.78303906316256,
+              "median": 36.78383570956533,
+              "max": 36.78458261675619
+            }
+          },
+          "from_pulse_center": {
+            "n": 335141,
+            "error_m": {
+              "min": 7.782840899313866e-06,
+              "median": 0.0004089430916133607,
+              "max": 0.001134161540855011
+            }
+          },
+          "pulse_center_remaining_along_ns": {
+            "min": -52.595129075035906,
+            "median": 55.662346747614514,
+            "max": 155.87970855713488
+          }
+        },
+        "slc_listed_prf_count": 61,
+        "slc_prf_range_hz": {
+          "min": 10121.457489878543,
+          "median": 10201.860819413461,
+          "max": 10235.274851247339
+        },
+        "distance_to_nearest_listed_prf_hz": {
+          "min": 0.0,
+          "median": 5.4520569392479956e-08,
+          "max": 7.27553924662061e-07
+        }
+      },
+      "tones": [
+        {
+          "tone_hz": 10000.0,
+          "nearest_harmonic": 1,
+          "constant_rate_alias_hz": -196.59580782569356,
+          "same_harmonic_local_alias_hz": {
+            "min": -235.2748512473172,
+            "median": -204.35949119514135,
+            "max": -121.4574898785213
+          }
+        },
+        {
+          "tone_hz": 11000.0,
+          "nearest_harmonic": 1,
+          "constant_rate_alias_hz": 803.4041921743064,
+          "same_harmonic_local_alias_hz": {
+            "min": 764.7251487526828,
+            "median": 795.6405088048587,
+            "max": 878.5425101214787
+          }
+        },
+        {
+          "tone_hz": 12500.0,
+          "nearest_harmonic": 1,
+          "constant_rate_alias_hz": 2303.4041921743064,
+          "same_harmonic_local_alias_hz": {
+            "min": 2264.725148752683,
+            "median": 2295.6405088048587,
+            "max": 2378.5425101214787
+          }
+        },
+        {
+          "tone_hz": 22000.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": 1606.808384348613,
+          "same_harmonic_local_alias_hz": {
+            "min": 1529.4502975053656,
+            "median": 1591.2810176097173,
+            "max": 1757.0850202429574
+          }
+        },
+        {
+          "tone_hz": 25000.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": 4606.808384348613,
+          "same_harmonic_local_alias_hz": {
+            "min": 4529.450297505366,
+            "median": 4591.281017609717,
+            "max": 4757.085020242957
+          }
+        }
+      ],
+      "ambiguity": [
+        {
+          "harmonic": 1,
+          "central_hz": 10196.595807825694,
+          "half_width_hz": 240,
+          "grid_hz": 0.0019073486328125,
+          "grid_points": 251659,
+          "grid_coherence": 0.06623255891695393,
+          "grid_error": 1.457167719820518e-15,
+          "taylor_bound": 7.046872418312012e-11,
+          "representative_separation_hz": 10234.969096225546,
+          "coherence": 0.0662328407395773,
+          "unexplained_power_fraction": 0.9956132108075658,
+          "local_tx_coherence": {
+            "min": 0.9999999999999999,
+            "median": 1.0,
+            "max": 1.0
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9999998689712586,
+            "median": 0.9999999920057913,
+            "max": 0.9999999977880811
+          },
+          "tx_at_midpoint_winner": 0.06626995006268074,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.014201946172688381
+        },
+        {
+          "harmonic": 2,
+          "central_hz": 20393.191615651387,
+          "half_width_hz": 240,
+          "grid_hz": 0.0019073486328125,
+          "grid_points": 251659,
+          "grid_coherence": 0.04852103656870982,
+          "grid_error": 4.558853294867049e-14,
+          "taylor_bound": 7.046872418312012e-11,
+          "representative_separation_hz": 20469.408032447747,
+          "coherence": 0.048521333476654036,
+          "unexplained_power_fraction": 0.9976456801976473,
+          "local_tx_coherence": {
+            "min": 0.9999999999999999,
+            "median": 1.0,
+            "max": 1.0
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9999994758851073,
+            "median": 0.9999999680231652,
+            "max": 0.9999999911523251
+          },
+          "tx_at_midpoint_winner": 0.04864369455993535,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.004320204183435863
+        }
+      ]
+    },
+    "umbra-cphd-feb7": {
+      "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/sar-data/tasks/ad%20hoc/Pyramids%20of%20Giza/7e7cd796-3842-4923-8b48-4c0950ece945/2023-02-07-07-58-27_UMBRA-05/2023-02-07-07-58-27_UMBRA-05_CPHD.cphd",
+      "count": 6966,
+      "valid": 6920,
+      "start": 46,
+      "end": 6965,
+      "duration_s": 1.2619811253333333,
+      "average_hz": 5482.649352756723,
+      "effective_interval_rate_hz": {
+        "min": 5481.81499239474,
+        "median": 5482.776770570398,
+        "max": 5483.2577862264925
+      },
+      "block_definition": "consecutive 1000 intervals plus remainder",
+      "block_count": 7,
+      "blocks": [
+        {
+          "first": 46,
+          "last": 1046,
+          "dt": 0.182377568,
+          "pulses": 1001,
+          "mean_tx_hz": 5483.130469203318
+        },
+        {
+          "first": 1046,
+          "last": 2046,
+          "dt": 0.18238161066666664,
+          "pulses": 1001,
+          "mean_tx_hz": 5483.008930257063
+        },
+        {
+          "first": 2046,
+          "last": 3046,
+          "dt": 0.18238649066666673,
+          "pulses": 1001,
+          "mean_tx_hz": 5482.862224854254
+        },
+        {
+          "first": 3046,
+          "last": 4046,
+          "dt": 0.18239219733333334,
+          "pulses": 1001,
+          "mean_tx_hz": 5482.690677674311
+        },
+        {
+          "first": 4046,
+          "last": 5046,
+          "dt": 0.18239873066666668,
+          "pulses": 1001,
+          "mean_tx_hz": 5482.49429338134
+        },
+        {
+          "first": 5046,
+          "last": 6046,
+          "dt": 0.18240610666666646,
+          "pulses": 1001,
+          "mean_tx_hz": 5482.272596429161
+        },
+        {
+          "first": 6046,
+          "last": 6965,
+          "dt": 0.1676384213333335,
+          "pulses": 920,
+          "mean_tx_hz": 5482.03683076121
+        }
+      ],
+      "clock_tie": null,
+      "tones": [
+        {
+          "tone_hz": 10000.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": -965.2987055134454,
+          "same_harmonic_local_alias_hz": {
+            "min": -966.2609384066363,
+            "median": -965.3813553486216,
+            "max": -964.0736615224196
+          }
+        },
+        {
+          "tone_hz": 11000.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": 34.701294486554616,
+          "same_harmonic_local_alias_hz": {
+            "min": 33.73906159336366,
+            "median": 34.61864465137842,
+            "max": 35.92633847758043
+          }
+        },
+        {
+          "tone_hz": 12500.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": 1534.7012944865546,
+          "same_harmonic_local_alias_hz": {
+            "min": 1533.7390615933637,
+            "median": 1534.6186446513784,
+            "max": 1535.9263384775804
+          }
+        },
+        {
+          "tone_hz": 22000.0,
+          "nearest_harmonic": 4,
+          "constant_rate_alias_hz": 69.40258897310923,
+          "same_harmonic_local_alias_hz": {
+            "min": 67.47812318672732,
+            "median": 69.23728930275684,
+            "max": 71.85267695516086
+          }
+        },
+        {
+          "tone_hz": 25000.0,
+          "nearest_harmonic": 5,
+          "constant_rate_alias_hz": -2413.2467637836126,
+          "same_harmonic_local_alias_hz": {
+            "min": -2415.6523460165918,
+            "median": -2413.453388371556,
+            "max": -2410.184153806047
+          }
+        }
+      ],
+      "ambiguity": [
+        {
+          "harmonic": 2,
+          "central_hz": 10965.298705513445,
+          "half_width_hz": 30,
+          "grid_hz": 0.06103515625,
+          "grid_points": 983,
+          "grid_coherence": 0.7456756610996542,
+          "grid_error": 8.171241461241152e-14,
+          "taylor_bound": 1.0254549005639292e-21,
+          "representative_separation_hz": 10965.348874311778,
+          "coherence": 0.7458662201366432,
+          "unexplained_power_fraction": 0.4436835816590765,
+          "local_tx_coherence": {
+            "min": 0.9997993588861136,
+            "median": 0.9998757010580052,
+            "max": 0.9999562998630918
+          },
+          "local_midpoint_coherence": {
+            "min": 0.999798866325213,
+            "median": 0.9998753132610719,
+            "max": 0.9999560698551799
+          },
+          "tx_at_midpoint_winner": 0.74654176508329,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.7420473724506297
+        },
+        {
+          "harmonic": 4,
+          "central_hz": 21930.59741102689,
+          "half_width_hz": 30,
+          "grid_hz": 0.06103515625,
+          "grid_points": 983,
+          "grid_coherence": 0.5378429393105485,
+          "grid_error": 3.7636560534792807e-14,
+          "taylor_bound": 1.0254549005639292e-21,
+          "representative_separation_hz": 21931.41472538432,
+          "coherence": 0.5382967107033803,
+          "unexplained_power_fraction": 0.7102366512459213,
+          "local_tx_coherence": {
+            "min": 0.999197608097325,
+            "median": 0.9995028705415547,
+            "max": 0.9998252076259823
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9991956387020182,
+            "median": 0.9995013197681109,
+            "max": 0.9998242876806458
+          },
+          "tx_at_midpoint_winner": 0.5386793819821777,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.30627404926261576
+        },
+        {
+          "harmonic": 5,
+          "central_hz": 27413.246763783613,
+          "half_width_hz": 30,
+          "grid_hz": 0.06103515625,
+          "grid_points": 983,
+          "grid_coherence": 0.4472603591930485,
+          "grid_error": 3.347322419244847e-14,
+          "taylor_bound": 1.0254549005639292e-21,
+          "representative_separation_hz": 27414.79166176253,
+          "coherence": 0.4474231477419709,
+          "unexplained_power_fraction": 0.7998125268646665,
+          "local_tx_coherence": {
+            "min": 0.9987464648456837,
+            "median": 0.9992233129236501,
+            "max": 0.9997268964938788
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9987433886594906,
+            "median": 0.9992208903255979,
+            "max": 0.9997254591804349
+          },
+          "tx_at_midpoint_winner": 0.447159451105885,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.29351637300181543
+        }
+      ]
+    },
+    "umbra-cphd-feb8": {
+      "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/sar-data/tasks/ad%20hoc/Pyramids%20of%20Giza/44da7805-2129-4105-add8-2403bf671f40/2023-02-08-07-54-55_UMBRA-04/2023-02-08-07-54-55_UMBRA-04_CPHD.cphd",
+      "count": 6662,
+      "valid": 6616,
+      "start": 46,
+      "end": 6661,
+      "duration_s": 1.1738332853333333,
+      "average_hz": 5635.382879879351,
+      "effective_interval_rate_hz": {
+        "min": 5634.8610067596055,
+        "median": 5635.369079106585,
+        "max": 5635.707844906172
+      },
+      "block_definition": "consecutive 1000 intervals plus remainder",
+      "block_count": 7,
+      "blocks": [
+        {
+          "first": 46,
+          "last": 1046,
+          "dt": 0.17744166400000003,
+          "pulses": 1001,
+          "mean_tx_hz": 5635.654994759291
+        },
+        {
+          "first": 1046,
+          "last": 2046,
+          "dt": 0.17744336,
+          "pulses": 1001,
+          "mean_tx_hz": 5635.601129284297
+        },
+        {
+          "first": 2046,
+          "last": 3046,
+          "dt": 0.17744593600000003,
+          "pulses": 1001,
+          "mean_tx_hz": 5635.519316711767
+        },
+        {
+          "first": 3046,
+          "last": 4046,
+          "dt": 0.17744939733333331,
+          "pulses": 1001,
+          "mean_tx_hz": 5635.409390100832
+        },
+        {
+          "first": 4046,
+          "last": 5046,
+          "dt": 0.17745373333333336,
+          "pulses": 1001,
+          "mean_tx_hz": 5635.2716914756365
+        },
+        {
+          "first": 5046,
+          "last": 6046,
+          "dt": 0.17745895999999994,
+          "pulses": 1001,
+          "mean_tx_hz": 5635.105716837292
+        },
+        {
+          "first": 6046,
+          "last": 6661,
+          "dt": 0.10914023466666656,
+          "pulses": 616,
+          "mean_tx_hz": 5634.952150124269
+        }
+      ],
+      "clock_tie": null,
+      "tones": [
+        {
+          "tone_hz": 10000.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": -1270.7657597587022,
+          "same_harmonic_local_alias_hz": {
+            "min": -1271.3099895185824,
+            "median": -1270.8187802016637,
+            "max": -1269.9043002485378
+          }
+        },
+        {
+          "tone_hz": 11000.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": -270.7657597587022,
+          "same_harmonic_local_alias_hz": {
+            "min": -271.30998951858237,
+            "median": -270.8187802016637,
+            "max": -269.90430024853777
+          }
+        },
+        {
+          "tone_hz": 12500.0,
+          "nearest_harmonic": 2,
+          "constant_rate_alias_hz": 1229.2342402412978,
+          "same_harmonic_local_alias_hz": {
+            "min": 1228.6900104814176,
+            "median": 1229.1812197983363,
+            "max": 1230.0956997514622
+          }
+        },
+        {
+          "tone_hz": 22000.0,
+          "nearest_harmonic": 4,
+          "constant_rate_alias_hz": -541.5315195174044,
+          "same_harmonic_local_alias_hz": {
+            "min": -542.6199790371647,
+            "median": -541.6375604033274,
+            "max": -539.8086004970755
+          }
+        },
+        {
+          "tone_hz": 25000.0,
+          "nearest_harmonic": 4,
+          "constant_rate_alias_hz": 2458.4684804825956,
+          "same_harmonic_local_alias_hz": {
+            "min": 2457.3800209628353,
+            "median": 2458.3624395966726,
+            "max": 2460.1913995029245
+          }
+        }
+      ],
+      "ambiguity": [
+        {
+          "harmonic": 2,
+          "central_hz": 11270.765759758702,
+          "half_width_hz": 30,
+          "grid_hz": 0.06103515625,
+          "grid_points": 983,
+          "grid_coherence": 0.9077381558445358,
+          "grid_error": 1.234568003383174e-13,
+          "taylor_bound": 1.0254549005639292e-21,
+          "representative_separation_hz": 11270.807700722764,
+          "coherence": 0.9084509360225742,
+          "unexplained_power_fraction": 0.1747168968397088,
+          "local_tx_coherence": {
+            "min": 0.9998876983782085,
+            "median": 0.9999680932015262,
+            "max": 0.9999944513789133
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9998873131303875,
+            "median": 0.9999678878095818,
+            "max": 0.9999943658918591
+          },
+          "tx_at_midpoint_winner": 0.908888835828398,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.905059424848651
+        },
+        {
+          "harmonic": 4,
+          "central_hz": 22541.531519517404,
+          "half_width_hz": 30,
+          "grid_hz": 0.06103515625,
+          "grid_points": 983,
+          "grid_coherence": 0.6750738080866195,
+          "grid_error": 7.549516567451064e-15,
+          "taylor_bound": 1.0254549005639292e-21,
+          "representative_separation_hz": 22541.658198402543,
+          "coherence": 0.6750877596256778,
+          "unexplained_power_fraction": 0.5442565168035831,
+          "local_tx_coherence": {
+            "min": 0.9995508474956276,
+            "median": 0.9998723771615076,
+            "max": 0.9999778056466336
+          },
+          "local_midpoint_coherence": {
+            "min": 0.9995493068755138,
+            "median": 0.999871555650027,
+            "max": 0.9999774637024994
+          },
+          "tx_at_midpoint_winner": 0.6764590410931449,
+          "uniform_at_integer_multiple": 1.0,
+          "true_midpoint_at_integer_multiple": 0.6587320078734276
+        }
+      ]
+    }
+  }
+}

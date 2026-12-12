@@ -1,0 +1,123 @@
+{
+  "utc": "2026-12-12 17:15:51 UTC",
+  "question": "Can a metric label on an author presentation be carried to the matching pixel panels? What does the green line sample?",
+  "basis": "Visual matching hypothesis after inspecting the two public slides. Printed ticks and approximate rectangles were read first. No transfer coefficients or numerical similarity have yet been estimated. A match can recover a labeling convention only. All axes are display observations. No underlying height array is available.",
+  "sources": {
+    "talk": {
+      "url": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3188s",
+      "display_name": "Lehto Files, July 12 2025",
+      "frame": [
+        1920,
+        1080
+      ],
+      "panel": "54 of 66, panel b, Height (m)",
+      "sha256": "35ec9f6d35329241e299802c9572495dcdc8e86bab49227ed74d9cfe60f3ba28"
+    },
+    "later": {
+      "url": "https://www.youtube.com/watch?v=_KyuLgw1z3Q&t=4s",
+      "display_name": "MortalsOfEarth trailer, November 16 2026",
+      "frame": [
+        1276,
+        720
+      ],
+      "panel": "Height (pixel), panels c, d and e",
+      "sha256": "29f8010630db8be2fc67facb3e3f19184c86f8c2d2918aabdaf6d25d061d6234"
+    },
+    "overlay": {
+      "url": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3238s",
+      "panel": "54, detail with drawn overlay",
+      "sha256": "da93e10c3740da1df2ee9c408a43f7270098152821928d468e3c1e500eda2b7e"
+    },
+    "overview": {
+      "url": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3302s",
+      "panel": "55, range and azimuth pixels",
+      "sha256": "5e0f7c44c97fcb893ed53546d87c9908ae2eff0b200dc836a32b4730624da3ab"
+    }
+  },
+  "crop": "xyxy, right and bottom exclusive, native video samples",
+  "metric": [
+    610,
+    342,
+    1058,
+    1012
+  ],
+  "pixels": [
+    [
+      77,
+      62,
+      395,
+      661
+    ],
+    [
+      504,
+      59,
+      817,
+      664
+    ],
+    [
+      929,
+      56,
+      1241,
+      662
+    ]
+  ],
+  "ticks_y_m": [
+    [
+      0,
+      351
+    ],
+    [
+      -600,
+      723.5
+    ]
+  ],
+  "edge_y_m": [
+    [
+      0,
+      342
+    ],
+    [
+      -600,
+      723.5
+    ]
+  ],
+  "model": "Linear display scale. Also use the top edge as zero. Each observed reference has uncertainty. Show a plus/minus 6 screen pixel independent sweep around the text centers. These are not surveyed marks.",
+  "ticks_y_px": [
+    [
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000
+    ],
+    [
+      159.09,
+      254.24,
+      350.12,
+      445.72,
+      541.04,
+      636.26
+    ],
+    [
+      157.42,
+      253.46,
+      349.99,
+      446.5,
+      542.36,
+      638.27
+    ],
+    [
+      154.39,
+      251.26,
+      348.13,
+      445.14,
+      541.36,
+      637.78
+    ]
+  ],
+  "display": "Intensity proxy red minus blue divided by 255. Use rank and Pearson agreement. Exclude the border 4% and assess both displayed intensities and band-pass texture. Normalize x and y independently. Use only upper 48% to estimate an axis-aligned position and scale, +/- 6% scale and +/- 4% translation, then compare lower 48%. Report both initial and refined results.",
+  "control": "For texture in the lower 48%, compare against horizontal reflection, vertical reflection, both together, and horizontal and vertical cyclic shifts by 10, 20, 30, 40 or 50 percent of the evaluated region in either direction. Require texture correlation above 0.35 and above every control to carry a scale as a visual match. List all three. No independence is assumed. Report centers of the white rectangle printed near the bottom, and indices assigned to 600, 648 and 785 under each fit. A white boundary is not a bottom pick.",
+  "line": "In both frames with the green segment, find azimuth and range from the printed ticks. Compare differences with the visible Range-azimuth span in pixel coordinates. The colors do not establish a geographic reference or line-to-profile sampling rule.",
+  "limits": "No assumption that arbitrary screen dimensions correspond to physical resolution or that this is a known open satellite image. A reproduction of a plot from a source displayed in a later video is not independent evidence."
+}

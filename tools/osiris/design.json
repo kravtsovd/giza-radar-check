@@ -1,0 +1,147 @@
+{
+  "title": "Can off-line scatterers control apparent depth on a surveyed X50 traverse?",
+  "status": "Prospective intervention. December benchmarks and outlines were already public and known before coding. This is not a blind search for the shaft.",
+  "scene": "ICEYE_STQ4S3_20250602T202139Z_4806740_X50_SLEDP_SLC",
+  "sha256": {
+    "tif": "4b714856f1e64aa316d20c814121362cab14fc4ec36ab26012d58c5068e1cf11",
+    "json": "bad51dd5c11d78384c683644ab98d82161c01c6461b461b4425f7ebd697ed2cb"
+  },
+  "sources": [
+    [
+      "https://iceye-open-data-catalog.s3.amazonaws.com/data/dwell-precise/ICEYE_STQ4S3_20250602T202139Z_4806740_X50_SLEDP/",
+      "Product and geometry. See ../king/king_inputs.json for file URLs."
+    ],
+    [
+      "https://www.accadradinuovo.com/Lab/giza_sar/sette_filtri/package_en.zip",
+      "857b7f52a621dae6a931a3440e085808a50a5d2e91ffaae6febfd58327ecf202"
+    ],
+    [
+      "https://www.accadradinuovo.com/Lab/giza_sar/sette_filtri/linea_intera/line_test_3dec_en.zip",
+      "089104d34f67adb17e70f39c926346a2459ae33fecbab1b123aef39057ec8420"
+    ],
+    [
+      "https://www.accadradinuovo.com/Lab/giza_sar/sette_filtri/linea_intera/banco_k1700/banco_k1700_6dec.zip",
+      "d7770e64d5deca8d417eeb537676600eb5baa7c347ab76c0a47c5d9c60409d26"
+    ],
+    [
+      "https://www.accadradinuovo.com/Lab/giza_sar/sette_filtri/linea_intera/banco_k1700/RESULT_EN.md",
+      "Canini, Dec 6 2026, sections 2 to 9, comparator, not an unknown prior."
+    ],
+    [
+      "https://flic.kr/p/2sR66ZL",
+      "Reported figure. Layer boundaries, chosen band and flanks are partly inferred."
+    ]
+  ],
+  "geo": {
+    "GCF5": [
+      29.97589267,
+      31.13380073,
+      75.855,
+      40164,
+      14140
+    ],
+    "GCF6": [
+      29.9755428,
+      31.13527728,
+      61.905,
+      40359,
+      13381
+    ],
+    "line_m": 147.685,
+    "positions": "Integer distances 0..148, extrapolate last 0.315 m as in reference code, round to nearest. A sensitivity cut joins endpoints with 148 equal intervals.",
+    "flanks": "10 centers each on two parallels, +/-5 m. Pixel offsets from RPC added to source pixels. Compute spatial median (100 iterations) per side in pixels, mean across sides, convert corrected vectors to metres. Controls use same projected offset pattern."
+  },
+  "bank": {
+    "look_count": 1701,
+    "step_Hz": 1,
+    "offset_between_looks_Hz": 2,
+    "pairs": 1699,
+    "center_Hz": 0,
+    "window_pairs": 1300,
+    "primary_Hz": 1772.85,
+    "secondary_Hz": 1700,
+    "frequency_convention": "Inclusive integer bins, positive DFT phase in reconstruction. No deramp.",
+    "registration": "Circular complex peak on 128 x 128 at 0.01 px. Align the moving chip in Fourier space. Refit the center 24 x 32 at 0.0001 px. Sum shifts. No phase normalization.",
+    "scale": "Canini's 16.193 s / (0.746 processing PRF), lambda 0.0807 m, local mean orbital velocity perpendicular to line of sight at central time. Also test metadata duration/bandwidth and lambda 0.0807481657 m. As a sensitivity only, boundary at 2 or 2.4 m, v shallow 1426 and deep 3124 m/s.",
+    "regression": "cos and sin times each component, origin fixed, centered total sum of squares. Use penalty (2W-1)/(2W-5). Max over windows with floor zero. Track 1. Open or b/a above 0.3, contiguous positive P=5 or P=10. Same-start and mode gates open.",
+    "depth_m": [
+      0.25,
+      149.75,
+      0.5
+    ]
+  },
+  "benchmark": {
+    "A": [
+      [
+        137,
+        143,
+        5.3,
+        8.2
+      ],
+      [
+        134,
+        143,
+        19.3,
+        22.1
+      ],
+      [
+        131,
+        143,
+        28.2,
+        33.5
+      ]
+    ],
+    "B": [
+      [
+        137,
+        143,
+        9.4,
+        11.9
+      ],
+      [
+        134,
+        143,
+        23.2,
+        26
+      ],
+      [
+        131,
+        143,
+        32.4,
+        34.7
+      ]
+    ],
+    "C": [
+      [
+        137,
+        143,
+        6.97,
+        9.62
+      ],
+      [
+        134,
+        144,
+        20.75,
+        23.55
+      ],
+      [
+        131,
+        142,
+        29.77,
+        34.27
+      ]
+    ],
+    "score": "Percentile at depth across the line, then mean in each rectangle, then equal-level mean. Separate raw and normalized results. Compare same template shifted vertically [-5,115] m in 0.5 m steps, exclude |shift| < 3. Score all 137 horizontal starts, compare fixed site, best at any site, and P131-143 over 0-35 m. Report ties. These are dependent descriptive ranks.",
+    "accept": "Compare to 4/230 open and 29/230 P10 at 1772.85, 8/230 open and 0/230 P10 at 1700. Tolerance two counts for reproducibility of the cited numbers. No adjustment to geometry or gates after seeing scores. Matching the numbers tests code, not physics.",
+    "positive_test": "A at its fixed site must have at most 5 of 230 shifts as good and at most 6 of 136 horizontal positions as good in 0-35 m, using open and P10 maps at both widths, and must not also pass at C1 (-2100 az pixels) or C2 (-1300). This stricter conjunction tests robust recovery. Report partial results. B and C are sensitivity checks only."
+  },
+  "intervention": {
+    "baseline": "unmodified center 1772.85 Hz, primary open W1300",
+    "manipulation": "At each range pixel measure azimuth distance from the line joining the two source pixels. Set to zero only pixels at absolute offsets 190-355 (near) or 510-675 (far), 14-pixel raised-cosine ramp inside each interval. Keep both sides. Do not touch any original 128 x 128 central or flank patch. Check numerically. Rebuild subapertures on the full product length. Also scramble only phases inside the same two bands as an amplitude-preserving control, seed 20261212.",
+    "prediction": "At scale near 0.10031 m per azimuth pixel, near edits change 19.25-35.25 m more than edits far away. Far edits change 51.25-67.25 m more than near edits. The 16 m depth zones, chosen before measurement, correspond to equal-width azimuth bands.",
+    "statistic": "Mean absolute open-score change across 149 positions and each specified depth interval, endpoints included. Report the 2 x 2 table. Require both on-band changes larger than their off-band comparison within each edit, and product of the two ratios >2. Repeat on phase-only edits. Report also with original F1 held constant, gated P10 as sensitivity, and error or change by position. Do not select a window after seeing results.",
+    "decision": "Support depth-selective nonlocal input dependence only if amplitude and phase-only primary tests both pass. That dependence alone does not imply that every return is static. Changes before the Doppler filter affect its inputs even if the original local chips are identical. Quantify any failed test.",
+    "nulls": "Compare whole-scene noise with 2D Fourier moduli preserved on cropped range strip, common pair permutation seed 1901, C1 and C2. Signal-domain known positive checks the scorer only. SLC controls do not test an absolute physical transfer function."
+  },
+  "locked_utc": "2026-12-12T07:39:27.693122+00:00"
+}

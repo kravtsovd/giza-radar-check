@@ -1,0 +1,36 @@
+{
+  "frozen": "2026-12-12 16:19:17 UTC",
+  "question": "Can public complex pulse data reproduce matched angular bands of the processed image outside the training sites and training angles?",
+  "status": "Paired instrument test. The original uncorrected training check failed. Neither held CPHD look at +/-0.06 radians has been reconstructed by this exercise yet. The sites were used in legacy work. Only this processing transfer is held out.",
+  "trained": "At angle zero, training sites 0,2,4,6 plus the reference point. Fit one global range offset and one global azimuth scale through the origin per acquisition. The sign selection is +1 for path and +1 for image. No other shifts during scoring. Nonzero training angles at +/-0.04 and +/-0.11 rad were used to check the model. These were visible before this lock.",
+  "transformation": "In native pixel offsets relative to the scene reference, Aimage=s*Araw, Rimage=Rraw+b. SLC frequency mask uses theta=atan2(s*ka,2*fc/c+kr). Evaluate complex image values at transformed fractional pixel coordinates via the 2D DFT. The two pulse apertures and site sets match native-plan.json. A constant complex phase per chip is free. The identity map is also reported on the held examples.",
+  "frozen_map": {
+    "20240916": {
+      "az_scale": 1.0043076065147034,
+      "range_lag": -11.510070887306204,
+      "az_lag": 0
+    },
+    "20241004": {
+      "az_scale": 1.0053100744298102,
+      "range_lag": -12.970695292407276,
+      "az_lag": 0
+    }
+  },
+  "dates": [
+    "20240916",
+    "20241004"
+  ],
+  "angles": [
+    -0.06,
+    0.06
+  ],
+  "sites": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "threshold": "A chip requires modulus of normalized complex inner product at least 0.55 and amplitude Spearman rank correlation at least 0.55, and larger coherence than at the opposite angle, the reversed path sign and each of four image translations by approximately 8 m. At least 3/4 sites required in EACH of the four date-angle groups. This is the original threshold.",
+  "secondary": "A stronger criterion requires every corrected pair at least 0.90 coherent and at least 0.80 rank agreement. Also score the raw identity transformation before any calibration and each single correction alone. They cannot change a failure into a pass.",
+  "coverage": "Both products are from the same pass. Pixel correspondence tests the processor and admits no interpretation about ground coordinates, displacement sensitivity, archaeological structure, or depth."
+}

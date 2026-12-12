@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-12 16:31:24 UTC",
+  "title": "Which H/V charts have similar fine structure?",
+  "context": "Some small multiples look very similar. A shared shape may be physically real, from common smoothing, common recording or presentation. No inference about provenance or independence from appearance alone. Do not turn diagram counts into independent trials.",
+  "input": "field-plan.json + field.json. The matched date, stations, axis limits and digitization history are known.",
+  "method": "Compare all 666 unordered pairs after mapping each panel to the same 512 points in log frequency. Remove a slowly varying local baseline in log amplitude. No fitting one panel to another. Compare separate 0.4-3.2 Hz and 3.2-9 Hz windows for the three-color centroid, red trace and red-green/blue-blue directional variations where visible. Recheck using unfiltered values. Count neighbours at coarse pixel tolerances. Report the sorted pairs, all scores and within-figure ranks.",
+  "diagnostic": "Call two displayed profiles similar for this diagnostic when the fine-structure correlation is above 0.95 in both windows, their unfiltered centroid difference is below 0.03 log10 RMS, and the red correlation above 0.9 for both windows. Repeat with grid nudges of plus/minus 1 pixel. This threshold is exploratory. It is not a test of data duplication."
+}

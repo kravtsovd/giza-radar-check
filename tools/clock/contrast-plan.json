@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-12 19:04 UTC",
+  "question": "What do the historical apex injections look like in focused image units? What changes if the gain is set in those units?",
+  "sources": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7656982679",
+    "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/PASSO2_CATENA.md",
+    "https://www.accadradinuovo.com/Lab/giza_sar/cphd_capella/codice_cphd_capella.zip",
+    "apex-plan.json",
+    "apex-picks.json",
+    "apex-response.json",
+    "apex_reference.py",
+    "apex.py"
+  ],
+  "prior": "The 0.5 mm result for all eight old blocks and the 0.1 mm result for four dense blocks are known. The amplitude used there is ten times a median single-pulse return after range compression. Coherent integration will likely make a much brighter point relative to the unaltered neighborhood. This follow-up has not yet measured either contrast.",
+  "old": "632a31830d49202acb9189880f7c73cf8424849ce74cd1294b7fe371c86e7e80",
+  "metadata": {
+    "20240916": "1826640092384b7980e03f5fa30fe0d352517b7c655a0907f2e98ec7688d4a37",
+    "20241004": "a878a0c1a23f6a4148d6fe64c365c8e470487c53b24bfe6023685876568f3598"
+  },
+  "grid": "Construct a local flat plane through each frozen Khafre pick. Use the product slant row and column vectors, native spacings and the scene ground normal to map indices to ECEF. Keep the actual pick at row 600 and column 64 of a 1200 x 128 zero-based grid. Match section 21 window size, shape and mean intensity convention. Keep this area centered on the chosen point for every block, before injection. The pixels need not be independent. The 5 x 5 estimator in section 21 has a different purpose.",
+  "focus": "Use only the measured pulses in each old test block. Hann range matching as before, then the complex sum across pulses. Primary weights are equal. Also show the actual Hamming weights within each look and equal weights across looks. Report spatially averaged power at the 32 individual looks as a separate diagnostic. No new peak selection.",
+  "primary": "For each block use 10 log10(power at pick divided by arithmetic mean of unmodified focused power over all 153600 pixels). Numerators are the isolated stationary added point at historical gain, then the pre-existing real pick. Show the resulting difference. Also give the mixed response and the 0.5 and 0.1 mm point alone. Verify fingerprints, all real central pulse values and the absolute isolated response against independent raw projections from apex.py. Compare sampled off-axis values with literal FFTs.",
+  "secondary": "Vary the window to 600 by 64 and 300 by 32. Also report the real pick and added point over the local median within 101 by 9 excluding 25 by 3, as in the other bright-point comparison in section 10. Compare the point to the maximum unaltered pixel over the window.",
+  "levels_dB": [
+    10,
+    11,
+    12,
+    13,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "levels_mm": [
+    0.06,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5,
+    0.7,
+    1,
+    1.5,
+    2,
+    3,
+    5
+  ],
+  "decision": "Rescale the same hypothetical point so its stationary intensity at the pick would have each stated contrast over the original full window. Keep the original amplitude, phase and fit criteria from apex-plan.json. Test 2.0 Hz and 2.3 Hz at the original cosine phase and at the other seven eighth-turn phases. Show results at the contrast of the exact pick as well. Never call the smallest measured success a universal floor. The true reflected power of a moving component can differ from net pixel power.",
+  "limits": "These are four partial-aperture schedules on each date for Khafre, not the full October aperture over Khufu or the bedrock reference. The picked coordinates can be wrong and can include multiple coherent echoes. This checks signal scaling only. Do not equate a focused contrast with proof of a point reflector or with the ability to observe the whole structure."
+}

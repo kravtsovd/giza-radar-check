@@ -1,0 +1,917 @@
+{
+  "source": "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip",
+  "archive_sha256": "0e8d92cf8323e911c03a9cd44dec7c7cd21016ae25727270f94ae20085cc443f",
+  "code_sha256": "76bf26fd7b8f631330081a0aa9e15f147719af20ef35f6db4ed2f63f5e684b21",
+  "independent_reference": "4f7d0686efefb0471f1b3301e5d9752d66e7603340dcc91bb5fc43a5564e569f",
+  "cases": {
+    "raw": {
+      "G": {
+        "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+        "independent": {
+          "passes": true,
+          "mass": 1.8194470566286327,
+          "background": 0.0,
+          "above_zero": 441,
+          "quiet_above_zero": 0,
+          "position": 135,
+          "depth_m": 13.25,
+          "peak": 0.011834602802991867,
+          "depth_rows": 27,
+          "connected_share": 1.0,
+          "depth_extent": [
+            9.25,
+            22.25
+          ],
+          "translations": {
+            "passing": 12,
+            "total": 102,
+            "offsets": [
+              -17,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0
+            ],
+            "peak_locations": [
+              [
+                128,
+                13.25
+              ],
+              [
+                135,
+                13.25
+              ]
+            ],
+            "greatest_mass": 1.8194470566286327,
+            "outside_at_least": 0
+          },
+          "levels": [
+            0.0,
+            0.09275026348768733,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.011834602802991867,
+            "P143_13d25": 0.010204502381384373
+          },
+          "validation": {
+            "file": "esiti/griglia_vera.npz",
+            "key": "G_vera_P10",
+            "comparison": {
+              "cells": 5586,
+              "changed_support": 0,
+              "shared_positive": 445,
+              "union": 445,
+              "jaccard": 1.0,
+              "r": 1.0,
+              "largest_absolute_difference": 4.656612873077393e-10
+            }
+          }
+        },
+        "same_start_in_run": {
+          "passes": true,
+          "mass": 1.2385225092657492,
+          "background": 0.0,
+          "above_zero": 282,
+          "quiet_above_zero": 0,
+          "position": 135,
+          "depth_m": 13.25,
+          "peak": 0.011834602802991867,
+          "depth_rows": 17,
+          "connected_share": 0.9819286455631119,
+          "depth_extent": [
+            9.75,
+            17.75
+          ],
+          "translations": {
+            "passing": 15,
+            "total": 102,
+            "offsets": [
+              -67,
+              -66,
+              -65,
+              -64,
+              -10,
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0
+            ],
+            "peak_locations": [
+              [
+                71,
+                24.75
+              ],
+              [
+                135,
+                13.25
+              ]
+            ],
+            "greatest_mass": 1.2385225092657492,
+            "outside_at_least": 0
+          },
+          "levels": [
+            0.0,
+            0.016578220907831565,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.011834602802991867,
+            "P143_13d25": 0.00987904891371727
+          }
+        },
+        "independent_to_shared": {
+          "cells": 4704,
+          "changed_support": 162,
+          "shared_positive": 283,
+          "union": 445,
+          "jaccard": 0.6359550561797753,
+          "r": 0.9021159392292891,
+          "largest_absolute_difference": 0.008657824248075485
+        },
+        "same_start_in_field": {
+          "segments": 402,
+          "passing_count": 124,
+          "passing_intervals": [
+            [
+              260,
+              261
+            ],
+            [
+              267,
+              267
+            ],
+            [
+              272,
+              276
+            ],
+            [
+              286,
+              401
+            ]
+          ],
+          "passes_at_13d25": 14,
+          "passing_at_13d25_intervals": [
+            [
+              339,
+              340
+            ],
+            [
+              352,
+              353
+            ],
+            [
+              392,
+              401
+            ]
+          ],
+          "nonempty_count": 211,
+          "fixed_start_200": {
+            "passes": false,
+            "mass": 0.07383494210080244,
+            "background": 0.0,
+            "above_zero": 20,
+            "quiet_above_zero": 0,
+            "position": 138,
+            "depth_m": 10.75,
+            "peak": 0.0073509239591658115,
+            "depth_rows": 2,
+            "connected_share": 1.0,
+            "depth_extent": [
+              10.25,
+              10.75
+            ]
+          },
+          "max_mass_start": 399,
+          "max_mass": {
+            "passes": true,
+            "mass": 0.5434976019751048,
+            "background": 0.0,
+            "above_zero": 130,
+            "quiet_above_zero": 0,
+            "position": 135,
+            "depth_m": 13.25,
+            "peak": 0.01142529770731926,
+            "depth_rows": 9,
+            "connected_share": 1.0,
+            "depth_extent": [
+              12.25,
+              16.25
+            ]
+          },
+          "spectrum": [
+            {
+              "label_m": 11.25,
+              "count": 1
+            },
+            {
+              "label_m": 12.75,
+              "count": 11
+            },
+            {
+              "label_m": 13.25,
+              "count": 14
+            },
+            {
+              "label_m": 13.75,
+              "count": 32
+            },
+            {
+              "label_m": 14.25,
+              "count": 33
+            },
+            {
+              "label_m": 14.75,
+              "count": 18
+            },
+            {
+              "label_m": 15.25,
+              "count": 15
+            }
+          ]
+        },
+        "anchors": {
+          "135": [
+            [
+              385,
+              401
+            ]
+          ],
+          "143": [
+            [
+              259,
+              261
+            ],
+            [
+              272,
+              276
+            ],
+            [
+              284,
+              294
+            ],
+            [
+              302,
+              302
+            ],
+            [
+              307,
+              313
+            ],
+            [
+              316,
+              401
+            ]
+          ]
+        }
+      },
+      "F": {
+        "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+        "independent": {
+          "passes": true,
+          "mass": 104.94543068399071,
+          "background": 3.949857810512185,
+          "above_zero": 528,
+          "quiet_above_zero": 33,
+          "position": 143,
+          "depth_m": 13.25,
+          "peak": 0.49998435378074646,
+          "depth_rows": 26,
+          "connected_share": 0.9699824257484564,
+          "depth_extent": [
+            9.25,
+            21.75
+          ],
+          "translations": {
+            "passing": 3,
+            "total": 102,
+            "offsets": [
+              -2,
+              -1,
+              0
+            ],
+            "peak_locations": [
+              [
+                143,
+                13.25
+              ]
+            ],
+            "greatest_mass": 105.89940738593577,
+            "outside_at_least": 0
+          },
+          "levels": [
+            1.5451291501522064,
+            2.5048685930669308,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.22908596694469452,
+            "P143_13d25": 0.49998435378074646
+          }
+        },
+        "same_start_in_run": {
+          "passes": true,
+          "mass": 95.78428454976529,
+          "background": 0.0,
+          "above_zero": 467,
+          "quiet_above_zero": 0,
+          "position": 143,
+          "depth_m": 13.25,
+          "peak": 0.49998435378074646,
+          "depth_rows": 26,
+          "connected_share": 1.0,
+          "depth_extent": [
+            9.25,
+            21.75
+          ],
+          "translations": {
+            "passing": 22,
+            "total": 102,
+            "offsets": [
+              -85,
+              -84,
+              -83,
+              -82,
+              -81,
+              -70,
+              -69,
+              -68,
+              -67,
+              -66,
+              -65,
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -2,
+              -1,
+              0
+            ],
+            "peak_locations": [
+              [
+                60,
+                11.75
+              ],
+              [
+                70,
+                25.25
+              ],
+              [
+                129,
+                13.75
+              ],
+              [
+                143,
+                13.25
+              ]
+            ],
+            "greatest_mass": 95.78428454976529,
+            "outside_at_least": 0
+          },
+          "levels": [
+            0.0,
+            1.928516381420195,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.22908596694469452,
+            "P143_13d25": 0.49998435378074646
+          }
+        },
+        "independent_to_shared": {
+          "cells": 4704,
+          "changed_support": 118,
+          "shared_positive": 492,
+          "union": 610,
+          "jaccard": 0.8065573770491803,
+          "r": 0.9693116867037124,
+          "largest_absolute_difference": 0.2940368056297302
+        },
+        "same_start_in_field": {
+          "segments": 402,
+          "passing_count": 376,
+          "passing_intervals": [
+            [
+              22,
+              125
+            ],
+            [
+              129,
+              132
+            ],
+            [
+              134,
+              401
+            ]
+          ],
+          "passes_at_13d25": 90,
+          "passing_at_13d25_intervals": [
+            [
+              129,
+              132
+            ],
+            [
+              134,
+              147
+            ],
+            [
+              206,
+              277
+            ]
+          ],
+          "nonempty_count": 402,
+          "fixed_start_200": {
+            "passes": true,
+            "mass": 47.15637173689902,
+            "background": 0.0,
+            "above_zero": 261,
+            "quiet_above_zero": 0,
+            "position": 143,
+            "depth_m": 13.75,
+            "peak": 0.49107033014297485,
+            "depth_rows": 18,
+            "connected_share": 1.0,
+            "depth_extent": [
+              11.25,
+              19.75
+            ]
+          },
+          "max_mass_start": 165,
+          "max_mass": {
+            "passes": true,
+            "mass": 55.785828971304,
+            "background": 0.0,
+            "above_zero": 314,
+            "quiet_above_zero": 0,
+            "position": 143,
+            "depth_m": 13.75,
+            "peak": 0.47968539595603943,
+            "depth_rows": 20,
+            "connected_share": 1.0,
+            "depth_extent": [
+              10.75,
+              20.25
+            ]
+          },
+          "spectrum": [
+            {
+              "label_m": 9.75,
+              "count": 2
+            },
+            {
+              "label_m": 10.25,
+              "count": 7
+            },
+            {
+              "label_m": 10.75,
+              "count": 9
+            },
+            {
+              "label_m": 11.25,
+              "count": 27
+            },
+            {
+              "label_m": 11.75,
+              "count": 24
+            },
+            {
+              "label_m": 12.25,
+              "count": 23
+            },
+            {
+              "label_m": 12.75,
+              "count": 12
+            },
+            {
+              "label_m": 13.25,
+              "count": 90
+            },
+            {
+              "label_m": 13.75,
+              "count": 151
+            },
+            {
+              "label_m": 14.25,
+              "count": 31
+            }
+          ]
+        },
+        "anchors": {
+          "135": [
+            [
+              129,
+              401
+            ]
+          ],
+          "143": [
+            [
+              129,
+              401
+            ]
+          ]
+        }
+      },
+      "A": {
+        "input_sha256": "32fa1411e18cbd80d0b3f0893a0459ed53a87f86a2dca3059c01bbeeb5ef0b9e",
+        "independent": {
+          "passes": false,
+          "mass": 0.029877598339226097,
+          "background": 0.0,
+          "above_zero": 11,
+          "quiet_above_zero": 0,
+          "position": 135,
+          "depth_m": 17.75,
+          "peak": 0.007373612839728594,
+          "depth_rows": 1,
+          "connected_share": 1.0,
+          "depth_extent": [
+            17.75,
+            17.75
+          ],
+          "translations": {
+            "passing": 0,
+            "total": 102,
+            "offsets": [],
+            "peak_locations": [],
+            "greatest_mass": 0.7446056959961425,
+            "outside_at_least": 37
+          },
+          "levels": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.0,
+            "P143_13d25": 0.0
+          },
+          "validation": {
+            "file": "esiti/interno_vera.npz",
+            "key": "A_vera_P10",
+            "comparison": {
+              "cells": 5586,
+              "changed_support": 0,
+              "shared_positive": 12,
+              "union": 12,
+              "jaccard": 1.0,
+              "r": 1.0,
+              "largest_absolute_difference": 0.0
+            }
+          }
+        },
+        "same_start_in_run": {
+          "passes": false,
+          "mass": 0.0,
+          "background": 0.0,
+          "above_zero": 0,
+          "quiet_above_zero": 0,
+          "position": null,
+          "depth_m": null,
+          "peak": 0.0,
+          "depth_rows": 0,
+          "connected_share": 0.0,
+          "depth_extent": null,
+          "translations": {
+            "passing": 0,
+            "total": 102,
+            "offsets": [],
+            "peak_locations": [],
+            "greatest_mass": 0.0,
+            "outside_at_least": 81
+          },
+          "levels": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.0,
+            "P143_13d25": 0.0
+          }
+        },
+        "independent_to_shared": {
+          "cells": 4704,
+          "changed_support": 12,
+          "shared_positive": 0,
+          "union": 12,
+          "jaccard": 0.0,
+          "r": null,
+          "largest_absolute_difference": 0.007373612839728594
+        },
+        "same_start_in_field": {
+          "segments": 402,
+          "passing_count": 0,
+          "passing_intervals": [],
+          "passes_at_13d25": 0,
+          "passing_at_13d25_intervals": [],
+          "nonempty_count": 0,
+          "fixed_start_200": {
+            "passes": false,
+            "mass": 0.0,
+            "background": 0.0,
+            "above_zero": 0,
+            "quiet_above_zero": 0,
+            "position": null,
+            "depth_m": null,
+            "peak": 0.0,
+            "depth_rows": 0,
+            "connected_share": 0.0,
+            "depth_extent": null
+          },
+          "max_mass_start": 0,
+          "max_mass": {
+            "passes": false,
+            "mass": 0.0,
+            "background": 0.0,
+            "above_zero": 0,
+            "quiet_above_zero": 0,
+            "position": null,
+            "depth_m": null,
+            "peak": 0.0,
+            "depth_rows": 0,
+            "connected_share": 0.0,
+            "depth_extent": null
+          },
+          "spectrum": []
+        },
+        "anchors": {
+          "135": [],
+          "143": []
+        }
+      },
+      "B": {
+        "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+        "independent": {
+          "passes": true,
+          "mass": 104.89394452434499,
+          "background": 4.088622063398361,
+          "above_zero": 528,
+          "quiet_above_zero": 35,
+          "position": 143,
+          "depth_m": 13.25,
+          "peak": 0.5007961988449097,
+          "depth_rows": 26,
+          "connected_share": 0.969945793146607,
+          "depth_extent": [
+            9.25,
+            21.75
+          ],
+          "translations": {
+            "passing": 3,
+            "total": 102,
+            "offsets": [
+              -2,
+              -1,
+              0
+            ],
+            "peak_locations": [
+              [
+                143,
+                13.25
+              ]
+            ],
+            "greatest_mass": 105.83171900559682,
+            "outside_at_least": 0
+          },
+          "levels": [
+            1.5433805249631405,
+            2.5079201124608517,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.22920919954776764,
+            "P143_13d25": 0.5007961988449097
+          },
+          "validation": {
+            "file": "esiti/interno_vera.npz",
+            "key": "B_vera_P10",
+            "comparison": {
+              "cells": 5586,
+              "changed_support": 0,
+              "shared_positive": 673,
+              "union": 673,
+              "jaccard": 1.0,
+              "r": 0.9999999999999998,
+              "largest_absolute_difference": 1.4901161193847656e-08
+            }
+          }
+        },
+        "same_start_in_run": {
+          "passes": true,
+          "mass": 95.81641900539398,
+          "background": 0.026385227218270302,
+          "above_zero": 468,
+          "quiet_above_zero": 1,
+          "position": 143,
+          "depth_m": 13.25,
+          "peak": 0.5007961988449097,
+          "depth_rows": 26,
+          "connected_share": 1.0,
+          "depth_extent": [
+            9.25,
+            21.75
+          ],
+          "translations": {
+            "passing": 22,
+            "total": 102,
+            "offsets": [
+              -85,
+              -84,
+              -83,
+              -82,
+              -81,
+              -70,
+              -69,
+              -68,
+              -67,
+              -66,
+              -65,
+              -16,
+              -15,
+              -14,
+              -13,
+              -12,
+              -11,
+              -10,
+              -9,
+              -2,
+              -1,
+              0
+            ],
+            "peak_locations": [
+              [
+                60,
+                11.75
+              ],
+              [
+                70,
+                25.25
+              ],
+              [
+                129,
+                13.75
+              ],
+              [
+                143,
+                13.25
+              ]
+            ],
+            "greatest_mass": 95.81641900539398,
+            "outside_at_least": 0
+          },
+          "levels": [
+            0.0,
+            1.9757409319281578,
+            0.0
+          ],
+          "anchor": {
+            "P135_13d25": 0.22920919954776764,
+            "P143_13d25": 0.5007961988449097
+          }
+        },
+        "independent_to_shared": {
+          "cells": 4704,
+          "changed_support": 115,
+          "shared_positive": 497,
+          "union": 612,
+          "jaccard": 0.8120915032679739,
+          "r": 0.9695523018640994,
+          "largest_absolute_difference": 0.2947489023208618
+        },
+        "same_start_in_field": {
+          "segments": 402,
+          "passing_count": 378,
+          "passing_intervals": [
+            [
+              22,
+              126
+            ],
+            [
+              129,
+              401
+            ]
+          ],
+          "passes_at_13d25": 91,
+          "passing_at_13d25_intervals": [
+            [
+              129,
+              147
+            ],
+            [
+              206,
+              277
+            ]
+          ],
+          "nonempty_count": 402,
+          "fixed_start_200": {
+            "passes": true,
+            "mass": 47.248911834321916,
+            "background": 0.0,
+            "above_zero": 261,
+            "quiet_above_zero": 0,
+            "position": 143,
+            "depth_m": 13.75,
+            "peak": 0.49168074131011963,
+            "depth_rows": 18,
+            "connected_share": 1.0,
+            "depth_extent": [
+              11.25,
+              19.75
+            ]
+          },
+          "max_mass_start": 165,
+          "max_mass": {
+            "passes": true,
+            "mass": 55.83392163645476,
+            "background": 0.0,
+            "above_zero": 314,
+            "quiet_above_zero": 0,
+            "position": 143,
+            "depth_m": 13.75,
+            "peak": 0.48003891110420227,
+            "depth_rows": 20,
+            "connected_share": 1.0,
+            "depth_extent": [
+              10.75,
+              20.25
+            ]
+          },
+          "spectrum": [
+            {
+              "label_m": 9.75,
+              "count": 1
+            },
+            {
+              "label_m": 10.25,
+              "count": 8
+            },
+            {
+              "label_m": 10.75,
+              "count": 9
+            },
+            {
+              "label_m": 11.25,
+              "count": 27
+            },
+            {
+              "label_m": 11.75,
+              "count": 24
+            },
+            {
+              "label_m": 12.25,
+              "count": 23
+            },
+            {
+              "label_m": 12.75,
+              "count": 13
+            },
+            {
+              "label_m": 13.25,
+              "count": 91
+            },
+            {
+              "label_m": 13.75,
+              "count": 152
+            },
+            {
+              "label_m": 14.25,
+              "count": 30
+            }
+          ]
+        },
+        "anchors": {
+          "135": [
+            [
+              129,
+              401
+            ]
+          ],
+          "143": [
+            [
+              129,
+              401
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "units": "Reconstruction labels. Starts are inclusive, zero based, and overlapping. Tests use 10 adjacent points. See publication issue 6."
+}

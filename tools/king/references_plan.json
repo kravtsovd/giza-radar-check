@@ -1,0 +1,58 @@
+{
+  "title": "Does the King's Chamber +43 m result survive equal reference distance?",
+  "created_utc": "2026-12-12 14:13:17 UTC",
+  "status": "Diagnostic follow-up on three reused scenes. The common ring, the known-room tests and the continuous-height sweeps are known. The moving reference rings have not been sampled. No nominal probabilities.",
+  "basis": "One common 48 m ring about Khufu's base leaves a wide range of nearest-reference distances. Holding the tracking estimator and the comparison sites fixed, give each of the 33 sites an identically placed ring relative to itself. The reference traces will differ. This isolates sensitivity to the reference choice, without assuming which is better.",
+  "geometry": "Pavement projection. East, north and up relative to the Khufu base in metres. Use offsets (0,0) and four rings (8,16,24,32) of eight directions as in transfer.py, centred on each target. Use an individual 32-direction reference ring at 48 m about each of these 33 sites, including the test site. Hold the orientation and order. Keep the phase basis evaluated at the test coordinates. No changes to the height, azimuth steering, adjacent shifts, shrinkage or wavelength.",
+  "primary": {
+    "King": [
+      2.50698,
+      -11.01852,
+      43
+    ]
+  },
+  "new_site": {
+    "NorthFaceCorridor": [
+      7.166,
+      85.816,
+      20.478
+    ]
+  },
+  "why_site": "An independently surveyed object near the north face. See corridor_tie.json for two public ground ties. Use the mean floor on the Nagoya estimate as the sole primary location at this site. Surface contrast varies rapidly near the base. Some reference points fall outside the footprint. This test is a descriptive extension with the same rule.",
+  "secondary": {
+    "CorridorNagoyaAir": [
+      7.166,
+      85.816,
+      21.352
+    ],
+    "CorridorCEA": [
+      7.266,
+      86.121,
+      21.041
+    ],
+    "CorridorCEAAir": [
+      7.266,
+      86.121,
+      21.916
+    ],
+    "Gallery": [
+      7.256779999999999,
+      19.882426600171982,
+      32.3098934864449
+    ],
+    "Void": [
+      7.538793268027068,
+      18.396881673554994,
+      63.04478463734746
+    ],
+    "Stack": [
+      2.50698,
+      -11.01852,
+      56.6
+    ]
+  },
+  "implementation": "Use one common image crop per target family per date. Retain the original crop if the exact full set has at least 80 pixels of boundary guard on every side. Otherwise use the union of the original and new positions as the support template. Require baseline King reproduction on the original crop independently. Report a change due to crop size separately. If the original ring cannot clear the crop guard on a new target, only compute the enlarged version for that target.",
+  "primary_metric": "Score as in king_recheck.py rank_set with common component and covariance from each position's own ring. Report the center's strict wins over 32 neighbors for focus, power and corrected RMS, for each date. The primary King result survives if it beats at least 31 on focus and strictly exceeds both other win counts on each of October 2024 and June 2025. September is the selection date. Apply the identical condition to the new north corridor and list it separately. None of the secondary settings can rescue either test.",
+  "attribution": "Compare the common ring at the pyramid axis, common ring centered on the target, fully local ring, common subtraction with local covariance, and local subtraction with common covariance. Common for the hybrid cases means the original base-centered ring. Include no subtraction + no whitening as a sensitivity check. For each store all 33 scores, nearest reference distances, original pixel collisions and covariate ranks. A different result under moving rings signals sensitivity. It cannot show which signal is physical.",
+  "constraints": "The radial geometry of the control set is identical in metres, not in slant pixels or terrain. Neighboring samples and reference covariances are dependent. Neither the phase scale nor the imaging operator is externally calibrated. This check cannot test the entire class of remote sensing methods."
+}

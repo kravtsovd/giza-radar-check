@@ -1,0 +1,48 @@
+{
+  "study": "Can a locked method predict the bottom depths of anonymized excavated shafts?",
+  "version": "1.0",
+  "preregistered_utc": "2026-12-12 08:44:07 UTC",
+  "status": "Local prediction lock. Field labels are being collected independently. No target coordinates, field labels, shaft names or target offsets have been opened by the forecaster. Prior project results about other monuments and SAR scenes are known. This is a holdout of field labels. The archives have been used in other studies. This is not a blinded operator in a prospective satellite pass.",
+  "sources": {
+    "author": "https://www.mdpi.com/2072-4292/14/20/5231",
+    "registration": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgzFKVNG4kJFHRd0r4F4AaABAg.AdKjdWHoA2sAdLHaSNc5yq",
+    "layers": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgzFKVNG4kJFHRd0r4F4AaABAg.AdKjdWHoA2sAdLNK3eiLf1",
+    "position": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAdg7YOk0bcN",
+    "bank": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe7MzC-H0JF",
+    "objective": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&lc=UgyPrhBj-jVC_e26Q8Z4AaABAg.AddsBbN48vQAe8DGBTKbyQ",
+    "manual": "../osiris/design.json",
+    "geometry": "../khafre/protocol.json",
+    "height_grids": {
+      "Copernicus_DSM_COG_10_N29_00_E031_00_DEM.tif": {
+        "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E031_00_DEM/Copernicus_DSM_COG_10_N29_00_E031_00_DEM.tif",
+        "sha256": "88daaeb7722323e58aa9386fcd520fe6c46fcd6aacfffdb4025ab98bd0a77bc5"
+      },
+      "us_nga_egm08_25.tif": {
+        "url": "https://cdn.proj.org/us_nga_egm08_25.tif",
+        "sha256": "4191d471eefebf24091b56dbc604353cb3b8cf8cc70e448bb9ae56a272bef17a"
+      }
+    },
+    "slc_digest_ref": "../khafre/protocol.json#/slc",
+    "slc_hash": "996e49de16755848eb6de7b6e36f4b345f22c73b2edafb3308e0ebe4e15f7041"
+  },
+  "purpose": "Test the explicit single bottom-depth claim on an independent label set. This operational constraint is stronger than producing a plausible cluster on an already known profile. Neither the public method nor its independent reconstruction promises that every shaft contains a single isolated reflector.",
+  "field": {
+    "exclusions": "Exclude all pyramid interiors, the Osiris Shaft and calibration shafts, G 7000 X and Kawab. Independent researcher sees excavation sources and no radar forecasts. They must identify a rock-cut shaft bottom, using a vertical depth from the rock mouth to the floor of the shaft. Keep nearby shafts with block IDs. Researchers may withhold unreliable excavations, unfinished shafts, ambiguous depth references, and incompletely cleared bottoms under their independent rule, before any scores.",
+    "separation": "Use only the submitted anonymous ID, horizontal coordinates and anonymized building group. Do not consult excavation drawings or the answer file until predictions and their hashes are written. All eligible sites are in the denominator. Flag repeated labels or shared structures after reveal. An independent researcher may know the project as a whole.",
+    "failure": "Stop scoring if the answer key hash changes or the label source leaks to the forecaster. Keep the prediction file and state any leak. No splitting or exclusion by quality of the SAR result."
+  },
+  "signal": {
+    "input": "Three public single-look complex products. 20240916, 20241004 and 20250602. Use the published product RPCs, ordinate interpolated at each site from GLO-30 plus EGM2008. This is an estimate of the visible surface. Bedrock and visible surface may differ. No vertical or horizontal fit based on labels.",
+    "positions": "At each site take one line in true east from -7 to 7 m at 1 m. Use two flanks at +/-5 m north, each with 10 equally spaced reference centers across -7 to +7 m. Treat all points of a stencil as the same central height for a stable tangent. A reflected or displaced response outside this stencil is not detected. Use the geometric median of pixel vector shifts separately on each flank, take the mean of both and subtract in pixels before conversion to metres.",
+    "bank": "Use the December 850 bin rectangular masks, 88.57 Hz separation, 1 Hz leap, 1701 midpoints, 128 by 128 coarse and 24 by 32 fine. Same azimuth processing rate and look time as ../khafre. W=1300 pairs, two components, fixed origin, adjusted R squared. Maximize over starts after b/a>0.3. At each depth require a horizontal run of at least five positive points including the point being scored. Convert to depth using each position's slant geometry and lambda 0.0807481657 m. No added surface layer in the primary case.",
+    "grid": "0.25 to 50.00 m inclusive, 0.25 m step. Do not infer depth precision from grid spacing. Smooth the positive maps with a uniform three-metre depth window, +/-1.5 m inclusive with boundary renormalization. Average across -2..+2 m horizontally. For each scene normalize each site's profile by its positive maximum. An empty profile stays zero. Sort each depth's three scene scores. Use the median as the joint profile, and predict the depth of its unique strongest peak. For ties take the lower central grid coordinate of the ordered tied set. Abstain if the median profile has no positive values. No manual edits.",
+    "sensitivity": "Report separately single scenes, b/a>0.30 with P10, no gate, no flanks with P5, a 2 m layer in front at 1426 vs 3124 m/s (P5), and leave site group out against a median of profiles at other locations at the same depth. Report no-flanks, layer, P10 and open on the same prediction grid. For the common-profile adjustment subtract the median of normalized profiles outside each target group before the three-scene median, then clip at zero. Also compute an arbitrary within-scene time shuffle using seed 710442 plus the integer scene date, the same permutation for all positions, before fitting the primary method.",
+    "injection": "Independently add a rotating two-component wave to the real registered, flank-corrected records on -7..+7 m set to 3 times local vector RMS. Use phases from seed 771021 sorted by anonymous id. Use one of 5.25, 12.25, 19.25 and 28.25 m cycling with site number, prior to opening the key. Score the same primary rule. This checks only sensitivity to the parameterized wave after track estimation."
+  },
+  "metrics": {
+    "main": "Each shaft gets one bottom depth. Compute mean absolute error on the numeric depth scale. For abstention use the fixed midrange prediction 25 m for the error metric and always count it as a miss in hit rates. Report median absolute error, signed bias, coverage and hits within 1, 3 and 5 m, including all valid references outside the grid. Compare with the leave-building-out median of true depths in other buildings. Also report mean absolute error balanced by building, within-building concordance on pairs with unequal depths and Spearman correlation (with abstentions imputed).",
+    "comparison": "As a descriptive reference, permute observed labels over all shafts 9999 times with numpy default_rng 907262. Separately shuffle labels only within each building, same number, generator 907263. Report the fraction whose absolute error is at least as good using the add-one rule. Do not claim exchangeable sites. Shuffle in sorted anonymous ID order, then sorted group order. Adjacent samples share pixels and buildings. Report rank diagnostics even if the strongest criteria fail.",
+    "decision": "Require at least eight valid shafts in three or more buildings, at least half of all shafts within 3 m, at least 20 percent lower MAE than the independent-building median, and fewer than 5 percent of pooled permutations at least as good. All criteria must hold on primary. Report group-balanced error, within-building comparisons and population limitations alongside. No fallback to a sensitivity result. If fewer than eight or fewer than three groups, call it exploratory regardless of the outcome. If fewer than 80 percent of positive controls recover within 3 m or a product is missing, classify the measurement chain as inconclusive.",
+    "limits": "A pass justifies further independent checks. A failure is evidence against this processing as a transferable bottom-depth estimator under these conditions. This does not test directly for construction beneath Khafre, does not prove absence, and cannot rule out a different physical observable, site-dependent choices or a different implementation."
+  }
+}

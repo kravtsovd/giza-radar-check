@@ -1,0 +1,230 @@
+{
+  "title": "Second Sphinx comparison: evidence and reproducibility",
+  "as_of": "2026-12-12",
+  "scope": "Public evidence for the Great Sphinx versus the proposed Second Sphinx. Review of published images, selected video frames and captions, and arithmetic on displayed values.",
+  "verdict": {
+    "reported_values_verified": [
+      78,
+      72,
+      96.1
+    ],
+    "reported_values_independently_recomputed": [],
+    "rating": "The slides establish what was reported. The public material reviewed does not support an independent score replay or a calibrated probability that a second statue exists.",
+    "comparison_rule": "Keep the four-view and three-view morphology estimates distinct from the benchmark comparison. The repeated 96.1% labels may refer to one result. Their shared provenance or independence is undocumented."
+  },
+  "claims": [
+    {
+      "reported_percent": 78,
+      "kind": "Four-view morphological estimate",
+      "claim": "The slide labels 78% as the probability of a sphinx-type structure, with a golden-ratio note. It labels 50% as a sphinx with a male head and 28% as a sphinx with a female head. The footer calls the figures geometric and morphological estimates based on heatmaps and interpretive 3D reconstructions.",
+      "pair": "The candidate heatmaps and their interpretive reconstruction views are shown with proportional grids. No separately versioned Great Sphinx reference asset is identified for the 78% calculation.",
+      "inputs_and_units": "The 2D panels are labeled Sfinge_101 left profile, Sfinge_102 frontal three-quarter, Sfinge_103 right profile, and an unnumbered overhead view. The central images are labeled 3D reconstructions, shown as 2D renders. The summary is labeled an average over four views. Printed ratios include head / total length 1:4.15, head height / total height 1:3.25, shoulder width / head width 2.25:1, front paws width / head width 2.85:1, and muzzle / head 0.38.",
+      "score_recipe": "The ratio denominators are generally named on the slide. Landmark coordinates, per-view values and scores, weights, software version, reference dimensions, and the rule that converts geometric agreement into 78% are missing from the reviewed sources.",
+      "video": "https://www.youtube.com/watch?v=h4-LIVLrfgo&t=810s",
+      "spoken_restatement": "https://www.youtube.com/watch?v=rUl0G7N2iGk&t=10404s",
+      "primary_slide": "https://archaeologicalrescue.org/wp-content/uploads/2026/06/40.jpg",
+      "deck_page": 61,
+      "reviewed_frame_sha256": "a6b85bc26d63bdd88c4a0b77a9794e30cd2f81b07e3095edfdae39e8a71418a5"
+    },
+    {
+      "reported_percent": 72,
+      "kind": "Three-view morphological estimate",
+      "claim": "The slide labels 72% as the general-context probability that it is a sphinx, 46% a sphinx with a male head, and 26% a sphinx with a female head. The footer limits the estimate to image analysis. The English audio describes a global recognition score.",
+      "pair": "Candidate views with overlaid sphinx outlines, proportional diagrams and interpretive renders, evaluated against a stated golden-ratio framework. No measured Great Sphinx data file is named for this score.",
+      "inputs_and_units": "Sfinge_101 left profile, Sfinge_102 frontal three-quarter and Sfinge_103 right profile. The displayed heatmaps use head, face and body overlays. H denotes total height and the grid is dimensionless. The summary shows length 2.22 H, body length 1.10 H, maximum body width 1.60 H, maximum overall width 2.40 H, head height 0.38 H, eye line 0.62 H, nose line 0.50 H and mouth line 0.38 H. The front panel also prints about 92% facial symmetry, a different figure.",
+      "score_recipe": "The geometric divisor H is printed. The image-to-landmark procedure, H in physical units, tolerances for the golden ratios, aggregation of the three views, and divisor or calibration for the classifier score are not disclosed.",
+      "video": "https://www.youtube.com/watch?v=rUl0G7N2iGk&t=10322s",
+      "spoken_restatement": "https://www.youtube.com/watch?v=rUl0G7N2iGk&t=10356s",
+      "primary_slide": "https://archaeologicalrescue.org/wp-content/uploads/2026/06/58.jpg",
+      "deck_page": 79,
+      "related_unscored_graphic": "https://archaeologicalrescue.org/wp-content/uploads/2026/06/57.jpg",
+      "reviewed_frame_sha256": "17ce2dfe571f1bcae7077611179ca5df275c36497deecb23b45d5c37c59c8638"
+    },
+    {
+      "reported_percent": 96.1,
+      "kind": "Great Sphinx benchmark comparison with several labels",
+      "claim": "The protocol slide calls it final confidence. The Gemini benchmark slide calls it direct probability and infers an architectural twin from graphic-landmark overlays. The volumetric fusion graphic calls it classification confidence and geometric correspondence. The deviation graphic calls it mean conformity in the biometric inset and overall geometric conformity in the footer.",
+      "pair": "The Great Sphinx of Giza is the named reference or canon. The other side is an inferred candidate from Series 101-103 and, on the deviation graphic, is explicitly labeled an optimized underground twin. The exact reference mesh, photograph set, as-surveyed versus restored version, and candidate geometry used in each display are not identified.",
+      "inputs_and_units": "The talk describes Doppler tomographic maps 101-103 with contextual metadata removed, transverse and longitudinal sections, volumetric integration and reflectivity segmentation. The slide lists GCN facial landmarks, ResNet cross-view matching and 3D ICP with Euclidean deviation. The benchmark slide displays 101 eye-line ratio 1:0.68, 102 nose-to-mouth ratio 1:0.62 and 103 profile coherence labeled Match 97%. It does not define the unit baselines of the two ratios or the denominator of the profile match. The deviation slide shows a color key from 0 to >2.5 m, a 0.8 m left-eye annotation and a normalized 2D facial-ratio inset naming a watermarked PNG and Giza canon overlays. The inset supplies no coordinate table or explicit normalization divisor.",
+      "score_recipe": "No public run record links 96.1% to a particular Gemini release, prompt and attachments, classifier output array, registered point sets, individual residuals or a mapping from residuals to the percentage. Euclidean distance names a pointwise norm; it does not identify an inlier threshold, denominator, residual summary or probability calibration.",
+      "video": "https://www.youtube.com/watch?v=rUl0G7N2iGk&t=11378s",
+      "benchmark_video": "https://www.youtube.com/watch?v=rUl0G7N2iGk&t=11313s",
+      "gemini_input_description_video": "https://www.youtube.com/watch?v=h4-LIVLrfgo&t=1149s",
+      "volumetric_fusion_video": "https://www.youtube.com/watch?v=h4-LIVLrfgo&t=1088s",
+      "primary_slides": [
+        {
+          "page": 83,
+          "role": "Fusion ResNet+GCN classification and correspondence claim",
+          "url": "https://archaeologicalrescue.org/wp-content/uploads/2026/06/62-1.jpg"
+        },
+        {
+          "page": 85,
+          "role": "Optimized candidate versus Great Sphinx 3D deviation and 2D normalized face inset",
+          "url": "https://archaeologicalrescue.org/wp-content/uploads/2026/06/64.jpg"
+        },
+        {
+          "page": 87,
+          "role": "Gemini benchmark and three displayed entries",
+          "url": "https://archaeologicalrescue.org/wp-content/uploads/2026/06/66.jpg"
+        }
+      ],
+      "reviewed_frame_sha256": "dd2f303ce85792f245a9fb29c62f2782ec094f0da5e40fcddf5c482c2ff88cc4"
+    }
+  ],
+  "other_versions_and_pairs": [
+    {
+      "description": "The four-view fusion on deck page 62 reports 83% sphinx-type compatibility, 54% male-head sphinx and 29% female-head sphinx. It displays a 0.91 symmetry index separately. The overhead raster is visibly different from the overhead panel on page 61. The figures do not identify an input manifest, so the common view names alone cannot establish which exact pixels went into each run.",
+      "sources": [
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/40.jpg",
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/41.jpg",
+        "https://www.youtube.com/watch?v=h4-LIVLrfgo&t=869s"
+      ]
+    },
+    {
+      "description": "Deck page 63 calls 0.83 an overall reliability index and repeats 83% as a morphological estimate. It prints object dimensions of 73.0 m length, 25.8 m maximum width and 25.9 m maximum height. Page 62 labels its own length, width and height 4.15, 2.85 and 3.25 in a column marked meters. Page 79 instead expresses length as 2.22 H. These are separate displayed reconstructions or conventions. The values do not form a documented common-scale series.",
+      "sources": [
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/41.jpg",
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/42.jpg",
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/58.jpg"
+      ]
+    },
+    {
+      "description": "Deck page 84 reports 96.5% full-pattern recognition confidence separately from a 96.5-degree jaw angle. It also gives a 1:7.2 head-to-total-height ratio. It supplies an illustration and normalized landmark callouts rather than a downloadable point table. The 96.5% label is distinct from 96.1% on pages 83, 85 and 87.",
+      "sources": [
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/63.jpg"
+      ]
+    },
+    {
+      "description": "Other comparisons in the authorized gallery use different referents. Assets 19 and 20 place an overhead 2D heatmap beside a rendered Great Sphinx model, with arrows added in 20. Asset 34 places a 2D heatmap beside a Great Sphinx photograph. Asset 53 uses a stylized intact sphinx image. Asset 52 draws facial proportions over the heatmap, including a golden spiral, vertical thirds and the rule of fifths. These panels document visual comparisons. Their links to the reported score inputs are unspecified.",
+      "sources": [
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/19.jpg",
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/20.jpg",
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/34.jpg",
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/52.jpg",
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/53.jpg"
+      ]
+    },
+    {
+      "description": "A separate Grok slide lists Pix2Pix or CycleGAN, DeepFace and MediaPipe, Manchester facial approximation, Egyptian canon grids, ArcFace or Eigenface and a 91% multi-view consistency check. This is a list in the presentation. Its execution, exact sequence, weights and relationship to the Gemini 96.1% are undocumented.",
+      "sources": [
+        "https://archaeologicalrescue.org/wp-content/uploads/2026/06/71.jpg",
+        "https://www.youtube.com/watch?v=rUl0G7N2iGk&t=11441s"
+      ]
+    }
+  ],
+  "arithmetic_reproduced": [
+    {
+      "check": "Displayed category sums",
+      "expressions": [
+        "50 + 28 = 78",
+        "46 + 26 = 72",
+        "54 + 29 = 83"
+      ],
+      "meaning": "These are arithmetic identities among reported scores. They do not recover how any component was assigned."
+    },
+    {
+      "check": "Page 79 longitudinal labels",
+      "expression": "(0.38 + 0.12 + 1.10 + 0.62) H = 2.22 H",
+      "meaning": "The annotated head, neck, body and forepaw lengths sum to the displayed total."
+    },
+    {
+      "check": "Page 79 golden-ratio arithmetic",
+      "formula": "100 * abs(displayed_ratio - claimed_reference) / claimed_reference; phi = (1 + sqrt(5)) / 2",
+      "comparisons": [
+        {
+          "displayed": 2.22,
+          "reference": "phi squared",
+          "relative_difference_percent": 15.204
+        },
+        {
+          "displayed": 0.62,
+          "reference": "1 / phi",
+          "relative_difference_percent": 0.318
+        },
+        {
+          "displayed": 1.1,
+          "reference": "phi",
+          "relative_difference_percent": 32.016
+        }
+      ],
+      "meaning": "The differences use the printed choices of reference. The slide gives no tolerance or formula for turning them into 72%."
+    },
+    {
+      "check": "Page 62 ratios and divisor",
+      "denominator": "Displayed total length L = 4.15",
+      "expressions": [
+        "2.85 / 4.15 = 0.6867",
+        "3.25 / 4.15 = 0.7831",
+        "1.32 / 4.15 = 0.3181",
+        "1.10 / 4.15 = 0.2651"
+      ],
+      "meaning": "These round to 0.69, 0.78, 0.32 and 0.27 in the ratio column. The 0.78 here is height divided by length on the 83% graphic. The reported 78% morphology score is on page 61 and has no stated derivation from that ratio."
+    },
+    {
+      "check": "Page 63 four component indices",
+      "expression": "(0.87 + 0.83 + 0.81 + 0.86) / 4 = 0.8425",
+      "meaning": "An equal-weight mean produces 84.25%, which does not reproduce 0.83. The intended combination is unknown."
+    },
+    {
+      "check": "Whole-object length-to-height ratios",
+      "expressions": [
+        "4.15 / 3.25 = 1.2769 (page 62)",
+        "73.0 / 25.9 = 2.8185 (page 63)",
+        "2.22 (page 79)",
+        "72.55 / 20.22 = 3.5880 (ARCE surveyed Great Sphinx)"
+      ],
+      "meaning": "Each division is checkable. Without matched endpoints, pose and scale, the four results are not measurements of one common length-to-height quantity."
+    }
+  ],
+  "replay_boundaries": {
+    "public_inputs": "The review could read the percentage labels, compare rendered images and reproduce arithmetic on printed numbers. The primary gallery offers colorized 2D panels, some with traced features or image overlays, and rendered views or visualizations of claimed 3D products.",
+    "missing_for_2d_replay": "Original arrays or exact image attachments, view versions and scale, threshold and mask definitions, landmark pairs, coordinates and uncertainties, transforms and any mirror or stretch, reference files, scoring function, divisor and weights.",
+    "missing_for_3d_replay": "Registered slices with spacing and units or a calibrated voxel volume, extraction threshold, measured candidate and benchmark point clouds or meshes, transform and optimization history, point sampling and correspondence rules, residuals, masks and actual aggregation. For a possible thresholded fit, the generic calculation would be 100 * count(distance <= tolerance) / count(eligible points). A generic Euclidean RMSE is sqrt(sum(distance squared) / N). The sources do not assign either formula to 96.1%.",
+    "missing_for_probability": "A prespecified event, complete model session and code, held-out positive and negative examples or a validated null, base rate, threshold, and out-of-sample calibration. The talk's metadata-removal statement says nothing verifiable about the complete attachment list, visible labels, prompts or prior turns. A fitted landmark match or classifier output has no demonstrated mapping here to a probability of a physical statue."
+  },
+  "source_boundaries": [
+    {
+      "source": "Archaeological Rescue Foundation, Second Sphinx",
+      "url": "https://archaeologicalrescue.org/giza/secondsphinx/",
+      "role": "Trevor Grassi's project-partner account and authorized slide gallery. The prose describes section-to-mesh reconstruction, near identity and AI as a secondary check. The numerical evidence is in the slides and videos. It does not provide a runnable benchmark or an archaeological authority's finding."
+    },
+    {
+      "source": "Expedition, original Italian Bologna conference",
+      "url": "https://www.youtube.com/watch?v=wH792ihvbhk",
+      "role": "Original public talk hosted by Nicole Ciccolo. The second marks above refer to Trevor Grassi's versions, including the English translation. The timings are specific to those uploads."
+    },
+    {
+      "source": "HarmonicSAR and Damiano Piras",
+      "urls": [
+        "https://www.harmonicsar.com/",
+        "https://www.secondsphinx.it/en/"
+      ],
+      "role": "Author-side leads checked for a replay package. The reviewed public pages describe the SAR work and the hypothesis, respectively. Neither supplied the attachments, score code or benchmark geometry for these percentages. The linked project Facebook surface was unavailable to the public web reader."
+    },
+    {
+      "source": "Foreman, descriptive audit of the 2026 press images",
+      "url": "https://github.com/Hassanforeman/subsurface-sar-tomo/blob/main/docs/RESULTS_PRESS_IMAGES_2026-09-27.md",
+      "role": "Independent audit of the same published pictures. It helps locate comparison variants and separate bitmap evidence from reconstruction claims. It is not independent access to the original candidate data."
+    },
+    {
+      "source": "ARCE surveyed Great Sphinx",
+      "urls": [
+        "https://opencontext.org/projects/141e814a-ba2d-4560-879f-80f1afb019e9",
+        "https://gizapyramids.org/static/pdf%20library/lehner_sphinx_1992.pdf#page=12",
+        "https://gizapyramids.org/static/pdf%20library/lehner_sphinx_1992.pdf#page=13",
+        "https://aeraweb.org/projects/sphinx/"
+      ],
+      "role": "Independent known-object reference. Lehner gives 72.55 m from the masonry-covered forepaw to tail and about 20.22 m from bedrock floor to the surviving tip of the forehead cobra. The 1979-1983 Open Context archive documents plans and photogrammetry. AERA separately documents modern laser and drone recording. The authors did not identify either survey as their benchmark."
+    },
+    {
+      "source": "Besl and McKay, ICP objective",
+      "url": "https://graphics.stanford.edu/~smr/ICP/comparison/besl-mckay-icp-pami92.pdf#page=6",
+      "role": "Defines an example of a 3D registration objective with a point count in the denominator. It supplies no definition of the slides' confidence."
+    },
+    {
+      "source": "Remote Sensing retraction notice",
+      "url": "https://www.mdpi.com/2072-4292/18/16/2679",
+      "role": "The journal retracted the separate 2022 Great Pyramid methods paper on 10 August 2026, citing methodological flaws and statistical errors. The authors disagreed. The notice supplies no data for the 2026 Sphinx comparison."
+    }
+  ]
+}

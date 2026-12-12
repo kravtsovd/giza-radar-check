@@ -1,0 +1,1357 @@
+{
+ "result_sha256": "6782615b004c7949b785fb911f4dd6ec8736270eef4c5801e831befac60a73b2",
+ "code_sha256": "a9a6a2d601b6eea22b2278372e8414b8d731e34b934d675135ab08ab09015f46",
+ "proof": "Unit square coordinates equal a ratio of triangle-area products. Every area is affine in each scalar coordinate separately. Extremal areas on a box occur at vertices. Take the most favorable independent interval endpoints and box-to-box distances for every pair. Then solve one-to-one assignments over all eight orientations. This relaxation can understate the displacement. Input tolerances are per coordinate. The zero-error limit was checked with an independent homography and exhaustive permutation code. Double-precision arithmetic. Round lower bounds downward for interpretation.",
+ "qualifications": "The coordinates of a leader tip or an ellipse may mean something else. Neither physical placement nor pixel errors are known. This analysis asks only about the stated geometry under illustrative limits on picking error.",
+ "bounds": [
+  {
+   "plan_shift_px": 0,
+   "wire_shift_px": 0,
+   "observed_shift_px": 0,
+   "lower_bound_worst_m": 40.72458578689526,
+   "lower_bound_rms_m": 25.713855265718745,
+   "upper_max_hits_10": 1,
+   "upper_max_hits_20": 4,
+   "turns": [
+    {
+     "bottleneck_m": 45.920064640848196,
+     "rms_m": 29.128853859191132,
+     "max_hits_10": 1,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 87.32683301352536,
+     "rms_m": 64.97041400441027,
+     "max_hits_10": 0,
+     "max_hits_20": 1,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 58.2598311384717,
+     "rms_m": 39.78415571564779,
+     "max_hits_10": 1,
+     "max_hits_20": 1,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 66.0074857128407,
+     "rms_m": 52.53444462709415,
+     "max_hits_10": 0,
+     "max_hits_20": 2,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 40.72458578689526,
+     "rms_m": 25.713855265718745,
+     "max_hits_10": 0,
+     "max_hits_20": 3,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 80.12764479901632,
+     "rms_m": 63.343203259368096,
+     "max_hits_10": 0,
+     "max_hits_20": 2,
+     "best_rms_pairing": [
+      6,
+      7,
+      5,
+      8,
+      1,
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 74.09068130450308,
+     "rms_m": 42.15771311053777,
+     "max_hits_10": 0,
+     "max_hits_20": 2,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 78.45879139560289,
+     "rms_m": 55.46577782555786,
+     "max_hits_10": 1,
+     "max_hits_20": 1,
+     "best_rms_pairing": [
+      4,
+      2,
+      3,
+      1,
+      8,
+      5,
+      7,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 2,
+   "wire_shift_px": 0,
+   "observed_shift_px": 0,
+   "lower_bound_worst_m": 35.006076236026374,
+   "lower_bound_rms_m": 20.146652844552627,
+   "upper_max_hits_10": 2,
+   "upper_max_hits_20": 6,
+   "turns": [
+    {
+     "bottleneck_m": 39.75692396255358,
+     "rms_m": 23.834846419065975,
+     "max_hits_10": 2,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 81.22439464586064,
+     "rms_m": 59.508766336244136,
+     "max_hits_10": 1,
+     "max_hits_20": 2,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 52.18262328278187,
+     "rms_m": 34.06423810716797,
+     "max_hits_10": 1,
+     "max_hits_20": 2,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 62.41514274746376,
+     "rms_m": 47.261472043785744,
+     "max_hits_10": 1,
+     "max_hits_20": 3,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 35.006076236026374,
+     "rms_m": 20.146652844552627,
+     "max_hits_10": 0,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 76.87186153031182,
+     "rms_m": 57.866222535533524,
+     "max_hits_10": 1,
+     "max_hits_20": 3,
+     "best_rms_pairing": [
+      6,
+      7,
+      5,
+      8,
+      1,
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 67.29154931692224,
+     "rms_m": 36.115960307081714,
+     "max_hits_10": 1,
+     "max_hits_20": 3,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 72.50678395047325,
+     "rms_m": 50.21403226433153,
+     "max_hits_10": 1,
+     "max_hits_20": 3,
+     "best_rms_pairing": [
+      4,
+      2,
+      3,
+      1,
+      8,
+      5,
+      7,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 2,
+   "wire_shift_px": 2,
+   "observed_shift_px": 0,
+   "lower_bound_worst_m": 22.787340503705124,
+   "lower_bound_rms_m": 10.46997929704871,
+   "upper_max_hits_10": 6,
+   "upper_max_hits_20": 7,
+   "turns": [
+    {
+     "bottleneck_m": 29.319739904819944,
+     "rms_m": 15.496351147555352,
+     "max_hits_10": 5,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 76.54759030209526,
+     "rms_m": 49.66778792944079,
+     "max_hits_10": 3,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 42.08503526686215,
+     "rms_m": 23.490384636989557,
+     "max_hits_10": 3,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 52.04148571605147,
+     "rms_m": 38.061286043968,
+     "max_hits_10": 3,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 22.787340503705124,
+     "rms_m": 10.46997929704871,
+     "max_hits_10": 6,
+     "max_hits_20": 7,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 64.28624906557808,
+     "rms_m": 47.54419552207986,
+     "max_hits_10": 3,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      6,
+      7,
+      5,
+      8,
+      1,
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 56.872424811888614,
+     "rms_m": 25.377712398581426,
+     "max_hits_10": 4,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 66.79812296352614,
+     "rms_m": 41.50161262292843,
+     "max_hits_10": 2,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      3,
+      2,
+      4,
+      1,
+      8,
+      5,
+      7,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 2,
+   "wire_shift_px": 2,
+   "observed_shift_px": 2,
+   "lower_bound_worst_m": 19.328428666142017,
+   "lower_bound_rms_m": 8.14318023598049,
+   "upper_max_hits_10": 6,
+   "upper_max_hits_20": 8,
+   "turns": [
+    {
+     "bottleneck_m": 23.750985588637022,
+     "rms_m": 12.98748121551526,
+     "max_hits_10": 6,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 73.53350794624876,
+     "rms_m": 46.42705249509488,
+     "max_hits_10": 3,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 37.150696545962376,
+     "rms_m": 20.19429218603265,
+     "max_hits_10": 3,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 47.97199736494968,
+     "rms_m": 34.864578617496804,
+     "max_hits_10": 4,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 19.328428666142017,
+     "rms_m": 8.14318023598049,
+     "max_hits_10": 6,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 61.260715635999446,
+     "rms_m": 44.06336588064047,
+     "max_hits_10": 3,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      6,
+      7,
+      5,
+      8,
+      1,
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 51.287505246099606,
+     "rms_m": 22.047432423690022,
+     "max_hits_10": 4,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 62.25307901063001,
+     "rms_m": 38.2660484848046,
+     "max_hits_10": 4,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      3,
+      2,
+      4,
+      1,
+      8,
+      5,
+      7,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 2,
+   "wire_shift_px": 2,
+   "observed_shift_px": 4,
+   "lower_bound_worst_m": 15.923735360197114,
+   "lower_bound_rms_m": 6.277886320291994,
+   "upper_max_hits_10": 7,
+   "upper_max_hits_20": 8,
+   "turns": [
+    {
+     "bottleneck_m": 18.28735447440945,
+     "rms_m": 10.72248277889805,
+     "max_hits_10": 6,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 70.50802943251071,
+     "rms_m": 43.35294661765046,
+     "max_hits_10": 3,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 32.492764870035316,
+     "rms_m": 17.15916792105128,
+     "max_hits_10": 5,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 43.9683483498314,
+     "rms_m": 31.844799995013755,
+     "max_hits_10": 4,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 15.923735360197114,
+     "rms_m": 6.277886320291994,
+     "max_hits_10": 7,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 58.2831407866781,
+     "rms_m": 40.71651429712328,
+     "max_hits_10": 4,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      6,
+      7,
+      5,
+      8,
+      1,
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 45.78720081591619,
+     "rms_m": 18.88846082283423,
+     "max_hits_10": 4,
+     "max_hits_20": 7,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 57.91007671787261,
+     "rms_m": 35.22321440640547,
+     "max_hits_10": 4,
+     "max_hits_20": 4,
+     "best_rms_pairing": [
+      3,
+      2,
+      4,
+      1,
+      8,
+      5,
+      7,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 2,
+   "wire_shift_px": 4,
+   "observed_shift_px": 4,
+   "lower_bound_worst_m": 2.3454866291043714,
+   "lower_bound_rms_m": 0.8292547503110389,
+   "upper_max_hits_10": 8,
+   "upper_max_hits_20": 8,
+   "turns": [
+    {
+     "bottleneck_m": 9.253851487958144,
+     "rms_m": 4.06703825925268,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 63.7481232507681,
+     "rms_m": 35.20374983376129,
+     "max_hits_10": 5,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 19.855200632733585,
+     "rms_m": 8.478729874604031,
+     "max_hits_10": 7,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 34.53823015997101,
+     "rms_m": 23.788962019491976,
+     "max_hits_10": 4,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 2.3454866291043714,
+     "rms_m": 0.8292547503110389,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 46.916075893395806,
+     "rms_m": 31.36037225178421,
+     "max_hits_10": 4,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      6,
+      7,
+      5,
+      8,
+      1,
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 31.460864905822355,
+     "rms_m": 11.25391623515748,
+     "max_hits_10": 7,
+     "max_hits_20": 7,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 50.70047044476456,
+     "rms_m": 27.858262052689795,
+     "max_hits_10": 5,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      3,
+      2,
+      4,
+      1,
+      8,
+      6,
+      7,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 2,
+   "wire_shift_px": [
+    3,
+    3,
+    3,
+    8
+   ],
+   "observed_shift_px": 4,
+   "lower_bound_worst_m": 1.3513237799508602,
+   "lower_bound_rms_m": 0.4777651041909456,
+   "upper_max_hits_10": 8,
+   "upper_max_hits_20": 8,
+   "turns": [
+    {
+     "bottleneck_m": 7.224190642943682,
+     "rms_m": 3.1268693527288436,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 64.47072993953725,
+     "rms_m": 34.64268227369988,
+     "max_hits_10": 5,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      3,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 19.82795151024814,
+     "rms_m": 7.965111675635847,
+     "max_hits_10": 7,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 35.295392851600674,
+     "rms_m": 23.28094757318485,
+     "max_hits_10": 4,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 1.3513237799508602,
+     "rms_m": 0.4777651041909456,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 44.40777753703105,
+     "rms_m": 30.62555434586586,
+     "max_hits_10": 4,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      6,
+      7,
+      5,
+      8,
+      1,
+      3,
+      2,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 31.762434505294706,
+     "rms_m": 11.33171621840461,
+     "max_hits_10": 7,
+     "max_hits_20": 7,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 49.54390479149064,
+     "rms_m": 27.417441180598484,
+     "max_hits_10": 5,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      3,
+      2,
+      4,
+      1,
+      8,
+      6,
+      7,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 2,
+   "wire_shift_px": 5,
+   "observed_shift_px": 6,
+   "lower_bound_worst_m": 0.0,
+   "lower_bound_rms_m": 0.0,
+   "upper_max_hits_10": 8,
+   "upper_max_hits_20": 8,
+   "turns": [
+    {
+     "bottleneck_m": 1.8652245069924334,
+     "rms_m": 0.6594564486648423,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 55.65302988357759,
+     "rms_m": 28.278567942546548,
+     "max_hits_10": 6,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      4,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 7.791432686595115,
+     "rms_m": 2.801362947944549,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 24.445901471946904,
+     "rms_m": 16.827692846548103,
+     "max_hits_10": 5,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      6,
+      7
+     ]
+    },
+    {
+     "bottleneck_m": 0.0,
+     "rms_m": 0.0,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 37.0315403006146,
+     "rms_m": 23.477212563933488,
+     "max_hits_10": 5,
+     "max_hits_20": 5,
+     "best_rms_pairing": [
+      5,
+      6,
+      1,
+      7,
+      2,
+      8,
+      3,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 17.17149235544891,
+     "rms_m": 6.071039343815442,
+     "max_hits_10": 7,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 43.311843463798866,
+     "rms_m": 22.029543192048525,
+     "max_hits_10": 6,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      3,
+      2,
+      4,
+      1,
+      8,
+      6,
+      7,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "plan_shift_px": 5,
+   "wire_shift_px": 5,
+   "observed_shift_px": 5,
+   "lower_bound_worst_m": 0.0,
+   "lower_bound_rms_m": 0.0,
+   "upper_max_hits_10": 8,
+   "upper_max_hits_20": 8,
+   "turns": [
+    {
+     "bottleneck_m": 0.0,
+     "rms_m": 0.0,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      5,
+      1,
+      6,
+      2,
+      7,
+      3,
+      8,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 48.55779263073064,
+     "rms_m": 24.08338341910463,
+     "max_hits_10": 6,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      7,
+      5,
+      8,
+      6,
+      4,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "bottleneck_m": 2.1107957790376304,
+     "rms_m": 0.746279004528725,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      4,
+      8,
+      3,
+      7,
+      2,
+      6,
+      1,
+      5
+     ]
+    },
+    {
+     "bottleneck_m": 19.030189548029796,
+     "rms_m": 11.921730443045034,
+     "max_hits_10": 5,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      2,
+      4,
+      1,
+      3,
+      5,
+      8,
+      7,
+      6
+     ]
+    },
+    {
+     "bottleneck_m": 0.0,
+     "rms_m": 0.0,
+     "max_hits_10": 8,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      8,
+      4,
+      7,
+      3,
+      6,
+      2,
+      5,
+      1
+     ]
+    },
+    {
+     "bottleneck_m": 29.688485253392344,
+     "rms_m": 18.38075822956733,
+     "max_hits_10": 5,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      5,
+      6,
+      1,
+      7,
+      2,
+      8,
+      3,
+      4
+     ]
+    },
+    {
+     "bottleneck_m": 10.773158580434357,
+     "rms_m": 3.808886743511587,
+     "max_hits_10": 7,
+     "max_hits_20": 8,
+     "best_rms_pairing": [
+      1,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      8
+     ]
+    },
+    {
+     "bottleneck_m": 37.04395606346118,
+     "rms_m": 18.313948376768646,
+     "max_hits_10": 6,
+     "max_hits_20": 6,
+     "best_rms_pairing": [
+      3,
+      2,
+      4,
+      1,
+      8,
+      6,
+      7,
+      5
+     ]
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "upper": [
+   [
+    412.459483694057,
+    296.2892569431617,
+    377.91290127268155
+   ],
+   [
+    3.3112904185331047,
+    46.26886572464531,
+    169.38105966753648
+   ],
+   [
+    0.17830862478318518,
+    -0.08799631101688082,
+    1.0
+   ]
+  ],
+  "lower": [
+   [
+    412.459483694057,
+    296.2892569431617,
+    379.5698969235182
+   ],
+   [
+    3.3112904185331047,
+    46.26886572464531,
+    622.7734371371428
+   ],
+   [
+    0.17830862478318518,
+    -0.08799631101688082,
+    1.008498430302011
+   ]
+  ],
+  "denominators": [
+   [
+    1.0,
+    1.178308624783185,
+    1.0903123137663044,
+    0.9120036889831191
+   ],
+   [
+    1.008498430302011,
+    1.1868070550851961,
+    1.0988107440683155,
+    0.9205021192851301
+   ]
+  ],
+  "corner_adjustments_px": [
+   [
+    [
+     10.912901272681552,
+     -7.618940332463524
+    ],
+    [
+     -15.231435344733086,
+     -4.440476922719739
+    ],
+    [
+     12.65171913559925,
+     23.82430790343861
+    ],
+    [
+     -8.746237805708574,
+     -9.542704928495766
+    ]
+   ],
+   [
+    [
+     9.37133139597438,
+     19.525440223683063
+    ],
+    [
+     -8.63846282012662,
+     -9.462920680285492
+    ],
+    [
+     9.451397964373996,
+     -11.107918574811947
+    ],
+    [
+     -9.771213659390696,
+     -1.1767924865049508
+    ]
+   ]
+  ],
+  "rms_px": 16.83333178713615,
+  "max_px": 26.97524131799261,
+  "best_bottleneck_m": 36.354141689951135,
+  "best_rms_m": 23.41123393923571,
+  "note": "Least squares on all eight wireframe corners alone. Makes the upper and lower squares share a common pair of projected directions. No fit to the circled marks. The residual is a diagnostic, not a lower bound on all possible graphics."
+ }
+}

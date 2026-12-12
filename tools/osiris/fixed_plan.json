@@ -1,0 +1,25 @@
+{
+  "title": "Can stationary points pass the axial and spatial filters together?",
+  "scope": "Analytical counterexample. This uses the X50 pixel spacing and line definition only. It does not assert that a particular point exists at Giza. Earlier single-chip calculations were known. These are new tests on one common, fixed reflectivity field at neighboring positions and at both real control rings.",
+  "frozen_utc": "2026-12-12 09:42:26 UTC",
+  "geometry": "fixed_geometry.json",
+  "anchor": 74,
+  "interval": [
+    68,
+    80
+  ],
+  "physics": "A sum of stationary separable point responses, delta in azimuth and exp(-range_pixel^2/8) in range, sampled on the full azimuth axis. Use the exact 850-bin windows and 1 Hz centers of sweep.py. The sums are evaluated in frequency space. Include the carrier in the two-stage tracker. Each trace has 1701 samples. Use metric shifts, subtract the mean of two 10-point geometric medians. Fit W=1300 and scan 0.1 to 50 m in steps of .05 with the metadata timing, 2 m top layer and 0.0807481657 m. A hit needs b/a>0.3, positive adjusted R² and 10 consecutive positions at one depth. Report 5 as well. Require R² over 0.1 at every member for the stronger result and again with the same window start for all. These thresholds characterize the calculation, not a field decision.",
+  "background": "At each of the ten cross-line control pairs put one stationary unit point at the nearest integer midpoint of their chip centers. They prevent empty control cores. Add a unit stationary point at the center of the chip at 74 and four more at range offsets ±15 and ±30. Keep each point at the same azimuth. One-point variant omits the four extras. The ceiling on performance of this simplified construction is unknown.",
+  "companion": "Add a second group with relative amplitude 0.5, relative phase pi/4, offset 3 range pixels and separation m azimuth pixels. No displacement. Use an ablation with the companion omitted, m=0 label for that ablation. At each setting use the same background and references. Report observations at the predicted depth and free score anywhere. The expected vertical index equals m*s/(PRF*dt) times the wavelength ratio. Invert the travel-time rule before rounding, using the nearest tested depth.",
+  "look_gaps_Hz": [
+    2,
+    88.57
+  ],
+  "spacings_px": [
+    0,
+    187,
+    300
+  ],
+  "primary": "Five points per row at m=187 with a 2 Hz pair gap, including the twenty flank chips, then all other cases. A hit anywhere on a stationary field disproves uniqueness of a passed filter. It cannot estimate a rate of false discovery or rule out vibration. The predicted-depth test asks if one particular delay sets the scale. A pass at an arbitrary depth does not establish that.",
+  "extensions": "Also repeat with the single center point and its partner. For each of the 12 cases report the number of positions with high coherence, reference size, individual- and common-window alignment, all failed outcomes. The 13 points span ~12 m. Their chips overlap and are not statistically independent. All results belong to this reconstruction. No new satellite data."
+}

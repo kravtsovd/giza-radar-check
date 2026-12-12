@@ -1,0 +1,52 @@
+{
+  "question": "Where do the first three marked circles fall relative to the displayed rooms in the original unshifted plot?",
+  "status": "Retrospective image audit. ARF circles and the source figures have already been inspected, including pixel bounding boxes. This is not a blind acquisition.",
+  "labels": "The ARF full line figure maps P0 to GCF5 and P148 to GCF6. Approximate metre spacing. F2 shows the circles. The P=8 plot and P=1 plot without circles allow a support comparison. They are the same experiment, not two satellite passes.",
+  "urls": [
+    {
+      "link": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/F2.jpg",
+      "width": 1890,
+      "height": 1569,
+      "sha256": "f5629fecfb0ffa6dae3d7ab95ae560b5e2bde5da46867abc8d3b5c3c0e1bbe3a"
+    },
+    {
+      "link": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Manu-OS-2-1.jpeg",
+      "width": 1890,
+      "height": 1569,
+      "sha256": "1e9a6414d1bb129cbb9e179033e8d35420ee5975423b563cb4e5929b9c486e3e"
+    },
+    {
+      "link": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Manu-OS-3-1.jpeg",
+      "width": 1890,
+      "height": 1569,
+      "sha256": "f404f562f0109bc8da0e29f799f9c59fa22b71d7b0618b67009789cab04f0ebf"
+    },
+    {
+      "link": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/f1.jpg",
+      "width": 1890,
+      "height": 1569,
+      "sha256": "bfdfc9eebbe5d0d2dec51ee6ed26f75745cf1806ba43aabf6aa864fb8f262aaa"
+    },
+    {
+      "link": "https://archaeologicalrescue.org/biondi-validation/"
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=K3iR9V7Oyy4&t=2288s"
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=K3iR9V7Oyy4&t=2333s"
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=K3iR9V7Oyy4&t=2413s"
+    }
+  ],
+  "bounds_px": [
+    116,
+    1596,
+    118,
+    1368
+  ],
+  "axis": "P between -0.5 and 148.5 between left and right edges. Vertical coordinate between 0 and 100 m (steering). Initial comparison to the three A/B/C rectangles in design.json, §7 of Canini's line package. A simple uniform x shift from their midpoints to the observed first three circles is reported only after the unshifted result. +/- 2 pixels only covers graphic uncertainty.",
+  "screening": "At each cell use median RGB over the central 5 pixel columns, then subtract black, reject almost grey ink, invert the published magma bar, compare floors 6,12,18,24 channel units. A dark screen is not a zero measurement. Estimate P8 by keeping runs of >=8 positive adjacent positions at every row, compare P1 and P8. Summarise power ratio inside circles relative to the same-sized circles slid along x within the images. Estimate shift of the three circles together versus fixed expected room locations, including 3D derivation from survey at P141. No inferential probability.",
+  "as_of": "2026-12-12 08:16:56 UTC"
+}

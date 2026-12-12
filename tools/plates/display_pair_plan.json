@@ -1,0 +1,295 @@
+{
+  "utc": "2026-12-12 19:26:19 UTC",
+  "question": "Do the polarimetric and single-colour presentations put the same features at compatible depths? Can any permutation of displayed polarimetric channels account for the RGB composite?",
+  "basis": "The two Khafre and the two Menkaure renderings and several lower details have already been seen. The apparent shift is the reason for the test. This prospective analysis plan for selected pictures has no sampling or discovery probability attached. All tests concern display coordinates only. No pulse-level equivalence or geological depth assumed.",
+  "sources": {
+    "khRGB": {
+      "url": "https://www.youtube.com/watch?v=wH792ihvbhk&t=8848s",
+      "frame": [
+        1920,
+        1080
+      ],
+      "sha256": "86edc6dbc32cddbb980f07911cb426377d078a2cdac5ee7f67429ed25e455927",
+      "offset_sec": 0.8
+    },
+    "khColor": {
+      "url": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3188s",
+      "display_name": "Lehto Files, July 12 2025",
+      "frame": [
+        1920,
+        1080
+      ],
+      "panel": "54 of 66, panel b, Height (m)",
+      "sha256": "35ec9f6d35329241e299802c9572495dcdc8e86bab49227ed74d9cfe60f3ba28"
+    },
+    "menRGB": {
+      "url": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3381s",
+      "frame": [
+        1920,
+        1080
+      ],
+      "sha256": "edc871b2cb5922ff44843b57f1f14e56a8d7bbfee3ed36d2933ae96ed2c390e1",
+      "offset_sec": 0
+    },
+    "menHVO": {
+      "url": "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3410s",
+      "frame": [
+        1920,
+        1080
+      ],
+      "sha256": "f09da79a5821f54fc77a156b6811c13086f7432cb9afe23a6dbf82d8baded65a",
+      "offset_sec": 0.8
+    },
+    "menColor": {
+      "url": "https://www.youtube.com/watch?v=h4-LIVLrfgo&t=287s",
+      "frame": [
+        854,
+        480
+      ],
+      "sha256": "b396ded849e4f766b31451b319877ea7905ba47c7ab220dfda510d330722ee6b",
+      "offset_sec": 0
+    }
+  },
+  "coordinates": "xyxy half open from top left in the indicated frames. Bar entries are xlo, ylo, xhi, yhi, first tick y, first tick number, last tick y, last tick number. Use visible tick centers and linear bar extrapolation to the rails. Use the nearest bar row in RGB space. Confusing saturated colours are clipped, particularly below 0.45 in the single-colour charts. Composite is mean RGB intensity, not scored by its jet bar. Only the visible Khafre bar up to the application footer is sampled.",
+  "Khafre": {
+    "rgb": "khRGB",
+    "hvo": "khRGB",
+    "color": "khColor",
+    "composite": [
+      833,
+      173,
+      1060,
+      483
+    ],
+    "rendered": [
+      610,
+      342,
+      1058,
+      1012
+    ],
+    "channel": [
+      [
+        224,
+        523,
+        457,
+        838
+      ],
+      [
+        531,
+        522,
+        761,
+        839
+      ],
+      [
+        837,
+        520,
+        1064,
+        839
+      ]
+    ],
+    "bars": [
+      [
+        471,
+        524,
+        480,
+        837,
+        545,
+        0.8,
+        803.6,
+        0.2
+      ],
+      [
+        775,
+        523,
+        783,
+        837,
+        544.8,
+        0.8,
+        803.7,
+        0.2
+      ],
+      [
+        1079,
+        521,
+        1088,
+        838,
+        520.55,
+        0.9,
+        806.37,
+        0.2
+      ],
+      [
+        1073,
+        313,
+        1085,
+        1012,
+        313,
+        0.95,
+        981.5,
+        0.5
+      ]
+    ],
+    "ticks": {
+      "rgb": [
+        179.48,
+        324.07,
+        463.01
+      ],
+      "rendered": [
+        351,
+        723.5
+      ],
+      "step": 500,
+      "hvo": [
+        [
+          573.59,
+          623.82,
+          674.38,
+          724.73,
+          775.07,
+          825.04
+        ],
+        [
+          572.93,
+          623.17,
+          674.5,
+          725.18,
+          775.44,
+          826.17
+        ],
+        [
+          571.04,
+          621.97,
+          673.04,
+          724.14,
+          774.98,
+          825.93
+        ]
+      ]
+    }
+  },
+  "Menkaure": {
+    "rgb": "menRGB",
+    "hvo": "menHVO",
+    "color": "menColor",
+    "composite": [
+      1442,
+      271,
+      1724,
+      638
+    ],
+    "rendered": [
+      414,
+      80,
+      667,
+      403
+    ],
+    "channel": [
+      [
+        675,
+        587,
+        974,
+        952
+      ],
+      [
+        1052,
+        586,
+        1349,
+        948
+      ],
+      [
+        1441,
+        583,
+        1736,
+        943
+      ]
+    ],
+    "bars": [
+      [
+        980,
+        588,
+        990,
+        951,
+        586.64,
+        0.9,
+        914.33,
+        0.2
+      ],
+      [
+        1357,
+        587,
+        1367,
+        947,
+        586,
+        0.9,
+        911,
+        0.2
+      ],
+      [
+        1744,
+        584,
+        1753,
+        942,
+        583,
+        0.9,
+        906,
+        0.2
+      ],
+      [
+        671,
+        81,
+        677,
+        403,
+        80.46,
+        0.95,
+        402.51,
+        0.45
+      ]
+    ],
+    "ticks": {
+      "rgb": [
+        280.74,
+        464.04,
+        640.26
+      ],
+      "rendered": [
+        86.5,
+        264.5
+      ],
+      "step": 200,
+      "hvo": [
+        [
+          635.83,
+          683.73,
+          732.13,
+          780.2,
+          828.87,
+          876.96,
+          925.44
+        ],
+        [
+          634.01,
+          681.44,
+          729.39,
+          777.72,
+          826.4,
+          873.37,
+          922.2
+        ],
+        [
+          631.54,
+          678.87,
+          726.68,
+          774.4,
+          822.1,
+          869.64,
+          917.53
+        ]
+      ]
+    }
+  },
+  "model": "RGB labels 0, -650, -1200. Single-colour labels 0, -600. HVO indices from first tick up in equal intervals. Measure all three directed links RGB to HVO, single to HVO and single to RGB. For each align upper [.04,.48] alone by matching texture, the difference of Gaussian smoothing with sigma .003 and .022 of width and height. Powell alignment, independent scales within 6%, translations within 4% normalized. Compare lower [.52,.96] without retuning, exclude 4% horizontal edges. Require lower texture correlation >0.35 and larger than three reflections and twenty cyclic shifts. Also try the opposite pyramid with the same refit, same orientation. Report weak results and no pooled significance. Report unconditional depth differences only for valid matches that also beat the opposite pyramid. Check agreement of direct and chained matches.",
+  "depth": "Transport each RGB printed label to the other scale and each chart's labels to H,V,O. Positive depths down. Compare endpoints, piecewise and adjacent tick scales. Use both top-border zero and printed zero. Sensitivity with each reference reading displaced independently by +/-6 screen pixels. Report the value of 648 and the last bright detail as display checks only. No bottom assumed.",
+  "rgb_test": "Use only RGB to HVO matches. Fit upper data and predict lower at the same locations. All six permutations of H,V,O as sources of R,G,B. Check a full linear mix with intercept and independent monotone channel mappings. Include common mean input alone for brightness and centered colour difference diagnostics. Do not assume distinct polarization acquisitions or independent channels. Compare display transfer only. Decoding a colour key is not identifying a radar algorithm.",
+  "regularity": "Compare direct with all valid chains at the printed RGB and colour marks. For a robust display inconsistency at the central RGB label require at least two valid chains with the same sign, the same sign by the direct match when valid, and zero excluded by all +/-6 pixel label changes on the valid comparisons at both origins. Treat a failure as inconclusive. Allow an additional +/-2% height registration error separately."
+}

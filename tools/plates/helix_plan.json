@@ -1,0 +1,31 @@
+{
+  "time_utc": "2026-12-12 17:19:18 UTC",
+  "title": "Does the drawn spiral follow a measurable pattern in the unmarked detail?",
+  "sources": [
+    "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3238s",
+    "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3104s",
+    "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3218s",
+    "https://www.youtube.com/watch?v=7WFGwihonjE&t=5768s",
+    "relabel_plan.json",
+    "relabel_results.json"
+  ],
+  "file": "gDcPBPx0Fv8, 3238 s, 1920 x 1080",
+  "sha256": "da93e10c3740da1df2ee9c408a43f7270098152821928d468e3c1e500eda2b7e",
+  "known": "Presentation and unmarked panel visually inspected. The analyst has seen roughly similar spacing of some bands and the adjacent hand trace. No numerical registration, transfer or spacing scores run. No claim that this is a 3D fitted model. Distinguish the hosts asking about spirals from the speaker offering an interpretation.",
+  "rect_overlay": [
+    1610,
+    376,
+    1900,
+    880
+  ],
+  "rect_overall": [
+    1599,
+    356,
+    1920,
+    983
+  ],
+  "rect_note": "Use the upper 504 screen rows, avoiding the two red arrows. At left the same graph appears without a black object. Predict left from right by an initial translation -391 in x. Train a translation and anisotropic scaling within 4% on top half where no ink pixels are present. Accept if held bottom half has Pearson >= 0.9 on uninked field and first derivative correlation >= 0.7. Exclude a 3 px buffer around black pixels in registration.",
+  "sampling": "RGB maximum at most 65 defines ink. Use the red minus blue proxy on the unmarked detail. For each sampled column containing ink, remove its mean. Compute mean field under projected ink. Positive means the outline follows higher signal than its own column mean. Also evaluate edge magnitude after smoothing with 2 px Gaussian, similarly centered. Compare each with all nonzero cyclic vertical shifts (including close multiples). Repeat with top and bottom half scored separately. A positive intensity or edge alignment requires top 5% with positive mean in the whole and both halves for the same property. Clearly label family size. Repeat with black cutoffs 35 and 95. Not an inferential probability.",
+  "pitch": "Fit the best common vertical spacing of the black trace in the top half only by summed per-column Fourier energy at 12 to 60 screen px in 0.1 px steps. A twice-per-cycle repeat is possible. Carry fitted complex coefficients to the bottom half against a per-column mean fitted there. Repeat on the unmarked field. Compare with that field's independent best setting over the same interval. Report bottom improvement or loss. This tests a constant-pitch image template, not a general helix or physical spacing.",
+  "limits": "No calibrated height values or coordinates are established for the zoomed section. A 2D drawing cannot prove a 3D stair, its depth or handedness. Its interpretation is tested only as a display."
+}

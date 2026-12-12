@@ -1,0 +1,942 @@
+{
+  "source_sha256": "08cb08a7ce66e5d47b8aa2041741c4d10ec83a052b53c51b49757b2d240b0e2a",
+  "equations": [
+    "Check a stationary complex exponential against any one stationary complex exponential in the signed baseband of the mean pulse rate. The optimal complex scale explains the squared normalized inner product.",
+    "For positive separation d, C(d) = abs(sum_j exp(2 pi i d t_j))/N. The bound covers d in [f-H/2,f+H/2] continuously, where H is the pulse count span divided by elapsed TX time.",
+    "Within a tested grid use linear interpolation on the complex sum with times centered on their mean. The modulus of the interpolant is at most its larger endpoint. The interpolation error is at most pi^2 var(t) h^2 / 2 with h the frequency grid step.",
+    "Grid error allows twice the exponential Taylor remainder and 1e-7 numerical slack. This is a numerical bound, not interval arithmetic.",
+    "For the complement, fit a line between the first and last time in each disjoint block. The geometric sum magnitude for step p is bounded by min(block size, 1/abs(sin(pi p d))). If p times the interval crosses an integer, keep the block size. Otherwise the smallest absolute sine is at an endpoint.",
+    "Add one per missing pulse and 2 pi max(d) times the sum of absolute time residuals from the chord. Triangle inequality across blocks. Count only valid vectors in the denominator.",
+    "The bound assumes coherent phase throughout, one tone per model, known geometry and no noise. The schedule does not identify arbitrary mixtures or power spectra. No observed radar response is used."
+  ],
+  "inputs": {
+    "capella-cphd-sep": [
+      {
+        "high_hz": 10000.0,
+        "tested_low_hz": [
+          -4883.92693314176,
+          4883.92693314176
+        ],
+        "alias_witness_hz": 203.33712606749032,
+        "lower": 0.09618180836042191,
+        "upper": 0.10223660004677575,
+        "max_fraction_power": 0.010452322389124387,
+        "grids": [
+          {
+            "range_hz": [
+              9527.856002513989,
+              10007.851730053051
+            ],
+            "sample": 0.0961814967573097,
+            "difference_hz": 0.003814697265625,
+            "interpolation": 0.0060550031485285954,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.10223660004677575
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              5116.07306685824,
+              9527.856002513989
+            ],
+            "uniform_block_sum": 0.002556152789669073,
+            "omitted": 0.0,
+            "curvature": 0.0006977288171714778,
+            "upper": 0.003253881606840551
+          },
+          {
+            "range_hz": [
+              10007.851730053051,
+              14883.92693314176
+            ],
+            "uniform_block_sum": 0.002505932687633649,
+            "omitted": 0.0,
+            "curvature": 0.0010899560962285282,
+            "upper": 0.003595888783862177
+          }
+        ]
+      },
+      {
+        "high_hz": 11000.0,
+        "tested_low_hz": [
+          -4883.92693314176,
+          4883.92693314176
+        ],
+        "alias_witness_hz": 1203.3371260674903,
+        "lower": 0.09618180836029074,
+        "upper": 0.10223660004677575,
+        "max_fraction_power": 0.010452322389124387,
+        "grids": [
+          {
+            "range_hz": [
+              9527.856002513989,
+              10007.851730053051
+            ],
+            "sample": 0.0961814967573097,
+            "difference_hz": 0.003814697265625,
+            "interpolation": 0.0060550031485285954,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.10223660004677575
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              6116.07306685824,
+              9527.856002513989
+            ],
+            "uniform_block_sum": 0.002556152789669073,
+            "omitted": 0.0,
+            "curvature": 0.0006977288171714778,
+            "upper": 0.003253881606840551
+          },
+          {
+            "range_hz": [
+              10007.851730053051,
+              15883.92693314176
+            ],
+            "uniform_block_sum": 0.002505932687633649,
+            "omitted": 0.0,
+            "curvature": 0.0011631865078749024,
+            "upper": 0.0036691191955085514
+          }
+        ]
+      },
+      {
+        "high_hz": 12500.0,
+        "tested_low_hz": [
+          -4883.92693314176,
+          4883.92693314176
+        ],
+        "alias_witness_hz": 2703.3371260674903,
+        "lower": 0.09618180836052023,
+        "upper": 0.10223660004677575,
+        "max_fraction_power": 0.010452322389124387,
+        "grids": [
+          {
+            "range_hz": [
+              9527.856002513989,
+              10007.851730053051
+            ],
+            "sample": 0.0961814967573097,
+            "difference_hz": 0.003814697265625,
+            "interpolation": 0.0060550031485285954,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.10223660004677575
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              7616.07306685824,
+              9527.856002513989
+            ],
+            "uniform_block_sum": 0.002556152789669073,
+            "omitted": 0.0,
+            "curvature": 0.0006977288171714778,
+            "upper": 0.003253881606840551
+          },
+          {
+            "range_hz": [
+              10007.851730053051,
+              17383.92693314176
+            ],
+            "uniform_block_sum": 0.002505932687633649,
+            "omitted": 0.0,
+            "curvature": 0.001273032125344464,
+            "upper": 0.0037789648129781125
+          }
+        ]
+      },
+      {
+        "high_hz": 22000.0,
+        "tested_low_hz": [
+          -4883.92693314176,
+          4883.92693314176
+        ],
+        "alias_witness_hz": 2406.5754414518888,
+        "lower": 0.08414018792867818,
+        "upper": 0.0901950696597935,
+        "max_fraction_power": 0.008135150590935001,
+        "grids": [
+          {
+            "range_hz": [
+              19295.70986879751,
+              19775.70559633657
+            ],
+            "sample": 0.08413996637032746,
+            "difference_hz": 0.003814697265625,
+            "interpolation": 0.0060550031485285954,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.0901950696597935
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              17116.07306685824,
+              19295.70986879751
+            ],
+            "uniform_block_sum": 0.0027048370320020224,
+            "omitted": 0.0,
+            "curvature": 0.0014130327767010484,
+            "upper": 0.00411786980870307
+          },
+          {
+            "range_hz": [
+              19775.70559633657,
+              26883.92693314176
+            ],
+            "uniform_block_sum": 0.0025631663398974942,
+            "omitted": 0.0,
+            "curvature": 0.00196872103598502,
+            "upper": 0.004531887375882514
+          }
+        ]
+      },
+      {
+        "high_hz": 25000.0,
+        "tested_low_hz": [
+          -4883.92693314176,
+          4883.92693314176
+        ],
+        "alias_witness_hz": -4390.202074926376,
+        "lower": 0.07608055337132001,
+        "upper": 0.08213514340464416,
+        "max_fraction_power": 0.006746181782101461,
+        "grids": [
+          {
+            "range_hz": [
+              29063.56373508103,
+              29543.55946262009
+            ],
+            "sample": 0.07608004011517812,
+            "difference_hz": 0.003814697265625,
+            "interpolation": 0.0060550031485285954,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.08213514340464416
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              20116.07306685824,
+              29063.56373508103
+            ],
+            "uniform_block_sum": 0.0030637303744624643,
+            "omitted": 0.0,
+            "curvature": 0.0021283367362306183,
+            "upper": 0.005192067110693083
+          },
+          {
+            "range_hz": [
+              29543.55946262009,
+              29883.92693314176
+            ],
+            "uniform_block_sum": 0.002675952454381318,
+            "omitted": 0.0,
+            "curvature": 0.002188412270924143,
+            "upper": 0.004864364725305461
+          }
+        ]
+      }
+    ],
+    "capella-cphd-oct": [
+      {
+        "high_hz": 10000.0,
+        "tested_low_hz": [
+          -5098.297903912847,
+          5098.297903912847
+        ],
+        "alias_witness_hz": -234.9690962255463,
+        "lower": 0.06623284073980183,
+        "upper": 0.06784408901565941,
+        "max_fraction_power": 0.004602820414364718,
+        "grids": [
+          {
+            "range_hz": [
+              9956.59603670753,
+              10436.595578943858
+            ],
+            "sample": 0.06623255891695393,
+            "difference_hz": 0.0019073486328125,
+            "interpolation": 0.0016114299577680382,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.06784408901565941
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              4901.702096087153,
+              9956.59603670753
+            ],
+            "uniform_block_sum": 0.002661595119396277,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0003246570618389634,
+            "upper": 0.0030101227312425505
+          },
+          {
+            "range_hz": [
+              10436.595578943858,
+              15098.297903912848
+            ],
+            "uniform_block_sum": 0.002619362561213305,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0004923137403769423,
+            "upper": 0.0031355468515975576
+          }
+        ]
+      },
+      {
+        "high_hz": 11000.0,
+        "tested_low_hz": [
+          -5098.297903912847,
+          5098.297903912847
+        ],
+        "alias_witness_hz": 765.0309037744537,
+        "lower": 0.06623284073983964,
+        "upper": 0.06784408901565941,
+        "max_fraction_power": 0.004602820414364718,
+        "grids": [
+          {
+            "range_hz": [
+              9956.59603670753,
+              10436.595578943858
+            ],
+            "sample": 0.06623255891695393,
+            "difference_hz": 0.0019073486328125,
+            "interpolation": 0.0016114299577680382,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.06784408901565941
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              5901.702096087153,
+              9956.59603670753
+            ],
+            "uniform_block_sum": 0.002661595119396277,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0003246570618389634,
+            "upper": 0.0030101227312425505
+          },
+          {
+            "range_hz": [
+              10436.595578943858,
+              16098.297903912848
+            ],
+            "uniform_block_sum": 0.002619362561213305,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0005249209748817906,
+            "upper": 0.0031681540861024063
+          }
+        ]
+      },
+      {
+        "high_hz": 12500.0,
+        "tested_low_hz": [
+          -5098.297903912847,
+          5098.297903912847
+        ],
+        "alias_witness_hz": 2265.0309037744537,
+        "lower": 0.06623284073997285,
+        "upper": 0.06784408901565941,
+        "max_fraction_power": 0.004602820414364718,
+        "grids": [
+          {
+            "range_hz": [
+              9956.59603670753,
+              10436.595578943858
+            ],
+            "sample": 0.06623255891695393,
+            "difference_hz": 0.0019073486328125,
+            "interpolation": 0.0016114299577680382,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.06784408901565941
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              7401.702096087153,
+              9956.59603670753
+            ],
+            "uniform_block_sum": 0.002661595119396277,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0003246570618389634,
+            "upper": 0.0030101227312425505
+          },
+          {
+            "range_hz": [
+              10436.595578943858,
+              17598.297903912848
+            ],
+            "uniform_block_sum": 0.002619362561213305,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0005738318266390626,
+            "upper": 0.0032170649378596783
+          }
+        ]
+      },
+      {
+        "high_hz": 22000.0,
+        "tested_low_hz": [
+          -5098.297903912847,
+          5098.297903912847
+        ],
+        "alias_witness_hz": 1530.5919675522528,
+        "lower": 0.048521333477803845,
+        "upper": 0.0501325666674153,
+        "max_fraction_power": 0.0025132742406628397,
+        "grids": [
+          {
+            "range_hz": [
+              20153.191844533223,
+              20633.19138676955
+            ],
+            "sample": 0.04852103656870982,
+            "difference_hz": 0.0019073486328125,
+            "interpolation": 0.0016114299577680382,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.0501325666674153
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              16901.702096087152,
+              20153.191844533223
+            ],
+            "uniform_block_sum": 0.002951079733873694,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0006571398524958869,
+            "upper": 0.0036320901363768913
+          },
+          {
+            "range_hz": [
+              20633.19138676955,
+              27098.297903912848
+            ],
+            "uniform_block_sum": 0.002753010807393108,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0008836005544351196,
+            "upper": 0.0036604819118355378
+          }
+        ]
+      },
+      {
+        "high_hz": 25000.0,
+        "tested_low_hz": [
+          -5098.297903912847,
+          5098.297903912847
+        ],
+        "alias_witness_hz": 4530.591967552253,
+        "lower": 0.04852133347762635,
+        "upper": 0.0501325666674153,
+        "max_fraction_power": 0.0025132742406628397,
+        "grids": [
+          {
+            "range_hz": [
+              20153.191844533223,
+              20633.19138676955
+            ],
+            "sample": 0.04852103656870982,
+            "difference_hz": 0.0019073486328125,
+            "interpolation": 0.0016114299577680382,
+            "grid_margin": 1.0014093744836623e-07,
+            "upper": 0.0501325666674153
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              19901.702096087152,
+              20153.191844533223
+            ],
+            "uniform_block_sum": 0.002951079733873694,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0006571398524958869,
+            "upper": 0.0036320901363768913
+          },
+          {
+            "range_hz": [
+              20633.19138676955,
+              30098.297903912848
+            ],
+            "uniform_block_sum": 0.0028031023790576564,
+            "omitted": 2.3870550007310356e-05,
+            "curvature": 0.0009814222579496634,
+            "upper": 0.00380839518701463
+          }
+        ]
+      }
+    ],
+    "umbra-cphd-feb7": [
+      {
+        "high_hz": 10000.0,
+        "tested_low_hz": [
+          -2741.3246763783613,
+          2741.3246763783613
+        ],
+        "alias_witness_hz": -965.3488743117778,
+        "lower": 0.7458662201361417,
+        "upper": 0.7481162513462821,
+        "max_fraction_power": 0.5596779255284136,
+        "grids": [
+          {
+            "range_hz": [
+              10935.330443794695,
+              10995.266967232195
+            ],
+            "sample": 0.7456756610996542,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002440490246627922,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.7481162513462821
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              7258.675323621639,
+              10935.330443794695
+            ],
+            "uniform_block_sum": 0.058983066749082214,
+            "omitted": 0.0,
+            "curvature": 0.033777028314555264,
+            "upper": 0.09276009506363748
+          },
+          {
+            "range_hz": [
+              10995.266967232195,
+              12741.32467637836
+            ],
+            "uniform_block_sum": 0.0589090848314269,
+            "omitted": 0.0,
+            "curvature": 0.03935537993762097,
+            "upper": 0.09826446476904786
+          }
+        ]
+      },
+      {
+        "high_hz": 11000.0,
+        "tested_low_hz": [
+          -2741.3246763783613,
+          2741.3246763783613
+        ],
+        "alias_witness_hz": 34.65112568822224,
+        "lower": 0.745866220136103,
+        "upper": 0.7481162513462821,
+        "max_fraction_power": 0.5596779255284136,
+        "grids": [
+          {
+            "range_hz": [
+              10935.330443794695,
+              10995.266967232195
+            ],
+            "sample": 0.7456756610996542,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002440490246627922,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.7481162513462821
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              8258.67532362164,
+              10935.330443794695
+            ],
+            "uniform_block_sum": 0.058983066749082214,
+            "omitted": 0.0,
+            "curvature": 0.033777028314555264,
+            "upper": 0.09276009506363748
+          },
+          {
+            "range_hz": [
+              10995.266967232195,
+              13741.32467637836
+            ],
+            "uniform_block_sum": 0.0589090848314269,
+            "omitted": 0.0,
+            "curvature": 0.042444178075744195,
+            "upper": 0.1013532629071711
+          }
+        ]
+      },
+      {
+        "high_hz": 12500.0,
+        "tested_low_hz": [
+          -2741.3246763783613,
+          2741.3246763783613
+        ],
+        "alias_witness_hz": 1534.6511256882222,
+        "lower": 0.7458662201361166,
+        "upper": 0.7481162513462821,
+        "max_fraction_power": 0.5596779255284136,
+        "grids": [
+          {
+            "range_hz": [
+              10935.330443794695,
+              10995.266967232195
+            ],
+            "sample": 0.7456756610996542,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002440490246627922,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.7481162513462821
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              9758.67532362164,
+              10935.330443794695
+            ],
+            "uniform_block_sum": 0.058983066749082214,
+            "omitted": 0.0,
+            "curvature": 0.033777028314555264,
+            "upper": 0.09276009506363748
+          },
+          {
+            "range_hz": [
+              10995.266967232195,
+              15241.32467637836
+            ],
+            "uniform_block_sum": 0.0589090848314269,
+            "omitted": 0.0,
+            "curvature": 0.04707737528292903,
+            "upper": 0.10598646011435593
+          }
+        ]
+      },
+      {
+        "high_hz": 22000.0,
+        "tested_low_hz": [
+          -2741.3246763783613,
+          2741.3246763783613
+        ],
+        "alias_witness_hz": 68.58527461568156,
+        "lower": 0.5382967107038585,
+        "upper": 0.5402835295571764,
+        "max_fraction_power": 0.2919062923107603,
+        "grids": [
+          {
+            "range_hz": [
+              21900.62914930814,
+              21960.56567274564
+            ],
+            "sample": 0.5378429393105485,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002440490246627922,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.5402835295571764
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              19258.67532362164,
+              21900.62914930814
+            ],
+            "uniform_block_sum": 0.059129633624538255,
+            "omitted": 0.0,
+            "curvature": 0.0676466225401102,
+            "upper": 0.12677625616464847
+          },
+          {
+            "range_hz": [
+              21960.56567274564,
+              24741.32467637836
+            ],
+            "uniform_block_sum": 0.0589778332404542,
+            "omitted": 0.0,
+            "curvature": 0.07642095759509968,
+            "upper": 0.13539879083555387
+          }
+        ]
+      },
+      {
+        "high_hz": 25000.0,
+        "tested_low_hz": [
+          -2741.3246763783613,
+          2741.3246763783613
+        ],
+        "alias_witness_hz": -2414.7916617625306,
+        "lower": 0.4474231477416486,
+        "upper": 0.4497009494396764,
+        "max_fraction_power": 0.2022309439269464,
+        "grids": [
+          {
+            "range_hz": [
+              27383.278502064863,
+              27443.215025502363
+            ],
+            "sample": 0.4472603591930485,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002440490246627922,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.4497009494396764
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              22258.67532362164,
+              27383.278502064863
+            ],
+            "uniform_block_sum": 0.059231645427026046,
+            "omitted": 0.0,
+            "curvature": 0.08458141965288767,
+            "upper": 0.1438130650799137
+          },
+          {
+            "range_hz": [
+              27443.215025502363,
+              27741.32467637836
+            ],
+            "uniform_block_sum": 0.05903825461530751,
+            "omitted": 0.0,
+            "curvature": 0.08568735200946934,
+            "upper": 0.14472560662477685
+          }
+        ]
+      }
+    ],
+    "umbra-cphd-feb8": [
+      {
+        "high_hz": 10000.0,
+        "tested_low_hz": [
+          -2817.6914399396755,
+          2817.6914399396755
+        ],
+        "alias_witness_hz": -1270.807700722764,
+        "lower": 0.9084509360219165,
+        "upper": 0.909849749656637,
+        "max_fraction_power": 0.827826566950245,
+        "grids": [
+          {
+            "range_hz": [
+              11240.797498039952,
+              11300.734021477452
+            ],
+            "sample": 0.9077381558445358,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002111493812101244,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.909849749656637
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              7182.308560060324,
+              11240.797498039952
+            ],
+            "uniform_block_sum": 0.06345632952714345,
+            "omitted": 0.0,
+            "curvature": 0.019757808724560632,
+            "upper": 0.08321413825170408
+          },
+          {
+            "range_hz": [
+              11300.734021477452,
+              12817.691439939676
+            ],
+            "uniform_block_sum": 0.06324418983599413,
+            "omitted": 0.0,
+            "curvature": 0.022529495421025524,
+            "upper": 0.08577368525701966
+          }
+        ]
+      },
+      {
+        "high_hz": 11000.0,
+        "tested_low_hz": [
+          -2817.6914399396755,
+          2817.6914399396755
+        ],
+        "alias_witness_hz": -270.8077007227639,
+        "lower": 0.9084509360219073,
+        "upper": 0.909849749656637,
+        "max_fraction_power": 0.827826566950245,
+        "grids": [
+          {
+            "range_hz": [
+              11240.797498039952,
+              11300.734021477452
+            ],
+            "sample": 0.9077381558445358,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002111493812101244,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.909849749656637
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              8182.308560060324,
+              11240.797498039952
+            ],
+            "uniform_block_sum": 0.06345632952714345,
+            "omitted": 0.0,
+            "curvature": 0.019757808724560632,
+            "upper": 0.08321413825170408
+          },
+          {
+            "range_hz": [
+              11300.734021477452,
+              13817.691439939676
+            ],
+            "uniform_block_sum": 0.06324418983599413,
+            "omitted": 0.0,
+            "curvature": 0.024287182874073745,
+            "upper": 0.08753137271006788
+          }
+        ]
+      },
+      {
+        "high_hz": 12500.0,
+        "tested_low_hz": [
+          -2817.6914399396755,
+          2817.6914399396755
+        ],
+        "alias_witness_hz": 1229.192299277236,
+        "lower": 0.9084509360219378,
+        "upper": 0.909849749656637,
+        "max_fraction_power": 0.827826566950245,
+        "grids": [
+          {
+            "range_hz": [
+              11240.797498039952,
+              11300.734021477452
+            ],
+            "sample": 0.9077381558445358,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002111493812101244,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.909849749656637
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              9682.308560060324,
+              11240.797498039952
+            ],
+            "uniform_block_sum": 0.06345632952714345,
+            "omitted": 0.0,
+            "curvature": 0.019757808724560632,
+            "upper": 0.08321413825170408
+          },
+          {
+            "range_hz": [
+              11300.734021477452,
+              15317.691439939676
+            ],
+            "uniform_block_sum": 0.06324418983599413,
+            "omitted": 0.0,
+            "curvature": 0.026923714053646075,
+            "upper": 0.0901679038896402
+          }
+        ]
+      },
+      {
+        "high_hz": 22000.0,
+        "tested_low_hz": [
+          -2817.6914399396755,
+          2817.6914399396755
+        ],
+        "alias_witness_hz": -541.6581984025433,
+        "lower": 0.6750877596237012,
+        "upper": 0.6771854018987208,
+        "max_fraction_power": 0.458580068544732,
+        "grids": [
+          {
+            "range_hz": [
+              22511.563257798654,
+              22571.499781236154
+            ],
+            "sample": 0.6750738080866195,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002111493812101244,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.6771854018987208
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              19182.308560060323,
+              22511.563257798654
+            ],
+            "uniform_block_sum": 0.06361423869459587,
+            "omitted": 0.0,
+            "curvature": 0.039568292286733975,
+            "upper": 0.10318253098132985
+          },
+          {
+            "range_hz": [
+              22571.499781236154,
+              24817.691439939677
+            ],
+            "uniform_block_sum": 0.06318763963331343,
+            "omitted": 0.0,
+            "curvature": 0.04362174485760416,
+            "upper": 0.10680938449091759
+          }
+        ]
+      },
+      {
+        "high_hz": 25000.0,
+        "tested_low_hz": [
+          -2817.6914399396755,
+          2817.6914399396755
+        ],
+        "alias_witness_hz": 2458.3418015974567,
+        "lower": 0.6750877596237829,
+        "upper": 0.6771854018987208,
+        "max_fraction_power": 0.458580068544732,
+        "grids": [
+          {
+            "range_hz": [
+              22511.563257798654,
+              22571.499781236154
+            ],
+            "sample": 0.6750738080866195,
+            "difference_hz": 0.06103515625,
+            "interpolation": 0.002111493812101244,
+            "grid_margin": 1.0000000000000205e-07,
+            "upper": 0.6771854018987208
+          }
+        ],
+        "complement": [
+          {
+            "range_hz": [
+              22182.308560060323,
+              22511.563257798654
+            ],
+            "uniform_block_sum": 0.06361423869459587,
+            "omitted": 0.0,
+            "curvature": 0.039568292286733975,
+            "upper": 0.10318253098132985
+          },
+          {
+            "range_hz": [
+              22571.499781236154,
+              27817.691439939677
+            ],
+            "uniform_block_sum": 0.06318763963331343,
+            "omitted": 0.0,
+            "curvature": 0.04889480721674881,
+            "upper": 0.11208244685006226
+          }
+        ]
+      }
+    ]
+  }
+}

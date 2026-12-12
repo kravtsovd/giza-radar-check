@@ -1,0 +1,18 @@
+{
+  "title": "Could fainter ridges identify the three laboratory halls?",
+  "created_utc": "2026-12-12 15:33 UTC",
+  "status": "Diagnostic after the color cut and inspection of the two frames. Scores below are specified before computation. The displayed pose was chosen by the presenter.",
+  "source_protocol": "5004defb3ea261a9657a19378d62ef46672f08874200b4001f7ca628900bf063",
+  "source_results": "bbc1f8eee93009d53873b9e6bac2d45c9bbe8b112bbeeb57cac15d07788988d5",
+  "sources": [
+    "https://www.harmonicsar.com/Tomographic_Doppler_Imaging.html",
+    "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/08.07.2022_12.58.36_REC.mp4",
+    "https://www.lngs.infn.it/en/lngs-overview/"
+  ],
+  "measurement": "Use the same clean 12 and 14 s frames and straight illustrated centerlines. Ignore thresholded hue. Use (G+2R)/255 to rank weak blue-green marks, then saturated yellow and red marks. Check plain G and linear combinations of the displayed RGB channels. There is no quantitative color bar.",
+  "contrast": "Sample by bilinear interpolation across each trace normal on its midpoint bins. Primary center average at offsets -4, 0, +4 px. Subtract average of parallel lines at -18,-14,+14,+18 px. Keep only original trace centers >22 px away from the invalid raster. Ignore ends for every placement, and require every retained sample to remain valid. Joint = smallest average contrast over the three halls. The road has its own comparison. Include fractions with positive contrast.",
+  "test": "All halls must each have positive mean contrast at the displayed pose. Compare the joint contrast with eligible rigid motions in protocol.json. Require at most 5% of controls to equal or exceed that minimum, in both frames, as a descriptive localization check. Report it also for the displayed road. The second frame checks compression only. Include joint ranks for same-orientation controls. The test does not estimate a chance probability.",
+  "shape_sensitivity": "At the same centers, repeat with a narrow middle (-2,0,2) and outer rails (-9,-7,7,9), or with wider middle (-8,-4,0,4,8) and outer rails at -20,-16,16,20. Test for paired edges with mean of (-10,-8,8,10) less average of (-20,-18,-2,0,2,18,20). One more diagnostic favors low-color hall interiors by reversing the primary sign. Compare the exact same placements. Keep every combination. No rule change at any outcome.",
+  "jitter": "Report aligned shifts within 6 pixels separately. Sample ±3 pixels and ±6 pixels along each image axis and along the common hall normal. Use original retained support and directly verify the validity of all offset rails. No selection for the test.",
+  "limits": "No metric calibration or claim about strength, polarization or depth. A null display score cannot resolve an unpublished coordinate transform. Apparent displacement relative to the picture may reflect the illustration, radar or video rendering."
+}

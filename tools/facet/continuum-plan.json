@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-12",
+  "title": "Can the pooled amplitude test miss a rigid 60 micron sinusoid between grid points?",
+  "parent": "https://github.com/kravtsovd/giza-radar-check/issues/9",
+  "prior": "All 1500 rigid numerical trials reached M>2.85. The smallest observed M was about 3.87. This follow-up starts after seeing those outcomes.",
+  "scope": "Fixed 60 micrometres peak in the simple uniform modeled body arm, same background and tile, every input frequency from 2.06 to 2.60 Hz, any starting phase. Only the first test from the four-part decision. It does not by itself calibrate a confidence limit or a population false negative rate.",
+  "method": "Cancel the common positive template normalization. Work with the resulting complex spectra, scaled by the unaltered template energy. Bound the displacement multiplier via the Fourier series for exp(i beta sin). Use Laurent coefficients in the unknown initial phase and polynomial interpolation in imposed frequency on subintervals. Retain a lower bound on the strongest line in the 71 tests and an upper bound on the RMS over all 579 control frequencies. Use a rigorous truncation and interpolation bound for the continuous variables and reserve a numerical error margin. Explicitly describe the difference between analytic and floating-point guarantees. Cross-check on the original 1500 trials and selected direct sums.",
+  "decision": "The continuum check passes only if the lower bound on M exceeds 2.850 throughout the interval, after both analytic margins and the numerical allowance. Otherwise report the remaining gaps and search them directly for a counterexample. No validity outside this exact injection family."
+}

@@ -1,0 +1,12 @@
+{
+  "made_utc": "2026-12-12 16:16:13 UTC",
+  "existing": "native-plan.json and native-train.json. No transfer scores have been computed. Median complex coherence below 0.55 for every sign pair. Training diagnostics at angle zero indicated a large shared registration offset.",
+  "training": "Derive local image displacement fields from independent pulse processing on sites 0, 2, 4, 6 only, adding the image reference, at both dates for angles 0, -0.04, +0.04, -0.11, +0.11. The CPHD and image sign are both positive. These are conventions for exp(+i phi) in native.py. The original data remain the same. No plan to infer absolute heights or terrain offsets.",
+  "controls": "Search within an SLC patch for the best normalized complex inner product with the independently predicted local CPHD waveform. Compare amplitude and complex coherence before and after. Use training displacements and metadata to derive predictions at unseen angles and sites. The search is forbidden during transfer. Register a separate prediction rule before applying it to the comparison sites.",
+  "hypotheses": [
+    "Constant lag (a mismatch in the reference delay)",
+    "Scale or direction correction (a position-dependent shift)",
+    "Change with angle (wavefront curvature, delays or a different time convention)",
+    "No stable displacement field."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Does the King's Chamber effect need a particular set of 32 points on the same circle?",
+  "utc": "2026-12-12 14:36:24 UTC",
+  "status": "Follow-up. The original ring passes, moving the ring failed, and the new rotations have not been measured. The ring rotation and density tests apply to this reconstruction only.",
+  "principle": "A central reference can reflect a physical symmetry. Keep the center on the base, radius at exactly 48 m, number of points at 32, and all scoring choices, including the native image crop. Only change the starting azimuth of the 32 reference points, applying the same rotation to all dates. Return to the exact King comparison positions. Do not select a new setting.",
+  "case": [
+    2.50698,
+    -11.01852,
+    43
+  ],
+  "phase_count": 16,
+  "ref_per_phase": 32,
+  "ring_m": 48,
+  "step_deg": 0.703125,
+  "height_m": 43,
+  "model": "At integer phase j from 0 to 15 use the 32 original directions plus j times 360/512 degrees counterclockwise from east. Their union is a 512-position uniform ring. Use a mean-subtracted range-azimuth complex series of 192 adjacent shifts. Subtract the pointwise real and imaginary medians of the 32 references and use the original 25 percent covariance shrinkage. Use the original 0.48 m along-track steering template. Also score the union as an individual 512-reference estimate.",
+  "primary": "Require the original 31/32 focus rule and strict superiority over power and RMS at both transfer dates with the same phase. Report the count out of all 16 including the original. Call the effect stable under this diagnostic only if at least 8 of the 16, and the pooled 512 reference result, transfer. Report the original sighting even if unstable. A count over overlapping circles is not a false-positive probability.",
+  "secondary": "Report date-wise ranks, all three dates jointly and 32 leave-one-out rings from phase zero with all other points unchanged. Report regular 64, 128 and 256 sample ring results at every available phase. For the 32-sample tests separate subtraction from covariance weighting by fixing one to phase zero. Measure maximum pixel and center differences versus the public phase-zero inputs. Report shrinkage, spectrum, reference overlap and removed common signal diagnostics.",
+  "limitations": "Repeated image data are fully known. Rotation changes individual radar pixels even when distances and the intended physical reference stay the same. A valid reason to use the original orientation remains possible, for example a pyramid symmetry. Stability under this perturbation cannot independently establish a depth measurement."
+}

@@ -1,0 +1,60 @@
+{
+  "purpose": "Which map and archaeological inventory support the claim about the two marked rooms?",
+  "asof": "2026-12-12 10:28:01 UTC",
+  "scope": "Examine the Jan 2026 and Mar 2026 Osiris figures and primary excavation report. Previously inspected figures and room lists. This is a documentary comparison.",
+  "sources": {
+    "jan": {
+      "url": "https://doi.org/10.5281/zenodo.18184072",
+      "page": 7,
+      "file": "18184072.pdf",
+      "sha256": "b08c2049e9f2a6acb56192a5c013a263d80e791b82f442c1a277050f02c6c687"
+    },
+    "mar": {
+      "url": "https://doi.org/10.5281/zenodo.19112049",
+      "page": 12,
+      "file": "19112049.pdf",
+      "sha256": "0e2d12c2ecf199ff6aae61bb2d7ac696ecaa4f1a1a4865a9f105d9a7e2e08f35"
+    },
+    "hawass": {
+      "url": "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf#page=17",
+      "file": "hawass.pdf",
+      "sha256": "6432a210d78050a9effec1b6032d059e4ba0fbc1fb31c1db524d1bbab33a3bf6",
+      "pages": [
+        14,
+        16,
+        17,
+        18
+      ]
+    },
+    "account": {
+      "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=364640"
+    }
+  },
+  "meaning": "Jan sections 3 and 6, pp. 4-7 and Fig. 6, single drawn oval. Only rooms 2 and 5 are said to be documented sarcophagus rooms among six. Mar Fig. 6 says relative signal contrast is used and void geometry is unresolved. The captions make different claims. Matching graphics would mean one underlying display region, not a new acquisition.",
+  "method": "Extract each raster and PDF drawing paths separately. Measure the oval coordinates against the image placement. Register March to January on the left portion and test the right, with a fixed after-fit translation control. Compare to level 2 ring from May. Do not infer physical geometry from the marked oval.",
+  "document_and_measurements": "Castel and Hawass, 2007, pp. 383 and 385-387. Count only explicit case descriptions. Dimensions from the reported sarcophagus body before any lid. Dimensions in cm. Product gives bounding box volume only.",
+  "dimensions_cm": {
+    "C": [
+      210,
+      50,
+      45
+    ],
+    "D": [
+      240,
+      123,
+      95
+    ],
+    "G": [
+      250,
+      120,
+      105
+    ]
+  },
+  "identifications": {
+    "C": "West. Granite in a cut pit. Description spanning pp. 383-386, PDF 14-17.",
+    "D": "West. Basalt with a lid, p. 386, PDF 17.",
+    "G": "East. Basalt, extending from a niche, p. 387, PDF 18."
+  },
+  "other_rooms": "E has a small pit. F is on the north wall. H is east. No inference that absence of an explicit inventory means empty. Four rooms are grouped in a general statement about finds on p. 383. The narrative does not give four individual material records.",
+  "alternative": "A later summary by the excavator in Al-Ahram mentions two granite objects. The 2007 individual descriptions document at least three finds. Two large objects above 1 m in width would be D and G. Distinguish count at excavation, count still present on a date, and the subset large enough to resolve. No conversion from letters to numbers was verified."
+}

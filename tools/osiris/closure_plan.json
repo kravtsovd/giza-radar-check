@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-12 15:15:35 UTC",
+  "title": "Can the short-step offsets predict a long-step offset on the Osiris line?",
+  "scope": "New control on already measured and mapped series. Selected 13.25 m and two locations from the maps. No comparison across the two pair separations has been scored under this rule.",
+  "sources": [
+    "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#pozzo-fine",
+    "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip",
+    "https://www.flickr.com/photos/manu_seyfzadeh/55693921201",
+    "sweep_design.json",
+    "design.json",
+    "precision_map.py"
+  ],
+  "scene": "ICEYE_STQ4S3_20250602T202139Z_4806740_X50_SLEDP_SLC",
+  "input_sha256": {
+    "fine_raw_w850_b2.npz": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+    "fine_raw_w850_b88d57.npz": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+    "sweep_raw_w850_b2.npz": "32fa1411e18cbd80d0b3f0893a0459ed53a87f86a2dca3059c01bbeeb5ef0b9e",
+    "sweep_raw_w850_b88d57.npz": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415"
+  },
+  "model": "Let x(k) be the 2D apparent position of the same feature in the 850 Hz image centered at Doppler k. Write dB(k)=x(k+B/2)-x(k-B/2). Exact translation gives d(2m)(k)=sum over j=0..m-1 of d2(k-m+1+2j). No choice of depth, phase, or scale is needed to check even separations. Reference medians are not linear, so evaluate both raw offsets and explicitly corrected data.",
+  "primary": "Use context and core grid 0.0001 px, G to F. Approximate d88.57 by 0.715 times d88 plus 0.285 times d90, predicted only from d2. The latter two telescope exactly in the model. Measure interpolation error for individual ideal tones from 1.25 to 49.75 m using the one-layer convention. This is an approximation on general signals. Exact even tests follow on the independent coarse sequence.",
+  "evaluate": "Use 1611 common integer centers -805..805 inclusive. No fit, no free gain, no phase reversal, no centering. Compute raw pixel offsets converted to metres in each axis, plus joint vector and reported median-reference-corrected vectors. A proxy for an accurately tracked common translation must give joint relative squared error below 0.5 at 11 or more of the 21 target points P128..148 in the raw two-stage total, and again after the standard reference subtraction. Require it also at both published-map peaks P135 and P143 in each. The 50% cutoff means prediction beats the zero vector by half the observed energy. It is a specified criterion, not a significance level. Include Q101..121 and the entire line. A zero observed norm is undefined and cannot pass.",
+  "supplement": "Separate coarse grid A to B, raw context alone and core correction alone. As a diagnostic, use predicted minus fixed long-gap reference, sums after short-gap reference, and median reference of the predictions. Test both axes independently and the two-dimensional relation. As counterexamples calculate correlations on centered arrays, a gain fitted to the first half and checked on the second and both reversed, sign flip, and time reversal. Never substitute them for the fixed main test.",
+  "tone": "At each point use BOTH quadratures with no constant term on common centered 1300-sample windows starting at 45, 200 and 356. Compare coefficients at 13.25 m and over the entire 1.25,1.75,...49.75 m grid with the analytical single-tone multiplier sin(pi*88.57*f)/sin(pi*2*f), f=z*dt/s. Report fit, ellipse ratio, coefficient disagreement and predicted-vs-recorded residual. Also evaluate first 356 samples predicting last 356 and reverse at the same fixed tone. Their consumed spectral intervals are disjoint as sets of requested frequencies, not statistically independent acquisitions.",
+  "exact_tests": "For the coarse 850-bin sequence in the sealed sweep, test integer separations 4, 6, 8, 10, 12, 14, 16, 18, 20, 30, 40, 60 and 80 from d2 on the same interval. Same numerical gate per separation. Run real control lines C1, C2 and phase noise when available for G to F, A to B. No selection of the best separation as a new primary.",
+  "limits": "Offset errors accumulate and real estimates need not be pure translations. Scene changes, multiple scatterers, phase changes, quantization, band-edge effects, loss of coherence and nonlinear operations break the relation. Success alone would neither identify motion nor imply depth. Failure limits the displacement interpretation of this implementation at these settings. It cannot disprove an undisclosed acquisition or algorithm."
+}

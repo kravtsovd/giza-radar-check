@@ -1,0 +1,60 @@
+{
+  "time_utc": "2026-12-12 16:11:09 UTC",
+  "title": "Can raw pulse histories predict the complex image at fixed coordinates?",
+  "aim": "Recover corresponding angular looks in a Capella SLC and its CPHD, at pixels chosen before this new comparison. This is a processor test, not independent imaging, ground truth, depth, or motion. Earlier work compared narrow looks to smoothed full-image power and did not pass.",
+  "sources": [
+    "sources.json",
+    "pulses.json",
+    "timing.json",
+    "native-input.json"
+  ],
+  "input_hashes": {
+    "old_sites": "5dcf74828507d5f62fbdbcb3bba8cb2bb47639c31a9fb372122cf8411684cbb4"
+  },
+  "legacy_sites": "Eight tall and short peak areas from the earlier surface exercise using the September SLC. All were used in past CPHD trials. Split here is only for this matched-aperture reconstruction.",
+  "sites_EN_m": [
+    [
+      2,
+      293
+    ],
+    [
+      197,
+      215
+    ],
+    [
+      276,
+      8
+    ],
+    [
+      219,
+      -191
+    ],
+    [
+      14,
+      -273
+    ],
+    [
+      -202,
+      -215
+    ],
+    [
+      -291,
+      0
+    ],
+    [
+      -195,
+      199
+    ]
+  ],
+  "center": [
+    29.97611,
+    31.13083,
+    85
+  ],
+  "grid": "Center each site on the nearest native SLC pixel from its image RPC. Read a 4096 by 256 patch. Compare a 49 row by 41 column subset at steps 8 and 1 native pixels. Evaluate CPHD in the image plane projected onto the tangent ground plane through the SLC reference. No true terrain height required.",
+  "tasks": "Learn sign and handedness on September sites 0, 2, 4, 6 centered on the central angle. Prior CPHD results suggest positive path compensation. Compare both path signs and original/conjugated SLC convention. Use maximum median normalized coherent inner product magnitude. The phase of a constant complex multiplier per chip does not count. No shift or elastic registration is allowed. If training median is below 0.55, diagnose before proceeding, document any revisions and keep unmodified values.",
+  "aperture": "Angular Hann windows of half width 0.004 radians, centered on angle zero in training and at -0.06 and +0.06 for transfer. Process both dates. Center the range filter on the SLC RF carrier with Hann width 60% of processed range bandwidth. The CPHD approximation uses a fixed range taper within each angular look. Report the deviation. Compare normalized complex chips and ranks of magnitudes with corresponding SLC looks, without optimizing a shift.",
+  "controls": "Use wrong sign, nonmatching angle (opposite center) and chips displaced by approximately 8 m in each native image direction. Power-only controls do not count towards the complex score.",
+  "transfer": "September and October sites 1, 3, 5, 7 at both nonzero angles. 16 tests. A chip passes if complex coherence >=0.55, Spearman magnitude correlation >=0.55, coherence beats its opposite angle and reversed path sign, and beats each of four displaced controls. Require at least 3 of 4 sites for each date and angle. Report all 16 individually. Failure describes this implementation only. Pixel scale and ground location are separate issues.",
+  "interpretation": "A pass would allow equipment-level tests of corresponding angular image looks. It does not calibrate motion or subsurface position. A fail precludes treating phase traces as validated observations. Additional experiments require their own criterion."
+}

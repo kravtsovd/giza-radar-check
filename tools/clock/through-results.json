@@ -1,0 +1,1647 @@
+{
+  "method": "RF audit recomputes 16 pulse indices by direct summation without compressed envelopes or FFT interpolation. Phase transfer tests one value at the nearest native image sample of each point, retaining its complex phase as the aperture changes. Prediction and reference split the available aperture every 0.004 radians using identical Hann weights. A fixed half width of 0.004 rad follows the older calibration. Each site summary allows one complex gain per pass only. Pooled numbers allow only one per pass across the specified locations. These are related products from the same acquisition. Imperfect relative calibration and nonuniform apodization can reduce the scores.",
+  "code": "1b3e03904a875e8472ae7252a97bc785f2bf7f2c0dd225a4c584697425b09536",
+  "plan": "cb3ff74e564804ccccee32d591eaea5ef5f37cb8422d45fc723f6ec075fa84fe",
+  "dates": {
+    "20240916": {
+      "input": {
+        "date": "20240916",
+        "sha256_complete": "4ccc481b96b865607262d181ac8c1aa3ff861557172a868a6fce4bd6c5e57111",
+        "xml_sha256": "3124c12e7ae5fccbe7a19f551bab0f61bc136775301857c9d167c74666fdf9e5",
+        "fxc_hz": 9649999872.0,
+        "pulses": 311079,
+        "support_s": [
+          0.002755007537348585,
+          31.849873495233624
+        ],
+        "first_pulse_origin": true,
+        "full_interval_s": 31.847118487696275,
+        "raw": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/9/16/CAPELLA_C13_SP_CPHD_HH_20240916215711_20240916215743/CAPELLA_C13_SP_CPHD_HH_20240916215711_20240916215743.cphd",
+        "source_sha256": "8a3ffe3349e66ad295a2a95abdc9b277af82634caa961d4fab3263743f448a6c",
+        "series": "df782fcb4875d1fbdd0e628561350ca3184a2fadbce7947fa715906a2fdac002",
+        "time": "c35f45bfcd98124ca8fef12b66678c1e6600b79a9e79d0d42fe0614b91c303b8"
+      },
+      "direct": {
+        "pulse_indices": [
+          0,
+          20739,
+          41477,
+          62216,
+          82954,
+          103693,
+          124431,
+          145170,
+          165908,
+          186647,
+          207385,
+          228124,
+          248862,
+          269601,
+          290339,
+          311078
+        ],
+        "columns": [
+          0,
+          33,
+          66,
+          99,
+          132,
+          165,
+          198,
+          231,
+          264,
+          265,
+          272,
+          288,
+          289,
+          295
+        ],
+        "relative_errors": [
+          0.0034858572356903767,
+          0.0035546104046008534,
+          0.004528635368965102,
+          0.0048271288139604815,
+          0.004299836245636321,
+          0.004161514890675372,
+          0.005126449745684482,
+          0.0036876533988397984,
+          0.0042102680444574036,
+          0.005090609287737317,
+          0.005255507995635279,
+          0.004164768038375584,
+          0.002732736687882081,
+          0.004212003309850939
+        ],
+        "overall": 0.0042204269768823174,
+        "complex_overlap": 0.999992011383843,
+        "max_column_error": 0.005255507995635279,
+        "peak_error_over_rms": 0.01337535420565373
+      },
+      "comparison": {
+        "angles": [
+          -0.136,
+          -0.132,
+          -0.128,
+          -0.124,
+          -0.12,
+          -0.116,
+          -0.112,
+          -0.108,
+          -0.10400000000000001,
+          -0.1,
+          -0.096,
+          -0.092,
+          -0.088,
+          -0.084,
+          -0.08,
+          -0.076,
+          -0.07200000000000001,
+          -0.068,
+          -0.064,
+          -0.06,
+          -0.056,
+          -0.052000000000000005,
+          -0.048,
+          -0.044,
+          -0.04,
+          -0.036000000000000004,
+          -0.032,
+          -0.028,
+          -0.024,
+          -0.02,
+          -0.016,
+          -0.012,
+          -0.008,
+          -0.004,
+          0.0,
+          0.004,
+          0.008,
+          0.012,
+          0.016,
+          0.02,
+          0.024,
+          0.028,
+          0.032,
+          0.036000000000000004,
+          0.04,
+          0.044,
+          0.048,
+          0.052000000000000005,
+          0.056,
+          0.06,
+          0.064,
+          0.068,
+          0.07200000000000001,
+          0.076,
+          0.08,
+          0.084,
+          0.088,
+          0.092,
+          0.096,
+          0.1,
+          0.10400000000000001,
+          0.108,
+          0.112,
+          0.116,
+          0.12,
+          0.124,
+          0.128,
+          0.132,
+          0.136
+        ],
+        "rows": [
+          {
+            "name": "King/0",
+            "index": 0,
+            "held_reference": false,
+            "complex_coherence": 0.35263960319592647,
+            "reverse": 0.09944761243828015,
+            "conjugate": 0.099277668439482,
+            "unit_overlap": 0.3587041060255649,
+            "phase_rad": 0.5437675087809158,
+            "weighted_phase_rms": 1.4148876532212005,
+            "rho": 0.9203142126415784,
+            "amplitude_coherence": 0.9830932996646371,
+            "off_angles_phase": [
+              0.8859508004300213,
+              1.4600185661767986
+            ],
+            "off_angles_phase_step": 0.5740677657467773
+          },
+          {
+            "name": "Khufu_tip/0",
+            "index": 33,
+            "held_reference": false,
+            "complex_coherence": 0.36055144101811415,
+            "reverse": 0.016934988291303743,
+            "conjugate": 0.2795213733149633,
+            "unit_overlap": 0.3679993493746272,
+            "phase_rad": 0.9383163516437341,
+            "weighted_phase_rms": 1.3598445789627907,
+            "rho": 0.8767628790646693,
+            "amplitude_coherence": 0.9797610828139509,
+            "off_angles_phase": [
+              2.488339080293631,
+              1.154056042142127
+            ],
+            "off_angles_phase_step": -1.334283038151504
+          },
+          {
+            "name": "Khafre_tip/0",
+            "index": 66,
+            "held_reference": false,
+            "complex_coherence": 0.3638977347479431,
+            "reverse": 0.11531338527677655,
+            "conjugate": 0.1771365906445882,
+            "unit_overlap": 0.3676649875255417,
+            "phase_rad": 1.3073681391432832,
+            "weighted_phase_rms": 1.339061026884231,
+            "rho": 0.9478626233101937,
+            "amplitude_coherence": 0.9897535721229455,
+            "off_angles_phase": [
+              2.0931790465789044,
+              1.9300590445642065
+            ],
+            "off_angles_phase_step": -0.1631200020146979
+          },
+          {
+            "name": "Khafre_early/0",
+            "index": 99,
+            "held_reference": false,
+            "complex_coherence": 0.2834951491042637,
+            "reverse": 0.0974095385025001,
+            "conjugate": 0.19477736397187342,
+            "unit_overlap": 0.2856754796043684,
+            "phase_rad": 1.2718377817309365,
+            "weighted_phase_rms": 1.4184359314720754,
+            "rho": 0.9366094263792474,
+            "amplitude_coherence": 0.9923678066345623,
+            "off_angles_phase": [
+              1.976837606629666,
+              1.9084667613095725
+            ],
+            "off_angles_phase_step": -0.06837084532009352
+          },
+          {
+            "name": "Outer20/0",
+            "index": 132,
+            "held_reference": false,
+            "complex_coherence": 0.47385318790823366,
+            "reverse": 0.07101385551134859,
+            "conjugate": 0.07393749289288631,
+            "unit_overlap": 0.4833676989525369,
+            "phase_rad": 0.7503579965040202,
+            "weighted_phase_rms": 1.2564221152263548,
+            "rho": 0.840957252466204,
+            "amplitude_coherence": 0.9803162042790171,
+            "off_angles_phase": [
+              2.0486002295018335,
+              1.3632415078616011
+            ],
+            "off_angles_phase_step": -0.6853587216402323
+          },
+          {
+            "name": "Outer45/0",
+            "index": 165,
+            "held_reference": false,
+            "complex_coherence": 0.4059056817800534,
+            "reverse": 0.2437453484204717,
+            "conjugate": 0.11157563888938629,
+            "unit_overlap": 0.41165205136427485,
+            "phase_rad": 0.4043488770587127,
+            "weighted_phase_rms": 1.32450642496101,
+            "rho": 0.9075264888564122,
+            "amplitude_coherence": 0.9860407118944817,
+            "off_angles_phase": [
+              2.2327104411329475,
+              1.2492535241409108
+            ],
+            "off_angles_phase_step": -0.9834569169920366
+          },
+          {
+            "name": "Outer70/0",
+            "index": 198,
+            "held_reference": false,
+            "complex_coherence": 0.40551159755429383,
+            "reverse": 0.06591515580417102,
+            "conjugate": 0.2316632224154103,
+            "unit_overlap": 0.41247714077107334,
+            "phase_rad": 1.2794883913049186,
+            "weighted_phase_rms": 1.3871226541042359,
+            "rho": 0.8908659115820242,
+            "amplitude_coherence": 0.983112898805111,
+            "off_angles_phase": [
+              2.206054300182831,
+              1.0010400742864263
+            ],
+            "off_angles_phase_step": -1.2050142258964047
+          },
+          {
+            "name": "Forecourt/0",
+            "index": 231,
+            "held_reference": false,
+            "complex_coherence": 0.35447967938877595,
+            "reverse": 0.057285617250236974,
+            "conjugate": 0.07606572040203359,
+            "unit_overlap": 0.36132221052217905,
+            "phase_rad": 0.3582707096194379,
+            "weighted_phase_rms": 1.3376268707459065,
+            "rho": 0.8747168432590429,
+            "amplitude_coherence": 0.9810625227729168,
+            "off_angles_phase": [
+              2.4534833267196006,
+              1.1086929624033803
+            ],
+            "off_angles_phase_step": -1.3447903643162202
+          },
+          {
+            "name": "surface/0",
+            "index": 264,
+            "held_reference": false,
+            "complex_coherence": 0.2972959991522766,
+            "reverse": 0.1327400968368644,
+            "conjugate": 0.2700328739102896,
+            "unit_overlap": 0.2995776218297684,
+            "phase_rad": 0.780502366883281,
+            "weighted_phase_rms": 1.508317758003848,
+            "rho": 0.9486664230909755,
+            "amplitude_coherence": 0.9923838681155288,
+            "off_angles_phase": [
+              2.123574253412116,
+              1.4887689338998018
+            ],
+            "off_angles_phase_step": -0.634805319512314
+          },
+          {
+            "name": "surface/1",
+            "index": 265,
+            "held_reference": true,
+            "complex_coherence": 0.4637682340149293,
+            "reverse": 0.2176165872525766,
+            "conjugate": 0.1441828575648048,
+            "unit_overlap": 0.4668816334934142,
+            "phase_rad": 0.8930050259092832,
+            "weighted_phase_rms": 1.3151759170825092,
+            "rho": 0.9360979174278407,
+            "amplitude_coherence": 0.993331501487456,
+            "off_angles_phase": [
+              2.201789987408571,
+              1.6702659781320561
+            ],
+            "off_angles_phase_step": -0.531524009276515
+          },
+          {
+            "name": "surface/2",
+            "index": 266,
+            "held_reference": false,
+            "complex_coherence": 0.40838146290687743,
+            "reverse": 0.31576296928791125,
+            "conjugate": 0.32014515135045674,
+            "unit_overlap": 0.4101283901846749,
+            "phase_rad": 0.4373558757537194,
+            "weighted_phase_rms": 1.3378637307483856,
+            "rho": 0.9766532700036539,
+            "amplitude_coherence": 0.995740535599082,
+            "off_angles_phase": [
+              2.66366986021868,
+              2.207361938556865
+            ],
+            "off_angles_phase_step": -0.4563079216618151
+          },
+          {
+            "name": "surface/3",
+            "index": 267,
+            "held_reference": true,
+            "complex_coherence": 0.33108378033860414,
+            "reverse": 0.07194727174527682,
+            "conjugate": 0.20700320038658163,
+            "unit_overlap": 0.3325802677377963,
+            "phase_rad": 0.2737474393039621,
+            "weighted_phase_rms": 1.4619094484356596,
+            "rho": 0.9713189623675558,
+            "amplitude_coherence": 0.9955003722578872,
+            "off_angles_phase": [
+              2.6987141027138253,
+              2.959904654032851
+            ],
+            "off_angles_phase_step": 0.26119055131902563
+          },
+          {
+            "name": "surface/4",
+            "index": 268,
+            "held_reference": false,
+            "complex_coherence": 0.16508070828007454,
+            "reverse": 0.08350113983933147,
+            "conjugate": 0.17050076975311096,
+            "unit_overlap": 0.16609240729863045,
+            "phase_rad": 1.1631230540480877,
+            "weighted_phase_rms": 1.6120017766183377,
+            "rho": 0.9514431859700403,
+            "amplitude_coherence": 0.9939088183800187,
+            "off_angles_phase": [
+              2.57847536780517,
+              2.5094814609063767
+            ],
+            "off_angles_phase_step": -0.06899390689879326
+          },
+          {
+            "name": "surface/5",
+            "index": 269,
+            "held_reference": true,
+            "complex_coherence": 0.3812042396993014,
+            "reverse": 0.07862507031833355,
+            "conjugate": 0.03381503907509143,
+            "unit_overlap": 0.38304663211456197,
+            "phase_rad": 0.660634615702369,
+            "weighted_phase_rms": 1.4316434725203204,
+            "rho": 0.9746072341980271,
+            "amplitude_coherence": 0.9951901615605137,
+            "off_angles_phase": [
+              2.0113129594842007,
+              2.344223519690655
+            ],
+            "off_angles_phase_step": 0.33291056020645415
+          },
+          {
+            "name": "surface/6",
+            "index": 270,
+            "held_reference": false,
+            "complex_coherence": 0.24990666116278204,
+            "reverse": 0.13436040898224796,
+            "conjugate": 0.16543696982173936,
+            "unit_overlap": 0.25067544903331046,
+            "phase_rad": 1.0198602488318727,
+            "weighted_phase_rms": 1.4944829868442067,
+            "rho": 0.9807453416149069,
+            "amplitude_coherence": 0.9969331345630652,
+            "off_angles_phase": [
+              1.8772392844470034,
+              2.0463840642341924
+            ],
+            "off_angles_phase_step": 0.169144779787189
+          },
+          {
+            "name": "surface/7",
+            "index": 271,
+            "held_reference": true,
+            "complex_coherence": 0.45703654078383715,
+            "reverse": 0.16007511528365334,
+            "conjugate": 0.03418771481393203,
+            "unit_overlap": 0.45754323109296324,
+            "phase_rad": 0.5183266690179511,
+            "weighted_phase_rms": 1.2778213854880591,
+            "rho": 0.988271830471319,
+            "amplitude_coherence": 0.9988925848429323,
+            "off_angles_phase": [
+              1.919822190245626,
+              1.7250232391357765
+            ],
+            "off_angles_phase_step": -0.19479895110984957
+          },
+          {
+            "name": "bright/0",
+            "index": 272,
+            "held_reference": false,
+            "complex_coherence": 0.40812659609994323,
+            "reverse": 0.1299429794245222,
+            "conjugate": 0.1374513538420904,
+            "unit_overlap": 0.4167288869076548,
+            "phase_rad": 0.6475623269200952,
+            "weighted_phase_rms": 1.31667592077061,
+            "rho": 0.8594081110705153,
+            "amplitude_coherence": 0.9793575845640436,
+            "off_angles_phase": [
+              2.5151565270620355,
+              1.4548771803250224
+            ],
+            "off_angles_phase_step": -1.060279346737013
+          },
+          {
+            "name": "bright/1",
+            "index": 273,
+            "held_reference": false,
+            "complex_coherence": 0.38081475047406527,
+            "reverse": 0.2647465458546263,
+            "conjugate": 0.056739120224310935,
+            "unit_overlap": 0.38956942055890836,
+            "phase_rad": 0.8110588617135398,
+            "weighted_phase_rms": 1.4259127073671345,
+            "rho": 0.8941176470588236,
+            "amplitude_coherence": 0.9775273170253379,
+            "off_angles_phase": [
+              1.974160112158672,
+              1.3637964719740392
+            ],
+            "off_angles_phase_step": -0.6103636401846328
+          },
+          {
+            "name": "bright/2",
+            "index": 274,
+            "held_reference": false,
+            "complex_coherence": 0.42538947196715043,
+            "reverse": 0.08173762139212347,
+            "conjugate": 0.15962348607133517,
+            "unit_overlap": 0.4266588236380084,
+            "phase_rad": 0.7460021096982343,
+            "weighted_phase_rms": 1.2945871918208423,
+            "rho": 0.9813664596273294,
+            "amplitude_coherence": 0.9970249023328885,
+            "off_angles_phase": [
+              2.0052246403656016,
+              1.821490941124619
+            ],
+            "off_angles_phase_step": -0.1837336992409826
+          },
+          {
+            "name": "bright/3",
+            "index": 275,
+            "held_reference": false,
+            "complex_coherence": 0.39751396190016636,
+            "reverse": 0.05902034069696492,
+            "conjugate": 0.18278783882814287,
+            "unit_overlap": 0.39808068637034877,
+            "phase_rad": 0.8791620707343534,
+            "weighted_phase_rms": 1.3663738814547948,
+            "rho": 0.9899890390938986,
+            "amplitude_coherence": 0.9985763577847754,
+            "off_angles_phase": [
+              2.1683353099849327,
+              1.905807852694677
+            ],
+            "off_angles_phase_step": -0.26252745729025584
+          },
+          {
+            "name": "bright/4",
+            "index": 276,
+            "held_reference": false,
+            "complex_coherence": 0.3115869598972965,
+            "reverse": 0.08004178269749693,
+            "conjugate": 0.08660121281673565,
+            "unit_overlap": 0.31666985548541177,
+            "phase_rad": 0.4414946232402567,
+            "weighted_phase_rms": 1.4638687836418809,
+            "rho": 0.9048958713920351,
+            "amplitude_coherence": 0.9839489124080857,
+            "off_angles_phase": [
+              2.052785997347177,
+              0.926131057031876
+            ],
+            "off_angles_phase_step": -1.126654940315301
+          },
+          {
+            "name": "bright/5",
+            "index": 277,
+            "held_reference": false,
+            "complex_coherence": 0.39484187822994404,
+            "reverse": 0.09673029938055995,
+            "conjugate": 0.12476197135488051,
+            "unit_overlap": 0.4008294533566355,
+            "phase_rad": 0.40358495374781195,
+            "weighted_phase_rms": 1.3393320053559976,
+            "rho": 0.9100474972597737,
+            "amplitude_coherence": 0.9850620380399945,
+            "off_angles_phase": [
+              2.24303963955572,
+              1.234722908670286
+            ],
+            "off_angles_phase_step": -1.008316730885434
+          },
+          {
+            "name": "bright/6",
+            "index": 278,
+            "held_reference": false,
+            "complex_coherence": 0.6045913040577706,
+            "reverse": 0.06934630923519403,
+            "conjugate": 0.2890731415828174,
+            "unit_overlap": 0.6186287153544415,
+            "phase_rad": 0.7825869849838327,
+            "weighted_phase_rms": 1.045762220649366,
+            "rho": 0.8586773839970773,
+            "amplitude_coherence": 0.9773088268483817,
+            "off_angles_phase": [
+              2.6173546835013544,
+              1.4078194295302382
+            ],
+            "off_angles_phase_step": -1.2095352539711162
+          },
+          {
+            "name": "bright/7",
+            "index": 279,
+            "held_reference": false,
+            "complex_coherence": 0.42465873765049544,
+            "reverse": 0.10875223466301785,
+            "conjugate": 0.17079315905836023,
+            "unit_overlap": 0.43853549770977074,
+            "phase_rad": 0.861050468100804,
+            "weighted_phase_rms": 1.316072021319128,
+            "rho": 0.8915601023017904,
+            "amplitude_coherence": 0.9683565865665473,
+            "off_angles_phase": [
+              1.9540356227436053,
+              -1.7902821519799021
+            ],
+            "off_angles_phase_step": 2.5388675324560794
+          },
+          {
+            "name": "bright/8",
+            "index": 280,
+            "held_reference": false,
+            "complex_coherence": 0.28742837274245403,
+            "reverse": 0.010315728124640697,
+            "conjugate": 0.13352656818139091,
+            "unit_overlap": 0.2902412972867002,
+            "phase_rad": 0.7420268834344237,
+            "weighted_phase_rms": 1.5220266680883119,
+            "rho": 0.8964925100474974,
+            "amplitude_coherence": 0.9903083242441975,
+            "off_angles_phase": [
+              2.2377465522582667,
+              1.501232925480902
+            ],
+            "off_angles_phase_step": -0.7365136267773648
+          },
+          {
+            "name": "bright/9",
+            "index": 281,
+            "held_reference": false,
+            "complex_coherence": 0.4059322222654994,
+            "reverse": 0.383729615315158,
+            "conjugate": 0.3960446737151746,
+            "unit_overlap": 0.4071899146371584,
+            "phase_rad": 0.9733720551041525,
+            "weighted_phase_rms": 1.3868776583386009,
+            "rho": 0.9796492510047499,
+            "amplitude_coherence": 0.9969112880097247,
+            "off_angles_phase": [
+              2.290019914589954,
+              1.6687819258798156
+            ],
+            "off_angles_phase_step": -0.6212379887101385
+          },
+          {
+            "name": "bright/10",
+            "index": 282,
+            "held_reference": false,
+            "complex_coherence": 0.41450356639597136,
+            "reverse": 0.33142217435674937,
+            "conjugate": 0.16405240517801686,
+            "unit_overlap": 0.41634191284553324,
+            "phase_rad": 0.43410115599128507,
+            "weighted_phase_rms": 1.3362651010679214,
+            "rho": 0.9766532700036539,
+            "amplitude_coherence": 0.9955845270609495,
+            "off_angles_phase": [
+              2.6553793682354954,
+              2.234516779292257
+            ],
+            "off_angles_phase_step": -0.4208625889432383
+          },
+          {
+            "name": "bright/11",
+            "index": 283,
+            "held_reference": false,
+            "complex_coherence": 0.2999738593353166,
+            "reverse": 0.2754820568491085,
+            "conjugate": 0.2382543567661184,
+            "unit_overlap": 0.30230073964655396,
+            "phase_rad": 0.829134295014701,
+            "weighted_phase_rms": 1.4819384049520008,
+            "rho": 0.9604311289733285,
+            "amplitude_coherence": 0.9923027634204339,
+            "off_angles_phase": [
+              2.9206060731122574,
+              2.6588935255626684
+            ],
+            "off_angles_phase_step": -0.26171254754958895
+          },
+          {
+            "name": "bright/12",
+            "index": 284,
+            "held_reference": false,
+            "complex_coherence": 0.38098865231296497,
+            "reverse": 0.03819582968561663,
+            "conjugate": 0.0932117565138709,
+            "unit_overlap": 0.38244249826025234,
+            "phase_rad": 0.8036172458418198,
+            "weighted_phase_rms": 1.3884152784797863,
+            "rho": 0.9710632078918526,
+            "amplitude_coherence": 0.996198524081657,
+            "off_angles_phase": [
+              2.526533712951728,
+              2.600383710477711
+            ],
+            "off_angles_phase_step": 0.0738499975259832
+          },
+          {
+            "name": "bright/13",
+            "index": 285,
+            "held_reference": false,
+            "complex_coherence": 0.4334399480843882,
+            "reverse": 0.16621593671088142,
+            "conjugate": 0.039544656522014665,
+            "unit_overlap": 0.43580018343932375,
+            "phase_rad": 0.8093458721905651,
+            "weighted_phase_rms": 1.3048406866338793,
+            "rho": 0.9541103397880892,
+            "amplitude_coherence": 0.9945841340948764,
+            "off_angles_phase": [
+              2.0079569992284427,
+              2.3862278629754274
+            ],
+            "off_angles_phase_step": 0.3782708637469847
+          },
+          {
+            "name": "bright/14",
+            "index": 286,
+            "held_reference": false,
+            "complex_coherence": 0.38925038887387853,
+            "reverse": 0.17830876356686495,
+            "conjugate": 0.36586670546564815,
+            "unit_overlap": 0.39032545984633704,
+            "phase_rad": 0.8627444380955809,
+            "weighted_phase_rms": 1.3369768133829425,
+            "rho": 0.9823894775301425,
+            "amplitude_coherence": 0.9972457062552836,
+            "off_angles_phase": [
+              2.5228556746618582,
+              1.5144649623276434
+            ],
+            "off_angles_phase_step": -1.0083907123342148
+          },
+          {
+            "name": "bright/15",
+            "index": 287,
+            "held_reference": false,
+            "complex_coherence": 0.4985209619808459,
+            "reverse": 0.29244308663614377,
+            "conjugate": 0.097433665237915,
+            "unit_overlap": 0.4990786678594919,
+            "phase_rad": 0.43415431435275015,
+            "weighted_phase_rms": 1.2184769877224835,
+            "rho": 0.9946291560102303,
+            "amplitude_coherence": 0.9988825291190297,
+            "off_angles_phase": [
+              1.9471225847003895,
+              1.825403671888566
+            ],
+            "off_angles_phase_step": -0.12171891281182345
+          }
+        ],
+        "pooled": {
+          "held": {
+            "complex_coherence": 0.45326925761501,
+            "reverse": 0.173978011929955,
+            "conjugate": 0.12661140555631534,
+            "unit_overlap": 0.45608127396977105,
+            "phase_rad": 0.8461615874758567,
+            "weighted_phase_rms": 1.3275288841202595,
+            "rho": 0.9854294316576534,
+            "amplitude_coherence": 0.9938343963778977,
+            "median_site_coherence": 0.4191203902415693,
+            "min_site_coherence": 0.33108378033860414
+          },
+          "centers": {
+            "complex_coherence": 0.400122889900711,
+            "reverse": 0.10846624215236507,
+            "conjugate": 0.1154209974702116,
+            "unit_overlap": 0.40687608559580224,
+            "phase_rad": 0.7473371451965618,
+            "weighted_phase_rms": 1.354970214224736,
+            "rho": 0.9659010791549117,
+            "amplitude_coherence": 0.9834023282906819,
+            "median_site_coherence": 0.36222458788302864,
+            "min_site_coherence": 0.2834951491042637
+          },
+          "reference": {
+            "complex_coherence": 0.43578818299039146,
+            "reverse": 0.14885673018177248,
+            "conjugate": 0.10313227873219984,
+            "unit_overlap": 0.4385064933511669,
+            "phase_rad": 0.8419967771582322,
+            "weighted_phase_rms": 1.3476676437593589,
+            "rho": 0.979517617226411,
+            "amplitude_coherence": 0.9938009803686106,
+            "median_site_coherence": 0.3561440100189528,
+            "min_site_coherence": 0.16508070828007454
+          },
+          "bright": {
+            "complex_coherence": 0.4044375521948673,
+            "reverse": 0.10443414157808595,
+            "conjugate": 0.0733096263886906,
+            "unit_overlap": 0.40830982253238013,
+            "phase_rad": 0.7536379685004271,
+            "weighted_phase_rms": 1.3622312211445105,
+            "rho": 0.968271685487811,
+            "amplitude_coherence": 0.9905163429243595,
+            "median_site_coherence": 0.40172309208283286,
+            "min_site_coherence": 0.28742837274245403
+          },
+          "all": {
+            "complex_coherence": 0.4078648649294314,
+            "reverse": 0.06916849750688775,
+            "conjugate": 0.05295646572060929,
+            "unit_overlap": 0.412218538902861,
+            "phase_rad": 0.766100286541978,
+            "weighted_phase_rms": 1.3597049340642895,
+            "rho": 0.9708790058229099,
+            "amplitude_coherence": 0.9894384323785703,
+            "median_site_coherence": 0.3920461335519113,
+            "min_site_coherence": 0.16508070828007454
+          }
+        },
+        "matched_pulses": [
+          {
+            "angle": -0.06,
+            "value": {
+              "complex_coherence": 0.9879661188350682,
+              "reverse": 0.39613311046505956,
+              "conjugate": 0.8984251874716844,
+              "unit_overlap": 0.9936050894303113,
+              "phase_rad": 2.2028299621560867,
+              "weighted_phase_rms": 0.11399073836585462,
+              "rho": 1.0,
+              "amplitude_coherence": 0.9943247366028732
+            }
+          },
+          {
+            "angle": 0.06,
+            "value": {
+              "complex_coherence": 0.9609137101708453,
+              "reverse": 0.561119254191976,
+              "conjugate": 0.6540368989231442,
+              "unit_overlap": 0.9684688867915022,
+              "phase_rad": 1.7633825727095536,
+              "weighted_phase_rms": 0.258695659572594,
+              "rho": 1.0,
+              "amplitude_coherence": 0.9921988442543708
+            }
+          }
+        ]
+      }
+    },
+    "20241004": {
+      "input": {
+        "date": "20241004",
+        "sha256_complete": "ae9cddec85a4cb55d066924406329300329ee429331e405afc05ac010737eca7",
+        "xml_sha256": "fc8b0a6d0234fbdf2cb3e9c4092b87f6104de4bac726927b09cf1779488b04d6",
+        "fxc_hz": 9600000000.0,
+        "pulses": 335141,
+        "support_s": [
+          0.0025444819488482174,
+          32.87116125243459
+        ],
+        "first_pulse_origin": true,
+        "full_interval_s": 32.868616770485744,
+        "raw": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/10/4/CAPELLA_C13_SP_CPHD_HH_20241004001939_20241004002012/CAPELLA_C13_SP_CPHD_HH_20241004001939_20241004002012.cphd",
+        "source_sha256": "3dde85147b63272b0502262a40aa1fad5996f49da8305786cfe044211d0a4206",
+        "series": "00c14376c01a38d48fe6c5f76c6c8c1dd009485c5db195dc92749511160c7abd",
+        "time": "10c6afc14669ed73c990754fdf2ff07ed4eeb9b4f50b8a8969d3ef0d7e7a2029"
+      },
+      "direct": {
+        "pulse_indices": [
+          0,
+          22343,
+          44685,
+          67028,
+          89371,
+          111713,
+          134056,
+          156407,
+          178749,
+          201092,
+          223435,
+          245777,
+          268120,
+          290463,
+          312805,
+          335148
+        ],
+        "columns": [
+          0,
+          33,
+          66,
+          99,
+          132,
+          165,
+          198,
+          231,
+          264,
+          265,
+          272,
+          288,
+          289,
+          295
+        ],
+        "relative_errors": [
+          0.0033329793611713955,
+          0.003283969287671058,
+          0.0053426000542750145,
+          0.003453470159061344,
+          0.004501093153909944,
+          0.004098429786967097,
+          0.0029397067958943065,
+          0.004285432569419583,
+          0.005028141989530484,
+          0.004447698674757712,
+          0.0025929415798052347,
+          0.005497408829109891,
+          0.005301139795771055,
+          0.004501341736439529
+        ],
+        "overall": 0.004063194526723844,
+        "complex_overlap": 0.9999928075273566,
+        "max_column_error": 0.005497408829109891,
+        "peak_error_over_rms": 0.013261805629019444
+      },
+      "comparison": {
+        "angles": [
+          -0.152,
+          -0.148,
+          -0.14400000000000002,
+          -0.14,
+          -0.136,
+          -0.132,
+          -0.128,
+          -0.124,
+          -0.12,
+          -0.116,
+          -0.112,
+          -0.108,
+          -0.10400000000000001,
+          -0.1,
+          -0.096,
+          -0.092,
+          -0.088,
+          -0.084,
+          -0.08,
+          -0.076,
+          -0.07200000000000001,
+          -0.068,
+          -0.064,
+          -0.06,
+          -0.056,
+          -0.052000000000000005,
+          -0.048,
+          -0.044,
+          -0.04,
+          -0.036000000000000004,
+          -0.032,
+          -0.028,
+          -0.024,
+          -0.02,
+          -0.016,
+          -0.012,
+          -0.008,
+          -0.004,
+          0.0,
+          0.004,
+          0.008,
+          0.012,
+          0.016,
+          0.02,
+          0.024,
+          0.028,
+          0.032,
+          0.036000000000000004,
+          0.04,
+          0.044,
+          0.048,
+          0.052000000000000005,
+          0.056,
+          0.06,
+          0.064,
+          0.068,
+          0.07200000000000001,
+          0.076,
+          0.08,
+          0.084,
+          0.088,
+          0.092,
+          0.096,
+          0.1,
+          0.10400000000000001,
+          0.108,
+          0.112,
+          0.116,
+          0.12,
+          0.124,
+          0.128,
+          0.132,
+          0.136,
+          0.14,
+          0.14400000000000002,
+          0.148,
+          0.152
+        ],
+        "rows": [
+          {
+            "name": "King/0",
+            "index": 0,
+            "held_reference": false,
+            "complex_coherence": 0.17550320292331575,
+            "reverse": 0.06277416236705474,
+            "conjugate": 0.23800056867247107,
+            "unit_overlap": 0.17814216255099388,
+            "phase_rad": 1.1212667563646361,
+            "weighted_phase_rms": 1.6138022458480235,
+            "rho": 0.9030443240969556,
+            "amplitude_coherence": 0.9851862153805242,
+            "off_angles_phase": [
+              -3.009220094612586,
+              -2.762138096713113
+            ],
+            "off_angles_phase_step": 0.24708199789947338
+          },
+          {
+            "name": "Khufu_tip/0",
+            "index": 33,
+            "held_reference": false,
+            "complex_coherence": 0.11747889623977116,
+            "reverse": 0.11860197011821165,
+            "conjugate": 0.10843280835618417,
+            "unit_overlap": 0.11830775612490299,
+            "phase_rad": 1.084150630869758,
+            "weighted_phase_rms": 1.6680462048617648,
+            "rho": 0.9659813870340186,
+            "amplitude_coherence": 0.992994035959428,
+            "off_angles_phase": [
+              2.540347665728251,
+              2.507942063994925
+            ],
+            "off_angles_phase_step": -0.03240560173332607
+          },
+          {
+            "name": "Khafre_tip/0",
+            "index": 66,
+            "held_reference": false,
+            "complex_coherence": 0.301301241128476,
+            "reverse": 0.1511294920296489,
+            "conjugate": 0.22346632823164378,
+            "unit_overlap": 0.30324429513640017,
+            "phase_rad": 0.643262397865781,
+            "weighted_phase_rms": 1.4799316182688382,
+            "rho": 0.9535727430464273,
+            "amplitude_coherence": 0.99359244662113,
+            "off_angles_phase": [
+              2.017289963490113,
+              1.997319173077481
+            ],
+            "off_angles_phase_step": -0.019970790412631834
+          },
+          {
+            "name": "Khafre_early/0",
+            "index": 99,
+            "held_reference": false,
+            "complex_coherence": 0.30996878058222005,
+            "reverse": 0.18386699156383754,
+            "conjugate": 0.23085517576164957,
+            "unit_overlap": 0.3116071391144815,
+            "phase_rad": 1.1413966537674607,
+            "weighted_phase_rms": 1.465855428363541,
+            "rho": 0.9632209895367789,
+            "amplitude_coherence": 0.9947422304350365,
+            "off_angles_phase": [
+              1.8843923731457375,
+              2.188787059436453
+            ],
+            "off_angles_phase_step": 0.30439468629071564
+          },
+          {
+            "name": "Outer20/0",
+            "index": 132,
+            "held_reference": false,
+            "complex_coherence": 0.23341208053325765,
+            "reverse": 0.02564873959612493,
+            "conjugate": 0.35567111370724463,
+            "unit_overlap": 0.23809305433782377,
+            "phase_rad": 0.40631089407251336,
+            "weighted_phase_rms": 1.582130990022689,
+            "rho": 0.8839844366160156,
+            "amplitude_coherence": 0.9803397297011256,
+            "off_angles_phase": [
+              3.0962101935420994,
+              -2.6173367617096823
+            ],
+            "off_angles_phase_step": 0.5696383519278048
+          },
+          {
+            "name": "Outer45/0",
+            "index": 165,
+            "held_reference": false,
+            "complex_coherence": 0.31264642097719375,
+            "reverse": 0.035959952178185144,
+            "conjugate": 0.06426847999747008,
+            "unit_overlap": 0.31675684227106565,
+            "phase_rad": 0.5642030011648927,
+            "weighted_phase_rms": 1.4337192950459654,
+            "rho": 0.8972080551027918,
+            "amplitude_coherence": 0.987023417507255,
+            "off_angles_phase": [
+              -3.0055030656197728,
+              -2.7590232990341597
+            ],
+            "off_angles_phase_step": 0.2464797665856131
+          },
+          {
+            "name": "Outer70/0",
+            "index": 198,
+            "held_reference": false,
+            "complex_coherence": 0.294920803633706,
+            "reverse": 0.18349963329079777,
+            "conjugate": 0.24216624850131918,
+            "unit_overlap": 0.3003278784639381,
+            "phase_rad": 0.7300984274896872,
+            "weighted_phase_rms": 1.4630328452471828,
+            "rho": 0.8587990956412008,
+            "amplitude_coherence": 0.981996094209145,
+            "off_angles_phase": [
+              2.9125724258559402,
+              -2.6215482693429593
+            ],
+            "off_angles_phase_step": 0.7490646119806875
+          },
+          {
+            "name": "Forecourt/0",
+            "index": 231,
+            "held_reference": false,
+            "complex_coherence": 0.2441620232738695,
+            "reverse": 0.10308218679803098,
+            "conjugate": 0.1668559479832481,
+            "unit_overlap": 0.2490001514808556,
+            "phase_rad": 0.9687658716365267,
+            "weighted_phase_rms": 1.4838293089883625,
+            "rho": 0.8566959356433039,
+            "amplitude_coherence": 0.9805697780575119,
+            "off_angles_phase": [
+              -2.959154604384794,
+              -2.7715637648076576
+            ],
+            "off_angles_phase_step": 0.1875908395771364
+          },
+          {
+            "name": "surface/0",
+            "index": 264,
+            "held_reference": false,
+            "complex_coherence": 0.20483839377991733,
+            "reverse": 0.08776879034968485,
+            "conjugate": 0.08628766248402382,
+            "unit_overlap": 0.2096897045439653,
+            "phase_rad": 0.8440405746701096,
+            "weighted_phase_rms": 1.59278688737817,
+            "rho": 0.8679741311320258,
+            "amplitude_coherence": 0.9768643349724837,
+            "off_angles_phase": [
+              2.4115935257420062,
+              2.9141536033380206
+            ],
+            "off_angles_phase_step": 0.5025600775960144
+          },
+          {
+            "name": "surface/1",
+            "index": 265,
+            "held_reference": true,
+            "complex_coherence": 0.23618118857591358,
+            "reverse": 0.04388026292999377,
+            "conjugate": 0.1307360334164905,
+            "unit_overlap": 0.23866346816030035,
+            "phase_rad": 0.7257113623917978,
+            "weighted_phase_rms": 1.5837520434196293,
+            "rho": 0.9466586045533413,
+            "amplitude_coherence": 0.9895992478299216,
+            "off_angles_phase": [
+              2.9082952179549397,
+              3.0600944490716953
+            ],
+            "off_angles_phase_step": 0.15179923111675553
+          },
+          {
+            "name": "surface/2",
+            "index": 266,
+            "held_reference": false,
+            "complex_coherence": 0.17504609470146415,
+            "reverse": 0.11822560175901299,
+            "conjugate": 0.2291264364897536,
+            "unit_overlap": 0.17645349720059558,
+            "phase_rad": 0.44565630310161825,
+            "weighted_phase_rms": 1.637179657375861,
+            "rho": 0.9465534465534465,
+            "amplitude_coherence": 0.9920239466972341,
+            "off_angles_phase": [
+              2.733420326897432,
+              2.6316719416007532
+            ],
+            "off_angles_phase_step": -0.10174838529667873
+          },
+          {
+            "name": "surface/3",
+            "index": 267,
+            "held_reference": true,
+            "complex_coherence": 0.21632028412886045,
+            "reverse": 0.18059562533937457,
+            "conjugate": 0.0656251249367564,
+            "unit_overlap": 0.21963440452664085,
+            "phase_rad": 1.704261935784538,
+            "weighted_phase_rms": 1.4886985766818246,
+            "rho": 0.860245018139755,
+            "amplitude_coherence": 0.9849107410793723,
+            "off_angles_phase": [
+              2.5534553683696197,
+              2.3217272681085404
+            ],
+            "off_angles_phase_step": -0.23172810026107937
+          },
+          {
+            "name": "surface/4",
+            "index": 268,
+            "held_reference": false,
+            "complex_coherence": 0.45659422949314254,
+            "reverse": 0.16169214282652392,
+            "conjugate": 0.09295724384556114,
+            "unit_overlap": 0.4599938704317656,
+            "phase_rad": 0.5923969051266524,
+            "weighted_phase_rms": 1.2862116808314683,
+            "rho": 0.9509700825490298,
+            "amplitude_coherence": 0.9926093777392471,
+            "off_angles_phase": [
+              1.8958694463317827,
+              1.9199506662691488
+            ],
+            "off_angles_phase_step": 0.024081219937366116
+          },
+          {
+            "name": "surface/5",
+            "index": 269,
+            "held_reference": true,
+            "complex_coherence": 0.2170594428981112,
+            "reverse": 0.11241175537157842,
+            "conjugate": 0.2721425819273697,
+            "unit_overlap": 0.2177648134378032,
+            "phase_rad": 1.4790320318971348,
+            "weighted_phase_rms": 1.5692966210105754,
+            "rho": 0.976470897523529,
+            "amplitude_coherence": 0.9967608608178871,
+            "off_angles_phase": [
+              1.7171397730100935,
+              1.843846339463715
+            ],
+            "off_angles_phase_step": 0.12670656645362155
+          },
+          {
+            "name": "surface/6",
+            "index": 270,
+            "held_reference": false,
+            "complex_coherence": 0.3703478534506195,
+            "reverse": 0.12012395146519515,
+            "conjugate": 0.2397011114970541,
+            "unit_overlap": 0.37767312491919786,
+            "phase_rad": 0.8131471627163868,
+            "weighted_phase_rms": 1.3751837146189203,
+            "rho": 0.8927651296072348,
+            "amplitude_coherence": 0.9806042024564348,
+            "off_angles_phase": [
+              2.041916210183072,
+              1.6592861565509058
+            ],
+            "off_angles_phase_step": -0.38263005363216607
+          },
+          {
+            "name": "surface/7",
+            "index": 271,
+            "held_reference": true,
+            "complex_coherence": 0.18853215291194356,
+            "reverse": 0.13981147334920005,
+            "conjugate": 0.15876139350742527,
+            "unit_overlap": 0.1931584345323256,
+            "phase_rad": 0.4393739491829461,
+            "weighted_phase_rms": 1.608500987338126,
+            "rho": 0.8484936116515063,
+            "amplitude_coherence": 0.9760492901509417,
+            "off_angles_phase": [
+              1.9051588386645903,
+              2.3455659206569677
+            ],
+            "off_angles_phase_step": 0.4404070819923773
+          },
+          {
+            "name": "bright/0",
+            "index": 272,
+            "held_reference": false,
+            "complex_coherence": 0.13399909275874855,
+            "reverse": 0.030872039494208515,
+            "conjugate": 0.2370465466950138,
+            "unit_overlap": 0.13595466322139121,
+            "phase_rad": 0.9086909198007045,
+            "weighted_phase_rms": 1.6895470240186579,
+            "rho": 0.9141647825858352,
+            "amplitude_coherence": 0.9856160103941556,
+            "off_angles_phase": [
+              3.1390200214457007,
+              -2.7600756878945925
+            ],
+            "off_angles_phase_step": 0.3840895978392933
+          },
+          {
+            "name": "bright/1",
+            "index": 273,
+            "held_reference": false,
+            "complex_coherence": 0.18179772957283546,
+            "reverse": 0.05869251931475389,
+            "conjugate": 0.14824587070129172,
+            "unit_overlap": 0.18331570505898215,
+            "phase_rad": 0.0669061747618665,
+            "weighted_phase_rms": 1.6920731772603794,
+            "rho": 0.9613281455386717,
+            "amplitude_coherence": 0.9917193374912517,
+            "off_angles_phase": [
+              2.8032684047564707,
+              -3.141098425087031
+            ],
+            "off_angles_phase_step": 0.3388184773360854
+          },
+          {
+            "name": "bright/2",
+            "index": 274,
+            "held_reference": false,
+            "complex_coherence": 0.25146213093175973,
+            "reverse": 0.12351986383439104,
+            "conjugate": 0.20207924077611686,
+            "unit_overlap": 0.2531575875907696,
+            "phase_rad": 0.6708571886061212,
+            "weighted_phase_rms": 1.5142742519584873,
+            "rho": 0.9656922025343078,
+            "amplitude_coherence": 0.9933027618285311,
+            "off_angles_phase": [
+              1.9640620390189498,
+              2.029660006186066
+            ],
+            "off_angles_phase_step": 0.0655979671671163
+          },
+          {
+            "name": "bright/3",
+            "index": 275,
+            "held_reference": false,
+            "complex_coherence": 0.15793972646950946,
+            "reverse": 0.049297731113647957,
+            "conjugate": 0.2132051912933367,
+            "unit_overlap": 0.15911635366214813,
+            "phase_rad": 0.3927151687856359,
+            "weighted_phase_rms": 1.6074614314699638,
+            "rho": 0.9460276565539723,
+            "amplitude_coherence": 0.992605240344201,
+            "off_angles_phase": [
+              1.9452839100775199,
+              1.993173381108502
+            ],
+            "off_angles_phase_step": 0.04788947103098207
+          },
+          {
+            "name": "bright/4",
+            "index": 276,
+            "held_reference": false,
+            "complex_coherence": 0.17193387084729198,
+            "reverse": 0.17266590887004674,
+            "conjugate": 0.16404964515803627,
+            "unit_overlap": 0.17462529525614626,
+            "phase_rad": 0.3277977685901406,
+            "weighted_phase_rms": 1.6102767609121844,
+            "rho": 0.923076923076923,
+            "amplitude_coherence": 0.9845874310196218,
+            "off_angles_phase": [
+              -2.4152314532461747,
+              -2.762393443635389
+            ],
+            "off_angles_phase_step": -0.34716199038921447
+          },
+          {
+            "name": "bright/5",
+            "index": 277,
+            "held_reference": false,
+            "complex_coherence": 0.35499530979024924,
+            "reverse": 0.13724151081137373,
+            "conjugate": 0.14520567679435226,
+            "unit_overlap": 0.36008647970730884,
+            "phase_rad": 0.6513161624378302,
+            "weighted_phase_rms": 1.373659341616602,
+            "rho": 0.8987854251012145,
+            "amplitude_coherence": 0.9858612577700837,
+            "off_angles_phase": [
+              3.124309377776806,
+              -2.960124360899225
+            ],
+            "off_angles_phase_step": 0.19875156850355527
+          },
+          {
+            "name": "bright/6",
+            "index": 278,
+            "held_reference": false,
+            "complex_coherence": 0.10917322044805158,
+            "reverse": 0.045696509403158066,
+            "conjugate": 0.05915990171280531,
+            "unit_overlap": 0.11034318452899008,
+            "phase_rad": 0.17718885501428866,
+            "weighted_phase_rms": 1.6616559351043212,
+            "rho": 0.9157947315842052,
+            "amplitude_coherence": 0.9893970426362756,
+            "off_angles_phase": [
+              3.1227296454525506,
+              -3.104428121182983
+            ],
+            "off_angles_phase_step": 0.0560275405440527
+          },
+          {
+            "name": "bright/7",
+            "index": 279,
+            "held_reference": false,
+            "complex_coherence": 0.40712442489383727,
+            "reverse": 0.09907169912180476,
+            "conjugate": 0.2756981440625886,
+            "unit_overlap": 0.4115580382743285,
+            "phase_rad": 0.8911040394637894,
+            "weighted_phase_rms": 1.355459633227516,
+            "rho": 0.9227614490772384,
+            "amplitude_coherence": 0.9892272462977968,
+            "off_angles_phase": [
+              -2.972112731046057,
+              -2.520006238338249
+            ],
+            "off_angles_phase_step": 0.452106492707808
+          },
+          {
+            "name": "bright/8",
+            "index": 280,
+            "held_reference": false,
+            "complex_coherence": 0.2616019360527987,
+            "reverse": 0.21787638083221048,
+            "conjugate": 0.2613818522779895,
+            "unit_overlap": 0.26460882870009744,
+            "phase_rad": 1.1800064767099718,
+            "weighted_phase_rms": 1.5260807264235017,
+            "rho": 0.9048057205951943,
+            "amplitude_coherence": 0.9886364613680114,
+            "off_angles_phase": [
+              2.2047797005842678,
+              2.900218371007171
+            ],
+            "off_angles_phase_step": 0.6954386704229032
+          },
+          {
+            "name": "bright/9",
+            "index": 281,
+            "held_reference": false,
+            "complex_coherence": 0.2605248337843542,
+            "reverse": 0.09191770225982962,
+            "conjugate": 0.1728608792148347,
+            "unit_overlap": 0.26285669767360675,
+            "phase_rad": 0.2051721991910168,
+            "weighted_phase_rms": 1.533972833669742,
+            "rho": 0.937799043062201,
+            "amplitude_coherence": 0.9911287636575727,
+            "off_angles_phase": [
+              2.9753912589311207,
+              3.0703613394824423
+            ],
+            "off_angles_phase_step": 0.09497008055132163
+          },
+          {
+            "name": "bright/10",
+            "index": 282,
+            "held_reference": false,
+            "complex_coherence": 0.27814835798387916,
+            "reverse": 0.043086503708289495,
+            "conjugate": 0.18139253921071968,
+            "unit_overlap": 0.28091366750435187,
+            "phase_rad": 0.312992676556763,
+            "weighted_phase_rms": 1.5103435167874526,
+            "rho": 0.9398496240601504,
+            "amplitude_coherence": 0.9901560164550204,
+            "off_angles_phase": [
+              2.9374638234357464,
+              2.705230609932146
+            ],
+            "off_angles_phase_step": -0.2322332135036005
+          },
+          {
+            "name": "bright/11",
+            "index": 283,
+            "held_reference": false,
+            "complex_coherence": 0.24815277226800128,
+            "reverse": 0.1741911935816214,
+            "conjugate": 0.1610048144374712,
+            "unit_overlap": 0.2515192611330916,
+            "phase_rad": 1.0433253883845997,
+            "weighted_phase_rms": 1.5228157157253062,
+            "rho": 0.9400336505599662,
+            "amplitude_coherence": 0.9866153834504591,
+            "off_angles_phase": [
+              2.595459818952154,
+              2.282798381483035
+            ],
+            "off_angles_phase_step": -0.312661437469119
+          },
+          {
+            "name": "bright/12",
+            "index": 284,
+            "held_reference": false,
+            "complex_coherence": 0.3678199114739619,
+            "reverse": 0.03550229033251451,
+            "conjugate": 0.07130080672017096,
+            "unit_overlap": 0.3698094529746605,
+            "phase_rad": 0.5317198706157743,
+            "weighted_phase_rms": 1.3736552584037112,
+            "rho": 0.9748935275251064,
+            "amplitude_coherence": 0.994620090198628,
+            "off_angles_phase": [
+              2.036205940026843,
+              1.8559097620240517
+            ],
+            "off_angles_phase_step": -0.18029617800279119
+          },
+          {
+            "name": "bright/13",
+            "index": 285,
+            "held_reference": false,
+            "complex_coherence": 0.23687742941406867,
+            "reverse": 0.06611972881530802,
+            "conjugate": 0.08200059956986867,
+            "unit_overlap": 0.23790550863842838,
+            "phase_rad": 1.2240435239339102,
+            "weighted_phase_rms": 1.5471391620347477,
+            "rho": 0.9688732320311266,
+            "amplitude_coherence": 0.9956786237097087,
+            "off_angles_phase": [
+              1.7974501184118534,
+              2.0243703378874165
+            ],
+            "off_angles_phase_step": 0.22692021947556304
+          },
+          {
+            "name": "bright/14",
+            "index": 286,
+            "held_reference": false,
+            "complex_coherence": 0.36142993555819547,
+            "reverse": 0.043365118104414624,
+            "conjugate": 0.19256980900553203,
+            "unit_overlap": 0.3679990562173991,
+            "phase_rad": 1.049490116238275,
+            "weighted_phase_rms": 1.444547105499792,
+            "rho": 0.8798306956201694,
+            "amplitude_coherence": 0.982149082862531,
+            "off_angles_phase": [
+              1.6374192767078792,
+              1.4682633333578823
+            ],
+            "off_angles_phase_step": -0.16915594334999692
+          },
+          {
+            "name": "bright/15",
+            "index": 287,
+            "held_reference": false,
+            "complex_coherence": 0.3489627153247197,
+            "reverse": 0.06038178834400854,
+            "conjugate": 0.2232181185257086,
+            "unit_overlap": 0.35580474239492416,
+            "phase_rad": 0.777040278175835,
+            "weighted_phase_rms": 1.3881186798997511,
+            "rho": 0.9014669540985331,
+            "amplitude_coherence": 0.9807702757862339,
+            "off_angles_phase": [
+              1.8417197640741068,
+              2.3129290042650115
+            ],
+            "off_angles_phase_step": 0.47120924019090477
+          }
+        ],
+        "pooled": {
+          "held": {
+            "complex_coherence": 0.18261955684629472,
+            "reverse": 0.09204209491020042,
+            "conjugate": 0.09077861367887657,
+            "unit_overlap": 0.1851416081075851,
+            "phase_rad": 1.0773000189097317,
+            "weighted_phase_rms": 1.6019740307927102,
+            "rho": 0.9139582153402084,
+            "amplitude_coherence": 0.9863777176450532,
+            "median_site_coherence": 0.21668986351348582,
+            "min_site_coherence": 0.18853215291194356
+          },
+          "centers": {
+            "complex_coherence": 0.22635523530815793,
+            "reverse": 0.06028595691955883,
+            "conjugate": 0.06769681462959165,
+            "unit_overlap": 0.22801426929022012,
+            "phase_rad": 0.9784382294832724,
+            "weighted_phase_rms": 1.561375651330014,
+            "rho": 0.9538347291321951,
+            "amplitude_coherence": 0.9927239905325815,
+            "median_site_coherence": 0.26954141345378774,
+            "min_site_coherence": 0.11747889623977116
+          },
+          "reference": {
+            "complex_coherence": 0.26021669933351677,
+            "reverse": 0.06085550995895215,
+            "conjugate": 0.05247210240576445,
+            "unit_overlap": 0.26385867893663906,
+            "phase_rad": 0.8029782767140017,
+            "weighted_phase_rms": 1.5231422159596426,
+            "rho": 0.9167743826715244,
+            "amplitude_coherence": 0.9861972339973823,
+            "median_site_coherence": 0.21668986351348582,
+            "min_site_coherence": 0.17504609470146415
+          },
+          "bright": {
+            "complex_coherence": 0.20231567193535785,
+            "reverse": 0.02414309132856821,
+            "conjugate": 0.06654146281607391,
+            "unit_overlap": 0.20417335637080455,
+            "phase_rad": 0.46945621780880215,
+            "weighted_phase_rms": 1.6154743629390989,
+            "rho": 0.9578552637560505,
+            "amplitude_coherence": 0.9909014355816683,
+            "median_site_coherence": 0.25599348235805697,
+            "min_site_coherence": 0.10917322044805158
+          },
+          "all": {
+            "complex_coherence": 0.2076700957300869,
+            "reverse": 0.03728336792824699,
+            "conjugate": 0.06458148756914882,
+            "unit_overlap": 0.20953882539836627,
+            "phase_rad": 0.6573886351778777,
+            "weighted_phase_rms": 1.5983909609593856,
+            "rho": 0.9506547636026601,
+            "amplitude_coherence": 0.9910817020915975,
+            "median_site_coherence": 0.24615739777093537,
+            "min_site_coherence": 0.10917322044805158
+          }
+        },
+        "matched_pulses": [
+          {
+            "angle": -0.06,
+            "value": {
+              "complex_coherence": 0.9289215173220403,
+              "reverse": 0.3386139325143685,
+              "conjugate": 0.11496050438162622,
+              "unit_overlap": 0.9331236829346344,
+              "phase_rad": 2.1273622757724135,
+              "weighted_phase_rms": 0.36849558026007206,
+              "rho": 1.0,
+              "amplitude_coherence": 0.9954966681379491
+            }
+          },
+          {
+            "angle": 0.06,
+            "value": {
+              "complex_coherence": 0.9014113646477914,
+              "reverse": 0.6055998870912542,
+              "conjugate": 0.6240489617172559,
+              "unit_overlap": 0.9050312856703149,
+              "phase_rad": 2.297623145841362,
+              "weighted_phase_rms": 0.4438503880940493,
+              "rho": 1.0,
+              "amplitude_coherence": 0.9960002255393385
+            }
+          }
+        ]
+      }
+    }
+  }
+}

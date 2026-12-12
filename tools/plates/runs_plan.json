@@ -1,0 +1,11 @@
+{
+  "title": "Identify the support axis and a necessary postfilter footprint in numeric source files",
+  "utc": "2026-12-12 11:36:42 UTC",
+  "status": "The two Khufu rasters already have a known minimum run of two horizontally. Their tags advertise P=2. A second viewer advertises P=8, three empty sections and one short line. Its support statistics were not read. This check uses only score matrices, names and sizes. It does not cross-reference any archaeology.",
+  "khufu": "swap_plan.json",
+  "khufu_plan": "854355b7e14cc278fbe2b11ed1425ee69db321fc3c94f63c86af995468e9f775",
+  "yoshimura": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Yoshimura_Y27_Y34_P8_Interactive_3D.html",
+  "yoshimura_sha256": "59da65f64dd53c56997c6360cc951653e59a6307025a985fb2c0a7b71083eed7",
+  "rule": "Identify positive float entries (X13 P8) and the nonblack cells in the embedded RGBA files (X33 P2). Run length at fixed depth is counted in contiguous positions with no wrapping at edges. Test every integer threshold 1 to 20 against the original along-line axis, then along the depth axis. Compute the shortest run and the fraction of cells retained as the threshold increases. An all-zero file gives no constraint on P. Record masks invariant under the advertised size, loss at P+1 and if there is at least one strictly shorter vertical run. Independently check with a binary erosion and dilation.",
+  "interpretation": "A minimum support count at fixed depth is necessary for this implementation. It does not identify processing order, recover rejected scores or show that a unique upstream algorithm generated the output. A connected group could also pre-exist by construction. Raising P on saved scores is a postfilter. It cannot reproduce a change to a minimum-window choice made earlier."
+}

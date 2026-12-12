@@ -1,0 +1,937 @@
+{
+  "title": "Khufu North Face Corridor - independent ENU registration",
+  "as_of": "2026-12-12",
+  "status": "Document-based, metre-scale registration. Historical measured drawing plus a separately plotted modern Descending Corridor tie. No survey-grade transform or measured air-volume centroid is established from the reviewed public sources.",
+  "scope": "Khufu north entrance, the visible Chevron, the upper Descending Corridor and the North Face Corridor. All numerical inputs for the registration are architectural survey, muography, ground-based non-destructive testing or optical survey observations.",
+  "frame": {
+    "order": [
+      "East",
+      "North",
+      "Up"
+    ],
+    "unit": "m",
+    "zero": "Horizontal centre of original Khufu casing footprint. Up zero is the pavement datum, not current ground, recessed core, corner-socket bottom or height above sea level.",
+    "base_normal_reference": "Base axes approximated by a square for Petrie's offsets. North offset of casing at Up=0 is half the mean of Petrie's two N-S side lengths, 115.1655 m. Dash's corresponding half mean is 115.18525 m. Choice changes the tie by 0.020 m.",
+    "base_frame_orientation_clockwise_from_true_north_deg": -0.065,
+    "true_enu_rotation": "E=e*cos(beta)+n*sin(beta); N=-e*sin(beta)+n*cos(beta); U=u. Here beta=-3 arcmin 54 arcsec; use radians in trigonometric functions.",
+    "local_conversion": "Let A be the inward true azimuth clockwise from true north. x positive inward (south) from the surviving Chevron front, y positive west relative to the upper DC axis at that plane, z positive up from the lower Chevron crossing. E=E0+x*sin(A)+y*cos(A); N=N0+x*cos(A)-y*sin(A); U=U0+z.",
+    "cross_track_registration": "Fig. 3a defines the Chevron centre for its drawing. Table 1 defines the reported offsets relative to the Descending Corridor (DC). Use the DC axis as the horizontal tie and subtract positive-West offsets. Do not apply both a Chevron-to-DC and a Table 1 shift to the same coordinate."
+  },
+  "registration": {
+    "primary_anchor_enu_m": [
+      7.192,
+      91.186,
+      19.781
+    ],
+    "what_anchor_means": "Horizontal intersection of the reconstructed surviving lower Chevron front with the vertical plane through the upper DC axis. Height is the underside meeting point of lower blocks W and Z. It is a compound datum.",
+    "conditional_anchor_half_width_enu_m": [
+      0.12,
+      0.45,
+      0.35
+    ],
+    "anchor_error_basis": "Working sensitivity brackets, not fitted uncertainties. East includes approximately 0.1 m for elevation/plan transfer and the choice of sightline, above Petrie's quoted 0.020 m probable error at the mouth. North includes approximately 0.2 m for graphic picks/scale and up to 0.25 m for the hand-drawn front-to-face tie and which part of the surface defines the modern scanner plane. Up includes picking the rough underside and historical-to-modern landmark transfer. The six course levels themselves have only 0.043 m maximum residual to their fitted plate scale. The CEA figure-versus-table issue below is a separate caveat.",
+    "visual_identification": "Procureur Fig. 3a red origin lies at the lower underside V of the surviving lower Chevron pair. Maragioglio and Rinaldi (M&R) Tav. 2 Fig. 8 shows the same W/Z underside vertex over block T and the entrance. Section Fig. 10 shows the front of block Z and its lower edge. The four-block meeting higher on the seam, the upper gable apex, and the top of the horizontal lintel give different elevations. Fig. 8 centreline lines up with the visible entrance to within roughly 2 pixels on the checked 0.67x crop (about 0.05 m at the adjacent plate scale). Fig. 9 also shows the narrow DC on the section centre. This is only a visual alignment check.",
+    "maragioglio_rinaldi_plate_digitization": {
+      "locator": "Mirror PDF page 3, Tav. 2. Fig. 10; also Figs. 8-9 for the feature identity.",
+      "pixel_frame": "PyMuPDF grayscale pixmap, clip [865,805,2320,1990] in PDF points, zoom 0.65. Pixel x toward north, pixel y downward. Picks rounded to the nearest few pixels.",
+      "five_metre_ruler_pixel_x": [
+        381,
+        566
+      ],
+      "vertical_course_controls_pixel_y_up_m": [
+        [
+          211,
+          20.85
+        ],
+        [
+          242,
+          20
+        ],
+        [
+          275,
+          19.12
+        ],
+        [
+          295,
+          18.52
+        ],
+        [
+          318,
+          17.92
+        ],
+        [
+          355,
+          16.97
+        ]
+      ],
+      "fitted_up_m": "U=26.55153496-0.02708090*pixel_y",
+      "lower_underside_front_pick_xy": [
+        140,
+        250
+      ],
+      "reconstructed_casing_mouth_floor_x": 535,
+      "door_to_chevron_inward_m": 10.676,
+      "north_m": 91.178,
+      "up_m": 19.781,
+      "same_elevation_setback_m": 8.47,
+      "procedure": "Calculate n0=n_door-(535-140)/37, then read U at pixel y=250 by the fitted course levels. The same-elevation setback is from the reconstructed sloped casing at U=U0. The setback from the pavement-level base line is larger. The plate explicitly labels the levelling controls (P), so this comparison shares Petrie's height datum."
+    },
+    "petrie_1883_check": {
+      "sources": [
+        "petrie_base",
+        "petrie_entrance",
+        "petrie_built_passage"
+      ],
+      "doorway_pyramid_axes_m": [
+        7.29,
+        101.853,
+        16.972
+      ],
+      "present_floor_station_north_up_pyramid_axes_m": [
+        98.95,
+        15.524
+      ],
+      "inputs_inches": {
+        "mouth_east": 287,
+        "mouth_inset_from_north_base": 524.1,
+        "mouth_up": 668.2,
+        "station_inset_from_north_base": 638.4,
+        "station_up": 611.2,
+        "north_nearby_nineteenth_course": [
+          668.3,
+          705.97
+        ]
+      },
+      "petrie_mouth_pitch_deg_down_into_pyramid": 26.483333333333334,
+      "petrie_built_passage_outward_true_azimuth_deg": -0.09694444444444444,
+      "easting_propagation": "e0=0.0254*287.0-(n_door-n0)*tan(built_outward_azimuth-base_axis_azimuth). M&R printed p. 26 repeats the 7.29 m value from Petrie, so agreement is bibliographic, not an independent measurement.",
+      "modern_profile_locator": "Procureur Fig. 3d, PDF p. 4. PyMuPDF clip [228,414,359,533], zoom 5. The lower black line of the DC at x≈0 crosses at pixel [462,404]. z=0 and z=-10 tick y positions are about 278 and 431. At local x≈-5, the floor is about 2.5 m lower, consistent with the historical slope. Fig. 3d plots north to the right, opposite the table's positive inward X.",
+      "local_dc_floor_height_at_chevron_plane_m": -8.235,
+      "local_dc_plot_reading_half_width_m": 0.2,
+      "up_crosscheck_at_plate_north_m": 19.887,
+      "north_crosscheck_at_plate_up_m": 90.965,
+      "closure_m": 0.106,
+      "formula": "U_DC(n)=U_station+(n-n_station)*tan(26 deg 29 min); U0=U_DC(n0)-z_DC(x=0). Reversing it with independently picked plate U0 gives n0_check=n_station+(U0+z_DC-U_station)/tan(26 deg 29 min).",
+      "independence_and_limit": "Petrie's station and upper-passage dip re-anchor the modern passage section independently of the graphical casing intercept on Tav. 2. The two routes share the physical entrance and pavement convention. Petrie §34 measures blocks and their angles and describes missing forward pairs, but does not publish a pavement level for the lower joint. His 91 in lower mid-line is a block dimension, not an elevation. His block-face lean and butment angles do not give the corridor pitch or yaw."
+    }
+  },
+  "local_estimates": {
+    "nagoya": {
+      "north_x_west_z_m": [
+        0.84,
+        0.03,
+        0.72
+      ],
+      "one_reported_error_m": [
+        0.05,
+        0.04,
+        0.13
+      ],
+      "reported_length_m": [
+        9.06,
+        0.07
+      ],
+      "reported_pitch_deg": [
+        -0.3,
+        -1.8,
+        1.2
+      ],
+      "south_x_m": 9.9,
+      "south_floor_z_m": 0.673,
+      "procedure": "Use the independently fitted northern intercept X=0.84 m. Add L only to reach the southern termination. Treat L as horizontal X span as in Fig. 3a. Nagoya fitted the rectangular main void horizontal in DC data and estimated pitch separately from another viewpoint. Applying pitch to the north-floor estimate is a conditional way of combining them. Holding the floor horizontal raises the derived south floor by 0.047 m."
+    },
+    "cea": {
+      "north_x_west_z_m": [
+        0.45,
+        -0.07,
+        1.34
+      ],
+      "one_reported_error_m": [
+        0.22,
+        0.11,
+        0.53
+      ],
+      "south_x_z_m": [
+        9.68,
+        1.18
+      ],
+      "one_reported_south_error_m": [
+        0.43,
+        0.84
+      ],
+      "reported_length_m": [
+        9.23,
+        0.48
+      ],
+      "reported_pitch_deg": [
+        -1.9,
+        -6.6,
+        5.3
+      ],
+      "pitch_from_displayed_endpoint_means_deg": -0.993,
+      "pitch_fit_south_floor_enu_m": [
+        7.269,
+        81.506,
+        20.815
+      ],
+      "procedure": "Use distinct CEA north and south values from Fig. 8b and 8a. The negative figure x values mean inward there. The endpoint-derived pitch and the separately summarized slope distribution differ because they summarize different statistics. Do not force their central values to agree. Fig. 8 explicitly shows correlated x-z samples."
+    }
+  },
+  "enu_estimates": {
+    "nominal_orientation": "dash_north_side_normal",
+    "nominal_precision_note": "Three decimal places preserve the calculation for audit. Defensible reporting precision is decimetres to metres.",
+    "north_end_floor_definition": "Centre of the north end cross-section at the nominal floor. Rough steps and extremal corners can give other endpoints.",
+    "mean_floor_definition": "Midpoint of the north and south floor centres for a constant-width strip and a linearly sloping floor. This is separate from the centroid of the enclosed air.",
+    "nagoya": {
+      "north_floor_enu_m": [
+        7.163,
+        90.346,
+        20.501
+      ],
+      "south_floor_enu_m": [
+        7.17,
+        81.286,
+        20.454
+      ],
+      "mean_floor_enu_m": [
+        7.166,
+        85.816,
+        20.478
+      ],
+      "gabled_prism_air_centroid_enu_m": [
+        7.166,
+        85.816,
+        21.352
+      ]
+    },
+    "cea_fig8": {
+      "north_floor_enu_m": [
+        7.263,
+        90.736,
+        21.121
+      ],
+      "south_floor_enu_m": [
+        7.269,
+        81.506,
+        20.961
+      ],
+      "mean_floor_enu_m": [
+        7.266,
+        86.121,
+        21.041
+      ],
+      "gabled_prism_air_centroid_enu_m": [
+        7.266,
+        86.121,
+        21.916
+      ]
+    },
+    "nagoya_zero_pitch": {
+      "north_floor_enu_m": [
+        7.163,
+        90.346,
+        20.501
+      ],
+      "south_floor_enu_m": [
+        7.17,
+        81.286,
+        20.501
+      ],
+      "mean_floor_enu_m": [
+        7.166,
+        85.816,
+        20.501
+      ],
+      "gabled_prism_air_centroid_enu_m": [
+        7.166,
+        85.816,
+        21.376
+      ]
+    },
+    "orientations": {
+      "true_south": {
+        "inward_true_azimuth_deg": 180,
+        "Nagoya": {
+          "north_floor_enu_m": [
+            7.162,
+            90.346,
+            20.501
+          ],
+          "south_floor_enu_m": [
+            7.162,
+            81.286,
+            20.454
+          ],
+          "mean_floor_enu_m": [
+            7.162,
+            85.816,
+            20.478
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.162,
+            85.816,
+            21.352
+          ]
+        },
+        "CEA": {
+          "north_floor_enu_m": [
+            7.262,
+            90.736,
+            21.121
+          ],
+          "south_floor_enu_m": [
+            7.262,
+            81.506,
+            20.961
+          ],
+          "mean_floor_enu_m": [
+            7.262,
+            86.121,
+            21.041
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.262,
+            86.121,
+            21.916
+          ]
+        }
+      },
+      "dash_mean_base_normal": {
+        "inward_true_azimuth_deg": 179.935,
+        "Nagoya": {
+          "north_floor_enu_m": [
+            7.163,
+            90.346,
+            20.501
+          ],
+          "south_floor_enu_m": [
+            7.174,
+            81.286,
+            20.454
+          ],
+          "mean_floor_enu_m": [
+            7.168,
+            85.816,
+            20.478
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.168,
+            85.816,
+            21.352
+          ]
+        },
+        "CEA": {
+          "north_floor_enu_m": [
+            7.263,
+            90.736,
+            21.121
+          ],
+          "south_floor_enu_m": [
+            7.273,
+            81.506,
+            20.961
+          ],
+          "mean_floor_enu_m": [
+            7.268,
+            86.121,
+            21.041
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.268,
+            86.121,
+            21.916
+          ]
+        }
+      },
+      "dash_north_side_normal": {
+        "inward_true_azimuth_deg": 179.958333,
+        "Nagoya": {
+          "north_floor_enu_m": [
+            7.163,
+            90.346,
+            20.501
+          ],
+          "south_floor_enu_m": [
+            7.17,
+            81.286,
+            20.454
+          ],
+          "mean_floor_enu_m": [
+            7.166,
+            85.816,
+            20.478
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.166,
+            85.816,
+            21.352
+          ]
+        },
+        "CEA": {
+          "north_floor_enu_m": [
+            7.263,
+            90.736,
+            21.121
+          ],
+          "south_floor_enu_m": [
+            7.269,
+            81.506,
+            20.961
+          ],
+          "mean_floor_enu_m": [
+            7.266,
+            86.121,
+            21.041
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.266,
+            86.121,
+            21.916
+          ]
+        }
+      },
+      "petrie_built_descending_passage": {
+        "inward_true_azimuth_deg": 179.903056,
+        "Nagoya": {
+          "north_floor_enu_m": [
+            7.164,
+            90.346,
+            20.501
+          ],
+          "south_floor_enu_m": [
+            7.179,
+            81.286,
+            20.454
+          ],
+          "mean_floor_enu_m": [
+            7.171,
+            85.816,
+            20.478
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.171,
+            85.816,
+            21.352
+          ]
+        },
+        "CEA": {
+          "north_floor_enu_m": [
+            7.263,
+            90.736,
+            21.121
+          ],
+          "south_floor_enu_m": [
+            7.279,
+            81.506,
+            20.961
+          ],
+          "mean_floor_enu_m": [
+            7.271,
+            86.121,
+            21.041
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.271,
+            86.121,
+            21.916
+          ]
+        }
+      },
+      "one_degree_east_of_south": {
+        "inward_true_azimuth_deg": 179,
+        "Nagoya": {
+          "north_floor_enu_m": [
+            7.177,
+            90.346,
+            20.501
+          ],
+          "south_floor_enu_m": [
+            7.335,
+            81.287,
+            20.454
+          ],
+          "mean_floor_enu_m": [
+            7.256,
+            85.816,
+            20.478
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.256,
+            85.816,
+            21.352
+          ]
+        },
+        "CEA": {
+          "north_floor_enu_m": [
+            7.27,
+            90.737,
+            21.121
+          ],
+          "south_floor_enu_m": [
+            7.431,
+            81.509,
+            20.961
+          ],
+          "mean_floor_enu_m": [
+            7.351,
+            86.123,
+            21.041
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.351,
+            86.123,
+            21.916
+          ]
+        }
+      },
+      "one_degree_west_of_south": {
+        "inward_true_azimuth_deg": 181,
+        "Nagoya": {
+          "north_floor_enu_m": [
+            7.148,
+            90.347,
+            20.501
+          ],
+          "south_floor_enu_m": [
+            6.99,
+            81.288,
+            20.454
+          ],
+          "mean_floor_enu_m": [
+            7.069,
+            85.817,
+            20.478
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.069,
+            85.817,
+            21.352
+          ]
+        },
+        "CEA": {
+          "north_floor_enu_m": [
+            7.254,
+            90.735,
+            21.121
+          ],
+          "south_floor_enu_m": [
+            7.093,
+            81.506,
+            20.961
+          ],
+          "mean_floor_enu_m": [
+            7.174,
+            86.12,
+            21.041
+          ],
+          "gabled_prism_air_centroid_enu_m": [
+            7.174,
+            86.12,
+            21.916
+          ]
+        }
+      }
+    },
+    "orientation_limit": "Ground-based data support near-horizontal and approximately normal to the Chevron. The optical compass gives north-left, south-right, east-up in its floor-plan drawing. It does not report a geodetic azimuth. Dash and Petrie orientations are proxy directions. The +/-1 degree variants are sensitivity cases, not measured yaw limits. Yaw at +/-1 degree moves the far end laterally by about 0.17 m."
+  },
+  "air_volume": {
+    "uniform_gable": {
+      "section_wall_and_gable_heights_m": [
+        1.2,
+        1
+      ],
+      "vertical_centroid_above_floor_m": 0.8745,
+      "plausible_section_model_range_m": [
+        0.817,
+        0.986
+      ],
+      "formula": "For width w, rectangular wall height a and triangular gable rise g, area=w*(a+g/2). The centroid above floor is [a^2/2+(g/2)*(a+g/3)]/(a+g/2). A prism keeps the along-axis centroid at mid-length. A cuboid with the muon-equivalent height instead would put it H/2 above the nominal floor.",
+      "shape_basis": "Morishima 2026 p. 18 section F labels 2.0 m width, 1.2 m lower height and 1.0 m gable. Elkarmoty et al. Fig. 12 gives a separate near-end local interpretation with a 2.10 m width and 2.30 m central height, including a 1.40 m lower wall. Neither transverse section proves a uniform interior."
+    },
+    "optical_plan_and_section": {
+      "width_height_length_m": [
+        2,
+        2.2,
+        9.3
+      ],
+      "locator": "Morishima 2026 PDF p. 18, Sections A, C and F. In the 960x540 point slide, the floor-plan compass can be read at clip [730,223,786,271], zoom 8. N is left and E is up. The 9.3 m ruler is a projected plan span. The floor drops locally near the north lip, then stays broadly level across the central reach. The shaded south feature rises locally by about 0.6 m above that main floor.",
+      "shape_sensitivity_inputs": "Digitized illustrative east-section elevations relative to its main plateau, shared with the registration's near nominal floor. The 9.3 m length is fixed. Reference full-width cross-section uses width 2.0, wall 1.2, gable 1.0 m. An elevated or obscured southern region is visible in the plan, but the slide alone does not specify its 3D volume or lateral position accurately. Raise the floor over 0, 50 or 100 percent of section width where the east section shows raised floor; treat the north drop as full-width in this sensitivity calculation. The model keeps the section laterally symmetric, so E centroid has no extra shift.",
+      "east_section_picks_fraction_of_run_and_relative_elevation_m": [
+        [
+          0,
+          0
+        ],
+        [
+          0.025,
+          -0.3
+        ],
+        [
+          0.078,
+          -0.3
+        ],
+        [
+          0.09,
+          0
+        ],
+        [
+          0.65,
+          0
+        ],
+        [
+          0.68,
+          0
+        ],
+        [
+          0.72,
+          0.48
+        ],
+        [
+          0.75,
+          0.62
+        ],
+        [
+          1,
+          0.62
+        ]
+      ],
+      "integration": "Linear interpolation between picks and 1000 midpoint slices. With floor excursion h covering width fraction f, A(s)=w*(a+g/2-f*h). Vertical first moment about the main plateau is w*(a^2/2+(g/2)*(a+g/3)-f*h^2/2). Use s_air=integral(s*A ds)/integral(A ds) and z_air=integral(moment ds)/integral(A ds). Use mean_floor=integral(f*h ds)/9.3 for the uniformly wide plan; floor at midlength can differ from that mean. For the displayed section f=1 for negative h. The endpoints in the optical models use the nominal main floor so they can be compared with the muon models. Local extrema at the north lip and over the southern feature have different heights.",
+      "with_nagoya_near_anchor": {
+        "nominal_north_floor_enu_m": [
+          7.163,
+          90.346,
+          20.501
+        ],
+        "nominal_south_floor_enu_m": [
+          7.17,
+          81.046,
+          20.501
+        ],
+        "floor_at_midlength_enu_m": [
+          7.166,
+          85.696,
+          20.501
+        ],
+        "modelled_topography": [
+          {
+            "raised_south_feature_fraction_of_full_width": 0,
+            "illustrative_air_volume_m3": 32.02,
+            "centroid_distance_from_north_end_m": 4.598,
+            "centroid_above_nominal_floor_m": 0.862,
+            "plan_area_mean_floor_enu_m": [
+              7.166,
+              85.696,
+              20.48
+            ],
+            "air_volume_centroid_enu_m": [
+              7.166,
+              85.748,
+              21.363
+            ],
+            "mean_floor_change_relative_to_nominal_m": -0.021
+          },
+          {
+            "raised_south_feature_fraction_of_full_width": 0.5,
+            "illustrative_air_volume_m3": 30.33,
+            "centroid_distance_from_north_end_m": 4.412,
+            "centroid_above_nominal_floor_m": 0.893,
+            "plan_area_mean_floor_enu_m": [
+              7.166,
+              85.696,
+              20.57
+            ],
+            "air_volume_centroid_enu_m": [
+              7.166,
+              85.934,
+              21.394
+            ],
+            "mean_floor_change_relative_to_nominal_m": 0.069
+          },
+          {
+            "raised_south_feature_fraction_of_full_width": 1,
+            "illustrative_air_volume_m3": 28.65,
+            "centroid_distance_from_north_end_m": 4.205,
+            "centroid_above_nominal_floor_m": 0.928,
+            "plan_area_mean_floor_enu_m": [
+              7.166,
+              85.696,
+              20.661
+            ],
+            "air_volume_centroid_enu_m": [
+              7.166,
+              86.141,
+              21.429
+            ],
+            "mean_floor_change_relative_to_nominal_m": 0.16
+          }
+        ]
+      },
+      "with_cea_near_anchor": {
+        "nominal_north_floor_enu_m": [
+          7.263,
+          90.736,
+          21.121
+        ],
+        "nominal_south_floor_enu_m": [
+          7.269,
+          81.436,
+          21.121
+        ],
+        "floor_at_midlength_enu_m": [
+          7.266,
+          86.086,
+          21.121
+        ],
+        "modelled_topography": [
+          {
+            "raised_south_feature_fraction_of_full_width": 0,
+            "illustrative_air_volume_m3": 32.02,
+            "centroid_distance_from_north_end_m": 4.598,
+            "centroid_above_nominal_floor_m": 0.862,
+            "plan_area_mean_floor_enu_m": [
+              7.266,
+              86.086,
+              21.1
+            ],
+            "air_volume_centroid_enu_m": [
+              7.266,
+              86.138,
+              21.983
+            ],
+            "mean_floor_change_relative_to_nominal_m": -0.021
+          },
+          {
+            "raised_south_feature_fraction_of_full_width": 0.5,
+            "illustrative_air_volume_m3": 30.33,
+            "centroid_distance_from_north_end_m": 4.412,
+            "centroid_above_nominal_floor_m": 0.893,
+            "plan_area_mean_floor_enu_m": [
+              7.266,
+              86.086,
+              21.19
+            ],
+            "air_volume_centroid_enu_m": [
+              7.266,
+              86.324,
+              22.014
+            ],
+            "mean_floor_change_relative_to_nominal_m": 0.069
+          },
+          {
+            "raised_south_feature_fraction_of_full_width": 1,
+            "illustrative_air_volume_m3": 28.65,
+            "centroid_distance_from_north_end_m": 4.205,
+            "centroid_above_nominal_floor_m": 0.928,
+            "plan_area_mean_floor_enu_m": [
+              7.266,
+              86.086,
+              21.281
+            ],
+            "air_volume_centroid_enu_m": [
+              7.266,
+              86.531,
+              22.049
+            ],
+            "mean_floor_change_relative_to_nominal_m": 0.16
+          }
+        ]
+      },
+      "centroid_limit": "These are physical models and sensitivity values, not a centroid measured from a watertight point cloud. If the southern feature occupies one side the model can move E as well as N and U. Absolute ENU inherits the chosen near offset and the full registration error. Optical slide gives no metrological uncertainty for length or datum."
+    }
+  },
+  "uncertainty": {
+    "method": "Coordinate-wise extrema from the printed marginal error endpoints, a +/-1 degree yaw sensitivity and the independent anchor brackets. This is a deliberately conservative corner calculation for the supplied assumptions. It is not a probability or statistical confidence interval. Anchor shifts are shared by both ends and all points; do not add them when comparing relative geometry. CEA endpoint covariance is not available numerically. Its corners ignore visible covariance and need not be simultaneously feasible.",
+    "assumptions_and_terms": [
+      "Anchor E +/-0.12, N +/-0.45, U +/-0.35 m",
+      "Nagoya: north x +/-0.05, L +/-0.07, west +/-0.04, north floor +/-0.13 m and pitch +/-1.5 degrees",
+      "CEA: north x +/-0.22, north floor +/-0.53, south x +/-0.43, south floor +/-0.84, west +/-0.11 m",
+      "Section envelope 1.2-1.4 m wall and 0.8-1.05 m gable rise, only for uniform-gable centroid",
+      "A probable error in Petrie is kept as historically reported; it is not equated to a modern standard deviation."
+    ],
+    "nagoya_conditional_extrema": {
+      "north_floor_enu_m": {
+        "east": [
+          6.987,
+          7.338
+        ],
+        "north": [
+          89.845,
+          90.847
+        ],
+        "up": [
+          20.021,
+          20.981
+        ]
+      },
+      "south_floor_enu_m": {
+        "east": [
+          6.827,
+          7.497
+        ],
+        "north": [
+          80.716,
+          81.859
+        ],
+        "up": [
+          19.734,
+          21.173
+        ]
+      },
+      "mean_floor_enu_m": {
+        "east": [
+          6.907,
+          7.418
+        ],
+        "north": [
+          85.281,
+          86.353
+        ],
+        "up": [
+          19.878,
+          21.077
+        ]
+      },
+      "uniform_gabled_air_centroid_enu_m": {
+        "east": [
+          6.907,
+          7.418
+        ],
+        "north": [
+          85.281,
+          86.353
+        ],
+        "up": [
+          20.695,
+          22.063
+        ]
+      },
+      "endpoint_pitch_from_independent_corners_deg": [
+        -1.8,
+        1.2
+      ]
+    },
+    "cea_conditional_extrema": {
+      "north_floor_enu_m": {
+        "east": [
+          7.021,
+          7.504
+        ],
+        "north": [
+          90.063,
+          91.409
+        ],
+        "up": [
+          20.241,
+          22.001
+        ]
+      },
+      "south_floor_enu_m": {
+        "east": [
+          6.856,
+          7.669
+        ],
+        "north": [
+          80.624,
+          82.39
+        ],
+        "up": [
+          19.771,
+          22.151
+        ]
+      },
+      "mean_floor_enu_m": {
+        "east": [
+          6.938,
+          7.586
+        ],
+        "north": [
+          85.344,
+          86.9
+        ],
+        "up": [
+          20.006,
+          22.076
+        ]
+      },
+      "uniform_gabled_air_centroid_enu_m": {
+        "east": [
+          6.938,
+          7.586
+        ],
+        "north": [
+          85.344,
+          86.9
+        ],
+        "up": [
+          20.823,
+          23.063
+        ]
+      },
+      "endpoint_pitch_from_independent_corners_deg": [
+        -10.111,
+        8.027
+      ]
+    },
+    "cea_figure7g_datum_limit": {
+      "locator": "Procureur PDF p. 9, Fig. 7g. PyMuPDF clip [170,465,420,624], zoom 3.55. Approximate plotted coordinate readings for the yellow rectangle. Tick coordinates x70=128 px, x80=320 px; z20=149 px, z25=44 px.",
+      "yellow_outline_pixel_picks": {
+        "south_x": 346,
+        "north_x": 520,
+        "bottom_y": 146,
+        "top_y": 112
+      },
+      "yellow_outline_rough_plot_x_south_north_and_z_bottom_top_m": [
+        81.4,
+        90.4,
+        20.1,
+        21.8
+      ],
+      "assessment": "The plotted north-south positions agree within roughly 0.3 m with the Fig. 8 transferred endpoints. The yellow band starts near z=20.1-20.2, about 0.9-1.0 m below the CEA Fig. 8 transferred floors. Treating the yellow band and the Fig. 8 bivariate means as identical would imply a Chevron up zero near 18.8-19.0 m. Fig. 7g has no explicit pavement tie at the yellow box or definition of which height summary the band depicts. The plate ties the Chevron near 19.8 m and the modern DC-section check supports that level. Do not average or silently equate the two vertical readings. Use the roughly metre-scale spread as a separate source/model limit when an application needs an absolute floor elevation."
+    },
+    "missing_control": "For decimetre absolute work, obtain a common survey of the exact lower Chevron joint, the north Chevron reference plane at the corridor and the pavement/base control, plus optical end and section coordinates. A georeferenced 3D mesh with both interior and external controls and a closure report would resolve the air centroid and the elevation discrepancy."
+  },
+  "sources": {
+    "procureur_datum": {
+      "url": "https://www.nature.com/articles/s41467-023-36351-0.pdf#page=4",
+      "locators": "Procureur et al. (2023), PDF p. 4 Fig. 3a,d; p. 11 Table 1 and model origin in Methods."
+    },
+    "procureur_cea": {
+      "url": "https://www.nature.com/articles/s41467-023-36351-0.pdf#page=10",
+      "locators": "PDF p. 7 CEA method; p. 9 Fig. 7g; p. 10 Fig. 8a-d; p. 11 Table 1."
+    },
+    "maragioglio_rinaldi_plate": {
+      "url": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav.pdf#page=3",
+      "catalog": "https://giza.fas.harvard.edu/pubdocs/550/full/",
+      "locators": "Maragioglio & Rinaldi, Part IV Tavole; mirror PDF p. 3, Tav. 2 Figs. 8-10, surveyed north entrance elevation, plan and median section."
+    },
+    "maragioglio_rinaldi_text": {
+      "url": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4.pdf#page=27",
+      "locators": "Printed pp. 26 and 28, mirror PDF pp. 27 and 29."
+    },
+    "petrie_base": {
+      "url": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=78",
+      "locators": "Petrie (1883), printed p. 39 §21 and p. 41 §23, scan PDF pp. 78 and 80. Original casing base and pavement zero."
+    },
+    "petrie_entrance": {
+      "url": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=91",
+      "locators": "Printed pp. 51-55 §§31-35, scan PDF pp. 90-94. Station connection, reconstruction, course levels, lower block dimensions and mouth position."
+    },
+    "petrie_built_passage": {
+      "url": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=97",
+      "locators": "Printed p. 58 §36, scan PDF p. 97. Built-passage azimuth; the mouth dip comes separately from p. 52 §32."
+    },
+    "dash_2015": {
+      "url": "https://dashfoundation.com/downloads/archaeology/as-published/AERAGRAM16_2_GDash.pdf#page=4",
+      "locators": "Dash 2015 AERAgram 16(2), printed p. 11 Tables 1 and 3. Orthogonalisation and named yaw proxies only."
+    },
+    "elkarmoty_2023": {
+      "url": "https://comeval.scu.eg/uploads/8697/8697_7_82066_2023-08-02_01%3B28.pdf#page=8",
+      "doi": "https://doi.org/10.1016/j.ndteint.2023.102809",
+      "locators": "Elkarmoty et al. (2023), p. 8 §4 and Fig. 12. Local section geometry and qualitative normal/horizontal orientation. Read from the indexed public primary paper. Full transfer was incomplete."
+    },
+    "optical_2026": {
+      "url": "https://indico.wigner.hu/event/1727/contributions/4704/attachments/3294/6801/Muographers2026_morishima.pdf#page=18",
+      "event": "https://indico.wigner.hu/event/1727/contributions/4704/",
+      "locators": "Morishima 2026, PDF p. 18 three-view drawing and table. Fiberscope photogrammetry and LiDAR."
+    }
+  }
+}

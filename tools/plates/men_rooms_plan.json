@@ -1,0 +1,170 @@
+{
+  "utc": "2026-12-12 20:07:38 UTC",
+  "title": "Which Menkaure feature is called a room?",
+  "scope": "Exploratory follow-up. The two lower features, a pointer on the right one at 3393 s, a hand near the left one at Malta and a central bright feature have already been seen. Compare displayed coordinates, not room dimensions, depth evidence or a new detection. Do not identify a feature in one display with another on the basis of a similar verbal depth.",
+  "basis": "display_pair_plan.json and registered display_results.json. Read the vertical ticks in H,V,O as height in pixels, not metres. Convert those rows to the panel b metre scale only through a verified alignment. Reject unregistered single-colour links.",
+  "display_sha256": "06fb82867d3a99efe366e4023d13473e3326d5b9b971375e2fc45dc2c5f85eb6",
+  "talks": [
+    [
+      "https://www.youtube.com/watch?v=qTLbRqFIWNQ&t=4267s",
+      "Malta, Project Unity. Menkaure identified. 1.2 km heard near 4279 and 4305 s. Hand beside terminal response around 4298. Approximate room size likened to the pyramid. Same event as second camera."
+    ],
+    [
+      "https://www.youtube.com/watch?v=toN5Cpe69wQ&t=4248s",
+      "Malta, second angle. Verbal 1.2 km. Panel b and V visible together at 4264 s."
+    ],
+    [
+      "https://www.youtube.com/watch?v=gDcPBPx0Fv8&t=3379s",
+      "Lehto Files. Identifies pyramid of Mycerinus. Cursor marks a large room. Malta 3D model mentioned. No spoken number used for this pointer."
+    ],
+    [
+      "https://www.youtube.com/watch?v=6BBWf19RMAk&t=4175s",
+      "Cosmic Summit 2025. Menkaure and room, 1.2 km at 4201 s. Then about 15 s Doppler integration and conversion of delay using geology at 4216-4251 s. No travel path, measured delay or speed profile given here."
+    ],
+    [
+      "https://www.youtube.com/watch?v=wH792ihvbhk&t=8872s",
+      "Bologna. Identifies Mycerinus. At 8893-8906, rooms below, about 600 to 650 m. Which specific rooms this includes is not resolved by the words."
+    ],
+    [
+      "https://www.youtube.com/watch?v=NvQXmtcwHA8&t=12635s",
+      "Separate discussion of fading, speaker says 550 m, host 600 m. Antecedent and location are ambiguous. Excluded as a room depth."
+    ]
+  ],
+  "frames": {
+    "malta": {
+      "id": "toN5Cpe69wQ",
+      "t": 4264,
+      "sha256": "c994385ee703716d8685e09335f53152587c936a2975d65d3e32a5f4d90d257e",
+      "rgb": [
+        [
+          708,
+          101
+        ],
+        [
+          894,
+          114
+        ],
+        [
+          889,
+          366
+        ],
+        [
+          702,
+          359
+        ]
+      ],
+      "V": [
+        [
+          425,
+          396
+        ],
+        [
+          636,
+          403
+        ],
+        [
+          630,
+          666
+        ],
+        [
+          416,
+          666
+        ]
+      ]
+    },
+    "hand": {
+      "id": "qTLbRqFIWNQ",
+      "t": 4298,
+      "sha256": "28690a490985a3bd4435be40664cc53141ba4f8c7bf48c9e43ed7f381bbc6e0d"
+    },
+    "bologna": {
+      "id": "wH792ihvbhk",
+      "t": 8879.8,
+      "sha256": "256b8dc3e915fdb12f0edb6767e4c235b4db0893019234e1a24236d3ad175834",
+      "rgb": [
+        [
+          837,
+          185
+        ],
+        [
+          1069,
+          185
+        ],
+        [
+          1069,
+          486
+        ],
+        [
+          837,
+          486
+        ]
+      ],
+      "V": [
+        [
+          518,
+          540
+        ],
+        [
+          761,
+          540
+        ],
+        [
+          761,
+          835
+        ],
+        [
+          518,
+          835
+        ]
+      ]
+    },
+    "mouse": {
+      "id": "gDcPBPx0Fv8",
+      "t": 3393,
+      "sha256": "f844d7438b4adf3a7bd7e7d114f96ce3db402d9b03902a84e40f4f9c7d6d8cca",
+      "cross": [
+        866,
+        895
+      ]
+    }
+  },
+  "targets": {
+    "terminal_left": [
+      0.48,
+      0.815,
+      0.57,
+      0.927
+    ],
+    "terminal_right": [
+      0.595,
+      0.815,
+      0.68,
+      0.927
+    ],
+    "stem": [
+      0.52,
+      0.53,
+      0.62,
+      0.62
+    ]
+  },
+  "peaks": "Search normalized windows on each HVO panel independently. Use the printed colour ramp, Gaussian smoothing sigma 2 screen pixels. Stress sigma=1,4. Measure screen distances to an actual moving pointer separately. Project each response to RGB and also locate the peak there in its own right. Vary source registration by 2% of total height and each label read by +/-6 px. Quote a span over piecewise scaling, 0 to 1200, and separate linear extrapolations of each adjacent pair. This is a deterministic sensitivity envelope, not a confidence interval.",
+  "transfer": "Rectify quadrilaterals from two further recordings. Texture alignment on [.04,.48] of panel height and comparisons over [.52,.96]. Compare R+G+B in b, and R minus B in V. Require correlation over 0.35 and better than 23 wrong alignments. Treat a failure as unresolved. Exclude the uncalibrated hand from quantitative work.",
+  "cursor": {
+    "captions_sha256": "4c2ef194d44dfd3c15bfe25a8ec6bf1807a03e1728c98276dff9e85c88c56189",
+    "words": [
+      3389.44,
+      3391.119,
+      3392.96,
+      3393.28,
+      3395.119,
+      3397.119
+    ],
+    "label": "pointing words, huge, room, this, underneath respectively",
+    "interval": [
+      3387,
+      3399
+    ],
+    "method": "Use the 3125 s clip in water_plan.json. Track all decoded frames relative to stationary slide in full-3410 using the same luma change box as water_words.py. Verify motion by matching a 27 by 33 difference template from the known 3393 frame. Fixed panel only, require static texture r > .95 over HVO less 35-px pointer radius. Require excess box > 80 changed pixels, best/runner >=1.4, template >.65 and centers within 7 px of each other. Use the template center. Show tracking coverage, all six words at nearest available frame, and +/-0.5 and +/-1 s windows. Report off-panel placements. For each peak give distances in screen pixels and vertical difference. Use 15 px as a descriptive pointer-scale distance. A gesture has no exact physical calibration."
+  }
+}

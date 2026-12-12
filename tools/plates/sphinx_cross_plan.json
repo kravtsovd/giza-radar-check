@@ -1,0 +1,20 @@
+{
+  "title": "Do the three pictured cuts read a common value at their mapped crossings?",
+  "written": "2026-12-12 21:13:51 UTC",
+  "files": {
+    "sphinx_lines.json": "e2104131fd9ea4d17cf927e472fbcc99a4a6a31cad707e3afde9c9a286daf56f",
+    "sphinx_plan.json": "a60adbc901603b9cfc7427e621f478ef57bb859432a8dbd7acebedf25fb61c9c",
+    "sphinx_results.json": "04cd48cb84a955e73212761f16e25d5dff7d3cd00df7bf57b9f5d4a1441f382b"
+  },
+  "sources": "See sphinx_plan.json, the original image SHA-256 and the gallery URLs. In the gallery, panel 25 shows a map together with the first section, panel 28 precedes 29 and panel 33 precedes 34. Panel 53 assembles side, front, side and overhead images. Alternative assignments will also be reported.",
+  "prior": "Pictures, stroke coordinates, broad similarities and earlier picture matches have been inspected. No crossing scores have been computed. This is a diagnostic of one interpretation of published figures. A red map stroke need not define the cropped edges. The ordinate, origin, color table, units, direction and physical meaning are not given in these crops.",
+  "hypothesis": "Condition on three sections of one scalar field, sampled at the same vertical coordinates and with the entire horizontal extent corresponding linearly to the red segment. If so, at a crossing the two vertical profiles should be more similar than at displaced locations. Unknown orientation is allowed on each axis shared with two other crossings, never per crossing. This assumption is stronger than the publication. Nonmatching plots cannot exclude a physical object.",
+  "pairing": {
+    "25": "a22",
+    "28": "b29",
+    "33": "c34"
+  },
+  "primary": "Use the manual crops in sphinx_plan.json. Area-resize every crop to 401 rows by 401 columns. Drop the first and last 5% of rows. At each crossing, interpolate columns and average over 5 columns centered at the fractional position. Do not shift the rows. Subtract the mean RGB at each row over the interior 90% of the image. Correlate the paired profiles after removing the three channel means. Use the smallest of three correlations. Choose the biggest such minimum among the eight endpoint choices.",
+  "controls": "Repeat the whole procedure including direction selection on all 342 nonzero combinations from {-0.18,-0.12,-0.06,0,0.06,0.12,0.18} applied independently to the two crossing fractions on each red stroke. Each stroke gets one offset before possible reversal. Count tied or higher minima. These are geometrical competitors, not a probability distribution. Require minimum >=0.80 and no more than 17 competitors tied or above. Also report the result without subtracting the shared horizontal band. A self-comparison should score +1.",
+  "stress": "Repeat at one and eleven columns. Try each other assignment of the three plots to the three lines, and use the corresponding left, right and front views on page 78. Also test Y reflection of any whole section as an extra diagnostic, holding the first vertical direction fixed. Report the strongest such fit over assignments, with the height orientation fixed apart from whole-section flips. No freedom to retune vertical scale."
+}

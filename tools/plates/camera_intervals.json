@@ -1,0 +1,277 @@
+{
+ "verified_camera_rows": 72,
+ "inputs_sha256": "8e769ec7a75bc47955ff45080fe6fa97c57a2dc9f1301fc3595b05e9c475870d",
+ "code_sha256": "a76ab5b5807a1091a6d09b1305bab56dc00afff3ad1624f6cc17f1313621f672",
+ "source": "See camera_plan.json. This is a sensitivity test of a drawing.",
+ "construction": "Select the camera fitted at 648 m. Divide its normalized third column by any proposed positive depth D when using the down coordinate in metres. The upper and lower square projections are unchanged. The predicted leader positions on the lower plane are unchanged. The metric projection is different. Only the known summit at -137 m moves in the drawing. Solve the quadratic inequality for its projected residual up to the largest error on any of the eight fixed vertices. At every depth between the roots the maximum vertex error stays exactly at that value. A positive denominator bounded at the two endpoints remains bounded throughout the interval.",
+ "limits": "An interval gives examples, not a probability or an archaeological uncertainty range. It does not prove that all renderings are equally physical. Calibrated viewing geometry, a documented scale law or the original numerical arrays might remove the ambiguity. Only the inside version requires all eight ellipse interiors.",
+ "fits": {
+  "perspective": {
+   "allowance_px": 18.004713768557945,
+   "camera": [
+    [
+     384.58157001962576,
+     279.48739281022955,
+     -17.22609807942973,
+     376.80074033675396
+    ],
+    [
+     -7.439076645624535,
+     41.266522224827746,
+     425.8237181604298,
+     168.4538571347773
+    ],
+    [
+     0.15472786538252895,
+     -0.08665021070287357,
+     -0.014709742805062574,
+     0.9806709154652349
+    ]
+   ],
+   "vertex_errors": [
+    18.0026963469596,
+    17.944096133743354,
+    18.004713768557945,
+    17.999684135139454,
+    18.000148591452398,
+    17.946263263634737,
+    17.95853137350295,
+    17.99911383723935
+   ],
+   "coefficients": [
+    8134.987886277253,
+    -10774050.823384916,
+    3425870781.064187
+   ],
+   "depth_m": [
+    530.345385824853,
+    794.0635713856974
+   ],
+   "checks": [
+    {
+     "depth": 530.345385824853,
+     "summit": [
+      700.3224204551092,
+      73.99817334441249
+     ],
+     "denominator": 1.018509596293293,
+     "error": 18.00471376855777
+    },
+    {
+     "depth": 530.445385824853,
+     "summit": [
+      700.3220893644593,
+      74.01858578130708
+     ],
+     "denominator": 1.0185088799417912,
+     "error": 17.984298675870285
+    },
+    {
+     "depth": 648.0,
+     "summit": [
+      700.0033287394177,
+      93.67085064473156
+     ],
+     "denominator": 1.0178196729968736,
+     "error": 1.6708539605560913
+    },
+    {
+     "depth": 793.9635713856974,
+     "summit": [
+      699.7385716664227,
+      109.99368262023859
+     ],
+     "denominator": 1.017247938305363,
+     "error": 17.99558165249107
+    },
+    {
+     "depth": 794.0635713856974,
+     "summit": [
+      699.7384235623563,
+      110.00281354830312
+     ],
+     "denominator": 1.017247618658978,
+     "error": 18.004713768557856
+    }
+   ]
+  },
+  "parallel": {
+   "allowance_px": 32.748414589303046,
+   "camera": [
+    [
+     267.33094841155145,
+     335.4492514350788,
+     -10.562904569324422,
+     398.3382788517852
+    ],
+    [
+     -61.11830302352677,
+     79.37026638282416,
+     436.8085038489366,
+     186.50636295965117
+    ],
+    [
+     -0.0,
+     -0.0,
+     -0.0,
+     1.0
+    ]
+   ],
+   "vertex_errors": [
+    32.748414589303046,
+    32.7003332384459,
+    32.612374844180444,
+    24.435111814046582,
+    32.748414589303,
+    32.73243922993509,
+    20.881479339827525,
+    32.748414589303046
+   ],
+   "coefficients": [
+    9667.277975415564,
+    -12404078.234843751,
+    3583250676.404899
+   ],
+   "depth_m": [
+    439.24216714321426,
+    843.857198199132
+   ],
+   "checks": [
+    {
+     "depth": 439.24216714321426,
+     "summit": [
+      703.0229575615801,
+      59.39140626010125
+     ],
+     "denominator": 1.0,
+     "error": 32.748414589303074
+    },
+    {
+     "depth": 439.3421671432143,
+     "summit": [
+      703.022207672534,
+      59.42241647231582
+     ],
+     "denominator": 1.0,
+     "error": 32.71746762387278
+    },
+    {
+     "depth": 648.0,
+     "summit": [
+      701.9615854510223,
+      103.28239860950926
+     ],
+     "denominator": 1.0,
+     "error": 11.451652102012128
+    },
+    {
+     "depth": 843.757198199132,
+     "summit": [
+      701.4434668704506,
+      124.7081911564859
+     ],
+     "denominator": 1.0,
+     "error": 32.740026959905066
+    },
+    {
+     "depth": 843.857198199132,
+     "summit": [
+      701.4432636265725,
+      124.71659591426177
+     ],
+     "denominator": 1.0,
+     "error": 32.74841458930306
+    }
+   ]
+  },
+  "inside": {
+   "allowance_px": 50.23359909128708,
+   "camera": [
+    [
+     380.1309919826633,
+     235.4008692317496,
+     -90.924666574536,
+     463.28736864263135
+    ],
+    [
+     12.276970547299793,
+     -43.13590376598373,
+     391.41700303449585,
+     226.04429034459216
+    ],
+    [
+     0.17685084100020732,
+     -0.22189907623258973,
+     -0.10386806957317617,
+     1.1263921871893674
+    ]
+   ],
+   "vertex_errors": [
+    50.233518589810146,
+    50.23359909128708,
+    14.10693614874837,
+    50.14973073627757,
+    6.511685435960704,
+    50.04158762000905,
+    37.45875440921703,
+    18.489331308088037
+   ],
+   "coefficients": [
+    8821.751012190023,
+    -12069466.491803579,
+    3023383240.621377
+   ],
+   "depth_m": [
+    330.1838100265665,
+    1037.9648120696381
+   ],
+   "checks": [
+    {
+     "depth": 330.1838100265665,
+     "summit": [
+      705.1477270099324,
+      42.030855677774724
+     ],
+     "denominator": 1.1469650510102134,
+     "error": 50.23359909128716
+    },
+    {
+     "depth": 330.2838100265665,
+     "summit": [
+      705.1457902676332,
+      42.07420567093743
+     ],
+     "denominator": 1.1469520025409488,
+     "error": 50.19027890803481
+    },
+    {
+     "depth": 648.0,
+     "summit": [
+      701.9515310498473,
+      113.57112877912328
+     ],
+     "denominator": 1.1258278311959002,
+     "error": 21.659225984416867
+    },
+    {
+     "depth": 1037.8648120696382,
+     "summit": [
+      700.6713882387863,
+      142.22449279551338
+     ],
+     "denominator": 1.1175788393825397,
+     "error": 50.228980068619315
+    },
+    {
+     "depth": 1037.9648120696381,
+     "summit": [
+      700.6711817335438,
+      142.2291149906577
+     ],
+     "denominator": 1.1175775184543493,
+     "error": 50.233599091287076
+    }
+   ]
+  }
+ }
+}

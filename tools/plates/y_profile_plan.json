@@ -1,0 +1,47 @@
+{
+  "title": "Which part of the western anomaly image is carried by the numerical X13 output?",
+  "date": "2026-12-12 11:39:14 UTC",
+  "status": "Retrospective reconstruction. Saw the four-level overlay, the red ellipses, the two model views, prior control documentation and the number of retained cells. Existing work already tabulates some depth occupancies. New checks ask whether the indicated shallow regions and deep point clusters line up across lines and whether threshold 8 gives the impression of a broader object.",
+  "data": {
+    "base_plan": "runs_plan.json",
+    "base_sha256": "a0c8d62a9e719024c8e224c6e05aa72ee623f6ea8f48aec912ef2b19e5e7a3a7",
+    "figure": "https://archaeologicalrescue.org/biondi-validation/",
+    "j3": [
+      "https://archaeologicalrescue.org/wp-content/uploads/2026/11/J3-2.jpg",
+      "25448cd55cc214ce44582e5c24931de50ef8b9bf3e56bb36ed0347ae3509cfd3"
+    ],
+    "j4": [
+      "https://archaeologicalrescue.org/wp-content/uploads/2026/11/J4.jpg",
+      "14717d990910a0c864f3ba910bcdba040b797d388cd0af4d4a5124bb8deb9bb9"
+    ],
+    "composite": [
+      "https://archaeologicalrescue.org/wp-content/uploads/2026/11/J1-1.jpg",
+      "969adcccf0901608bfc6855c4debd22000e34e0b8c00dab89cd6950049b0cf3e"
+    ],
+    "field": "https://doi.org/10.1002/arp.1940",
+    "field_depths_m": [
+      [
+        0.5,
+        2
+      ],
+      [
+        3.5,
+        10
+      ]
+    ],
+    "map_depths_m": [
+      0.1,
+      5
+    ],
+    "deep_claim_m": [
+      25,
+      48
+    ]
+  },
+  "reference": "The western area marked in the composite and the L-shaped anomaly are separate. The horizontal L location is described as northern tip on the overlay. The field reference is a shallow radar interpretation at 0.5-2 m, deeper resistivity at 3.5-10 m, no labeled true void at 25-48 m. The video models use nominal depths from each local surface. Their perspective view has a different relative elevation axis.",
+  "alignment": "Estimate endpoints of the seven long yellow segments on J3 and J4 without looking at scores. The southernmost longest line is Y27. Length and northward order disambiguate Y28 through Y33. Ignore Y34, which is too short to retain positive cells, for the map fit. Fit the red outlines around the west zone and proposed northern tip on J4. Recheck west on J3. Fit both a single similarity transform in local east/north and a free affine transform. Report per-vertex residuals and predicted line endpoints. The primary places positions by distance along each of the actual seven drawn lines. Include all northings. No tie to survey coordinates is inferred.",
+  "test": "For each outline and depth range count supports, unique positions, number of contributing lines and integrated adjusted R2 with zeros. Also state whether the actual anomaly color beneath the red circle intersects the yellow line. For that proxy subtract mean green and blue from red on the original composite J1. Report the red maximum and position with the smallest point distance to red-green/blue excess of 35 and 60 in the disk. These are screen thresholds. Include a positive answer even without an independent ground check.",
+  "units": "For each region compare all equal-shift alternatives along the lines, translating the masks together without changing the line or number of cells. Offsets are integer columns, -61..61, reject clipping. Count ties against the observed mean. Because some lines end early, use the three longest lines separately as well. Repeat nominal vertical bands shifted in 0.5 m increments within the available display, including deep-range comparison. No independence or p-values. Report geometry sensitivity to expanding both ellipse radii by 2 and 5 m, and at the fitted alternative maps. Compare support P8 with the same support opened for 9 positions. This is a postfilter only.",
+  "topology": "Also group occupied points into components across lines, with 6 neighbors on the sample lattice. Use each line's position index and the native depth index. Missing cells outside the line are not compared. Secondary: allow 26 neighbors or up to half a metre of depth lag and one lateral sample across neighboring lines. Record component count, number of connected lines, maximum retained score, affected length and depth envelope in shallow and deep layers. No physical resolution or void identification follows from the component size.",
+  "limit": "Record only local line distances, processing scores and graphic coordinates. No known tomb inventory, absolute site locations or ground-truth shaft keys are accessed."
+}

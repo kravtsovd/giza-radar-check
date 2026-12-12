@@ -1,0 +1,151 @@
+{
+  "utc": "2026-12-12 14:48:04 UTC",
+  "topic": "Can a Fourier transform of the displayed water experiment reproduce the laboratory image?",
+  "known": "The 2025 presentation plots camera-sampled rows, a focused view and a photographic overlay. The input and output images were read visually and the ticks were seen before this lock. A different public video repeats the output. Its overlay reuses the range plot. No numerical spectra or profile matches of the 1080p frames have been measured here yet.",
+  "speech": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2529s",
+  "input": {
+    "number": 29,
+    "time_s": 2542.8,
+    "file": "full-2542.png",
+    "sha256": "a6a4301b998ed530b60f4bf619226b62119c221ecd4ba2b58de26e6253acc494",
+    "raw_rgb_bounds_xyxy": [
+      [
+        329,
+        272,
+        881,
+        758
+      ],
+      [
+        1048,
+        270,
+        1604,
+        769
+      ]
+    ],
+    "raw_time_ticks_frame": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "raw_x_px": [
+      [
+        426,
+        524,
+        622,
+        720,
+        818
+      ],
+      [
+        1146,
+        1245,
+        1343,
+        1441,
+        1539
+      ]
+    ],
+    "raw_vertical_unit_ticks": [
+      100,
+      200
+    ],
+    "raw_y_px": [
+      [
+        317,
+        362,
+        407,
+        452,
+        497,
+        542,
+        587,
+        632,
+        677,
+        722
+      ],
+      [
+        323,
+        374,
+        426,
+        478,
+        530,
+        582,
+        634,
+        686,
+        738
+      ]
+    ]
+  },
+  "output": {
+    "time_s": 2549.8,
+    "file": "full-2549.png",
+    "sha256": "bf2d22ceaf226298004eab0dc89e11e261db60fa407c6fb3d72eb796d9303e66",
+    "field_xyxy": [
+      [
+        295,
+        46,
+        926,
+        379
+      ],
+      [
+        1018,
+        44,
+        1649,
+        377
+      ]
+    ],
+    "x_unit_tick": 200,
+    "y_unit_tick": 100,
+    "x_px": [
+      [
+        368,
+        441,
+        513,
+        585,
+        658,
+        730,
+        803,
+        876
+      ],
+      [
+        1090,
+        1163,
+        1236,
+        1308,
+        1380,
+        1453,
+        1526,
+        1598
+      ]
+    ],
+    "y_px": [
+      [
+        101,
+        157,
+        212,
+        268,
+        323,
+        379
+      ],
+      [
+        99,
+        154,
+        210,
+        266,
+        321,
+        376
+      ]
+    ],
+    "bar_x": [
+      937,
+      1659
+    ],
+    "maximum_bar": 160
+  },
+  "primary": [
+    "Measure axis lengths from visible labels and compare the two input widths to the output height and both input spatial axes to the output widths. Identify the minimum extra processing or relabeling beyond a Fourier transform that preserves spatial index.",
+    "Extract output color indices from the two displayed bars, with saturated red and blue values treated as plotting limits. For the full width, locate the brightest mean horizontal band between labeled height pixels 180 and 420, and its longitudinal spacing. Compare peaks using the brightest quartile and upper intensity threshold as sensitivity checks. Locate the two bands relative to the frame count, and to each other. No tuning on agreement.",
+    "For the interior of each raw image, compute luminance and edge-gradient power along time. Report prominent cycles per recording, especially within 10-200 cycles. Exclude a 2 pixel margin. Use Hann windows where leakage matters. Evaluate if outputs have approximate magnitude reflection symmetry required of a two-sided Fourier transform of real-valued time sequences. Test both centered full-width and one-sided interpretations. Under a simple Fourier magnitude reading, compare the width-normalized spectral profiles under predeclared flips or an axis exchange. Do not reinterpret a rescaling fit as evidence of spatial recovery.",
+    "Independently digitize midlines of the top deck, air gaps, crossbar and legs of the clean photo. Identify whether the two brightest patterns are distinguishable from a simple horizontal band near supporting structures. Account for the offset and scale of the overlay only from photographs. Do not infer vertical calibration by fitting to the visible supports."
+  ],
+  "scope": "The physical camera series are unavailable. A video raster has unknown tone mapping, resampling and compression. The colors can clip. The source plots are decimated sections. These are consistency tests of a specific naive reading using only displayed values. A more involved inversion could use complex fields, calibration, crops, migration, a distinct transform or suppressed DC. The results cannot show that the method works or fails on physical targets."
+}

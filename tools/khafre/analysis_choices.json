@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-12 08:51:05 UTC",
+  "state": "Numerical conventions recorded after batch measurement began. The only observed outputs from this experiment so far are the geometry, Fourier error and run progress. No shift or score records have been inspected.",
+  "decisions": [
+    "Compare three distinct target projections and depth references. The base projection gives the same two depths for the two references and so is counted once.",
+    "For every date record the mean of eight non-negative adjusted R2 maxima on the observed layout at all 33 depth alternatives. Also record the 32 spatial competitors, mean and median per layout, all mark ranks, and paired control medians. Report separately both mask separations, two plan orientations, three wavelength assumptions, both gate settings, W=1300 or all 1701 pairs, with and without a reference. This is 288 distinct parameter combinations including the primary. Only a strict pass on each of the three dates counts. Do not use the most favorable secondary as the primary.",
+    "For a cross-date descriptive statistic, standardize among the 33 same-depth layouts on each date by (ascending midrank minus 0.5) divided by 33. For each layout use the minimum of its three midranks. Rank these 33 minima, counting ties against any given placement. Apply the same rule to the 33 depth choices for the unshifted plan.",
+    "Center randomization includes treating each of the other 32 layouts as a candidate, with the other layouts as references, separately for each date. Also use a single temporal permutation of the pair centers before fitting the primary branch. Use the same permutation for all positions within a date, seed 538813 plus the integer date. These checks are diagnostics, outside the 288 families.",
+    "For the mathematical positive control, add to the corrected metric shifts of the eight plan marks a sinusoid in quadrature. Keep the controls unchanged. Draw eight uniform phases in [0,2pi) with seed 610840. Use one fixed phase per mark across the three dates. Use the primary settings. Require detection of the injected 648 m at three times RMS on all three dates before interpreting a negative result for the operational test. This is only a software check and does not determine geological sensitivity."
+  ],
+  "caveat": "No reliable 648 m reference reflector or true shifted population is available. The same shafts, rock and man-made features can occur in nearby controls. A transferred response may depend on the imaging system or processing."
+}

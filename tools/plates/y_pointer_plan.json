@@ -1,0 +1,93 @@
+{
+  "title": "Does the 3D highlight in J4 correspond to the ellipse above it?",
+  "date": "2026-12-12 11:44:18 UTC",
+  "stage": "After y_profile.py. The upper region has no positive map cells at 0.1-5 m on the intersecting lines. The model's easternmost positive positions are on Y30. Visual inspection suggests two small clusters there. Knowing this, test exactly which cluster was marked using an independent camera calibration. No ranking or significance claim.",
+  "sources": {
+    "analysis": "y_profile_plan.json",
+    "file": "f3c6178780be5af5ff880fd7bd74d20fcf779b6d96984382f3455fd48dad5dcd",
+    "screenshot": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Screenshot-2026-11-05-at-4.43.16-PM.png",
+    "sha256": "a5d925860485c20520f8c082ae5090d817e517dd271913a1cc7fbe7f1b9a3682"
+  },
+  "camera": "Use the seven labeled line endpoints in the standalone 803 x 640 screenshot, extracted independently in a fixed band. Exclude the 2-point line. Use the uncolored tick grid on the back plane as an additional constraint on a 3D perspective projection, along with a fitted rear northing. Positions read manually from the original pixels. Check against held-out grid samples. Never fit the camera to any score pixels. Give residuals and fitted back plane. The screenshot and composite are checked separately.",
+  "east_at_image_y": {
+    "302": [
+      167,
+      252,
+      336,
+      418,
+      499,
+      579,
+      658
+    ],
+    "401": [
+      183,
+      262,
+      340,
+      418,
+      494,
+      569,
+      643
+    ]
+  },
+  "height_at_image_x": {
+    "370": [
+      146,
+      234,
+      314,
+      386,
+      451
+    ],
+    "580": [
+      142,
+      229,
+      308,
+      379,
+      443
+    ]
+  },
+  "east_ticks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+  ],
+  "z_ticks": [
+    -10,
+    -20,
+    -30,
+    -40,
+    -50
+  ],
+  "heldout": {
+    "east_at_y226": [
+      155,
+      244,
+      332,
+      418,
+      null,
+      588,
+      670
+    ],
+    "east_at_y336": [
+      173,
+      null,
+      337,
+      418,
+      497,
+      576,
+      653
+    ],
+    "z_at_x320": [
+      null,
+      235,
+      315,
+      387,
+      453
+    ]
+  },
+  "target": "Use the outline of the right-hand lower ellipse (roughly x=1747..2018, y=1196..1342 on J4). Fit the view within J4 against the background screenshot with negative-space axes and grid, excluding red arrows, labels and signal pixels in the target. Quantify agreement with the source screen pixels. Report every active cluster projected into the ellipse, and any cluster whose center enters within ±3 pixels of the fitted boundary. For each near cluster, project its positions onto the drawn upper lines. Report distance to the upper ellipse and size of the shift needed to place at least one supporting position inside it. Test intersections with the upper circle under a scale perturbation of the drawing and a line-index shift. Also report the directional ambiguity from unknown georeferencing. Check the upper ellipse against the entire nonzero support at 0.1-50 m.",
+  "limitations": "No continuous scan or raw radar data are provided between the sampled positions. A model cell is an algorithmic score. The printed map contains selected top positions, not surveyed underground coordinates."
+}
