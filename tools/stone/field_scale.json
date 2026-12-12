@@ -1,0 +1,78 @@
+{
+  "scope": "A reading of the printed numbers. It uses no raw waveforms. Depth equals half the round-trip travel time times speed.",
+  "sources": {
+    "limestone": {
+      "doi": "https://doi.org/10.1016/j.ndteint.2023.102809",
+      "pdf": "https://mediatum.ub.tum.de/download/1854115/1854115.pdf",
+      "pdf_sha256": "1f6d3d6f2f2037fd44ddc9f63676440207bf9a14fbf9318b2f111a4d854c113b",
+      "locations": "pp. 3-4, table 1, p. 6 and appendix B. Visible back surfaces guided imaging speeds."
+    },
+    "granite": {
+      "doi": "https://doi.org/10.1038/s41598-026-54151-6",
+      "locations": "Table 1, velocity calibration, figure 6 and table 3. See protocol.json."
+    },
+    "fusion": "https://doi.org/10.1038/s41598-025-91115-8"
+  },
+  "shear": [
+    {
+      "block": 3,
+      "surface_shear_m_s": 1670,
+      "spread_m_s": 152,
+      "n": 8,
+      "image_speed_m_s": 1800,
+      "image_m": 0.87,
+      "implied_round_trip_us": 966.6666666666666,
+      "speed_markup_pct": 7.784431137724557,
+      "depth_at_surface_speed_m": 0.8071666666666667,
+      "shift_mm": -62.8333333333333,
+      "speed_spread_only_mm": 73.46666666666667,
+      "wavelength_at_25_khz_m": 0.072
+    },
+    {
+      "block": 4,
+      "surface_shear_m_s": 2039,
+      "spread_m_s": 270,
+      "n": 41,
+      "image_speed_m_s": 2040,
+      "image_m": 0.8,
+      "implied_round_trip_us": 784.3137254901961,
+      "speed_markup_pct": 0.049043648847479915,
+      "depth_at_surface_speed_m": 0.799607843137255,
+      "shift_mm": -0.39215686274507444,
+      "speed_spread_only_mm": 105.88235294117648,
+      "wavelength_at_25_khz_m": 0.0816
+    }
+  ],
+  "caveat": "Surface deterioration can slow the measured wave. The refit is a sensitivity check. The inferred times are not reported arrival picks. Spread here is not a confidence interval.",
+  "electromagnetic": {
+    "known_reflector_time_ns": 14.22,
+    "spread_ns": 0.08,
+    "calibrated_m_ns": 0.112,
+    "second_calibration_m_ns": 0.111,
+    "recomposed_thickness_m": 0.79632,
+    "with_second_speed_m": 0.7892100000000001,
+    "difference_mm": -7.10999999999995,
+    "time_spread_alone_mm": 4.48,
+    "image_slice_time_ns": [
+      15.24,
+      16.83
+    ],
+    "image_slice_depth_m": [
+      0.85344,
+      0.9424799999999999
+    ],
+    "model_permittivity": 7.11,
+    "speed_from_model_m_ns": 0.11243095576155773,
+    "limit": "Both speeds come from calibration on known distances. The product cannot independently validate the first distance."
+  },
+  "granite": {
+    "weighted_speed_m_s": 3035.288888888889,
+    "imaging_speed_m_s": 3035,
+    "ultrasonic_depth_m": 1.34,
+    "implied_us": 883.0313014827018,
+    "agreement_m": 0.03,
+    "laser_m": null,
+    "limit": "The laser comparison is reported as agreement within 30 mm. No separate laser reading is supplied."
+  },
+  "boundary": "The 3800 m/s compressional speed in appendix B is a simulation parameter. None of these contact observations measures a wave speed along a deep Khafre path."
+}

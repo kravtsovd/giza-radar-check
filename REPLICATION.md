@@ -18,6 +18,8 @@ python3 -m venv ../giza-python
 python -m pip install -r requirements.txt
 python tools/check_public.py
 python tools/check_replay.py
+python tools/stone/field_scale.py --check
+python tools/plates/room_map.py --check
 ```
 
 The first check uses only the Python standard library. It checks the science files and 26 prior replay files.
@@ -79,11 +81,17 @@ The fine 88.57 Hz run is an extension. Only the other three banks have compariso
 - [The six-scene guide](tools/replay/README.md) gives the native product route. It uses the saved September track for a comparison.
   Use the main replay command above. A standalone Umbra score requires a separate training record in the working copy.
 - The public package does not include raw video, downloaded papers or the full intermediate radar arrays.
-  [Screening records](data/media/screening.json) give the coverage. A sampled frame is not a complete viewing.
+  [Screening records](data/media/screening.json) give the coverage. A sample covers only part of a talk.
+  [Reviewed passages](data/media/listening.json) link to the original speech.
+  [Separate track checks](data/media/track-audit.json) document three sparse tracks.
+  Their local word totals are excluded from the counts in the library.
+  [Public dates](data/media/dates.json) distinguish an event, an upload and a journal notice.
 - Image, survey and geometry scripts may use Pillow, PyMuPDF, opencv-python-headless, PyAV, matplotlib, requests, pyproj and rasterio.
   Some use ffmpeg, Poppler, curl and a C++17 compiler. A SICD or CPHD path also needs its indicated reader.
   Clock kernels use the compiler's default floating-point contraction. Check tolerances before expecting identical bytes.
 - Run builders only on a separate copy. Several rewrite the registers. The library and dataset builders accept --check.
   The older audit script reads live pages. Its answer can change as those pages change.
 - The code list grants no new rights to third-party sources. The [credits](assets/CREDITS.md) cover the supplied public media.
+
+
 

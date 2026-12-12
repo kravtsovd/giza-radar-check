@@ -1,0 +1,159 @@
+{
+  "scope": "Document comparison. All letters are hypotheses. No depth, mineral or void is inferred from the video.",
+  "sources": {
+    "archive": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hawass_fs_oconnor.pdf",
+    "archive_sha256": "6432a210d78050a9effec1b6032d059e4ba0fbc1fb31c1db524d1bbab33a3bf6",
+    "pages": "Hawass 2007 pp. 381 and 383-387, Fig. 4. E dimensions describe the entrance. G excludes its niche.",
+    "talk": "https://www.youtube.com/watch?v=Av5KUNNq8qQ&t=1290s",
+    "wall": "https://www.youtube.com/watch?v=Av5KUNNq8qQ&t=1484s",
+    "january": "https://doi.org/10.5281/zenodo.18184072",
+    "march": "https://doi.org/10.5281/zenodo.19112049",
+    "first_wall_paper": "https://doi.org/10.5281/zenodo.18327956"
+  },
+  "order": "Width, depth into the room, height in metres. The guest says these are approximations. Errors compare numbers, not known survey precision.",
+  "talk": [
+    2.3,
+    3.0,
+    2.1
+  ],
+  "differences": {
+    "C": {
+      "printed": [
+        2.4,
+        3.2,
+        1.58
+      ],
+      "spoken_minus_printed": [
+        -0.1,
+        -0.2,
+        0.52
+      ],
+      "largest_m": 0.52,
+      "largest_plan_only_m": 0.2,
+      "rms_m": 0.32680269276736384
+    },
+    "D": {
+      "printed": [
+        1.85,
+        2.9,
+        2.2
+      ],
+      "spoken_minus_printed": [
+        0.45,
+        0.1,
+        -0.1
+      ],
+      "largest_m": 0.45,
+      "largest_plan_only_m": 0.45,
+      "rms_m": 0.27233557730613656
+    },
+    "E": {
+      "printed": [
+        1.5,
+        2.35,
+        2.4
+      ],
+      "spoken_minus_printed": [
+        0.8,
+        0.65,
+        -0.3
+      ],
+      "largest_m": 0.8,
+      "largest_plan_only_m": 0.8,
+      "rms_m": 0.6198117993929018
+    },
+    "F": {
+      "printed": [
+        2.1,
+        2.55,
+        2.45
+      ],
+      "spoken_minus_printed": [
+        0.2,
+        0.45,
+        -0.35
+      ],
+      "largest_m": 0.45,
+      "largest_plan_only_m": 0.45,
+      "rms_m": 0.3488074922742725
+    },
+    "G": {
+      "printed": [
+        2.4,
+        2.0,
+        2.43
+      ],
+      "spoken_minus_printed": [
+        -0.1,
+        1.0,
+        -0.33
+      ],
+      "largest_m": 1.0,
+      "largest_plan_only_m": 1.0,
+      "rms_m": 0.6107099693526107
+    },
+    "H": {
+      "printed": [
+        1.6,
+        2.4,
+        2.5
+      ],
+      "spoken_minus_printed": [
+        0.7,
+        0.6,
+        -0.4
+      ],
+      "largest_m": 0.7,
+      "largest_plan_only_m": 0.7,
+      "rms_m": 0.5802298395176404
+    }
+  },
+  "orders": [
+    "CHGFED",
+    "CDEFGH",
+    "DCHGFE",
+    "DEFGHC",
+    "EDCHGF",
+    "EFGHCD",
+    "FEDCHG",
+    "FGHCDE",
+    "GFEDCH",
+    "GHCDEF",
+    "HGFEDC",
+    "HCDEFG"
+  ],
+  "consistent_with_two_large": [
+    "CDEFGH",
+    "EDCHGF",
+    "FGHCDE",
+    "HGFEDC"
+  ],
+  "condition": "Follow the perimeter in either direction, starting anywhere. Only if the two objects in rooms 2 and 5 are D and G. No direction or object match is assumed certain.",
+  "walls": "The speaker corrects east to south in room 1. He separately mentions the rear wall. Hawass describes modern plaster on shaft cracks. The location of that plaster relative to these walls is unspecified.",
+  "images": {
+    "input": "inventory_results.json",
+    "january": [
+      686.6900955617193,
+      253.02749780929537,
+      54.7163419062436,
+      35.343286099255124
+    ],
+    "march_in_january": [
+      577.3210390320393,
+      238.8140589895311,
+      105.12949297163402,
+      44.96310890579028
+    ],
+    "axes": "centre x, centre y, radii x and y in pixels",
+    "aligned_pearson_held_half": 0.9876055096752259,
+    "oval_comparison": {
+      "center_distance_px": 110.28876810117852,
+      "share_of_each": [
+        0.30546388033849076,
+        0.12496918662911514
+      ],
+      "intersection_over_union": 0.09731714139609472
+    },
+    "caution": "An annotation refers to claimed burials in January and to a possible rear wall anomaly in March. Partial overlap cannot establish their positions. Correlated texture precludes counting these figures as independent support."
+  }
+}
