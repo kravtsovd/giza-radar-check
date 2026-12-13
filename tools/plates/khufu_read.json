@@ -1,0 +1,1790 @@
+{
+ "preprint": "https://arxiv.org/html/2208.00811v1#S7.SS17",
+ "article": "https://www.mdpi.com/2072-4292/14/20/5231",
+ "figures_sha256": {
+  "Cad_con_Misure_6.jpeg": "200c431049d694d8bae38a939227b653703edcc68576da888f5b0291dbd59698",
+  "Cad_con_Misure_5.jpeg": "728be301198f7aa8ba03a3fae9f6e62ef7d59a7ca1d1b5a02750ec4ddc705004",
+  "Cad_con_Misure_3.jpeg": "7930bd6bda45a50812b4a49820b5aa442857615bd41ee6f1fe0e3fbb89099f77"
+ },
+ "commitment": "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7673972524",
+ "lock_sha256": "4b67582d35822ad3cfad083c7885416edc7b0b594489c0042437499a8c3bc434",
+ "models": {
+  "free": {
+   "text": {
+    "apex": 145.40286,
+    "beam_center_m": 54.77823,
+    "beam_low_m": 50.28064,
+    "beam_high_m": 59.27582,
+    "minus_90_m": -35.22177,
+    "relative_error": -0.39135299999999995,
+    "fraction_apex": 0.37673419903845085,
+    "z_if_half": 72.70143,
+    "would_need_base_for_90_m": 378.54454223876894,
+    "would_need_apex_m": 238.89522169664846,
+    "width_90_at_fitted_height": 87.78932507930038,
+    "width_90_at_146_6": 88.95388813096861,
+    "width_81_at_146_6": 103.09849931787177,
+    "min_length_90_percent": 113.4774,
+    "limit_east_west_m_at_146_6": 66.37340451388889,
+    "limit_azimuth_from_east_west_with_tolerance_deg": 24.695947707629927,
+    "limit_east_west_m_movie": 74.04650742920832,
+    "offset_if_origin_near_subterranean_center": 80.99459,
+    "stairs": {
+     "left": {
+      "run": 165.04214044877904,
+      "rise_from_base": 58.59836,
+      "angle_floor_deg": 17.37959,
+      "whole_run_angle_deg": 19.547452085579394,
+      "approx_slope_percent": 35.50508969446264,
+      "rise_required_42deg": 148.60461073965277,
+      "run_required_42deg": 65.08007196446638,
+      "support": {
+       "usable": 17,
+       "held": 7,
+       "span": 137.31396
+      }
+     },
+     "right": {
+      "run": 167.60499898066647,
+      "rise_from_base": 58.66327,
+      "angle_floor_deg": 19.07233,
+      "whole_run_angle_deg": 19.29050923262922,
+      "approx_slope_percent": 35.000907107052875,
+      "rise_required_42deg": 150.91221892672743,
+      "run_required_42deg": 65.15216182280395,
+      "support": {
+       "usable": 18,
+       "held": 9,
+       "span": 153.33052
+      }
+     }
+    }
+   },
+   "read": [
+    {
+     "figure": 57,
+     "paper_m": 126.086,
+     "label": "South connector length",
+     "parts": [
+      "high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 113.06864,
+     "difference_m": -13.017359999999996,
+     "fraction": -0.10324191424900463,
+     "tolerance_m": 12.608600000000001,
+     "agrees": false
+    },
+    {
+     "figure": 57,
+     "paper_m": 5.892,
+     "label": "South connector width in plan",
+     "parts": [
+      "high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.46136,
+     "difference_m": -0.43064000000000036,
+     "fraction": -0.07308893414799734,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 3.542,
+     "label": "Junction at connector",
+     "parts": [],
+     "score": false,
+     "note": "Cannot resolve the ends of the short central line"
+    },
+    {
+     "figure": 57,
+     "paper_m": 2.146,
+     "label": "Blue line width",
+     "parts": [],
+     "score": false,
+     "note": "No isolated fit for that narrow connector"
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.312,
+     "label": "Left rear green block length",
+     "parts": [
+      "green_l_rear"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.94636,
+     "difference_m": -0.36563999999999997,
+     "fraction": -0.057927756653992385,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 4.088,
+     "label": "Right rear green block width",
+     "parts": [
+      "green_r_rear"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 4.05482,
+     "difference_m": -0.033179999999999765,
+     "fraction": -0.008116438356164326,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 28.336,
+     "label": "Orange outside width",
+     "parts": [
+      "orange_l",
+      "orange_r"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 27.8091,
+     "difference_m": -0.5268999999999977,
+     "fraction": -0.01859472049689433,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 2.456,
+     "label": "Left orange rail width",
+     "parts": [
+      "orange_l"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 1.34411,
+     "difference_m": -1.11189,
+     "fraction": -0.4527239413680782,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 32.192,
+     "label": "Orange outside length",
+     "parts": [
+      "orange_front",
+      "orange_back"
+     ],
+     "score": false,
+     "note": "Transverse rail thickness reached fit limits",
+     "movie_m": 28.728309999999993,
+     "difference_m": -3.463690000000007,
+     "fraction": -0.1075947440357855
+    },
+    {
+     "figure": 57,
+     "paper_m": 35.63,
+     "label": "Orange junction span",
+     "parts": [
+      "green_l_high",
+      "green_r_high"
+     ],
+     "score": false,
+     "note": "Leader reaches a black extension past the green block",
+     "movie_m": 33.81857,
+     "difference_m": -1.8114300000000014,
+     "fraction": -0.05084002245298909
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.926,
+     "label": "Left green block at junction, length",
+     "parts": [
+      "green_l_high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 3.96322,
+     "difference_m": -2.96278,
+     "fraction": -0.4277764943690442,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 4.172,
+     "label": "Right green block at junction, width",
+     "parts": [
+      "green_r_high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 4.21288,
+     "difference_m": 0.04088000000000047,
+     "fraction": 0.00979865771812092,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 39.832,
+     "label": "Orange to slab",
+     "parts": [
+      "orange_front",
+      "green"
+     ],
+     "score": false,
+     "note": "Front rail thickness reached a fit limit",
+     "movie_m": 38.76823,
+     "difference_m": -1.063769999999998,
+     "fraction": -0.02670641695119497
+    },
+    {
+     "figure": 57,
+     "paper_m": 39.744,
+     "label": "Right orange to slab",
+     "parts": [
+      "orange_front",
+      "green"
+     ],
+     "score": false,
+     "note": "Endpoint at side junction is uncertain",
+     "movie_m": 38.76823,
+     "difference_m": -0.9757699999999971,
+     "fraction": -0.02455137882447658
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.46,
+     "label": "Right green block midway, length",
+     "parts": [
+      "green_r_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.05918,
+     "difference_m": -1.4008200000000004,
+     "fraction": -0.21684520123839016,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 22.914,
+     "label": "Broad green slab depth from above",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 21.45624,
+     "difference_m": -1.4577600000000004,
+     "fraction": -0.06361874836344594,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 56.772,
+     "label": "Broad green slab width",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 54.08876,
+     "difference_m": -2.683239999999998,
+     "fraction": -0.04726343972380748,
+     "tolerance_m": 5.6772,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 3.178,
+     "label": "Orange height",
+     "parts": [
+      "orange_l"
+     ],
+     "score": false,
+     "note": "Side projection includes rail and end cap",
+     "movie_m": 2.15834,
+     "difference_m": -1.01966,
+     "fraction": -0.32084959093769666
+    },
+    {
+     "figure": 58,
+     "paper_m": 72.49,
+     "label": "Orange back to green slab",
+     "parts": [
+      "orange_back",
+      "green"
+     ],
+     "score": false,
+     "note": "Back rail thickness reached a fit limit",
+     "movie_m": 67.49654,
+     "difference_m": -4.993459999999999,
+     "fraction": -0.06888481169816525
+    },
+    {
+     "figure": 58,
+     "paper_m": 23.498,
+     "label": "Broad green slab depth from side",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 21.45624,
+     "difference_m": -2.04176,
+     "fraction": -0.08689079921695463,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 9.43,
+     "label": "Broad green slab vertical thickness",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 8.59505,
+     "difference_m": -0.8349499999999992,
+     "fraction": -0.08854188759278889,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 39.826,
+     "label": "Horizontal span of gallery",
+     "parts": [
+      "gallery"
+     ],
+     "score": false,
+     "note": "Gallery azimuth and width reached fit limits",
+     "movie_m": 44.53068999999999,
+     "difference_m": 4.704689999999992,
+     "fraction": 0.11813112037362507
+    },
+    {
+     "figure": 58,
+     "paper_m": 43.932,
+     "label": "Yellow connection",
+     "parts": [],
+     "score": false,
+     "note": "No reliable separate fit for the endpoints"
+    },
+    {
+     "figure": 58,
+     "paper_m": 15.372,
+     "label": "Dark blue block length",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the object"
+    },
+    {
+     "figure": 58,
+     "paper_m": 5.742,
+     "label": "Dark blue block height",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the object"
+    },
+    {
+     "figure": 58,
+     "paper_m": 31.344,
+     "label": "Green to dark blue block",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the second endpoint"
+    },
+    {
+     "figure": 58,
+     "paper_m": 5.14,
+     "label": "Red block width in side view",
+     "parts": [
+      "red"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 3.9834,
+     "difference_m": -1.1565999999999996,
+     "fraction": -0.22501945525291822,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 8.252,
+     "label": "Queen level to red bottom",
+     "parts": [
+      "center_mid",
+      "red"
+     ],
+     "score": false,
+     "note": "Red thickness reached a fit limit. Level ambiguous",
+     "movie_m": 8.418959999999998,
+     "difference_m": 0.16695999999999778,
+     "fraction": 0.020232670867668175
+    },
+    {
+     "figure": 58,
+     "paper_m": 6.562,
+     "label": "Rear black block width in side view",
+     "parts": [
+      "rear_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.9243,
+     "difference_m": -0.6377000000000006,
+     "fraction": -0.09718073758000619,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 6.346,
+     "label": "Rear black block height",
+     "parts": [
+      "rear_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 6.20892,
+     "difference_m": -0.1370800000000001,
+     "fraction": -0.02160100850929721,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 53.794,
+     "label": "Rear face of black to rear face of red",
+     "parts": [
+      "rear_low",
+      "red"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 52.88352999999999,
+     "difference_m": -0.9104700000000037,
+     "fraction": -0.016925121760791237,
+     "tolerance_m": 5.3794,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 15.876,
+     "label": "Red to descending branch",
+     "parts": [],
+     "score": false,
+     "note": "No estimate of the upright junction"
+    },
+    {
+     "figure": 58,
+     "paper_m": 44.33,
+     "label": "Red to bottom line",
+     "parts": [
+      "red",
+      "center_low"
+     ],
+     "score": false,
+     "note": "Bottom branch distinct from the room and red height clipped",
+     "movie_m": 42.89217,
+     "difference_m": -1.4378299999999982,
+     "fraction": -0.0324346943379201
+    },
+    {
+     "figure": 59,
+     "paper_m": 288.066,
+     "label": "Long crossbar length",
+     "parts": [
+      "cross"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 277.41685,
+     "difference_m": -10.649149999999963,
+     "fraction": -0.036967743503224834,
+     "tolerance_m": 28.8066,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 7.174,
+     "label": "Long crossbar width in plan",
+     "parts": [
+      "cross"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 6.6778,
+     "difference_m": -0.4962,
+     "fraction": -0.06916643434625035,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 170.522,
+     "label": "Lead lines inside two landings",
+     "parts": [
+      "shaft"
+     ],
+     "score": false,
+     "note": "Spine length is only a proxy for these endpoints",
+     "movie_m": 173.4458,
+     "difference_m": 2.9238,
+     "fraction": 0.017146174687137146
+    },
+    {
+     "figure": 59,
+     "paper_m": 19.838,
+     "label": "Left landing width",
+     "parts": [],
+     "score": false,
+     "note": "Separate cap at the stair foot was not fitted"
+    },
+    {
+     "figure": 59,
+     "paper_m": 11.334,
+     "label": "Comb spine width in plan",
+     "parts": [
+      "shaft"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 10.63242,
+     "difference_m": -0.7015799999999999,
+     "fraction": -0.06190047644256219,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 33.376,
+     "label": "Clear center gap of front teeth",
+     "parts": [
+      "north3",
+      "north4"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 31.62355,
+     "difference_m": -1.752449999999996,
+     "fraction": -0.05250629194630861,
+     "tolerance_m": 3.3376,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 8.918,
+     "label": "Leftmost front tooth width",
+     "parts": [
+      "north1"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 8.7104,
+     "difference_m": -0.20759999999999934,
+     "fraction": -0.023278762054272185,
+     "tolerance_m": 3.0,
+     "agrees": true
+    }
+   ],
+   "n": 22,
+   "agree": 21,
+   "long_count": 5,
+   "long_agree": 4
+  },
+  "center": {
+   "text": {
+    "apex": 146.71036,
+    "beam_center_m": 55.09189,
+    "beam_low_m": 50.42936,
+    "beam_high_m": 59.75442,
+    "minus_90_m": -34.90811,
+    "relative_error": -0.3878678888888889,
+    "fraction_apex": 0.375514653498226,
+    "z_if_half": 73.35518,
+    "would_need_base_for_90_m": 376.3893378862116,
+    "would_need_apex_m": 239.67107318336696,
+    "width_90_at_fitted_height": 89.06028820323256,
+    "width_90_at_146_6": 88.95388813096861,
+    "width_81_at_146_6": 103.09849931787177,
+    "min_length_90_percent": 113.4774,
+    "limit_east_west_m_at_146_6": 66.37340451388889,
+    "limit_azimuth_from_east_west_with_tolerance_deg": 24.695947707629927,
+    "limit_east_west_m_movie": 72.9168445936771,
+    "offset_if_origin_near_subterranean_center": 81.29759,
+    "stairs": {
+     "left": {
+      "run": 158.5953732015061,
+      "rise_from_base": 59.14149,
+      "angle_floor_deg": 17.24871,
+      "whole_run_angle_deg": 20.45088992730966,
+      "approx_slope_percent": 37.29080414272663,
+      "rise_required_42deg": 142.79991543756137,
+      "run_required_42deg": 65.68327893964556,
+      "support": {
+       "usable": 16,
+       "held": 7,
+       "span": 137.31396
+      }
+     },
+     "right": {
+      "run": 167.9919918921664,
+      "rise_from_base": 58.65004,
+      "angle_floor_deg": 18.9926,
+      "whole_run_angle_deg": 19.245321496565957,
+      "approx_slope_percent": 34.912402275489,
+      "rise_required_42deg": 151.26066890935655,
+      "run_required_42deg": 65.13746841923275,
+      "support": {
+       "usable": 18,
+       "held": 9,
+       "span": 153.33052
+      }
+     }
+    }
+   },
+   "read": [
+    {
+     "figure": 57,
+     "paper_m": 126.086,
+     "label": "South connector length",
+     "parts": [
+      "high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 115.88838,
+     "difference_m": -10.19762,
+     "fraction": -0.08087828942150596,
+     "tolerance_m": 12.608600000000001,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 5.892,
+     "label": "South connector width in plan",
+     "parts": [
+      "high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.63093,
+     "difference_m": -0.26107000000000014,
+     "fraction": -0.04430923285811272,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 3.542,
+     "label": "Junction at connector",
+     "parts": [],
+     "score": false,
+     "note": "Cannot resolve the ends of the short central line"
+    },
+    {
+     "figure": 57,
+     "paper_m": 2.146,
+     "label": "Blue line width",
+     "parts": [],
+     "score": false,
+     "note": "No isolated fit for that narrow connector"
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.312,
+     "label": "Left rear green block length",
+     "parts": [
+      "green_l_rear"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.463,
+     "difference_m": -0.8490000000000002,
+     "fraction": -0.13450570342205326,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 4.088,
+     "label": "Right rear green block width",
+     "parts": [
+      "green_r_rear"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 3.63589,
+     "difference_m": -0.45211000000000023,
+     "fraction": -0.11059442270058714,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 28.336,
+     "label": "Orange outside width",
+     "parts": [
+      "orange_l",
+      "orange_r"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 27.19979,
+     "difference_m": -1.1362099999999984,
+     "fraction": -0.040097755505364145,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 2.456,
+     "label": "Left orange rail width",
+     "parts": [
+      "orange_l"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 0.8,
+     "difference_m": -1.656,
+     "fraction": -0.6742671009771987,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 32.192,
+     "label": "Orange outside length",
+     "parts": [
+      "orange_front",
+      "orange_back"
+     ],
+     "score": false,
+     "note": "Transverse rail thickness reached fit limits",
+     "movie_m": 27.900990000000007,
+     "difference_m": -4.291009999999993,
+     "fraction": -0.13329429671968168
+    },
+    {
+     "figure": 57,
+     "paper_m": 35.63,
+     "label": "Orange junction span",
+     "parts": [
+      "green_l_high",
+      "green_r_high"
+     ],
+     "score": false,
+     "note": "Leader reaches a black extension past the green block",
+     "movie_m": 33.77406,
+     "difference_m": -1.855940000000004,
+     "fraction": -0.052089250631490426
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.926,
+     "label": "Left green block at junction, length",
+     "parts": [
+      "green_l_high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 2.4,
+     "difference_m": -4.526,
+     "fraction": -0.6534796419289632,
+     "tolerance_m": 3.0,
+     "agrees": false
+    },
+    {
+     "figure": 57,
+     "paper_m": 4.172,
+     "label": "Right green block at junction, width",
+     "parts": [
+      "green_r_high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 2.30655,
+     "difference_m": -1.8654499999999996,
+     "fraction": -0.4471356663470757,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 39.832,
+     "label": "Orange to slab",
+     "parts": [
+      "orange_front",
+      "green"
+     ],
+     "score": false,
+     "note": "Front rail thickness reached a fit limit",
+     "movie_m": 40.05749,
+     "difference_m": 0.22549000000000063,
+     "fraction": 0.005661026310504133
+    },
+    {
+     "figure": 57,
+     "paper_m": 39.744,
+     "label": "Right orange to slab",
+     "parts": [
+      "orange_front",
+      "green"
+     ],
+     "score": false,
+     "note": "Endpoint at side junction is uncertain",
+     "movie_m": 40.05749,
+     "difference_m": 0.3134900000000016,
+     "fraction": 0.007887731481481522
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.46,
+     "label": "Right green block midway, length",
+     "parts": [
+      "green_r_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 2.4,
+     "difference_m": -4.0600000000000005,
+     "fraction": -0.628482972136223,
+     "tolerance_m": 3.0,
+     "agrees": false
+    },
+    {
+     "figure": 57,
+     "paper_m": 22.914,
+     "label": "Broad green slab depth from above",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 20.71139,
+     "difference_m": -2.20261,
+     "fraction": -0.09612507637252334,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 56.772,
+     "label": "Broad green slab width",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 54.11003,
+     "difference_m": -2.6619699999999966,
+     "fraction": -0.04688878320298733,
+     "tolerance_m": 5.6772,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 3.178,
+     "label": "Orange height",
+     "parts": [
+      "orange_l"
+     ],
+     "score": false,
+     "note": "Side projection includes rail and end cap",
+     "movie_m": 3.2,
+     "difference_m": 0.02200000000000024,
+     "fraction": 0.006922592825676603
+    },
+    {
+     "figure": 58,
+     "paper_m": 72.49,
+     "label": "Orange back to green slab",
+     "parts": [
+      "orange_back",
+      "green"
+     ],
+     "score": false,
+     "note": "Back rail thickness reached a fit limit",
+     "movie_m": 67.95848000000001,
+     "difference_m": -4.531519999999986,
+     "fraction": -0.06251234653055575
+    },
+    {
+     "figure": 58,
+     "paper_m": 23.498,
+     "label": "Broad green slab depth from side",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 20.71139,
+     "difference_m": -2.7866099999999996,
+     "fraction": -0.11858924163758615,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 9.43,
+     "label": "Broad green slab vertical thickness",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 9.0461,
+     "difference_m": -0.3839000000000006,
+     "fraction": -0.04071049840933198,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 39.826,
+     "label": "Horizontal span of gallery",
+     "parts": [
+      "gallery"
+     ],
+     "score": false,
+     "note": "Gallery azimuth and width reached fit limits",
+     "movie_m": 47.03032,
+     "difference_m": 7.204320000000003,
+     "fraction": 0.18089489278360876
+    },
+    {
+     "figure": 58,
+     "paper_m": 43.932,
+     "label": "Yellow connection",
+     "parts": [],
+     "score": false,
+     "note": "No reliable separate fit for the endpoints"
+    },
+    {
+     "figure": 58,
+     "paper_m": 15.372,
+     "label": "Dark blue block length",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the object"
+    },
+    {
+     "figure": 58,
+     "paper_m": 5.742,
+     "label": "Dark blue block height",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the object"
+    },
+    {
+     "figure": 58,
+     "paper_m": 31.344,
+     "label": "Green to dark blue block",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the second endpoint"
+    },
+    {
+     "figure": 58,
+     "paper_m": 5.14,
+     "label": "Red block width in side view",
+     "parts": [
+      "red"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 3.20413,
+     "difference_m": -1.9358699999999995,
+     "fraction": -0.3766284046692606,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 8.252,
+     "label": "Queen level to red bottom",
+     "parts": [
+      "center_mid",
+      "red"
+     ],
+     "score": false,
+     "note": "Red thickness reached a fit limit. Level ambiguous",
+     "movie_m": 8.820379999999998,
+     "difference_m": 0.5683799999999977,
+     "fraction": 0.06887784779447378
+    },
+    {
+     "figure": 58,
+     "paper_m": 6.562,
+     "label": "Rear black block width in side view",
+     "parts": [
+      "rear_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.44219,
+     "difference_m": -1.1198100000000002,
+     "fraction": -0.17065071624504727,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 6.346,
+     "label": "Rear black block height",
+     "parts": [
+      "rear_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 7.02952,
+     "difference_m": 0.6835199999999997,
+     "fraction": 0.10770879294043487,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 53.794,
+     "label": "Rear face of black to rear face of red",
+     "parts": [
+      "rear_low",
+      "red"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 52.85674,
+     "difference_m": -0.9372599999999949,
+     "fraction": -0.017423132691378126,
+     "tolerance_m": 5.3794,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 15.876,
+     "label": "Red to descending branch",
+     "parts": [],
+     "score": false,
+     "note": "No estimate of the upright junction"
+    },
+    {
+     "figure": 58,
+     "paper_m": 44.33,
+     "label": "Red to bottom line",
+     "parts": [
+      "red",
+      "center_low"
+     ],
+     "score": false,
+     "note": "Bottom branch distinct from the room and red height clipped",
+     "movie_m": 45.39231,
+     "difference_m": 1.0623100000000036,
+     "fraction": 0.023963681479810595
+    },
+    {
+     "figure": 59,
+     "paper_m": 288.066,
+     "label": "Long crossbar length",
+     "parts": [
+      "cross"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 276.29936,
+     "difference_m": -11.766639999999995,
+     "fraction": -0.040847028111613295,
+     "tolerance_m": 28.8066,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 7.174,
+     "label": "Long crossbar width in plan",
+     "parts": [
+      "cross"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 6.57036,
+     "difference_m": -0.6036400000000004,
+     "fraction": -0.08414273766378594,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 170.522,
+     "label": "Lead lines inside two landings",
+     "parts": [
+      "shaft"
+     ],
+     "score": false,
+     "note": "Spine length is only a proxy for these endpoints",
+     "movie_m": 172.33959,
+     "difference_m": 1.8175899999999956,
+     "fraction": 0.01065897655434487
+    },
+    {
+     "figure": 59,
+     "paper_m": 19.838,
+     "label": "Left landing width",
+     "parts": [],
+     "score": false,
+     "note": "Separate cap at the stair foot was not fitted"
+    },
+    {
+     "figure": 59,
+     "paper_m": 11.334,
+     "label": "Comb spine width in plan",
+     "parts": [
+      "shaft"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 11.5613,
+     "difference_m": 0.2272999999999996,
+     "fraction": 0.02005470266454911,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 33.376,
+     "label": "Clear center gap of front teeth",
+     "parts": [
+      "north3",
+      "north4"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 31.82845,
+     "difference_m": -1.5475499999999975,
+     "fraction": -0.046367150047938566,
+     "tolerance_m": 3.3376,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 8.918,
+     "label": "Leftmost front tooth width",
+     "parts": [
+      "north1"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 9.27,
+     "difference_m": 0.3520000000000003,
+     "fraction": 0.03947073334828441,
+     "tolerance_m": 3.0,
+     "agrees": true
+    }
+   ],
+   "n": 22,
+   "agree": 20,
+   "long_count": 5,
+   "long_agree": 5
+  },
+  "aspect": {
+   "text": {
+    "apex": 136.83289,
+    "beam_center_m": 52.46267,
+    "beam_low_m": 48.64088,
+    "beam_high_m": 56.28446,
+    "minus_90_m": -37.53733,
+    "relative_error": -0.4170814444444444,
+    "fraction_apex": 0.3834068695033775,
+    "z_if_half": 68.416445,
+    "would_need_base_for_90_m": 395.25247190049606,
+    "would_need_apex_m": 234.73757816748554,
+    "width_90_at_fitted_height": 78.85748708515912,
+    "width_90_at_146_6": 88.95388813096861,
+    "width_81_at_146_6": 103.09849931787177,
+    "min_length_90_percent": 113.4774,
+    "limit_east_west_m_at_146_6": 66.37340451388889,
+    "limit_azimuth_from_east_west_with_tolerance_deg": 24.695947707629927,
+    "limit_east_west_m_movie": 70.93470467947657,
+    "offset_if_origin_near_subterranean_center": 78.32029,
+    "stairs": {
+     "left": {
+      "run": 157.2847567181105,
+      "rise_from_base": 58.58444,
+      "angle_floor_deg": 17.07508,
+      "whole_run_angle_deg": 20.429040557757265,
+      "approx_slope_percent": 37.24737299558942,
+      "rise_required_42deg": 141.61983105538854,
+      "run_required_42deg": 65.06461223825997,
+      "support": {
+       "usable": 13,
+       "held": 6,
+       "span": 137.31396
+      }
+     },
+     "right": {
+      "run": 166.64489112423757,
+      "rise_from_base": 58.56287,
+      "angle_floor_deg": 18.58006,
+      "whole_run_angle_deg": 19.3626550343416,
+      "approx_slope_percent": 35.142313457626514,
+      "rise_required_42deg": 150.0477339298367,
+      "run_required_42deg": 65.04065632631509,
+      "support": {
+       "usable": 15,
+       "held": 7,
+       "span": 153.33052
+      }
+     }
+    }
+   },
+   "read": [
+    {
+     "figure": 57,
+     "paper_m": 126.086,
+     "label": "South connector length",
+     "parts": [
+      "high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 110.95974,
+     "difference_m": -15.126260000000002,
+     "fraction": -0.1199677997557223,
+     "tolerance_m": 12.608600000000001,
+     "agrees": false
+    },
+    {
+     "figure": 57,
+     "paper_m": 5.892,
+     "label": "South connector width in plan",
+     "parts": [
+      "high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.04789,
+     "difference_m": -0.8441100000000006,
+     "fraction": -0.14326374745417525,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 3.542,
+     "label": "Junction at connector",
+     "parts": [],
+     "score": false,
+     "note": "Cannot resolve the ends of the short central line"
+    },
+    {
+     "figure": 57,
+     "paper_m": 2.146,
+     "label": "Blue line width",
+     "parts": [],
+     "score": false,
+     "note": "No isolated fit for that narrow connector"
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.312,
+     "label": "Left rear green block length",
+     "parts": [
+      "green_l_rear"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.77314,
+     "difference_m": -0.5388600000000006,
+     "fraction": -0.08537072243346017,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 4.088,
+     "label": "Right rear green block width",
+     "parts": [
+      "green_r_rear"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 4.04103,
+     "difference_m": -0.046969999999999956,
+     "fraction": -0.01148972602739725,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 28.336,
+     "label": "Orange outside width",
+     "parts": [
+      "orange_l",
+      "orange_r"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 27.53388,
+     "difference_m": -0.8021199999999986,
+     "fraction": -0.02830745341614902,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 2.456,
+     "label": "Left orange rail width",
+     "parts": [
+      "orange_l"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 0.8,
+     "difference_m": -1.656,
+     "fraction": -0.6742671009771987,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 32.192,
+     "label": "Orange outside length",
+     "parts": [
+      "orange_front",
+      "orange_back"
+     ],
+     "score": false,
+     "note": "Transverse rail thickness reached fit limits",
+     "movie_m": 28.526489999999995,
+     "difference_m": -3.6655100000000047,
+     "fraction": -0.1138640034791254
+    },
+    {
+     "figure": 57,
+     "paper_m": 35.63,
+     "label": "Orange junction span",
+     "parts": [
+      "green_l_high",
+      "green_r_high"
+     ],
+     "score": false,
+     "note": "Leader reaches a black extension past the green block",
+     "movie_m": 33.276430000000005,
+     "difference_m": -2.3535699999999977,
+     "fraction": -0.06605585181027217
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.926,
+     "label": "Left green block at junction, length",
+     "parts": [
+      "green_l_high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 3.4679,
+     "difference_m": -3.4581,
+     "fraction": -0.49929252093560494,
+     "tolerance_m": 3.0,
+     "agrees": false
+    },
+    {
+     "figure": 57,
+     "paper_m": 4.172,
+     "label": "Right green block at junction, width",
+     "parts": [
+      "green_r_high"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 3.84071,
+     "difference_m": -0.33128999999999964,
+     "fraction": -0.079407957813998,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 39.832,
+     "label": "Orange to slab",
+     "parts": [
+      "orange_front",
+      "green"
+     ],
+     "score": false,
+     "note": "Front rail thickness reached a fit limit",
+     "movie_m": 38.49140999999999,
+     "difference_m": -1.340590000000013,
+     "fraction": -0.03365610564370388
+    },
+    {
+     "figure": 57,
+     "paper_m": 39.744,
+     "label": "Right orange to slab",
+     "parts": [
+      "orange_front",
+      "green"
+     ],
+     "score": false,
+     "note": "Endpoint at side junction is uncertain",
+     "movie_m": 38.49140999999999,
+     "difference_m": -1.252590000000012,
+     "fraction": -0.03151645531400996
+    },
+    {
+     "figure": 57,
+     "paper_m": 6.46,
+     "label": "Right green block midway, length",
+     "parts": [
+      "green_r_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.15882,
+     "difference_m": -1.3011799999999996,
+     "fraction": -0.2014210526315789,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 22.914,
+     "label": "Broad green slab depth from above",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 21.02157,
+     "difference_m": -1.892430000000001,
+     "fraction": -0.08258837391987435,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 57,
+     "paper_m": 56.772,
+     "label": "Broad green slab width",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 54.13117,
+     "difference_m": -2.640830000000001,
+     "fraction": -0.04651641654336647,
+     "tolerance_m": 5.6772,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 3.178,
+     "label": "Orange height",
+     "parts": [
+      "orange_l"
+     ],
+     "score": false,
+     "note": "Side projection includes rail and end cap",
+     "movie_m": 0.8,
+     "difference_m": -2.378,
+     "fraction": -0.7482693517935809
+    },
+    {
+     "figure": 58,
+     "paper_m": 72.49,
+     "label": "Orange back to green slab",
+     "parts": [
+      "orange_back",
+      "green"
+     ],
+     "score": false,
+     "note": "Back rail thickness reached a fit limit",
+     "movie_m": 67.01789999999998,
+     "difference_m": -5.472100000000012,
+     "fraction": -0.07548765346944424
+    },
+    {
+     "figure": 58,
+     "paper_m": 23.498,
+     "label": "Broad green slab depth from side",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 21.02157,
+     "difference_m": -2.4764300000000006,
+     "fraction": -0.10538896927398078,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 9.43,
+     "label": "Broad green slab vertical thickness",
+     "parts": [
+      "green"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 6.37656,
+     "difference_m": -3.05344,
+     "fraction": -0.32380063626723227,
+     "tolerance_m": 3.0,
+     "agrees": false
+    },
+    {
+     "figure": 58,
+     "paper_m": 39.826,
+     "label": "Horizontal span of gallery",
+     "parts": [
+      "gallery"
+     ],
+     "score": false,
+     "note": "Gallery azimuth and width reached fit limits",
+     "movie_m": 46.97804000000001,
+     "difference_m": 7.152040000000007,
+     "fraction": 0.1795821824938484
+    },
+    {
+     "figure": 58,
+     "paper_m": 43.932,
+     "label": "Yellow connection",
+     "parts": [],
+     "score": false,
+     "note": "No reliable separate fit for the endpoints"
+    },
+    {
+     "figure": 58,
+     "paper_m": 15.372,
+     "label": "Dark blue block length",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the object"
+    },
+    {
+     "figure": 58,
+     "paper_m": 5.742,
+     "label": "Dark blue block height",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the object"
+    },
+    {
+     "figure": 58,
+     "paper_m": 31.344,
+     "label": "Green to dark blue block",
+     "parts": [],
+     "score": false,
+     "note": "No separate fit for the second endpoint"
+    },
+    {
+     "figure": 58,
+     "paper_m": 5.14,
+     "label": "Red block width in side view",
+     "parts": [
+      "red"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 4.1137,
+     "difference_m": -1.0263,
+     "fraction": -0.19966926070038912,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 8.252,
+     "label": "Queen level to red bottom",
+     "parts": [
+      "center_mid",
+      "red"
+     ],
+     "score": false,
+     "note": "Red thickness reached a fit limit. Level ambiguous",
+     "movie_m": 7.86177,
+     "difference_m": -0.39023000000000074,
+     "fraction": -0.04728914202617556
+    },
+    {
+     "figure": 58,
+     "paper_m": 6.562,
+     "label": "Rear black block width in side view",
+     "parts": [
+      "rear_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.96195,
+     "difference_m": -0.6000500000000004,
+     "fraction": -0.09144315757391046,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 6.346,
+     "label": "Rear black block height",
+     "parts": [
+      "rear_low"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 5.73724,
+     "difference_m": -0.6087600000000002,
+     "fraction": -0.09592814371257488,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 53.794,
+     "label": "Rear face of black to rear face of red",
+     "parts": [
+      "rear_low",
+      "red"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 52.65029999999999,
+     "difference_m": -1.1437000000000097,
+     "fraction": -0.02126073539799996,
+     "tolerance_m": 5.3794,
+     "agrees": true
+    },
+    {
+     "figure": 58,
+     "paper_m": 15.876,
+     "label": "Red to descending branch",
+     "parts": [],
+     "score": false,
+     "note": "No estimate of the upright junction"
+    },
+    {
+     "figure": 58,
+     "paper_m": 44.33,
+     "label": "Red to bottom line",
+     "parts": [
+      "red",
+      "center_low"
+     ],
+     "score": false,
+     "note": "Bottom branch distinct from the room and red height clipped",
+     "movie_m": 42.171279999999996,
+     "difference_m": -2.1587200000000024,
+     "fraction": -0.04869659372885185
+    },
+    {
+     "figure": 59,
+     "paper_m": 288.066,
+     "label": "Long crossbar length",
+     "parts": [
+      "cross"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 277.38964,
+     "difference_m": -10.676359999999988,
+     "fraction": -0.03706220102337655,
+     "tolerance_m": 28.8066,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 7.174,
+     "label": "Long crossbar width in plan",
+     "parts": [
+      "cross"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 6.77583,
+     "difference_m": -0.39817000000000036,
+     "fraction": -0.05550181209924733,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 170.522,
+     "label": "Lead lines inside two landings",
+     "parts": [
+      "shaft"
+     ],
+     "score": false,
+     "note": "Spine length is only a proxy for these endpoints",
+     "movie_m": 174.11962,
+     "difference_m": 3.5976200000000063,
+     "fraction": 0.021097688274826748
+    },
+    {
+     "figure": 59,
+     "paper_m": 19.838,
+     "label": "Left landing width",
+     "parts": [],
+     "score": false,
+     "note": "Separate cap at the stair foot was not fitted"
+    },
+    {
+     "figure": 59,
+     "paper_m": 11.334,
+     "label": "Comb spine width in plan",
+     "parts": [
+      "shaft"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 10.60269,
+     "difference_m": -0.7313099999999988,
+     "fraction": -0.06452355743779767,
+     "tolerance_m": 3.0,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 33.376,
+     "label": "Clear center gap of front teeth",
+     "parts": [
+      "north3",
+      "north4"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 31.55097,
+     "difference_m": -1.8250299999999982,
+     "fraction": -0.05468090843720033,
+     "tolerance_m": 3.3376,
+     "agrees": true
+    },
+    {
+     "figure": 59,
+     "paper_m": 8.918,
+     "label": "Leftmost front tooth width",
+     "parts": [
+      "north1"
+     ],
+     "score": true,
+     "note": "",
+     "movie_m": 9.18752,
+     "difference_m": 0.26952,
+     "fraction": 0.0302220228750841,
+     "tolerance_m": 3.0,
+     "agrees": true
+    }
+   ],
+   "n": 22,
+   "agree": 19,
+   "long_count": 5,
+   "long_agree": 4
+  }
+ },
+ "scope": "Post-lock correspondence judgement. Dimensions sharing a shape are dependent. Use the larger of 3 m or 10% of the print. Text is a separate comparison. Take elevation above the nominal base. The width bound assumes the drawing's straight frame sides and a transverse bar."
+}

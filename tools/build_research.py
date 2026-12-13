@@ -182,7 +182,7 @@ def make_report():
     rows={x["id"]:dict(x) for x in tests}
     additions=json.loads((ROOT/"data"/"crosschecks.json").read_text(encoding="utf-8"))
     scene_sets={"none":[],"all":SCENES,"long":LONG,"capella":C,"iceye":SCENES[2:3],
-                "october":C[1:],"september":C[:1],"pulse":C+U[:2]}
+                "october":C[1:],"september":C[:1],"pulse":C+U[:2],"umbra2":U[:2],"umbra13":U[::2]}
     # retain the original scene order even when a new record tests only one stage.
     recent={}
     for entry in additions["tests"]:

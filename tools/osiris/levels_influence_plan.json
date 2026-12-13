@@ -1,0 +1,13 @@
+{
+  "study": "Why does the added motion produce off-target matches?",
+  "basis": "https://github.com/kravtsovd/giza-radar-check/issues/26#issuecomment-7670090015",
+  "known": "The motion at position 60 produces 57/315 and 82/315 matches. In the five-line data, 625 and 325 of 745 tracked series change. Nominal direct and flanking supports reach through position 124 then 92. Some hits also occur after position 111 on the second date. No revised kernel or threshold has been scored.",
+  "rules": [
+    "Measure all overlaps using integer pixel addresses. Direct motion uses the central patch. A flank alone can transmit the intervention into the tracking residual. Verify the exact positions where the displacement changes.",
+    "Measure the width added by requiring eight adjacent positions, smoothing up to two positions in each direction and searching up to ten positions either way. The maximum reach from a changed observation totals 19. A target more than 19 positions from every affected location on every line has no direct information from the intervention under a finite sum kernel.",
+    "Audit the original running uniform filter against explicit finite-kernel convolution in float64 rounded to float32 and against the running result with all empty neighborhoods set to zero. Keep all other settings fixed. Count nonzero outputs with empty support, the percentile changes and the result changes. The comparator uses a percentile over strictly positive values. Numerical zeros can therefore matter even far below the display threshold.",
+    "Under all three implementations recompute all 315 settings, both original triplets, planted control and all three fabricated sets with the three depth rules. Compare the implanted line with the untouched desert at identical thresholds using the untouched desert threshold as reference. Also apply the implanted threshold to the untouched map. Decompose differences into map effects, threshold effects and their interaction. No relabeling of the old decision.",
+    "Report results at the injection center, the strongest locations and positions beyond direct influence. A positive entry over a wide neighborhood will not be interpreted as localization. Treat these analyses as diagnostic even when exact."
+  ],
+  "scope": "Source maps are held fixed. This is not a test of a different group's field data."
+}

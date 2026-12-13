@@ -252,6 +252,180 @@ The second encoding used format 399. It gives the same three winning bins.
 The oblique target changes rank from 10 to 9. The other two ranks stay fixed.
 [Extraction note](https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7669228640).
 
+## Check the new observations
+
+Start with the supplied measurements. This command needs only the standard library.
+
+```sh
+python tools/check_extensions.py
+```
+
+It recounts the [sound](https://github.com/kravtsovd/giza-radar-check/issues/28),
+[Khufu model](https://github.com/kravtsovd/giza-radar-check/issues/29),
+[Osiris locations](https://github.com/kravtsovd/giza-radar-check/issues/26) and
+[Hawara images](https://github.com/kravtsovd/giza-radar-check/issues/27).
+Each section below starts from the repository root. Set WORK to a new absolute folder for each section.
+
+### The audio clock
+
+Download the [WAV](https://www.harmonicsar.com/HarmonicSAR/Sound_1.wav). Set AUDIO to its absolute path.
+The script checks the digest before reading the samples. The reconstructed block stays in memory.
+
+```sh
+C="$PWD/tools/clock"
+mkdir -p "$WORK"
+(
+  cd "$WORK"
+  python "$C/sound.py" "$AUDIO"
+  python "$C/sound_grid.py" "$AUDIO"
+  python "$C/sound_resize.py" "$AUDIO"
+)
+```
+
+Compare [one period](data/evidence/clock/sound_audit.json), [grid peaks](data/evidence/clock/sound_grid.json)
+and [the rounding checks](data/evidence/clock/resize.json).
+This tests one sufficient interpolation model. It cannot tell us when the original values were measured.
+The [source history](data/evidence/clock/sound_provenance.json) includes a 2025 archive check.
+
+The radar comparisons are separate. Use the two public complex Capella products, the pulse index
+and the completed pull.py runs. Set TRACE to their work tree and UMBRA to the two February CPHD files' folder.
+The three variables ROOTDATA, RAW and TRACE match the root, raw and work arguments to pull.py.
+Use this edition throughout. The intermediate records include code hashes.
+
+```sh
+export PYTHONPATH="$PWD/tools/replay"
+python "$C/sound_radar.py" "$TRACE" "$WORK/sound_radar.json"
+python "$C/sound_local.py" "$TRACE" "$WORK/sound_radar.json" "$WORK/sound_local.json"
+python "$C/sound_curve.py" "$TRACE" "$WORK/sound_local.json" "$WORK/sound_curve.json"
+python "$C/sound_footprint.py" --work "$TRACE" --root "$ROOTDATA" --raw "$RAW"
+python "$C/sound_spread.py" "$TRACE" "$WORK/sound_spread.json"
+python "$C/sound_spread_check.py" "$TRACE" "$WORK/sound_curve.json" "$WORK/sound_spread.json" "$WORK/sound_checked.json"
+python "$C/sound_umbra.py" "$TRACE" "$UMBRA" "$WORK/sound_umbra.json"
+python "$C/sound_umbra_check.py" "$TRACE" "$UMBRA" "$WORK/sound_umbra.json" "$WORK/sound_umbra_check.json"
+```
+
+The [finite-pulse comparison](data/evidence/clock/finite_score.json) uses the two published radar waveforms
+as models. The [fixed-delay control](data/evidence/clock/fixed_delays.json) permits changing complex gains.
+Retaining [the full band](data/evidence/clock/full_band.json) leaves a small numerical difference in the model.
+This last calculation has no measured noise. It gives no practical noise threshold.
+
+### Two forms of the same drawing
+
+Set MOVIE to the absolute path of the [authors' clip](https://www.harmonicsar.com/HarmonicSAR/Pyramid/2022-07-09%2016.05.12%281%29.mov).
+Set FIGURES to the folder holding the three native images named in [the still-image procedure](tools/plates/khufu_stills.py).
+Use the [original figure files](https://arxiv.org/src/2208.00811v1).
+We used FFmpeg 9.0.2, OpenCV 4.12.0 and Pillow 11.3.0 alongside NumPy and SciPy.
+Changed image encodings can affect the last digits. Keep those results separate.
+
+```sh
+P="$PWD/tools/plates"
+mkdir -p "$WORK"
+(
+  cd "$WORK"
+  python "$P/khufu_frames.py" "$MOVIE"
+  python "$P/khufu_views.py"
+  python "$P/khufu_camera.py" init
+  python "$P/khufu_camera.py" fit
+  python "$P/khufu_side.py"
+  for m in free center aspect
+  do
+    for s in parts stairs check axis
+    do
+      python "$P/khufu_$s.py" "$m"
+    done
+  done
+  python "$P/khufu_metric.py"
+  python "$P/khufu_stills.py" "$FIGURES"
+  python "$P/khufu_read.py"
+)
+```
+
+The last script scores the **committed** [movie measurements](tools/plates/khufu_metric.json).
+Compare the fresh file from your scratch folder to that input first. Shapes and dimensions in the
+[mapping](tools/plates/khufu_read.json) have shared edges. They are dependent observations.
+An assumed 230.4 m side sets the scale for both views. Agreement would check the drawing only.
+
+### Hawara inputs and spatial controls
+
+Use a new folder. The [fixed lists](data/evidence/plates/catalogue) contain public catalogue entries,
+their query limits and stable asset paths. Terrain-corrected Sentinel-1 frames and optical Sentinel-2
+come from the [Planetary Computer](https://planetarycomputer.microsoft.com/). Original ground-range scenes
+come from [the open Sentinel-1 archive](https://registry.opendata.aws/sentinel-1/).
+The source imagery remains with the providers. These tests read only small windows.
+Our versions were rasterio 1.5.2, pyproj 3.8.0, shapely 2.2.0, PyMuPDF 1.28.0 and OpenCV 4.12.0.
+The network reads also use requests.
+
+```sh
+P="$PWD/tools/plates"
+mkdir -p "$WORK"
+cp data/evidence/plates/catalogue/*.json "$WORK/"
+(
+  cd "$WORK"
+  for part in transfer historic optical
+  do
+    python "$P/hawara_chips.py" "$part"
+    python "$P/hawara_chips.py" "$part" --offline
+  done
+  for b in vv vh
+  do
+    python "$P/hawara_transfer.py" "$b" --sensitivity
+    python "$P/hawara_earlier.py" "$b"
+  done
+  python "$P/hawara_geos.py" transfer_vv.json transfer_vh.json
+  python "$P/hawara_geos.py" historic_vv.json historic_vh.json
+  python "$P/hawara_conditional.py"
+)
+```
+
+For a short read, use `--limit 1` on each chip command before the full run.
+The lists select 204 recent radar chips, 543 older ones and 12 optical chips.
+Each file is checked using its stored pixel digest. The two optical variants share their visible bands.
+[Coverage](data/evidence/plates/transfer_vv.json) is part of the result. An incomplete area cannot cast a vote.
+
+For the printed panels use the [2025 paper](https://journalofscientificexploration.org/index.php/jse/article/download/3579/2493).
+Set PAPER to the local PDF and continue in the same work folder.
+
+```sh
+(
+  cd "$WORK"
+  python - "$PAPER" <<'PY'
+import fitz, sys
+from pathlib import Path
+with fitz.open(sys.argv[1]) as pdf:
+    for ref,key in [(34,'figure7-34'),(53,'figure8-53'),(58,'figure9-58'),(86,'fig86'),(107,'figure14-107')]:
+        Path(key+'.jpeg').write_bytes(pdf.extract_image(ref)['image'])
+PY
+  python "$P/hawara_swaths.py" vv
+  python "$P/hawara_swaths.py" vh
+  python "$P/hawara_matches.py" fit
+  python "$P/hawara_inputs.py"
+  python "$P/hawara_verify_input.py"
+)
+```
+
+File names use the PDF's internal sequence. Image 107 contains the input labeled Figure 15.
+The detector scores [excluded squares](data/evidence/plates/hawara_matches.json). Its second check
+[uses native grid points](data/evidence/plates/hawara_qc.json) and a different high-pass filter.
+The image audit and the shape comparisons answer different questions. None identifies buried depth.
+
+### Tracking a planted location
+
+For [Test P](tools/osiris/levels_plan.json), put the two named Umbra SICD images in SCENES.
+Place the three named JSON inputs from [the pinned runs](https://github.com/Hassanforeman/subsurface-sar-tomo/tree/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/runs)
+in REFERENCE. Use sarpy with the dependencies in the main replay guide.
+
+```sh
+mkdir -p "$WORK"
+python tools/osiris/levels_trace.py --work "$WORK" --scenes "$SCENES"
+python tools/osiris/levels_fit.py --work "$WORK"
+python tools/osiris/levels_grid.py --work "$WORK" --reference "$REFERENCE"
+python tools/osiris/levels_influence.py --work "$WORK" --reference "$REFERENCE"
+```
+
+The [second check](data/evidence/osiris/levels_influence.json) swaps the percentile threshold between two images.
+For the 27 distant positions on 8 March the change in threshold explains every new hit.
+This is a statement about that test and its specific addition. The nearby windows overlap.
+
 ## Limits and other tools
 
 - [The six-scene guide](tools/replay/README.md) gives the native product route. It uses the saved September track for a comparison.
@@ -268,6 +442,7 @@ The oblique target changes rank from 10 to 9. The other two ranks stay fixed.
 - Run builders only on a separate copy. Several rewrite the registers. The library and dataset builders accept --check.
   The older audit script reads live pages. Its answer can change as those pages change.
 - The code list grants no new rights to third-party sources. The [credits](assets/CREDITS.md) cover the supplied public media.
+
 
 
 

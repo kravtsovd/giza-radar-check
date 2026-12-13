@@ -1,0 +1,19 @@
+{
+  "title": "Does equalizing depth tolerances change the Osiris comparison on two Umbra scenes?",
+  "scope": "Independent numerical replay and diagnostic of Foreman Test P. The reported 0/315, control results, code and aggregate counts are known. The impact of the window on actual false matches is still unknown. This is not a new blind test of structures.",
+  "reference": "https://github.com/Hassanforeman/subsurface-sar-tomo/blob/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/src/test_p_fake_targets.py#L261-L268",
+  "method": "https://github.com/Hassanforeman/subsurface-sar-tomo/blob/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/docs/PREREGISTRATION_FAKE_TARGETS_2026-11-12.md",
+  "published": "https://github.com/Hassanforeman/subsurface-sar-tomo/blob/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/docs/RESULTS_FAKE_TARGETS_2026-11-12.md",
+  "run_files": "https://github.com/Hassanforeman/subsurface-sar-tomo/tree/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/runs",
+  "sha256": {
+    "test_p_fake_targets.json": "2a80c71c7b3f17b059e2100bc9738e313413bf6e240753f84d551ce5aa8384a3",
+    "test_p_02-07.json": "04aa684052c97e3c8077149c604a9bc12b10215b04163d14b00e28fd3c3f88d5",
+    "test_p_03-08.json": "10e28cefa89f077af089758db46043d8f425b52ab911bb9970ec7974ba1b0544",
+    "2023-02-07-07-58-27_UMBRA-05_SICD.nitf": "a0a54f0fbb91b97c2b1dda4ba4a795f5dbfecbd9dad9271ffe0c3af5088b8160",
+    "2023-03-08-07-57-53_UMBRA-04_SICD.nitf": "4aa372d7485c999e8a2155cacce942a6671f5c48ada068b003b62bfd1f8f89d4"
+  },
+  "baseline": "Read the same two SICD scenes. Reconstruct the 1,024 pixel square crops, positions, 295 pairs, common subtractions, 175 sample fits, 0.1 axis gate, eight position support rule, three smoothing widths, 21 scales and five lines. Use the same desert, planted and matched noise conditions. Report exposure above threshold and all aggregate counts against the original. Distinguish an exact count match from any close result and report discrepancies. Require the original positive-control comparison at or below 0.05 for each scene before interpreting the result.",
+  "window": "Compare the published outward rounding, literal inclusive distance at most 3 m from the reported depth, and an equal-size window of 13 rows after rounding the depth to the nearest 0.5 m. Preserve the lateral tolerance of ten positions, the 75th percentile and the rule requiring at least one above-threshold cell in each search box. Use exact tenths of a meter to test boundary membership. No other settings change.",
+  "matched": "A second control keeps the two exact depth triplets (10/22/33 and 10/24/33 m) and changes only the position. Use each possible interior position 10..138 once, excluding 105..135 on the causeway for the comparison to position 120. On the implanted line exclude 45..75 for the comparison to position 60. No position exclusions on desert or noise. Compare the share with at least one 3/3 and the configuration counts. Also report which fabricated triples pass in both scenes under each window and whether the same configuration suffices. Even the matched controls can share pixels.",
+  "decision": "The primary quantity is the number of fabricated targets with a 3/3 in at least one setting per scene and background, divided by the original 156/200/200. Report the change under both corrections separately. Re-evaluate the original real and planted ranks under each. Do not pool cases, declare settings independent or use a corrected false-match rate as a probability for the shaft. The outcome only describes this reconstruction."
+}
