@@ -231,6 +231,27 @@ It cannot substitute for the input profiles behind either table in the preprint.
 python tools/plates/pitch_grid.py "$FRAME" --out "$WORK/pitch.json"
 ```
 
+Recompute the three main ranks from [951 row means](tools/plates/pitch_rows.json) with the standard library.
+The second command accepts a different 1920 by 1080 decode and flags it as a separate input.
+
+```sh
+python tools/plates/pitch_rows.py
+python tools/plates/pitch_rows.py --frame "$FRAME"
+```
+
+For readers with access to the video, the capture used yt-dlp 2026.10.26 and FFmpeg 9.0.2.
+Run in a scratch folder. The same segment matched byte for byte on a repeat download.
+Video platforms can change their encodings.
+
+```sh
+yt-dlp --ignore-config --download-sections '*8848-8851' -f 137 -o segment.mp4 'https://www.youtube.com/watch?v=wH792ihvbhk'
+ffmpeg -v error -nostdin -threads 1 -ss 0.8 -i segment.mp4 -frames:v 1 -threads 1 full-8848.png
+```
+
+The second encoding used format 399. It gives the same three winning bins.
+The oblique target changes rank from 10 to 9. The other two ranks stay fixed.
+[Extraction note](https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7669228640).
+
 ## Limits and other tools
 
 - [The six-scene guide](tools/replay/README.md) gives the native product route. It uses the saved September track for a comparison.
@@ -247,6 +268,7 @@ python tools/plates/pitch_grid.py "$FRAME" --out "$WORK/pitch.json"
 - Run builders only on a separate copy. Several rewrite the registers. The library and dataset builders accept --check.
   The older audit script reads live pages. Its answer can change as those pages change.
 - The code list grants no new rights to third-party sources. The [credits](assets/CREDITS.md) cover the supplied public media.
+
 
 
 

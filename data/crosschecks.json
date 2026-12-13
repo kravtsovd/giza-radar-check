@@ -302,8 +302,8 @@
       "ru_metric": "0 из 128 при измеренном среднем",
       "claim": "Do the negative results rule out weak coherent motion?",
       "ru_claim": "Исключает ли отрицательный результат слабое согласованное движение?",
-      "result": "At the median instantaneous amplitude we recovered 382 of 384 moving points. At one tenth that strength we recovered 35. Moving the observed complex mean gave zero of 128, with either focusing method.",
-      "ru_result": "При типичной мгновенной амплитуде нашли 382 из 384 подвижных точек. При вдесятеро меньшей амплитуде нашли 35. При движении измеренного комплексного среднего получили 0 из 128 при обоих способах фокусировки.",
+      "result": "At the median instantaneous amplitude both paths recovered 382 of 384 added motions. At one tenth, geographic focusing recovered 35 and image focusing 36. Moving the measured complex mean gave zero of 128 with either method.",
+      "ru_result": "При типичной мгновенной амплитуде оба метода нашли 382 из 384 заданных движений. При десятой доле фокусировка по координатам дала 35, по пикселю 36. При движении измеренного комплексного среднего обе дали 0 из 128.",
       "decision": "The observations also gave zero expected hits. We lack sensitivity to this weak reference. The complex mean can be small through cancellation. It need not represent one reflector.",
       "ru_decision": "В самих наблюдениях тоже нет ожидаемых попаданий. Чувствительности к такому слабому сигналу недостаточно. Малое среднее может возникнуть из-за взаимного гашения сигналов разных отражателей.",
       "next_test": "Measure a single reflector and its motion independently during a pass.",
@@ -951,8 +951,8 @@
       "ru_claim": "Требуют ли десятые доли метра в таблицах последующей работы столь же точного измерения глубины?",
       "result": "Use 1,200 m between the first and last sample. Divide 1,200 times the row count by the number of gaps between rows and then by the frequency bin. Bins 18, 20, 23 and 26, 18, 14 reproduce both tables after rounding.",
       "ru_result": "Между первой и последней строкой принимаем 1 200 м. Умножаем на число строк, делим на число промежутков и на номер частотного отсчёта. Номера 18, 20, 23 и 26, 18, 14 воспроизводят обе таблицы после округления.",
-      "decision": "With this convention any 298 to 364 rows fit the first table. Any 482 to 632 fit the second. These ranges do not overlap. The paper adopts an effective scale. The calculation cannot identify the original files.",
-      "ru_decision": "При таком соглашении первой таблице подходят 298-364 строки, второй 482-632. Диапазоны не пересекаются. Работа принимает условный масштаб. Восстановить по этим числам исходные файлы нельзя.",
+      "decision": "Assume one row count per table and no zero padding before the transform. Then 298 to 364 rows fit the first table and 482 to 632 fit the second. These are possible grids. The physical scale remains assumed.",
+      "ru_decision": "Пусть число строк общее внутри таблицы и перед преобразованием не добавлены нули. Тогда первой таблице подходят 298-364 строки, второй 482-632. Это возможные сетки. Физический масштаб остаётся принятым условием.",
       "next_test": "Get the row counts, frequency bands and input traces used for each table.",
       "ru_next_test": "Получить число строк, частотные полосы и входные ряды для каждой таблицы.",
       "receipts": [
@@ -1011,8 +1011,8 @@
       "ru_metric": "0 из 270 вариантов дали три совпадения",
       "claim": "Can the rounded spacings be recovered on a related image from the talk?",
       "ru_claim": "Воспроизводятся ли округлённые интервалы на похожем изображении из выступления?",
-      "result": "The locked prediction was 26, 18 and 14 cycles across the three panel heights. The strongest peaks were 13, 13 and 15. The predicted peaks ranked 19th, 10th and 3rd of 19.",
-      "ru_result": "Прогноз составлял 26, 18 и 14 периодов по высоте трёх панелей. Самые сильные пики пришлись на 13, 13 и 15. Предсказанные частоты заняли 19-е, 10-е и 3-е места из 19.",
+      "result": "The prediction was 26, 18 and 14 cycles per panel height. In the main test the strongest peaks were 13, 13 and 15. The predicted peaks ranked 19th, 10th and 3rd of 19.",
+      "ru_result": "Прогноз составлял 26, 18 и 14 периодов по высоте панели. В основном варианте самые сильные пики пришлись на 13, 13 и 15. Предсказанные частоты заняли 19-е, 10-е и 3-е места из 19.",
       "decision": "No joint match survived changes of crop, band, filter or color. The first panel has annotation rings. We cannot equate this slide with the paper's input files. This limits transfer to the screen.",
       "ru_decision": "Совместного совпадения нет при смене обрезки, полосы, фильтра и цвета. На первой панели нанесены овалы. Соответствие кадра исходным файлам статьи не установлено. Вывод ограничен этим слайдом.",
       "next_test": "Repeat with the original inputs and exact processing settings.",
@@ -1020,6 +1020,8 @@
       "receipts": [
         "tools/plates/pitch_grid.py",
         "tools/plates/pitch_grid.json",
+        "tools/plates/pitch_rows.py",
+        "tools/plates/pitch_rows.json",
         "tools/plates/display_pair_plan.json",
         "tools/plates/display.py"
       ],
@@ -1027,7 +1029,8 @@
         "https://github.com/kravtsovd/giza-radar-check/issues/23",
         "https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7668936262",
         "https://www.youtube.com/watch?v=wH792ihvbhk&t=8848s",
-        "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau"
+        "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau",
+        "https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7669228640"
       ]
     },
     {
