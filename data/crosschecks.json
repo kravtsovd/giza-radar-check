@@ -279,8 +279,8 @@
       "ru_result": "Все 80 чисел совпали с печатными записями. Три входа на плане попали на соседние шахты. Все три зачлись как попадания. Без них и спорной траншеи осталось 20 попаданий против 43 у медианы.",
       "decision": "Mean error stayed at 10.88 m against 3.06 m. None of nine overlapping checks rescued the association. The subsets were chosen after scoring. Depth references and present site conditions remain uncertain.",
       "ru_decision": "Средняя ошибка составила 10,88 м против 3,06 м. Связь не подтвердилась ни на одной из девяти пересекающихся выборок. Выборки заданы после вскрытия. Нуль глубины и нынешнее состояние входов требуют проверки.",
-      "next_test": "Recompute at corrected map positions. Compare the result separately from the original forecast.",
-      "ru_next_test": "Повторить измерения в исправленных точках. Сравнить результат отдельно от исходного прогноза.",
+      "next_test": "The next check separates a corrected repeat from the original forecast.",
+      "ru_next_test": "Следующая проверка показывает повтор по исправленным координатам отдельно от исходного прогноза.",
       "receipts": [
         "data/w1-crosscheck.json",
         "data/w2-crosscheck.json",
@@ -295,6 +295,416 @@
         "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
         "reisner",
         "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=97"
+      ]
+    },
+    {
+      "id": "second-retake",
+      "group": "prediction",
+      "stage_ids": [
+        "inputs",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "diagnostic",
+      "title": "What moving three map pins changes",
+      "ru_title": "Что меняет поправка трёх точек на плане",
+      "metric": "One fewer hit on each grid",
+      "ru_metric": "На одно попадание меньше на обеих сетках",
+      "claim": "How much does the score change if we fix the disputed G 6034 locations and keep the depths and scoring rule?",
+      "ru_claim": "Как изменится результат, если поправить координаты G 6034 и сохранить глубины и правило подсчёта?",
+      "result": "The corrected entrances move 1.23 to 1.30 m. Predicted depths at H, K and L change from 0.25, 3.50 and 0.25 m to 3, 4 and 3.5 m. The survey gives 0.50, 0.52 and 0.55 m. K loses its hit.",
+      "ru_result": "Уточнённые входы смещены на 1,23-1,30 м. Для H, K и L прогнозы 0,25, 3,50 и 0,25 м сменились на 3, 4 и 3,5 м. Обмеры дают 0,50, 0,52 и 0,55 м. K вышла за предел допуска.",
+      "decision": "Replacing three entries after the reveal gives 22 and 21 hits out of 80. The blind counts stay 23 and 22. The earlier K position is the corrected L. All 3,600 scores there repeat exactly.",
+      "ru_decision": "Замена после раскрытия ответов дала 22 и 21 попадание из 80. Слепые результаты остаются 23 и 22. Исправленная L совпадает со старой K. Повторились все 3 600 оценок в этой точке.",
+      "next_test": "Survey entrance positions, fill levels and depth references together at a new site.",
+      "ru_next_test": "На новом участке одновременно измерить положение входов, высоту засыпки и отметки отсчёта.",
+      "receipts": [
+        "data/retakes.json",
+        "data/retake_audit.json",
+        "tools/check_retakes.py",
+        "tools/validation/repair_measurement.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663847012",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7664693532",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663955377",
+        "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+        "reisner"
+      ]
+    },
+    {
+      "id": "osiris-injection",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "track",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "preregistered",
+      "title": "A signal with a known answer",
+      "ru_title": "Сигнал с известным ответом",
+      "metric": "No paired pass in 180 trials",
+      "ru_metric": "0 из 180 прошли при обоих интервалах",
+      "claim": "Can the reconstructed image tracker recover an imposed oscillation on top of observed returns?",
+      "ru_claim": "Найдёт ли восстановленный алгоритм заданное колебание на фоне реального отражения?",
+      "result": "We imposed a known oscillation on the X50 image. The fitting stage alone found the target at all 402 starts on ideal traces. At position 139 a bright point on real data gave 238 and 188 hits. The moving local patch gave zero at both spacings.",
+      "ru_result": "В снимок X50 внесли известное колебание. На идеальных рядах подгонка нашла его во всех 402 окнах. В точке 139 яркая цель на реальном фоне дала 238 и 188 попаданий. Колебание самого участка дало два нуля.",
+      "decision": "The rule required 322 starts on both spacings. The shape filter also discarded the ideal single-axis signal. The test exposes a limit of this tracker. The image is already focused and the starts overlap.",
+      "ru_decision": "Порог составлял 322 окна при обоих интервалах. Проверка формы отсекла и идеальное колебание вдоль одной оси. Выявлено ограничение алгоритма. Снимок уже сфокусирован, окна перекрываются.",
+      "next_test": "Check how the tracker responds to shifting a continuous image before cutting out a small patch.",
+      "ru_next_test": "Проверить, как алгоритм измеряет смещение непрерывного изображения до вырезания фрагмента.",
+      "receipts": [
+        "data/injection_totals.json",
+        "data/evidence/osiris/injection/raw139.json",
+        "tools/check_injection.py",
+        "tools/osiris/injection_field.py",
+        "tools/osiris/injection.py",
+        "tools/osiris/injection_plan.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662592434",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7664801359"
+      ]
+    },
+    {
+      "id": "osiris-shift",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "preregistered",
+      "title": "The effect of the patch boundary",
+      "ru_title": "Как граница фрагмента меняет оценку",
+      "metric": "0 of 35 before cropping, 35 after",
+      "ru_metric": "До обрезки 0 из 35, после 35",
+      "claim": "Does the usual calibration on a cropped image test motion across its boundary?",
+      "ru_claim": "Можно ли по сдвигу внутри готового фрагмента судить о движении через его границу?",
+      "result": "A one-pixel shift before cropping returned 0.01085 and 0.00940 pixel at position 139. A periodic shift of the cropped patch passed all 35 checks. Both results repeated across five inputs within the stated tolerance classes.",
+      "ru_result": "Сдвиг на пиксель до обрезки в точке 139 дал 0,01085 и 0,00940 пикселя. Циклический сдвиг готового фрагмента прошёл все 35 проверок. Такое различие в прохождении порога повторилось на пяти наборах.",
+      "decision": "The derivative of the two-stage measurement predicted the response. The worst median error for a tenth-pixel step was 0.000444. The original calibration missed the effect of new samples entering the field.",
+      "ru_decision": "Производная двухэтапной оценки предсказала отклик. При шаге 0,1 пикселя наибольшая медианная ошибка составила 0,000444. Исходная калибровка пропустила влияние отсчётов, входящих через край.",
+      "next_test": "Keep the reference fixed and synthesize the other view beyond the crop.",
+      "ru_next_test": "Оставить эталон неподвижным и восстановить второй ракурс за границей вырезки.",
+      "receipts": [
+        "data/injection_totals.json",
+        "data/evidence/osiris/gain/raw139.json",
+        "tools/check_injection.py",
+        "tools/osiris/gain_test.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7663501175",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7664801766"
+      ]
+    },
+    {
+      "id": "osiris-open",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "preregistered",
+      "title": "Tracking past the crop",
+      "ru_title": "Поиск сдвига за границами фрагмента",
+      "metric": "35 of 35 at 2 Hz",
+      "ru_metric": "При 2 Гц совпали 35 из 35",
+      "claim": "Does a new fit recover an imposed translation of two different radar views?",
+      "ru_claim": "Восстановит ли новая подгонка заданный сдвиг между двумя разными радарными изображениями?",
+      "result": "We aligned the full second view with a fixed reference. At 2 Hz spacing every input passed at both sizes of shift. At 88.57 Hz the one-pixel checks passed at 16 to 30 of 35 centers. The search allowed three pixels either way.",
+      "ru_result": "Полное второе изображение совместили с неподвижным эталоном. При разнесении 2 Гц все серии прошли обе величины сдвига. При 88,57 Гц сдвиг на пиксель прошёл в 16-30 из 35 точек. Диапазон поиска составлял ±3 пикселя.",
+      "decision": "Every miss reached a boundary. At 139 the bright point gave all 402 target labels. At the larger spacing each long window included a boundary value. Difference from a known baseline remains essential.",
+      "ru_decision": "Каждый промах пришёлся на границу. В точке 139 яркая цель дала 402 совпадения. При большем разнесении каждое длинное окно захватило край поиска. Для подсчёта нужен исходный ряд до внесения движения.",
+      "next_test": "Repeat with a wider interval. Keep the support and criteria fixed.",
+      "ru_next_test": "Расширить только интервал поиска и проверить старые внутренние решения.",
+      "receipts": [
+        "data/open_totals.json",
+        "data/evidence/osiris/open/raw139_F.json",
+        "tools/check_open.py",
+        "tools/osiris/open_shift.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7664815872",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665063562"
+      ]
+    },
+    {
+      "id": "osiris-wide",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "A wider displacement search",
+      "ru_title": "Что дал поиск в пределах 16 пикселей",
+      "metric": "402 of 402 on the added point",
+      "ru_metric": "Для добавленной точки 402 из 402",
+      "claim": "Does eliminating clipped estimates restore the oscillation on a real background?",
+      "ru_claim": "Возвращается ли заданное колебание на реальном фоне после устранения краевых решений?",
+      "result": "At ±16 pixels the bright point passed every window on five inputs. Moving the existing patch gave at most 99 of 402 hits. All 31,200 earlier interior values agreed to 0.0001 pixel.",
+      "ru_result": "В пределах ±16 пикселей яркая цель прошла каждое окно на пяти наборах. Движение самого участка дало максимум 99 из 402. Все 31 200 прежних внутренних оценок совпали с точностью до 0,0001 пикселя.",
+      "decision": "The new search works on an added bright reflector. Applying the same phase to a local group of returns still fails. A shift test alone cannot show which point produced a vibration.",
+      "ru_decision": "Расширенный поиск работает для отдельного яркого отражателя. Та же фаза на группе местных отражений порог не прошла. По восстановлению сдвига нельзя установить источник колебания.",
+      "next_test": "Test the same measurement against a stationary arrangement with the same phase history.",
+      "ru_next_test": "Проверить ту же оценку на неподвижных отражателях с такой же историей фазы.",
+      "receipts": [
+        "data/wide_totals.json",
+        "data/evidence/osiris/wide/raw139_F.json",
+        "tools/check_wide.py",
+        "tools/osiris/open_span.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665071026",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665267733"
+      ]
+    },
+    {
+      "id": "osiris-copies",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "track",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "Stationary copies mimic the moving point",
+      "ru_title": "Неподвижные копии повторяют движение",
+      "metric": "No change to a pass decision",
+      "ru_metric": "Итоговые решения совпали",
+      "claim": "Can a good fit identify a moving scatterer from the modeled azimuth response alone?",
+      "ru_claim": "Можно ли определить движение отражателя только по смоделированному отклику вдоль полёта?",
+      "result": "The imposed phase can be written as a sum of shifted stationary copies with fixed complex weights. Truncating at order eight changed seven of 1,207,710 pairs on the first tracker by one rounding step. With the widest search only two of 16,080 window labels changed.",
+      "ru_result": "Заданную фазу можно разложить по сдвинутым неподвижным копиям с постоянными комплексными весами. При восьми порядках у первого алгоритма на шаг округления изменились 7 из 1 207 710 пар. При широком поиске изменились 2 из 16 080 меток.",
+      "decision": "In the one-dimensional model both explanations fit. The copies are mathematical examples. In a real acquisition the motion can change the spacing of side peaks with radio frequency. That provides a separate test.",
+      "ru_decision": "В одномерной модели подходят оба объяснения. Копии служат математическим примером. В реальной съёмке расстояние до бокового пика при колебании может зависеть от радиочастоты. Это даёт отдельную проверку.",
+      "next_test": "Find out if the center of the radio band predicts the two edges on a known drive.",
+      "ru_next_test": "Проверить, можно ли по центру радиополосы предсказать оба края в опыте с известным источником.",
+      "receipts": [
+        "data/injection_totals.json",
+        "data/wide_totals.json",
+        "tools/osiris/injection_field.py",
+        "tools/check_wide.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7664801359",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665267733",
+        "https://dlmf.nist.gov/10.12",
+        "https://doi.org/10.1049/el.2019.4114"
+      ]
+    },
+    {
+      "id": "osiris-band",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "preregistered",
+      "title": "Checking the width of the recorded band",
+      "ru_title": "Проверка ширины записанной полосы",
+      "metric": "6 of 6 follow the predicted slope",
+      "ru_metric": "Наклон совпал на 6 из 6 участков",
+      "claim": "Can the X50 image support a test of motion using radio frequency as a second variable?",
+      "ru_claim": "Позволяет ли снимок X50 проверить движение по зависимости от радиочастоты?",
+      "result": "The change in azimuth bandwidth with radio frequency was 0.9992 to 1.0094 times the simple model prediction. At position 139 the measured span increased from 84,957 to 93,386 Hz between the two outer bins.",
+      "ru_result": "При изменении радиочастоты ширина доплеровской полосы менялась с наклоном от 0,9992 до 1,0094 от расчётного. В точке 139 размах между крайними группами вырос с 84 957 до 93 386 Гц.",
+      "decision": "The sign and size agree. At the 13.25 setting a simple point model predicts about 0.53 m between side-peak locations in the two half-bands. The six image patches overlap. We measured bandwidth, not this displacement.",
+      "ru_decision": "Направление и величина совпали. Для метки 13,25 модель точки предсказывает разницу около 0,53 м в положении бокового пика между половинами полосы. Участки снимка перекрываются. Сам сдвиг ещё предстоит измерить.",
+      "next_test": "Fit the center and test whether the predicted phase at both edges improves.",
+      "ru_next_test": "Подогнать модель по центру и проверить точность предсказания фазы на обоих краях.",
+      "receipts": [
+        "data/evidence/osiris/wide/support.json",
+        "tools/osiris/rf_support.py",
+        "tools/osiris/rf_models.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665264611",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665299207",
+        "https://sar.iceye.com/6.0.6/productFormats/metadata/"
+      ]
+    },
+    {
+      "id": "shaker-range",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "preregistered",
+      "title": "Testing the range model on real drives",
+      "ru_title": "Проверка модели на реальном вибраторе",
+      "metric": "Both drives beat 32 of 32 controls",
+      "ru_metric": "Оба сигнала обошли 32 из 32 контролей",
+      "claim": "Can the radio frequency dependence predict held-out data from a known moving reflector?",
+      "ru_claim": "Помогает ли зависимость от радиочастоты предсказать отложенную часть сигнала известного движущегося отражателя?",
+      "result": "We fitted only the central range frequencies of each Glasgow measurement. The recorded 2 Hz drive beat six alternatives on the outer frequencies. Squared error fell by 1.0035 and 0.3040 percentage points of observed energy relative to the best rival.",
+      "ru_result": "Подгонка использовала центр полосы по дальности. На краях модель реального источника 2 Гц обошла шесть альтернатив. Выигрыш у ближайшего соперника по квадрату ошибки составил 1,0035 и 0,3040 процентного пункта наблюдаемой энергии.",
+      "decision": "Both comparisons passed with one common fitted position per point. These are known bright targets. An earlier rule with a separate position fit did not pass both. The two checks share the same acquisitions.",
+      "ru_decision": "Оба сравнения прошли с одной общей позицией для всех моделей. Здесь использованы известные яркие цели. При раздельной оценке позиции ранее прошёл только один опыт. Съёмки в двух проверках одни и те же.",
+      "next_test": "Test with a new controlled source and an unseen clock.",
+      "ru_next_test": "Повторить на новой съёмке с независимым измерением движения.",
+      "receipts": [
+        "data/rf_totals.json",
+        "data/evidence/osiris/rf/drive2.json",
+        "data/evidence/osiris/rf/drive3.json",
+        "tools/osiris/rf_plan.json",
+        "tools/osiris/rf_fit.py",
+        "tools/check_rf.py"
+      ],
+      "sources": [
+        "driven",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665322444",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665400908"
+      ]
+    },
+    {
+      "id": "osiris-range",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "preregistered",
+      "title": "A high rank at position 145",
+      "ru_title": "Высокое место точки 145",
+      "metric": "32 of 32 after a search, 18 at 139",
+      "ru_metric": "После поиска 32 из 32, в точке 139 лишь 18",
+      "claim": "Does the 13.25 label support physical motion in the frequency test?",
+      "ru_claim": "Подтверждает ли частотная проверка движение на метке 13,25?",
+      "result": "The best of 21 sites beat the best on every shifted line. Its error margin was 0.04133 percentage points. The motion model explained 0.01987% of held-out energy overall. On the upper edge a zero prediction did better.",
+      "ru_result": "Лучшая из 21 точки обошла максимумы всех смещённых линий. Преимущество составило 0,04133 процентного пункта. На отложенной части модель объяснила 0,01987% энергии. На верхнем краю точнее оказалось нулевое предсказание.",
+      "decision": "The original location missed. The new one passed its relative ranking. It was dimmer than the local average. The phase fit reached the largest permitted amplitude. The separate stationary control failed, so motion remains unconfirmed.",
+      "ru_decision": "Исходная точка не прошла. Новая прошла по относительному месту, хотя её мощность ниже среднего по окрестности. Амплитуда фазы упёрлась в верхнюю границу. Контроль на неподвижных целях провалился. Движение остаётся неподтверждённым.",
+      "next_test": "Repeat at the same place from a different orbit with a ground instrument recording the motion.",
+      "ru_next_test": "Повторить с другой орбиты и одновременно записать движение наземным прибором.",
+      "receipts": [
+        "data/rf_totals.json",
+        "data/evidence/osiris/rf/field.json",
+        "tools/osiris/rf_run.py",
+        "tools/osiris/rf_models.py",
+        "tools/check_rf.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665322444",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665400908"
+      ]
+    },
+    {
+      "id": "osiris-false-motion",
+      "group": "measurement",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "preregistered",
+      "title": "Stationary controls set a limit",
+      "ru_title": "Ложное движение в контроле",
+      "metric": "4 false calls against a limit of 1",
+      "ru_metric": "4 ложных срабатывания при допуске 1",
+      "claim": "How often do stationary additions pass the complete motion classifier?",
+      "ru_claim": "Как часто добавленные неподвижные цели проходят проверку движения?",
+      "result": "We added known returns to each of 33 real strips. At 30 dB above local mean power the algorithm called 30 moving points correctly. It also flagged four stationary points and one stationary line. At 10 dB it recovered four moving points.",
+      "ru_result": "В каждую из 33 реальных полос добавили известные отражения. При превышении местного фона на 30 дБ алгоритм верно распознал 30 движущихся точек. За движение он также принял четыре неподвижные точки и одну линию. При 10 дБ нашёл четыре подвижные цели.",
+      "decision": "The 30 dB threshold required 30 correct calls and at most one false call per class. This test failed. The original background can also produce an apparent detection.",
+      "ru_decision": "Требовалось хотя бы 30 правильных ответов и не более одного ложного для каждого класса при 30 дБ. Проверка провалена. В ложные срабатывания мог внести вклад и сам фон.",
+      "next_test": "Use a known quiet scene and simultaneous ground measurements to isolate the background contribution.",
+      "ru_next_test": "Отделить вклад фона с помощью тихого участка и синхронных наземных измерений.",
+      "receipts": [
+        "data/rf_totals.json",
+        "data/evidence/osiris/rf/added.json",
+        "tools/osiris/rf_models.py",
+        "tools/osiris/rf_fit.py",
+        "tools/check_rf.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665322444",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665400908"
+      ]
+    },
+    {
+      "id": "osiris-label-search",
+      "group": "measurement",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "Where 13.25 stands among 98 labels",
+      "ru_title": "Место 13,25 среди 98 меток",
+      "metric": "1st at 145 and 54th at 139",
+      "ru_metric": "В точке 145 первая, в 139 лишь 54-я",
+      "claim": "Does the earlier label stand out when we consider other rates on the same image?",
+      "ru_claim": "Выделяется ли прежняя метка среди других частот на том же снимке?",
+      "result": "The test covered 67,914 combinations of line, location and label. After searching 21 positions, 13.25 ranked third. The strongest margin was at 142 and 10.75. Eight labels beat all shifted lines at their own label.",
+      "ru_result": "Проверили 67 914 сочетаний линии, точки и метки. После поиска по 21 точке метка 13,25 стала третьей. Лучший результат дала точка 142 на 10,75. Восемь меток обошли контрольные линии каждая на своей частоте.",
+      "decision": "At 13.25 the earlier ten-point runs contained position 145 in 54 of 71 windows. Positions 138 to 144 occurred in all 71. The two procedures share an image and do not measure an absolute depth.",
+      "ru_decision": "На метке 13,25 общие серии из десяти точек включали позицию 145 в 54 окнах из 71. Позиции 138-144 входили во все 71. Оба расчёта используют один снимок. Абсолютная глубина не определена.",
+      "next_test": "Keep place and physical frequency fixed on a new pass.",
+      "ru_next_test": "На новом проходе заранее зафиксировать место и физическую частоту.",
+      "receipts": [
+        "data/rf_sensitivity.json",
+        "data/evidence/osiris/rf_more/shared.json",
+        "data/evidence/osiris/rf_more/sweep00.json",
+        "tools/osiris/rf_shared.py",
+        "tools/osiris/rf_sensitivity.py",
+        "tools/check_rf_sensitivity.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665420815",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665539167"
+      ]
+    },
+    {
+      "id": "osiris-frequency-edges",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "Could leakage explain the rank?",
+      "ru_title": "Влияние соседних частот",
+      "metric": "Rank unchanged in two checks",
+      "ru_metric": "Место сохранилось в двух проверках",
+      "claim": "Does the rank persist if training and test frequencies share less information?",
+      "ru_claim": "Сохраняется ли место при меньшем влиянии частот обучения на проверочные частоты?",
+      "result": "Leaving four unused bins between the fit and the test reduced nominal noise correlation from 0.185 to 0.014. Removing the taper reduced it to zero. The two known drives and position 145 still beat 32 controls.",
+      "ru_result": "Пропуск четырёх частот между подгонкой и проверкой снизил расчётную корреляцию шума с 0,185 до 0,014. Без сглаживания краёв она упала до нуля. Два известных источника и точка 145 вновь обошли 32 контроля.",
+      "decision": "Both alternatives missed the stationary controls and kept a negative upper-edge result at 145. Of 49 nearby pixels, five passed the local rule at 13.25. Only one also beat zero at both edges.",
+      "ru_decision": "В обоих вариантах остались ошибки на неподвижных целях и отрицательный результат для верхнего края в точке 145. Среди 49 соседних пикселей пять прошли местный порог на 13,25. Лишь один обошёл нулевой прогноз на обоих краях.",
+      "next_test": "Compare with data that exclude the central Doppler band of the original fit.",
+      "ru_next_test": "Повторить без центральной доплеровской полосы, использованной в исходном расчёте.",
+      "receipts": [
+        "data/rf_sensitivity.json",
+        "data/evidence/osiris/rf_more/diagnostics.json",
+        "tools/check_rf_sensitivity.py",
+        "tools/osiris/rf_sensitivity.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665420815",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7665539167"
       ]
     },
     {

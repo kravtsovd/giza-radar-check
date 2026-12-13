@@ -47,6 +47,7 @@ python tools/check_geography.py
 python tools/check_survey_bounds.py
 python tools/check_calibration.py
 python tools/check_field.py
+python tools/check_retakes.py
 ```
 
 The first check reconstructs 6,240 entries before it reads the answers. It verifies the two sets of 80 predictions.
@@ -59,6 +60,9 @@ The printed depths agree with the 80 entries. Several locations and reference he
 None of these checks independently measures the state of a mouth or the geolocation of a radar pixel.
 For code identities and times see the [survey log](https://github.com/kravtsovd/giza-radar-check/issues/2).
 The labels are now public. Repeating the calculation on these data cannot constitute a new blind trial.
+
+The [map repeat](https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7664693532) changes three coordinates after the answers were known.
+Each grid loses one hit. Those results stay separate from the blind scores.
 
 ## Check the displayed scales
 
@@ -115,6 +119,51 @@ Compare run counts with [common windows](data/evidence/osiris/common_real.json) 
 The labels use the reconstruction scale. No survey datum is fixed by those masks.
 The fine 88.57 Hz run is an extension. Only the other three banks have comparison maps in that archive.
 
+## A known shift and a known drive
+
+These [plans and results](https://github.com/kravtsovd/giza-radar-check/issues/6) all use the same X50 image.
+An addition is a controlled change to that complex image. It is not a surveyed cavity.
+The 402 windows overlap. Each score compares one measurement with its own baseline.
+Run the following checks from the clone root. These need no satellite download.
+
+```sh
+python tools/check_injection.py
+python tools/check_open.py
+python tools/check_wide.py
+python tools/osiris/rf_support.py --record data/evidence/osiris/wide/support.json
+python tools/check_rf.py
+python tools/check_rf_sensitivity.py
+```
+
+The first three checks cover the old tracker, the three-pixel search and the sixteen-pixel search.
+The wider fit found the moving bright point every time. It also found the matching stationary copies.
+The next three cover the bandwidth, 1,056 range fits and 67,914 combinations of place and frequency.
+Both measured drives beat 32 controls. Four stationary additions passed for motion at 30 dB.
+That fails the limit of one. Position 145 wins a relative comparison but misses on one edge against zero.
+
+To repeat the image measurements, keep ICE, MAPS and OUT from the section above.
+The drive download uses selected byte ranges from two public Umbra scenes under [CC BY 4.0](https://registry.opendata.aws/umbra-open-data/).
+The source and edition hashes in a fresh run can differ. Compare the numerical checks too.
+
+```sh
+python tools/osiris/remeasure.py --iceye "$ICE" --work "$OUT/fine" --cases c1 c2 noise --gaps 2 88.57
+python tools/osiris/injection.py --iceye "$ICE" --fine "$OUT/fine" --out "$OUT/injection"
+python tools/osiris/gain_test.py --iceye "$ICE" --fine "$OUT/fine" --inject "$OUT/injection" --out "$OUT/gain"
+python tools/osiris/open_shift.py --iceye "$ICE" --fine "$OUT/fine" --out "$OUT/open"
+python tools/osiris/open_span.py --iceye "$ICE" --fine "$OUT/fine" --out "$OUT/wide"
+python tools/osiris/rf_support.py --iceye "$ICE" --record "$OUT/wide/support.json"
+python tools/shaker/fetch.py --folder "$OUT/drives" --tests 2 3
+python tools/osiris/rf_run.py --iceye "$ICE" --shaker "$OUT/drives" --out "$OUT/rf"
+python tools/osiris/rf_sensitivity.py --iceye "$ICE" --shaker "$OUT/drives" --source "$OUT/rf" --out "$OUT/more"
+cp "$OUT/common.json" "$OUT/fine/common_real.json"
+cp "$OUT/paired.json" "$OUT/fine/paired_real.json"
+python tools/osiris/rf_shared.py --iceye "$ICE" --coarse "$OUT/coarse" --fine "$OUT/fine" --out "$OUT/more/shared.json"
+```
+
+The fit uses a constant amplitude across the retained frequencies. The added signal has a tapered band.
+The trial measures the whole classifier with that mismatch. Each held band shares a scene with its training data.
+See the [physical test](tools/osiris/rf_plan.json) for alternatives, units and thresholds.
+
 ## Limits and other tools
 
 - [The six-scene guide](tools/replay/README.md) gives the native product route. It uses the saved September track for a comparison.
@@ -131,6 +180,7 @@ The fine 88.57 Hz run is an extension. Only the other three banks have compariso
 - Run builders only on a separate copy. Several rewrite the registers. The library and dataset builders accept --check.
   The older audit script reads live pages. Its answer can change as those pages change.
 - The code list grants no new rights to third-party sources. The [credits](assets/CREDITS.md) cover the supplied public media.
+
 
 
 
