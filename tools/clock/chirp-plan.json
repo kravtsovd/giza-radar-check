@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667288924",
+  "prior": "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667163071",
+  "scope": "Before this comparison. The pulse series and the two disjoint frequency bands have already been studied. This follow-up addresses a limitation of freezing motion inside one radar pulse. It cannot change earlier calls or certify the full sensor response.",
+  "hz": [
+    10000,
+    11000,
+    12500,
+    20000,
+    22000,
+    25000,
+    30000,
+    40000
+  ],
+  "model": "Try the ideal stationary phase relation u = (radio frequency - transmit center) / LFM rate. In each saved band average the two harmonic columns times 4 pi RF / c using its own Hann weights and the pulse-specific projected range factor. Compare this signed slope with zero delay and with the opposite slope. The bands use disjoint raw coefficients. Instrument transfer and propagation beyond this simple model are unknown.",
+  "fit": "Form 250 ms blocks and the two original time halves. Estimate two real motion coefficients from just one band and half. Permit a fixed complex carrier in each band and half, given by its sample mean, and remove each block mean. Apply the displacement coefficients unchanged to the other half and other band, using its own carrier. Score fractional reduction in complex residual energy over block means. Repeat in all four directions. Apply the same procedure to pure amplitude variation instead of phase.",
+  "call": "Use the mean of four gains for ranking. Require all four motion gains positive and their mean above those of zero, reverse, the signed amplitude version, all 16 nearby frequencies and at least 31 of 32 spatial controls. Same position and frequency must pass on both dates. Report separate counts by model, both signs and zero, with like-for-like rules. The primary sign follows the positive LFM slope in the metadata. The test is conditional. No claim that a named band limit is a source tone.",
+  "checks": "Add isolated coherent points to the measured complex background, at one and ten times each band's median sample magnitude, initial phase 0.37 for the 0.1 mm sine and reflection phase 0, 90 or 180 degrees. Use nonlinear phase integrated over the frequency window with each of the three time laws, pure amplitude oscillation at the positive slope and a constant. For a sensitivity claim at that brightness require at least 90% correct signed calls and at most 5% positive calls on each of the four alternatives. Report the number per case and per frequency. No tuning on errors."
+}
+

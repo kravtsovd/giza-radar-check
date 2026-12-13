@@ -1,0 +1,19 @@
+{
+  "previous": "https://github.com/kravtsovd/giza-radar-check/issues/22#issuecomment-7667833802",
+  "base": "00153760b401d39b95c6550b0560895e41dd3a6b0e1aca058cfe761b9f4ca502",
+  "path": "8b48ec8d17401ccb464d9c815bc8dd5a988164144b6e00d3edeeccaa9f288ee4",
+  "motivation": "The strong additions and the small mean fraction are known. This is a follow-up on sensitivity, with no change to the calls made on measured data. Use the geographic vacuum path as primary and the original projected pixel as a comparison.",
+  "fraction": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1
+  ],
+  "design": "Hold motion at 0.1 mm peak. Repeat the same inter-band test and five controls at each listed fraction of the median instantaneous magnitude in each lane and center. Keep carrier phases 0, 90 and 180 degrees and the unchanged displacement history. Use the same 16 frequency offsets, 32 neighbors, four predictions, eight candidate frequencies, eight sites and two dates.",
+  "observed": "For an additional calibration use the measured complex mean of each lane and position over the entire pass as the moving point. Add only its modulated component, subtracting the unmodulated point from the addition. Repeat the four alternatives in the same way. The stationary case must reproduce the measured calls, and the median bright check must reproduce the prior controls. Count each site, date and frequency once in this calibration.",
+  "rule": "Count correct positive-lag calls on the positive control and positive-lag errors on each other input separately. Keep the prior 90% sensitivity and 5% error thresholds. Report both aggregated and frequency-specific rates. The minimum tested fraction satisfying the aggregate criteria is a grid result only. Report both paths independently. Use no changes to detection after inspecting the outcomes.",
+  "limit": "The mean is a reference scale. It may contain several signals, drifts or cancellations. These checks cannot set an upper bound on physical motion or prove the presence of a reflector."
+}

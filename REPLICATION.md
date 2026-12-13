@@ -164,6 +164,73 @@ The fit uses a constant amplitude across the retained frequencies. The added sig
 The trial measures the whole classifier with that mismatch. Each held band shares a scene with its training data.
 See the [physical test](tools/osiris/rf_plan.json) for alternatives, units and thresholds.
 
+## Check the added controls before interpreting a peak
+
+Run these from the root of this edition. They never fetch radar or video files.
+
+```sh
+python tools/check_transfer.py
+python tools/check_active.py
+python tools/plates/pitch_grid.py --arithmetic
+```
+
+The [map comparison](https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668067548)
+checks 56 published maps on the same acquisition. Each row in the [recount](tools/check_transfer.py)
+uses the supplied numbers, so it cannot replace a new acquisition.
+To repeat the [offset control](https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668945114),
+run the coarse sweeps and fine registrations on the same strip.
+The fine folder needs 2 and 88.57 Hz for raw, c1, c2 and noise. Preserve each checksum beside its array.
+Use the same realization of phase randomization for the short and long differences.
+
+```sh
+python tools/osiris/closure.py --coarse "$SWEEPS" --new-build --exact --out "$WORK/even.json"
+python tools/osiris/closure_controls.py --fine "$FINE" --coarse "$SWEEPS" --out "$WORK/addition.json"
+```
+
+In the [pulse tests](https://github.com/kravtsovd/giza-radar-check/issues/22),
+the image projection and the three geographic paths use the same measured pulses.
+The signal added to a projected series tests the estimator after projection.
+It cannot identify the unknown instrument response to a moving target.
+[The sensitivity sweep](data/evidence/clock/brightness.json) keeps the phase of each observed mean.
+Its call strings index the codes in that file. A zero code denotes a positive signed call.
+The no-call code is three. Check the number of trials at each strength before comparing rates.
+
+For the [Glasgow check](https://github.com/kravtsovd/giza-radar-check/issues/18),
+save the [thesis PDF](https://iris.unitn.it/handle/11572/491650) as `lotti-thesis.pdf` and the
+[conference PDF](https://strathprints.strath.ac.uk/92689/1/Lotti-etal-EVACES-2025-Vibration-based-Structural-Health-Monitoring.pdf#page=8) as `evaces-bridge.pdf`.
+Keep them in the folder named by SOURCES and supply an empty output folder as WORK.
+The programs check the PDF digests before reading the curves.
+
+```sh
+python tools/shaker/bridge_plots.py --folder "$WORK" --sources "$SOURCES"
+python tools/shaker/bridge_conference.py --folder "$WORK" --sources "$SOURCES"
+python tools/shaker/active_return.py --out "$WORK/first.json"
+python tools/shaker/active_limits.py --out "$WORK/seven.json"
+```
+
+The twelve curve comparisons and the separate test of the satellite file answer different questions.
+The plots disclose how the scores were calculated. The public image identifies the same bridge marks.
+Our extraction failed to recover the published velocity traces.
+The [paired views](https://github.com/kravtsovd/giza-radar-check/issues/20) use other times.
+They lack a matching ground sensor trace. Their added points test sensitivity under mixing.
+
+The [thermal bounds](https://github.com/kravtsovd/giza-radar-check/issues/21) use one elastic return.
+The heating profile, speed and reflection must be shared by both depths.
+The receiver sees a phase change and receives an ideal coherent state.
+A different coupling or a passive vibration is outside these bounds.
+
+For the [pitch check](https://github.com/kravtsovd/giza-radar-check/issues/23) use the original frame
+named by the Khafre channel entry in [the crop record](tools/plates/display_pair_plan.json).
+The PNG digest fixes the decode. NumPy 2.0.2 and SciPy 1.13.1 were used.
+Nearest-color ties can slightly change power ratios.
+A first-match tie rule gave the same three primary ranks.
+The [screen test](tools/plates/pitch_grid.json) compares integer cycles on a related slide.
+It cannot substitute for the input profiles behind either table in the preprint.
+
+```sh
+python tools/plates/pitch_grid.py "$FRAME" --out "$WORK/pitch.json"
+```
+
 ## Limits and other tools
 
 - [The six-scene guide](tools/replay/README.md) gives the native product route. It uses the saved September track for a comparison.
@@ -171,7 +238,7 @@ See the [physical test](tools/osiris/rf_plan.json) for alternatives, units and t
 - The public package does not include raw video, downloaded papers or the full intermediate radar arrays.
   [Screening records](data/media/screening.json) give the coverage. A sample covers only part of a talk.
   [Reviewed passages](data/media/listening.json) link to the original speech.
-  [Separate track checks](data/media/track-audit.json) document three sparse tracks.
+  [Separate track checks](data/media/track-audit.json) document four sparse tracks.
   Their local word totals are excluded from the counts in the library.
   [Public dates](data/media/dates.json) distinguish an event, an upload and a journal notice.
 - Image, survey and geometry scripts may use Pillow, PyMuPDF, opencv-python-headless, PyAV, matplotlib, requests, pyproj and rasterio.
@@ -180,6 +247,7 @@ See the [physical test](tools/osiris/rf_plan.json) for alternatives, units and t
 - Run builders only on a separate copy. Several rewrite the registers. The library and dataset builders accept --check.
   The older audit script reads live pages. Its answer can change as those pages change.
 - The code list grants no new rights to third-party sources. The [credits](assets/CREDITS.md) cover the supplied public media.
+
 
 
 

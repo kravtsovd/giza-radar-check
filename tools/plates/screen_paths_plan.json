@@ -1,0 +1,30 @@
+{
+  "scope": "Two illustration checks on already viewed images. No new physical observations or ground truth are inferred.",
+  "osiris": {
+    "goal": "Are the marked Osiris panels visually independent? Fit the relative image scale and shift on the upper 55 percent of the panel. Keep the lower part, including the dark patch, out of the fit.",
+    "earlier": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2700s",
+    "comparison": "https://www.youtube.com/watch?v=i4dbLZTJjZY&t=4258s",
+    "same_frame": "https://www.youtube.com/watch?v=i4dbLZTJjZY&t=4276s",
+    "earlier_plan": "extension_plan.json",
+    "panel": [
+      1311,
+      600,
+      1584,
+      1018
+    ],
+    "rules": "Use a bounded fit with separate x and y scale and translation, no rotation. Score RGB and green alone. Compare the held region with a vertical flip, a horizontal flip and translations. Locate the lower patch directly in each retained panel, using the same threshold. The screenshot does not establish the scene."
+  },
+  "forepaw": {
+    "goal": "Read the location of the tip of Schoch's red arrow on the slide. Compare it with the 2009 film collar estimate on the earlier survey fit. An arrow is not a survey coordinate.",
+    "map": "https://www.youtube.com/watch?v=a48zIgyWILg&t=2647s",
+    "repeat": [
+      2665,
+      2667,
+      2669,
+      2673
+    ],
+    "grid": "forepaw_overlap.json",
+    "film": "https://www.youtube.com/watch?v=3qGzfZHWbZE&t=146s",
+    "rule": "Fit separate linear west and north grid scales against ticks in the displayed frame. Use the red tip, not the center of the larger black shape. Test red-channel and grid sensitivity. Report disagreement and scale without interpreting the arrow as a measured drilling trajectory."
+  }
+}

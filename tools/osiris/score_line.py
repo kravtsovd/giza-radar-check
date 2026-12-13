@@ -40,15 +40,19 @@ def contrasts(work,source,baseline,kinds=('','_fixed')):
                 result[edit]={}
                 for key in KEYS:
                     v=np.array([row[key]['mean'] for row in rows])
-                    r=v.diagonal()/np.flip(v,axis=1).diagonal()
+                    # when no cell passes, a 0/0 contrast is undefined. Keep zero counts and leave each undefined ratio empty.
+                    if not np.isfinite(v).all() or (v<0).any():raise ValueError('Invalid change magnitude')
+                    denom=np.flip(v,axis=1).diagonal()
+                    r=[float(a/b) if b>0 else None for a,b in zip(v.diagonal(),denom)]
+                    product=float(np.prod(r)) if None not in r else None
                     bypos=np.array([row[key]['positions'] for row in rows])
                     win=bypos[0,:,0]>bypos[0,:,1]
                     win2=bypos[1,:,1]>bypos[1,:,0]
-                    result[edit][key]=dict(matrix=v.tolist(),ratios=r.tolist(),product=float(r.prod()),
+                    result[edit][key]=dict(matrix=v.tolist(),ratios=r,product=product,
                         n_positions_both=int((win&win2).sum()),n_positions_each=[int(win.sum()),int(win2.sum())],
-                        within_bands_rule=bool((r>1).all() and r.prod()>2),
+                        within_bands_rule=bool(product is not None and min(r)>1 and product>2),
                         across_edits_directions=[bool(v[0,0]>v[1,0]),bool(v[1,1]>v[0,1])],details=[row[key] for row in rows])
-                    print(label,edit,key,v.round(7).tolist(),round(r.prod(),3),int((win&win2).sum()),flush=True)
+                    print(label,edit,key,v.round(7).tolist(),round(product,3) if product is not None else None,int((win&win2).sum()),flush=True)
             out['score_change'][label]=result
     out['primary_pass']=all(out['score_change']['recomputed'][t]['open']['within_bands_rule'] for t in ('cut','phase'))
     return out

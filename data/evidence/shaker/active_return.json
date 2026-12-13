@@ -1,0 +1,638 @@
+{
+  "sources": {
+    "itu": "https://www.itu.int/dms_pubrec/itu-r/rec/rs/R-REC-RS.2105-3-202506-I%21%21PDF-E.pdf#page=26",
+    "elastic": "https://doi.org/10.1103/PhysRevB.34.4129",
+    "elastic_review": "https://journals.iucr.org/s/issues/2005/02/00/xj5005/index.html",
+    "radiation_pressure": "https://www.ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/MIT6_013S09_lec14.pdf#page=4",
+    "coherent": "https://doi.org/10.1103/RevModPhys.84.621",
+    "equal_priors": "https://stax.strath.ac.uk/downloads/5138jf61t?locale=en#page=67",
+    "ambient": "https://www.youtube.com/watch?v=fszqQaODIcs&t=1456s",
+    "combined": "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=6006s",
+    "phonons": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=5398s",
+    "motion": "https://www.youtube.com/watch?v=9V5y8-mlGos&t=4380s",
+    "overlap": "https://www.ifi.unicamp.br/~cabrera/teaching/aula%2016%202011s1.pdf#page=7",
+    "dolinar": "https://dspace.mit.edu/bitstream/handle/1721.1/56414/RLE_QPR_111_VII.pdf#page=3"
+  },
+  "limits": [
+    "Example SAR-F6. No measured power or absorption at Giza is assumed.",
+    "Linear homogeneous plane strain at normal incidence. Fixed positive deposited heat profile in the overburden. Its integral is at most one. No diffusion, resonance, focusing, material change or later returns.",
+    "Compare the same known background with vs without one additional displacement echo, for equal prior odds. This excludes passive signals, separate emitters and altered scattering strength.",
+    "Depth pair calculation only changes the return delay. Both cases share a real constant reflection coefficient with absolute value at most one, speed, gain, and an absorption profile supported entirely above both boundaries. The finite pulse train has the stated shape.",
+    "One small round-trip phase modulation per incident mode between common passive linear maps. Each phase is bounded by the stated slope times displacement. Coherent probe. No feedback or multiple passes.",
+    "Apply the complete 60 s transmitted energy as if all photons could probe the full signal. For a generous envelope use the low band edge for photon count and the high edge for phase. Assumed band is strictly limited.",
+    "Single-tone results apply to the steady periodic response. All-profile first-echo bound covers the pulse train, its onset and all its harmonics, including the common time shift. Exponential harmonic uses the optically thick limit.",
+    "The thermal and ideal mirror cases are separate. Direct static heating is common to both hypotheses. The pressure displacement integral neglects restoring forces."
+  ],
+  "radar": {
+    "height_m": 514000.0,
+    "peak_W": 7000.0,
+    "gain_dBi": 47,
+    "center_Hz": 9800000000.0,
+    "bandwidth_Hz": 1200000000.0,
+    "PRF_Hz": 6000.0,
+    "pulse_s": 5e-05,
+    "average_W": 2100.0,
+    "assumed_dwell_s": 60.0,
+    "peak_W_m2": 0.00010567248927393509,
+    "mean_W_m2": 3.170174678218053e-05,
+    "first_harmonic_W_m2": 5.442515888419226e-05,
+    "pulse_J_m2": 5.283624463696755e-09,
+    "total_J_m2": 0.0019021048069308316
+  },
+  "material": {
+    "assumed_alpha_per_K": 2e-05,
+    "assumed_poisson": 0.3,
+    "heat_capacity_J_m3_K": 1000000.0,
+    "gain_m_per_J_m2": 3.714285714285715e-11,
+    "assumed_speed_m_s": 4000.0,
+    "acoustic_Z": 10000000.0
+  },
+  "ideal_readout": {
+    "max_N": 2.0669343764664252e+28,
+    "max_phase_slope_rad_m": 435.9357645659498,
+    "needed": [
+      {
+        "target_correct": 0.55,
+        "necessary_peak_m": 1.5995743923408293e-18,
+        "necessary_mean_absorption_m": 0.815074286696085,
+        "target_gain_over_1cm": 81.50742866960849
+      },
+      {
+        "target_correct": 0.75,
+        "necessary_peak_m": 8.557965961591888e-18,
+        "necessary_mean_absorption_m": 4.360771237095176,
+        "target_gain_over_1cm": 436.07712370951754
+      },
+      {
+        "target_correct": 0.9,
+        "necessary_peak_m": 1.6127442058369498e-17,
+        "necessary_mean_absorption_m": 8.21785057006406,
+        "target_gain_over_1cm": 821.7850570064061
+      },
+      {
+        "target_correct": 0.95,
+        "necessary_peak_m": 2.0561927746307923e-17,
+        "necessary_mean_absorption_m": 10.477473677477665,
+        "target_gain_over_1cm": 1047.7473677477665
+      }
+    ]
+  },
+  "depth_comparison": [
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 648.1,
+      "lag_s": 5e-05,
+      "periods": 0.3,
+      "one_edge_J_m2": 5.283624463696754e-09,
+      "any_fixed_profile": {
+        "peak_m": 1.9624890865159376e-19,
+        "max_phase_rad": 8.555191803826576e-17,
+        "max_squared_separation": 0.0001512816280839612,
+        "max_success_equal_prior": 0.5061495972550136,
+        "max_advantage": 0.006149597255013603
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": false
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 648.5,
+      "lag_s": 0.00025,
+      "periods": 1.5,
+      "one_edge_J_m2": 1.0567248927393508e-08,
+      "any_fixed_profile": {
+        "peak_m": 3.924978173031875e-19,
+        "max_phase_rad": 1.7110383607653152e-16,
+        "max_squared_separation": 0.0006051265123358447,
+        "max_success_equal_prior": 0.5122977991955163,
+        "max_advantage": 0.012297799195516363
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": false
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 649.0,
+      "lag_s": 0.0005,
+      "periods": 3.0,
+      "one_edge_J_m2": 1.5850873391090262e-08,
+      "any_fixed_profile": {
+        "peak_m": 5.887467259547813e-19,
+        "max_phase_rad": 2.5665575411479733e-16,
+        "max_squared_separation": 0.0013615346527556511,
+        "max_success_equal_prior": 0.5184432113863794,
+        "max_advantage": 0.01844321138637935
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": true
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 650.0,
+      "lag_s": 0.001,
+      "periods": 6.0,
+      "one_edge_J_m2": 3.1701746782180525e-08,
+      "any_fixed_profile": {
+        "peak_m": 1.1774934519095626e-18,
+        "max_phase_rad": 5.1331150822959465e-16,
+        "max_squared_separation": 0.005446138611022605,
+        "max_success_equal_prior": 0.5368487967374322,
+        "max_advantage": 0.03684879673743225
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": true
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 651.0,
+      "lag_s": 0.0015,
+      "periods": 9.0,
+      "one_edge_J_m2": 4.755262017327078e-08,
+      "any_fixed_profile": {
+        "peak_m": 1.7662401778643435e-18,
+        "max_phase_rad": 7.699672623443917e-16,
+        "max_squared_separation": 0.012253811874800851,
+        "max_success_equal_prior": 0.5551793431653098,
+        "max_advantage": 0.05517934316530983
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": true
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 653.0,
+      "lag_s": 0.0025,
+      "periods": 15.0,
+      "one_edge_J_m2": 7.925436695545132e-08,
+      "any_fixed_profile": {
+        "peak_m": 2.943733629773907e-18,
+        "max_phase_rad": 1.2832787705739867e-15,
+        "max_squared_separation": 0.03403836631889128,
+        "max_success_equal_prior": 0.5914679977392316,
+        "max_advantage": 0.09146799773923163
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": true
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 658.0,
+      "lag_s": 0.005,
+      "periods": 30.0,
+      "one_edge_J_m2": 1.5850873391090264e-07,
+      "any_fixed_profile": {
+        "peak_m": 5.887467259547814e-18,
+        "max_phase_rad": 2.5665575411479734e-15,
+        "max_squared_separation": 0.13615346527556513,
+        "max_success_equal_prior": 0.6783895374373943,
+        "max_advantage": 0.17838953743739433
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": true
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 668.0,
+      "lag_s": 0.01,
+      "periods": 60.0,
+      "one_edge_J_m2": 3.170174678218053e-07,
+      "any_fixed_profile": {
+        "peak_m": 1.1774934519095628e-17,
+        "max_phase_rad": 5.133115082295947e-15,
+        "max_squared_separation": 0.5446138611022605,
+        "max_success_equal_prior": 0.8240116795577592,
+        "max_advantage": 0.3240116795577592
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": true
+    },
+    {
+      "first_depth_m": 648.0,
+      "other_depth_m": 698.0,
+      "lag_s": 0.025,
+      "periods": 150.0,
+      "one_edge_J_m2": 7.925436695545131e-07,
+      "any_fixed_profile": {
+        "peak_m": 2.9437336297739066e-17,
+        "max_phase_rad": 1.2832787705739866e-14,
+        "max_squared_separation": 3.4038366318891273,
+        "max_success_equal_prior": 0.9916183798644711,
+        "max_advantage": 0.49161837986447104
+      },
+      "with_first_moment_at_most_1cm": {
+        "peak_m": 1.9624890865159378e-20,
+        "max_phase_rad": 8.555191803826577e-18,
+        "max_squared_separation": 1.512816280839612e-06,
+        "max_success_equal_prior": 0.5006149827510861,
+        "max_advantage": 0.0006149827510860852
+      },
+      "steady_train_identical": true
+    }
+  ],
+  "thermal": {
+    "periodic_ac": {
+      "dose_excursion_J_m2": 3.6985371245877276e-09,
+      "any_fixed_profile": {
+        "peak_m": 1.3737423605611562e-19,
+        "max_phase_rad": 5.988634262678604e-17,
+        "max_squared_separation": 7.412799776114098e-05,
+        "max_success_equal_prior": 0.5043048011089074,
+        "max_advantage": 0.0043048011089074165
+      },
+      "first_moment_1cm": {
+        "peak_m": 1.3737423605611564e-20,
+        "max_phase_rad": 5.988634262678604e-18,
+        "max_squared_separation": 7.412799776114099e-07,
+        "max_success_equal_prior": 0.5004304880087945,
+        "max_advantage": 0.00043048800879451777
+      },
+      "measured_against": "zero AC with the same mean, after the turn-on transient. Covers every harmonic together."
+    },
+    "isolated_direct_m": 1.9624890865159378e-19,
+    "sixty_second_direct_m": 7.064960711457376e-14,
+    "scenarios": [
+      {
+        "mean_or_scale_m": 0.001,
+        "all_profiles_first_echo": {
+          "peak_m": 1.9624890865159375e-21,
+          "max_phase_rad": 8.555191803826576e-19,
+          "max_squared_separation": 1.512816280839612e-08,
+          "max_success_equal_prior": 0.500061498298135,
+          "max_advantage": 6.149829813491888e-05
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.9624890865159375e-21,
+          "max_phase_rad": 8.555191803826576e-19,
+          "max_squared_separation": 1.512816280839612e-08,
+          "max_success_equal_prior": 0.500061498298135,
+          "max_advantage": 6.149829813491888e-05
+        },
+        "exponential_train": {
+          "peak_m": 1.9624890865159375e-21,
+          "max_phase_rad": 8.555191803826576e-19,
+          "max_squared_separation": 1.512816280839612e-08,
+          "max_success_equal_prior": 0.500061498298135,
+          "max_advantage": 6.149829813491888e-05
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 1.0106631770947618e-21,
+          "max_phase_rad": 4.405842248254569e-19,
+          "max_squared_separation": 4.012218486174273e-09,
+          "max_success_equal_prior": 0.5000316710375506,
+          "max_advantage": 3.1671037550597094e-05
+        },
+        "direct_harmonic_m": 5.361972807799429e-20
+      },
+      {
+        "mean_or_scale_m": 0.01,
+        "all_profiles_first_echo": {
+          "peak_m": 1.9624890865159378e-20,
+          "max_phase_rad": 8.555191803826577e-18,
+          "max_squared_separation": 1.512816280839612e-06,
+          "max_success_equal_prior": 0.5006149827510861,
+          "max_advantage": 0.0006149827510860852
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.9623999896492504e-20,
+          "max_phase_rad": 8.554803398719579e-18,
+          "max_squared_separation": 1.5126789204519716e-06,
+          "max_success_equal_prior": 0.5006149548309335,
+          "max_advantage": 0.0006149548309334984
+        },
+        "exponential_train": {
+          "peak_m": 1.9623999896492504e-20,
+          "max_phase_rad": 8.554803398719579e-18,
+          "max_squared_separation": 1.5126789204519716e-06,
+          "max_success_equal_prior": 0.5006149548309335,
+          "max_advantage": 0.0006149548309334984
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 1.001853839747014e-20,
+          "max_phase_rad": 4.367439196134471e-18,
+          "max_squared_separation": 3.942579170996244e-07,
+          "max_success_equal_prior": 0.5003139497728061,
+          "max_advantage": 0.00031394977280608995
+        },
+        "direct_harmonic_m": 5.338553131455781e-20
+      },
+      {
+        "mean_or_scale_m": 0.03,
+        "all_profiles_first_echo": {
+          "peak_m": 5.887467259547812e-20,
+          "max_phase_rad": 2.5665575411479726e-17,
+          "max_squared_separation": 1.3615346527556503e-05,
+          "max_success_equal_prior": 0.5018449426711382,
+          "max_advantage": 0.0018449426711382277
+        },
+        "exponential_one_pulse": {
+          "peak_m": 5.677437791698537e-20,
+          "max_phase_rad": 2.4749981844997196e-17,
+          "max_squared_separation": 1.2661246314875254e-05,
+          "max_success_equal_prior": 0.5017791266229272,
+          "max_advantage": 0.001779126622927273
+        },
+        "exponential_train": {
+          "peak_m": 5.677437828514422e-20,
+          "max_phase_rad": 2.4749982005490803e-17,
+          "max_squared_separation": 1.2661246479081363e-05,
+          "max_success_equal_prior": 0.5017791266344641,
+          "max_advantage": 0.0017791266344641156
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 2.807793205846903e-20,
+          "max_phase_rad": 1.2240174779339489e-17,
+          "max_squared_separation": 3.0967199128460273e-06,
+          "max_success_equal_prior": 0.5008798742975582,
+          "max_advantage": 0.0008798742975581608
+        },
+        "direct_harmonic_m": 5.159924153290833e-20
+      },
+      {
+        "mean_or_scale_m": 0.1,
+        "all_profiles_first_echo": {
+          "peak_m": 1.9624890865159378e-19,
+          "max_phase_rad": 8.555191803826577e-17,
+          "max_squared_separation": 0.00015128162808396121,
+          "max_success_equal_prior": 0.5061495972550136,
+          "max_advantage": 0.006149597255013604
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.2405296980634002e-19,
+          "max_phase_rad": 5.4079126239203525e-17,
+          "max_squared_separation": 6.044856847113276e-05,
+          "max_success_equal_prior": 0.5038873751263941,
+          "max_advantage": 0.0038873751263941124
+        },
+        "exponential_train": {
+          "peak_m": 1.2464073785462695e-19,
+          "max_phase_rad": 5.433535535272092e-17,
+          "max_squared_separation": 6.10227410659836e-05,
+          "max_success_equal_prior": 0.5039057931082045,
+          "max_advantage": 0.003905793108204527
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 5.3528147477391067e-20,
+          "max_phase_rad": 2.3334833896355392e-17,
+          "max_squared_separation": 1.1254756826662175e-05,
+          "max_success_equal_prior": 0.5016774007788931,
+          "max_advantage": 0.0016774007788930593
+        },
+        "direct_harmonic_m": 3.902226667736778e-20
+      },
+      {
+        "mean_or_scale_m": 0.1061032953945969,
+        "all_profiles_first_echo": {
+          "peak_m": 2.0822655925527317e-19,
+          "max_phase_rad": 9.077340431188456e-17,
+          "max_squared_separation": 0.000170311484675632,
+          "max_success_equal_prior": 0.5065248942998725,
+          "max_advantage": 0.006524894299872475
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.2708876134410838e-19,
+          "max_phase_rad": 5.5402536344283414e-17,
+          "max_squared_separation": 6.344333188429015e-05,
+          "max_success_equal_prior": 0.5039825029629201,
+          "max_advantage": 0.003982502962920105
+        },
+        "exponential_train": {
+          "peak_m": 1.279367460824358e-19,
+          "max_phase_rad": 5.577220321952644e-17,
+          "max_squared_separation": 6.429279269063979e-05,
+          "max_success_equal_prior": 0.504009074891834,
+          "max_advantage": 0.00400907489183403
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 5.3622109449882276e-20,
+          "max_phase_rad": 2.337579528067347e-17,
+          "max_squared_separation": 1.1294304144197695e-05,
+          "max_success_equal_prior": 0.5016803452296913,
+          "max_advantage": 0.0016803452296912651
+        },
+        "direct_harmonic_m": 3.791655721353901e-20
+      },
+      {
+        "mean_or_scale_m": 0.3,
+        "all_profiles_first_echo": {
+          "peak_m": 5.887467259547812e-19,
+          "max_phase_rad": 2.566557541147973e-16,
+          "max_squared_separation": 0.0013615346527556507,
+          "max_success_equal_prior": 0.5184432113863794,
+          "max_advantage": 0.018443211386379346
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.668912628103743e-19,
+          "max_phase_rad": 7.275387025261738e-17,
+          "max_squared_separation": 0.00010940543337522653,
+          "max_success_equal_prior": 0.5052297095717413,
+          "max_advantage": 0.0052297095717412975
+        },
+        "exponential_train": {
+          "peak_m": 2.1548336342368927e-19,
+          "max_phase_rad": 9.39369047853484e-17,
+          "max_squared_separation": 0.00018238922609322783,
+          "max_success_equal_prior": 0.5067522698811123,
+          "max_advantage": 0.00675226988111231
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 3.371281843561977e-20,
+          "max_phase_rad": 1.4696623280404952e-17,
+          "max_squared_separation": 4.464386769186675e-06,
+          "max_success_equal_prior": 0.5010564535962155,
+          "max_advantage": 0.0010564535962155285
+        },
+        "direct_harmonic_m": 1.7879620202137935e-20
+      },
+      {
+        "mean_or_scale_m": 1.0,
+        "all_profiles_first_echo": {
+          "peak_m": 1.9624890865159375e-18,
+          "max_phase_rad": 8.555191803826576e-16,
+          "max_squared_separation": 0.015128162808396118,
+          "max_success_equal_prior": 0.5612664406903726,
+          "max_advantage": 0.06126644069037257
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.8675552854910773e-19,
+          "max_phase_rad": 8.141341412497335e-17,
+          "max_squared_separation": 0.00013699938684703987,
+          "max_success_equal_prior": 0.5058521364231274,
+          "max_advantage": 0.005852136423127456
+        },
+        "exponential_train": {
+          "peak_m": 6.015895330910493e-19,
+          "max_phase_rad": 2.6225439306291933e-16,
+          "max_squared_separation": 0.0014215830351538242,
+          "max_success_equal_prior": 0.5188452451870044,
+          "max_advantage": 0.01884524518700439
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 1.125228780186572e-20,
+          "max_phase_rad": 4.905274686022443e-18,
+          "max_squared_separation": 4.973399569852886e-07,
+          "max_success_equal_prior": 0.5003526116253443,
+          "max_advantage": 0.0003526116253442988
+        },
+        "direct_harmonic_m": 5.657724575456401e-21
+      },
+      {
+        "mean_or_scale_m": 3.0,
+        "all_profiles_first_echo": {
+          "peak_m": 5.887467259547813e-18,
+          "max_phase_rad": 2.566557541147973e-15,
+          "max_squared_separation": 0.13615346527556507,
+          "max_success_equal_prior": 0.6783895374373943,
+          "max_advantage": 0.1783895374373943
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.9301413505249558e-19,
+          "max_phase_rad": 8.414176453614515e-17,
+          "max_squared_separation": 0.0001463355752275151,
+          "max_success_equal_prior": 0.5060482408330745,
+          "max_advantage": 0.006048240833074555
+        },
+        "exponential_train": {
+          "peak_m": 1.7705600073613075e-18,
+          "max_phase_rad": 7.718504305189453e-16,
+          "max_squared_separation": 0.012313825355970321,
+          "max_success_equal_prior": 0.5553134713347068,
+          "max_advantage": 0.055313471334706744
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 3.7882497044776774e-21,
+          "max_phase_rad": 1.6514335312882097e-18,
+          "max_squared_separation": 5.6370110373325195e-08,
+          "max_success_equal_prior": 0.5001187119505195,
+          "max_advantage": 0.00011871195051945123
+        },
+        "direct_harmonic_m": 1.895309142324697e-21
+      },
+      {
+        "mean_or_scale_m": 10.0,
+        "all_profiles_first_echo": {
+          "peak_m": 1.9624890865159378e-17,
+          "max_phase_rad": 8.555191803826578e-15,
+          "max_squared_separation": 1.5128162808396124,
+          "max_success_equal_prior": 0.9415063112045498,
+          "max_advantage": 0.44150631120454975
+        },
+        "exponential_one_pulse": {
+          "peak_m": 1.95270926762769e-19,
+          "max_phase_rad": 8.512558075582929e-17,
+          "max_squared_separation": 0.00014977759887424585,
+          "max_success_equal_prior": 0.5061189538070177,
+          "max_advantage": 0.006118953807017673
+        },
+        "exponential_train": {
+          "peak_m": 5.888764550037136e-18,
+          "max_phase_rad": 2.5671230764693004e-15,
+          "max_squared_separation": 0.13621347412075605,
+          "max_success_equal_prior": 0.6784262291102274,
+          "max_advantage": 0.17842622911022749
+        },
+        "exponential_first_harmonic": {
+          "peak_m": 1.1377684147923442e-21,
+          "max_phase_rad": 4.959939438014893e-19,
+          "max_squared_separation": 5.0848651001380065e-09,
+          "max_success_equal_prior": 0.5000356541199835,
+          "max_advantage": 3.5654119983566e-05
+        },
+        "direct_harmonic_m": 5.689162287289915e-22
+      }
+    ],
+    "max_first_harmonic_exponential": {
+      "peak_m": 5.3622109449882276e-20,
+      "max_phase_rad": 2.337579528067347e-17,
+      "max_squared_separation": 1.1294304144197695e-05,
+      "max_success_equal_prior": 0.5016803452296913,
+      "max_advantage": 0.0016803452296912651
+    },
+    "optimal_scale_m": 0.1061032953945969,
+    "max_first_harmonic_any_profile": {
+      "peak_m": 1.0724421889976455e-19,
+      "max_phase_rad": 4.675159056134694e-17,
+      "max_squared_separation": 4.517721657679078e-05,
+      "max_success_equal_prior": 0.5033606619921419,
+      "max_advantage": 0.003360661992141929
+    }
+  },
+  "pressure": {
+    "mirror_peak_Pa": 7.049709654399317e-13,
+    "first_echo_tone": {
+      "peak_m": 1.9262288145979045e-24,
+      "max_phase_rad": 8.397120310207006e-22,
+      "max_squared_separation": 1.4574291096266995e-14,
+      "max_success_equal_prior": 0.5000000603620143,
+      "max_advantage": 6.036201433075872e-08
+    },
+    "first_echo_full_integrated_60s": {
+      "peak_m": 2.537895475583754e-18,
+      "max_phase_rad": 1.1063594045370686e-15,
+      "max_squared_separation": 0.025299920246116568,
+      "max_success_equal_prior": 0.5790293605239442,
+      "max_advantage": 0.07902936052394412
+    }
+  },
+  "control": {
+    "perfect_conversion_nonstoring_m": 2.987036113450275e-10,
+    "assumed_impedance": 2000000.0,
+    "resonant_lossless_energy_only_m": 5.173698312538949e-08,
+    "total_mode_mass_kg": 1000,
+    "capture_m2": 1.0,
+    "note": "Total energy alone permits a much larger response with a different coupling mechanism."
+  },
+  "time": {
+    "sample_depth_m": 648.0,
+    "roundtrip_s": 0.324,
+    "roundtrip_pulses": 1944.0,
+    "unmarked_periodic_depth_interval_m": 0.3333333333333333
+  }
+}

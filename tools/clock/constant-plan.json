@@ -1,0 +1,18 @@
+{
+  "origin": "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667107017",
+  "scope": "Diagnostic on the previously inspected pulses and on the ideal response of a fixed coherent point, added to each measured background after range focusing. No changes to the earlier rules.",
+  "hz": [
+    10000,
+    11000,
+    12500,
+    20000,
+    22000,
+    25000,
+    30000,
+    40000
+  ],
+  "fit": "Use the original times and the 250 ms blocks on the 2 long records. Fit a common pair of complex cosine and sine coefficients across the first half, allowing any complex mean per block. Estimate carrier direction from the mean of its fitted levels, weighted by block size. Project the common pair onto the carrier (amplitude) and its quadrature (phase). Predict the entire second half with each fixed projection, allowing only the block means to change. Swap halves. Score the reduction in squared error against those means, divided by the baseline squared error. Use the weaker of the two directional phase gains for ranking.",
+  "rule": "For a candidate both phase gains must be positive and each must exceed four times the corresponding amplitude gain. Require cosine of the two fitted phase pairs at least 0.8, a strict win over the same 16 detunings and at least 31 of 32 sites. Count only the same site and line on both dates. No global search. No false alarm probability.",
+  "controls": "For each of eight sites by date and line add a point of amplitude 1 and 10 times the measured median magnitude. Use carrier phases 0, pi/2 and pi. Initial motion phase 0.37. Try pure phase of peak k times 0.1 mm, a stationary return, a real sine amplitude change of the same fraction, and one positive rotating complex line added to the same carrier, with the same peak quadrature component. Keep detuned fits and all actual neighbors unchanged in definition. Report the full rule for each and the ability to recover an imposed displacement within 25% and direction cosine at least 0.8. For the physical interpretation require at least 90% rule recovery at the tested brightness and no more than 5% calls on each alternative at that brightness. A null constrains only that ideal point test."
+}
+

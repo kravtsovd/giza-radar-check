@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7666713767",
+  "motivation": "The .30 s aperture results are known. The 22:33 view-aligned pair peaks at 1.660 and 1.650 Hz. A moving sinusoid and the frequency response of the moving average followed by differencing can both give a peak there. The other aperture widths have not been scored for these data.",
+  "template": "A rectangular average of small displacements around one constant return gives a sinc in frequency. Differencing its phase adds a sine. For broad flat displacement power the expected power is proportional to [sinc(f W) sin(pi f dt)]^2 with normalized sinc, dt=.10 s. Use the peak over .25 to 3.10 Hz at .005 Hz steps as the filter prediction. This proxy is exact only for the linearized uniform average, without sampling aliases. Compare to a peak fixed at 1.655 Hz.",
+  "width_ms": [
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500
+  ],
+  "scope": "Use the frozen 226 sites, shifts and brightness controls on the two May 20 long pairs with the same polar transform. Drop two centers at each end for every width, including .30 s. Use the equal-view schedules for the 22:33 primary comparison. Also report the UTC version, the other pair and both single passes. Score the peak of median explained variance across positions. Use .25 to 3.10 Hz at .005 Hz steps.",
+  "decision": "Exclude .30 s when counting. On both 22:33 views separately, require at least five of six peaks to prefer one model by absolute frequency error, at least four of six to be within one inverse time span of that model and mean absolute error below half that of the other. Ties do not count. Otherwise leave the origin unresolved. Report both control banks with the same search. No change to the primary motion test.",
+  "positive": "On the actual two 22:33 polar grids process one isolated moving point at 1.655 Hz and peak speed 1 mm/s through every mask. Require the fixed-frequency rule to pass for both. Report amplitude loss. A positive result in this model sets no bound on weaker motion amid other returns."
+}

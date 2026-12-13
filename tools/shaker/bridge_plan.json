@@ -1,0 +1,116 @@
+{
+  "source": "https://github.com/kravtsovd/giza-radar-check/issues/18",
+  "purpose": "Can measured image motion reproduce published waveforms and locate a known vibration on the Glasgow bridge? This is a positive control. All published curves, plot scores and image texture are known. No new radar velocity traces have been read.",
+  "scene": "Umbra-04, 20 May 2024, 21:40:41 UTC",
+  "sites_sha256": "42ac1ab07884e787c1017b91768edee7b12f75ce1e985ea636b4a13c257672af",
+  "swath_sha256": "3034177058192b49aa416a0fcb5d711df42663055004e601463b5c585aca52bb",
+  "coordinates": "Read bridge_sites.json. The integer array addresses are zero based. Add the common shift in pixels to the sites and all comparison positions. T1 to T10 follow the ten vector marks in order of increasing range coordinate. Conference E1 to E4 are nominal. B means brightest within a 2.5 figure-pixel ellipse. Use the first set even if a variant works better.",
+  "source_limits": "Original windows, exact crop, matching function and accelerometer data are unavailable. The authors selected consistent reflectors with vibration signatures. This is a check of the reconstruction, not an unbiased bridge survey.",
+  "groups": {
+    "thesis": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10"
+    ],
+    "featured": [
+      "T2",
+      "T6",
+      "T9"
+    ],
+    "other": [
+      "T1",
+      "T3",
+      "T4",
+      "T5",
+      "T7",
+      "T8",
+      "T10"
+    ],
+    "conference": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "bright": [
+      "E1B",
+      "E2B",
+      "E3B",
+      "E4B"
+    ]
+  },
+  "controls": [
+    "shifted",
+    "matches",
+    "remote"
+  ],
+  "definitions": {
+    "shifted": "Same offset for the whole strip at each of 32 azimuth shifts from 160 to 1600 pixels in steps of 96 on either side.",
+    "matches": "Near each shifted location, minimize log-amplitude squared errors at the center and over the seven-pixel patch RMS. The search extends eight rows and 39 columns in each direction.",
+    "remote": "Outside columns 17380 through 17999 and within rows 12855 through 13509, jointly match both brightnesses. Greedily allocate 32 sites per anchor in order of descending anchor RMS. Exclude the neighborhood within nine rows and 24 columns of a chosen control. The samples can differ in material, motion, geometry and spatial correlation. Treat ranks as descriptive.",
+    "roles": "The 10 thesis sites and 3 featured examples determine primary outcomes. The 7 less prominent sites test generalization within the same selected sample. The 4 EVACES sites and brightest variants are diagnostic. No results on this image are physically independent replications."
+  },
+  "primary": {
+    "data": "Use all 35200 azimuth samples of the 768-row slice. Apply the registered shift by a periodic fractional translation in two spatial dimensions before cutting the windows. No taper for these measurements.",
+    "geometry": "Azimuth FFT. Use the middle 28160 bins in half-open order [-14080,14080). Higher bins correspond to earlier times. Select 31 windows of round(0.0414 times 28160) bins distributed from the first to last possible start, with equal spacing and rounding to nearest, ties to even. Invert on the same grid.",
+    "spot": "Use the amplitude over a patch of one row and seven columns centered on the marker. Reference window index 15 counting from zero. Circular cross-correlation via FFT. Take the integer maximum and maximize the continuous Fourier interpolant on tenths within one pixel. Apply one quadratic refinement using adjacent tenths. Reduce modulo seven to [-3.5,3.5). Multiply shift by -1.95 mm/s per pixel as in the journal. Remove the mean. Do not optimize lag, gain or sign.",
+    "timing": "Use plotted dot centers for direct comparison. For physical alternatives use the time assigned to each frequency by the inverse polar-angle polynomial at the center range frequency. Compare equal spacing on the processed aperture (7.663840 s), 7.50 s, and 9.252 s. Preserve the frequency direction on the array. Report any reversal separately.",
+    "waveform": "Use the 31 original dots of each of the three thesis plots. A match requires each correlation >= 0.95 and root mean square residual relative to the RMS of the demeaned reference <= 0.10. Record errors against both the radar and the common-time ground trace where possible. No correlation for a constant, which fails.",
+    "localization": "Fixed frequency 1.771 Hz from the EVACES reference. Regress the velocity on an intercept and sine and cosine. Score reduction in squared error versus the intercept alone divided by the initial error. Give constants zero. Sweep 0.250 to 2.050 Hz inclusive, step 0.005. Count maxima within 1/7.5 Hz of 1.771. In ties take the lower frequency.",
+    "decision": "Require at least six of ten peaks in the interval, including at least four of the seven non-featured locations. At 1.771 Hz the median fraction over ten must strictly exceed at least 31 of 32 group medians for EACH of the three control sets. A pass on one comparison is insufficient. Rank the median maximum over the sweep against the same search on the controls as a diagnostic."
+  },
+  "diagnostics": {
+    "search": "Select an implementation only by normalized velocity error on T2. Lock it before comparing T6 and T9. Report primary outcomes first. The same waveform criterion applies on the two transfers. This is reverse engineering on known curves. A transfer win would concern implementation, not general physical validity.",
+    "grids": [
+      "native",
+      "crop4400",
+      "figure8800",
+      "figure800"
+    ],
+    "support": [
+      "occupied",
+      "full"
+    ],
+    "windows": [
+      "fraction",
+      "overlap",
+      "time_step"
+    ],
+    "offsets": [
+      "registered",
+      "nearest"
+    ],
+    "signs": [
+      "minus",
+      "plus"
+    ],
+    "direction": [
+      "chronological",
+      "reversed"
+    ],
+    "intensity": [
+      "amplitude",
+      "intensity"
+    ],
+    "correlation": [
+      "circular",
+      "linear",
+      "linear_zero_mean"
+    ],
+    "precision": [
+      "tenths",
+      "quadratic"
+    ],
+    "implementation": "native is 35200 bins. crop4400 covers columns 15400:19800. figure8800 starts at the inferred origin of original column 1 (13309). figure800 starts at column 4001 of that frame (17309). Full uses every bin, occupied uses central 80 percent. Width by fraction is 4.14 percent. Overlap width uses 1 / (31 - 30 times 0.24). Time step uses the same width as fraction but advances by the rounded width times (1 - 0.24) starting at the high end in chronological order. Round starts once. No translational refit, time lag, free amplitude factor, smoothing or band-pass. Break ties by order above.",
+    "position": "Also test nominal pixel plus range offsets -1,0,1 and azimuth offsets -3 through 3 using the primary estimator. This checks patch-placement sensitivity only.",
+    "conference": "Retain the nominal and brightest positions. Use Table 2 counts 36,34,36,35. Use the same registration conventions as primary with earlier middle window if even. Report fractional widths 0.271/9.252 and 0.271/7.50, and the widths implied by N and printed overlap. Compare both printed sign and chronological physical sign. Use the published dot times and Hamming-weighted radar spectrum as recovered from the figure. The printed fraction 0.375 cannot yield those sample counts and overlap.",
+    "future": "Physical two-dimensional windowing, phase methods, or further estimator searches will be exploratory unless a separate protocol is recorded."
+  }
+}

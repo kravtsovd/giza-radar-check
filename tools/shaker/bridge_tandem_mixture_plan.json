@@ -1,0 +1,20 @@
+{
+  "base": "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7666603524",
+  "prior": "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7666713767",
+  "control": "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7666626354",
+  "what": "Does a simultaneous 1 mm/s oscillation in a mixed return pass the same two-satellite decision? Both measured failures and the clean point response are already known. This is a sensitivity calculation.",
+  "design": "Use both long pairs. Evaluate an isolated 1.771 Hz point at every retained frequency bin in every original 0.1 s step window. Keep the two time maps, data, controls, dates, sites, rankings and primary phase-velocity decision fixed. Add that point to the measured complex history at each nominal deck location. Treat each site as a separate experiment. Keep all comparison sites unchanged. The moving point has synchronized radial velocity with 1 mm/s peak, cosine at the common time origin of each pair. The alternative is the same point at rest.",
+  "scale": "Take the median sample magnitude for each location on each spacecraft. For the second use the simultaneous schedule for this scale, identical in both time comparisons. Multiply by each amplitude factor. Use the full cross of eight constant reflection phases separated by 45 degrees on each spacecraft, starting at zero. Each phase pair is fixed over sites and time. Count separate successes on the two long pairs, joint successes and stationary false calls. Do not assume independent trials.",
+  "factor": [
+    0,
+    0.1,
+    0.3,
+    1,
+    3,
+    10,
+    30,
+    100
+  ],
+  "criterion": "Require at least 90 percent joint correct calls and at most 5 percent joint stationary false calls. Report the first qualifying amplitude on this grid, if any. Also report the median correlations and margins. Confirm zero against the original records and the isolated moving response against the earlier calibration.",
+  "limits": "Mixing is linear before the phase statistic. We add the exact centered point response after the linear aperture average, with independent single-location trials. No physical measurements of these bridge motions were supplied. A coherent stable point is a special case. This does not establish a Giza amplitude."
+}
