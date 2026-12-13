@@ -15,6 +15,23 @@
       "ru_test": "Сверить файлы по идентификаторам и SHA-256. Взять координаты из наземной съёмки до анализа яркости.",
       "ru": "Установить источник измерений",
       "related": [
+        "giza-tandem",
+        "thermal-echo",
+        "thermal-clock",
+        "pulse-weak",
+        "pulse-ground",
+        "pulse-delay",
+        "pulse-vector",
+        "pulse-gap",
+        "pulse-samples",
+        "bridge-locations",
+        "bridge-pairs",
+        "khafre-reading",
+        "causeway-photos",
+        "osiris-screen",
+        "sphinx-arrow",
+        "sphinx-cores",
+        "analyst-settings",
         "second-grid",
         "second-neighbors",
         "second-positions",
@@ -115,6 +132,20 @@
       "ru_test": "Построить 193 изображения из половины полосы. Сравнить соседние, со сдвигом на восемь шагов и с постоянным опорным.",
       "ru": "Разделить апертуру",
       "related": [
+        "giza-tandem",
+        "pulse-ground",
+        "pulse-delay",
+        "pulse-gap",
+        "pulse-samples",
+        "bridge-targets",
+        "bridge-transfer",
+        "bridge-rows",
+        "bridge-angle",
+        "bridge-static",
+        "bridge-pairs",
+        "bridge-window",
+        "bridge-mixture",
+        "analyst-settings",
         "second-grid",
         "osiris-injection",
         "osiris-shift",
@@ -184,6 +215,27 @@
       "ru_test": "Совместить комплексные фрагменты, уточнить максимум и вычесть общий сдвиг по 32 опорным точкам.",
       "ru": "Измерить видимые сдвиги",
       "related": [
+        "osiris-shuffle",
+        "osiris-even",
+        "osiris-both-controls",
+        "campbell-controls",
+        "pulse-weak",
+        "pulse-ground",
+        "pulse-delay",
+        "pulse-constant",
+        "pulse-vector",
+        "pulse-neighbor",
+        "bridge-scores",
+        "bridge-labels",
+        "bridge-targets",
+        "bridge-transfer",
+        "bridge-rows",
+        "bridge-angle",
+        "bridge-static",
+        "bridge-pairs",
+        "bridge-window",
+        "bridge-mixture",
+        "analyst-settings",
         "second-grid",
         "osiris-injection",
         "osiris-shift",
@@ -310,6 +362,12 @@
       "ru_test": "Сравнить комплексную корреляцию с поправкой на шум и без неё. Выбрать правило только по камере царя в сентябре.",
       "ru": "Рассчитать отклик",
       "related": [
+        "osiris-both-controls",
+        "campbell-controls",
+        "pitch-grid",
+        "pitch-render",
+        "pitch-transfer",
+        "analyst-settings",
         "second-depth",
         "second-retake",
         "osiris-injection",
@@ -473,6 +531,40 @@
       "ru_test": "Зафиксировать координаты, глубину, погрешность и критерий неудачи до вскрытия плана. Включить проверенные участки сплошной породы.",
       "ru": "Проверить за пределами калибровки",
       "related": [
+        "osiris-shuffle",
+        "osiris-even",
+        "osiris-both-controls",
+        "campbell-controls",
+        "giza-tandem",
+        "thermal-echo",
+        "thermal-clock",
+        "pulse-weak",
+        "pulse-ground",
+        "pulse-delay",
+        "pulse-constant",
+        "pulse-vector",
+        "pulse-gap",
+        "pulse-samples",
+        "pulse-neighbor",
+        "bridge-locations",
+        "bridge-scores",
+        "bridge-labels",
+        "bridge-targets",
+        "bridge-transfer",
+        "bridge-rows",
+        "bridge-angle",
+        "bridge-static",
+        "bridge-pairs",
+        "bridge-window",
+        "bridge-mixture",
+        "pitch-grid",
+        "pitch-render",
+        "pitch-transfer",
+        "khafre-reading",
+        "causeway-photos",
+        "osiris-screen",
+        "sphinx-arrow",
+        "sphinx-cores",
         "second-depth",
         "second-association",
         "second-grid",
@@ -659,6 +751,1410 @@
     }
   ],
   "tests": [
+    {
+      "id": "osiris-shuffle",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Does the displacement check need a moving object?",
+      "ru_title": "Нужно ли движение для согласия сдвигов?",
+      "metric": "149 of 149 pass after phase scrambling",
+      "ru_metric": "149 из 149 прошли после перемешивания фаз",
+      "claim": "If 2 Hz steps predict 88.57 Hz differences, does that establish motion?",
+      "ru_claim": "Доказывает ли предсказание разности на 88,57 Гц по шагам 2 Гц физическое движение?",
+      "result": "We kept the two-dimensional spectrum magnitudes and replaced their phases. The sums of small steps passed at every point on both grids. Fine median error after correction was 0.135 for shuffled phases and 0.200 for the scene.",
+      "ru_result": "Сохранили амплитуды двумерного спектра и заменили фазы случайными. Суммы малых шагов прошли во всех точках на обеих сетках. На точной сетке после поправки медианная ошибка равна 0,135 при случайных фазах и 0,200 на снимке.",
+      "decision": "A field with randomized phases also passes. Agreement alone cannot identify a moving source. One fixed random draw gives a counterexample. It cannot estimate the false alarm rate.",
+      "ru_decision": "Поле со случайными фазами тоже проходит. Само согласие не выявляет движущийся источник. Одного примера достаточно для этого вывода. Частоту ложных срабатываний он не измеряет.",
+      "next_test": "Test for a measured motion shared by independent receivers.",
+      "ru_next_test": "Проверить, видят ли два независимых приёмника одно измеренное движение.",
+      "receipts": [
+        "tools/osiris/closure_controls.py",
+        "tools/osiris/closure.py",
+        "tools/osiris/x50.py",
+        "data/evidence/osiris/closure/controls.json",
+        "data/evidence/osiris/closure/base.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668945114",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668956102",
+        "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#pozzo-fine",
+        "tools/osiris/closure.py",
+        "tools/osiris/x50.py",
+        "data/evidence/osiris/closure/controls.json",
+        "data/evidence/osiris/closure/base.json"
+      ],
+      "scene_ids": [
+        "iceye-20250602"
+      ],
+      "ru": "Нужно ли движение для согласия сдвигов?",
+      "url": "tools/osiris/closure_controls.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "osiris-even",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Can short steps predict larger ones without interpolation?",
+      "ru_title": "Складываются ли малые шаги без интерполяции?",
+      "metric": "13 of 13 separations pass",
+      "ru_metric": "Прошли все 13 интервалов",
+      "claim": "Does the addition rule depend on blending 88 and 90 Hz?",
+      "ru_claim": "Зависит ли согласие от смешивания 88 и 90 Гц?",
+      "result": "We summed measured 2 Hz offsets over 1,611 shared centers. All 149 sites passed through 60 Hz. At 80 Hz, 148 passed before reference removal and 146 after. Both marked peaks passed throughout.",
+      "ru_result": "Сложили сдвиги с шагом 2 Гц по 1 611 общим центрам. До 60 Гц прошли все 149 точек. На 80 Гц прошли 148 до вычитания опоры и 146 после. Оба выделенных пика прошли на всех интервалах.",
+      "decision": "Even gaps need no blending. The rule works well on this image. It contains no depth parameter.",
+      "ru_decision": "Для чётных интервалов смешивание не требуется. На этом снимке правило работает. Глубина в формулу не входит.",
+      "next_test": "Compare with the phase randomization and a separate clock.",
+      "ru_next_test": "Сопоставить со случайными фазами и отсчётами по независимым часам.",
+      "receipts": [
+        "tools/osiris/closure.py",
+        "tools/osiris/closure_plan.json",
+        "data/evidence/osiris/closure/exact.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668945114",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668956102",
+        "tools/osiris/closure_plan.json",
+        "data/evidence/osiris/closure/exact.json"
+      ],
+      "scene_ids": [
+        "iceye-20250602"
+      ],
+      "ru": "Складываются ли малые шаги без интерполяции?",
+      "url": "tools/osiris/closure.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "osiris-both-controls",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "focus",
+        "validate"
+      ],
+      "design": "replication",
+      "title": "The published maps of the Osiris Shaft",
+      "ru_title": "Опубликованные карты шахты Осириса",
+      "metric": "312,816 of 312,816 cell decisions agree",
+      "ru_metric": "Совпали 312 816 из 312 816 решений",
+      "claim": "Can another calculation reproduce the December control maps from the complex satellite image?",
+      "ru_claim": "Можно ли независимо получить декабрьские контрольные карты из комплексного снимка?",
+      "result": "We rebuilt 56 maps at two frequency separations and two minimum run lengths. Every cell agreed with the archive. Only the real line at 88.57 Hz passed the ten-point rule. Its peak label was 13.25 m.",
+      "ru_result": "Восстановили 56 карт при двух разносах по частоте и двух минимальных длинах ряда. Совпала каждая ячейка. При пороге десять точек прошла только реальная линия на 88,57 Гц. Отметка пика равна 13,25 м.",
+      "decision": "The numerical result holds. At five points both real maps pass, along with one phase-randomized map. The depth label still depends on the model.",
+      "ru_decision": "Численный результат подтверждён. При пяти точках проходят обе реальные карты и одна карта со случайными фазами. Значение глубины по-прежнему зависит от модели.",
+      "next_test": "Predict the peak and height on an unseen pass using fixed settings.",
+      "ru_next_test": "Заранее предсказать положение и высоту пика на новом пролёте с теми же настройками.",
+      "receipts": [
+        "tools/osiris/precision_map.py",
+        "tools/osiris/precision.py",
+        "data/evidence/osiris/coherence_AB.json",
+        "data/evidence/osiris/common_control_A.json",
+        "data/evidence/osiris/common_control_B.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668067548",
+        "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip",
+        "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#pozzo-fine",
+        "tools/osiris/precision.py",
+        "data/evidence/osiris/coherence_AB.json",
+        "data/evidence/osiris/common_control_A.json",
+        "data/evidence/osiris/common_control_B.json"
+      ],
+      "scene_ids": [
+        "iceye-20250602"
+      ],
+      "ru": "Опубликованные карты шахты Осириса",
+      "url": "tools/osiris/precision_map.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "campbell-controls",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "focus",
+        "validate"
+      ],
+      "design": "replication",
+      "title": "Campbell's tomb and its control lines",
+      "ru_title": "Гробница Кэмпбелла и соседние линии",
+      "metric": "34 controls and 2 centers agree",
+      "ru_metric": "Совпали 34 контроля и 2 центра",
+      "claim": "Would lowering the minimum from ten points to five recover this known site?",
+      "ru_claim": "Помогает ли снижение порога с десяти до пяти точек обнаружить известный объект?",
+      "result": "We repeated six parallel lines, ten reorderings and one phase randomization per grid. At ten points, the decisions, peak locations and height labels matched the archive. Neither center nor any control passed.",
+      "ru_result": "На каждой сетке повторили шесть соседних линий, десять перестановок и одно перемешивание фаз. При десяти точках решения, положения пиков и отметки совпали с архивом. Прошедших нет.",
+      "decision": "At five, the centers still fail. A reordered line passes on one grid. A parallel line passes on the other. A narrow opening can also be too short for a ten-point test.",
+      "ru_decision": "При пяти обе центральные линии снова не проходят. На одной сетке проходит перестановка, на другой соседняя линия. У узкого проёма может не хватить точек для исходного порога.",
+      "next_test": "Set the width rule from the survey before testing new sites.",
+      "ru_next_test": "Выбрать порог по обмерам проёма до проверки новых участков.",
+      "receipts": [
+        "tools/osiris/campbell_controls.py",
+        "data/evidence/osiris/campbell/field_controls.json",
+        "data/evidence/osiris/campbell/layout.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668067548",
+        "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip",
+        "data/evidence/osiris/campbell/field_controls.json",
+        "data/evidence/osiris/campbell/layout.json"
+      ],
+      "scene_ids": [
+        "iceye-20250602"
+      ],
+      "ru": "Гробница Кэмпбелла и соседние линии",
+      "url": "tools/osiris/campbell_controls.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "giza-tandem",
+      "group": "calibration",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Two radar pairs worth checking at Giza",
+      "ru_title": "Две пары съёмок для проверки в Гизе",
+      "metric": "2 of 455,308 footprints cover the point",
+      "ru_metric": "Точку покрывают 2 из 455 308 контуров",
+      "claim": "Could two receivers have observed the site at the same time?",
+      "ru_claim": "Могли ли два приёмника наблюдать плато одновременно?",
+      "result": "The two archive footprints contain all three pyramid locations. They date to 22 October 2011 and 5 September 2012. Historical orbits support a pass near 15:55 UTC on each date.",
+      "ru_result": "В оба контура архива попадают координаты трёх пирамид. Даты съёмок - 22 октября 2011 и 5 сентября 2012. Расчёт по старым орбитам согласуется с пролётами около 15:55 UTC.",
+      "decision": "These are leads for a simultaneous observation. Footprints alone cannot show overlap in usable pulses. The separate twelve dates in the pyramid paper belong to another system.",
+      "ru_decision": "Это кандидаты на одновременную съёмку. По одним контурам нельзя установить перекрытие полезных импульсов. Двенадцать дат из статьи о пирамиде относятся к другой системе.",
+      "next_test": "Obtain both acquisition headers, the transmitter identity and common time interval.",
+      "ru_next_test": "Получить оба заголовка съёмки, сведения о передатчике и общий интервал времени.",
+      "receipts": [
+        "tools/shaker/giza_tandem.py",
+        "tools/shaker/giza_tandem_read.py",
+        "data/evidence/shaker/giza_tandem.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7667206464",
+        "https://source.coop/portolan-mirrors/copernicus-dem/source-acquisitions",
+        "https://huggingface.co/datasets/oxzoid/space-track-tle-history",
+        "https://tandemx-science.dlr.de/cgi-bin/wcm.pl?page=TDM-Technical-Concept",
+        "tools/shaker/giza_tandem_read.py",
+        "data/evidence/shaker/giza_tandem.json"
+      ],
+      "scene_ids": [],
+      "ru": "Две пары съёмок для проверки в Гизе",
+      "url": "tools/shaker/giza_tandem.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "thermal-echo",
+      "group": "khafre",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Could radar heating resolve 648 versus 649 m?",
+      "ru_title": "Различимы ли 648 и 649 м по нагреву от радара?",
+      "metric": "At most 51.845% in one example",
+      "ru_metric": "Не более 51,845% в одном расчёте",
+      "claim": "Can a single returning wave caused by absorbed heat tell two equally likely depths apart?",
+      "ru_claim": "Может ли одна отражённая волна от нагрева различить две равновероятные глубины?",
+      "result": "In the example, sound travels at 4 km/s. One extra meter adds 0.5 ms to a round trip, exactly three pulse intervals. Steady echoes coincide. Only the ends of a finite pulse train can differ.",
+      "ru_result": "В примере скорость звука равна 4 км/с. Лишний метр даёт 0,5 мс на путь туда и обратно, ровно три межимпульсных интервала. Установившиеся отклики совпадают. Отличаться могут края конечной серии.",
+      "decision": "An ideal phase receiver gets at most 51.845% correct under the stated conditions. We kept the medium, heat profile and reflection fixed. This is a bound on a proposed mechanism. It says nothing about existing ground motion.",
+      "ru_decision": "При данных условиях даже идеальный фазовый приёмник даёт не более 51,845% верных ответов. Среда, профиль нагрева и отражение одинаковы. Это граница для выбранного механизма. Она не относится к фоновым колебаниям грунта.",
+      "next_test": "Measure pulse energy, surface response and delay together on known rock.",
+      "ru_next_test": "Одновременно измерить энергию импульсов, отклик поверхности и задержку на известной породе.",
+      "receipts": [
+        "tools/shaker/active_return.py",
+        "data/evidence/shaker/active_return.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/21",
+        "https://www.itu.int/dms_pubrec/itu-r/rec/rs/R-REC-RS.2105-3-202506-I%21%21PDF-E.pdf#page=26",
+        "https://doi.org/10.1103/PhysRevB.34.4129",
+        "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=6006s",
+        "https://www.youtube.com/watch?v=fszqQaODIcs&t=1456s",
+        "data/evidence/shaker/active_return.json"
+      ],
+      "scene_ids": [],
+      "ru": "Различимы ли 648 и 649 м по нагреву от радара?",
+      "url": "tools/shaker/active_return.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "thermal-clock",
+      "group": "khafre",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "What if pulse timing or sound speed changes?",
+      "ru_title": "Что изменят другой ритм импульсов и скорость звука?",
+      "metric": "7 examples, 3 to 6 km/s",
+      "ru_metric": "7 примеров, от 3 до 6 км/с",
+      "claim": "Does the weak contrast depend on a particular pulse interval?",
+      "ru_claim": "Слабое различие возникает только при особом интервале между импульсами?",
+      "result": "We allowed any timing under each power and energy limit. With one echo, an ideal phase receiver gets at most 58.145% correct for 648 versus 649 m. A mean absorption depth up to 1 cm lowers this ceiling to 50.082%.",
+      "ru_result": "Допустили любое расписание в пределах заданных мощности и энергии. Для пары 648 и 649 м при одном отражении идеальный фазовый приёмник даёт до 58,145% правильных ответов. При средней глубине поглощения до 1 см предел падает до 50,082%.",
+      "decision": "The exact coincidence needs special timing. The upper bounds do not. They assume the same coupling and reflection, with no resonance or focusing. The seven transmitters are examples.",
+      "ru_decision": "Точное совпадение требует особого ритма. Верхние границы сохраняются и без него. Условия включают одинаковую передачу энергии и отражение без резонанса и фокусировки. Семь передатчиков взяты для примера.",
+      "next_test": "Check any proposed alternative with independent measurements of the coupling.",
+      "ru_next_test": "Проверить иной механизм независимым измерением передачи энергии.",
+      "receipts": [
+        "tools/shaker/active_limits.py",
+        "tools/shaker/active_return.py",
+        "data/evidence/shaker/active_limits.json",
+        "data/evidence/shaker/active_return.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/21#issuecomment-7666994745",
+        "https://www.itu.int/dms_pubrec/itu-r/rec/rs/R-REC-RS.2105-3-202506-I%21%21PDF-E.pdf#page=26",
+        "https://doi.org/10.1103/RevModPhys.84.621",
+        "tools/shaker/active_return.py",
+        "data/evidence/shaker/active_limits.json",
+        "data/evidence/shaker/active_return.json"
+      ],
+      "scene_ids": [],
+      "ru": "Что изменят другой ритм импульсов и скорость звука?",
+      "url": "tools/shaker/active_limits.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-weak",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Would a known 0.1 mm motion be visible here?",
+      "ru_title": "Увидели бы мы заданное движение на 0,1 мм?",
+      "metric": "0 of 128 at the measured mean",
+      "ru_metric": "0 из 128 при измеренном среднем",
+      "claim": "Do the negative results rule out weak coherent motion?",
+      "ru_claim": "Исключает ли отрицательный результат слабое согласованное движение?",
+      "result": "At the median instantaneous amplitude both paths recovered 382 of 384 added motions. At one tenth, geographic focusing recovered 35 and image focusing 36. Moving the measured complex mean gave zero of 128 with either method.",
+      "ru_result": "При типичной мгновенной амплитуде оба метода нашли 382 из 384 заданных движений. При десятой доле фокусировка по координатам дала 35, по пикселю 36. При движении измеренного комплексного среднего обе дали 0 из 128.",
+      "decision": "The observations also gave zero expected hits. We lack sensitivity to this weak reference. The complex mean can be small through cancellation. It need not represent one reflector.",
+      "ru_decision": "В самих наблюдениях тоже нет ожидаемых попаданий. Чувствительности к такому слабому сигналу недостаточно. Малое среднее может возникнуть из-за взаимного гашения сигналов разных отражателей.",
+      "next_test": "Measure a single reflector and its motion independently during a pass.",
+      "ru_next_test": "Измерить отклик одного отражателя и его движение независимо во время пролёта.",
+      "receipts": [
+        "tools/clock/brightness.py",
+        "tools/clock/brightness-plan.json",
+        "data/evidence/clock/brightness.json",
+        "data/evidence/clock/geo_vacuum.json",
+        "data/evidence/clock/chirp.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/22#issuecomment-7667839989",
+        "https://github.com/kravtsovd/giza-radar-check/issues/22#issuecomment-7667944056",
+        "https://nsgreg.nga.mil/doc/view?i=5388",
+        "tools/clock/brightness-plan.json",
+        "data/evidence/clock/brightness.json",
+        "data/evidence/clock/geo_vacuum.json",
+        "data/evidence/clock/chirp.json"
+      ],
+      "scene_ids": [
+        "capella-20240916",
+        "capella-20241004"
+      ],
+      "ru": "Увидели бы мы заданное движение на 0,1 мм?",
+      "url": "tools/clock/brightness.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-ground",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Does the precise path to the ground change the result?",
+      "ru_title": "Меняет ли результат точная дальность до точки на земле?",
+      "metric": "646,220 pulse times at 264 positions",
+      "ru_metric": "646 220 моментов излучения в 264 точках",
+      "claim": "Did using an image pixel instead of a ground point hide a stable tone?",
+      "ru_claim": "Мог ли выбор пикселя вместо точки на земле скрыть устойчивый тон?",
+      "result": "We recomputed the path from transmitter to ground to receiver on two dates. At the eight centers the path correction varied by up to 1.618 m within a pass. The expected sign appeared in zero of 128 tests under each of three corrections.",
+      "ru_result": "Для двух дат пересчитали путь от передатчика до точки и обратно к приёмнику. В восьми центрах изменение поправки за пролёт достигало 1,618 м. При каждом из трёх вариантов получено 0 из 128 с ожидаемым знаком.",
+      "decision": "The path matters for phase. None of these choices recovered the proposed signal. All three found each of the 384 strongest additions. The test is weak for dim targets.",
+      "ru_decision": "Дальность влияет на фазу. Ни один из вариантов не выявил ожидаемый сигнал. Все три нашли каждую из 384 самых ярких добавленных точек. Чувствительность к слабым целям низкая.",
+      "next_test": "Repeat with a surveyed reflector and known pulse timing.",
+      "ru_next_test": "Повторить с геодезически привязанным отражателем и известной синхронизацией.",
+      "receipts": [
+        "tools/clock/geographic.py",
+        "tools/clock/geographic_score.py",
+        "tools/clock/geographic-plan.json",
+        "data/evidence/clock/geo_scored.json",
+        "data/evidence/clock/geo_vacuum.json",
+        "data/evidence/clock/geo_plus.json",
+        "data/evidence/clock/geo_anchor.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/22",
+        "https://github.com/kravtsovd/giza-radar-check/issues/22#issuecomment-7667833802",
+        "https://nsgreg.nga.mil/doc/view?i=5388",
+        "tools/clock/geographic_score.py",
+        "tools/clock/geographic-plan.json",
+        "data/evidence/clock/geo_scored.json",
+        "data/evidence/clock/geo_vacuum.json",
+        "data/evidence/clock/geo_plus.json",
+        "data/evidence/clock/geo_anchor.json"
+      ],
+      "scene_ids": [
+        "capella-20240916",
+        "capella-20241004"
+      ],
+      "ru": "Меняет ли результат точная дальность до точки на земле?",
+      "url": "tools/clock/geographic.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-delay",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Can the two parts of a pulse predict each other?",
+      "ru_title": "Предсказывают ли две части импульса друг друга?",
+      "metric": "766 of 768 added motions recovered",
+      "ru_metric": "Восстановили 766 из 768 заданных движений",
+      "claim": "Would a changing pulse frequency reveal motion within a single pulse?",
+      "ru_claim": "Поможет ли изменение частоты заметить движение внутри одного импульса?",
+      "result": "The model puts the two frequency bands about five microseconds apart. We predicted the other band in the other half of each pass. Among 128 measured cases, none passed in the expected direction. Two passed in reverse.",
+      "ru_result": "В модели две полосы частот разделены примерно пятью микросекундами. Проверяли прогноз для другой полосы во второй половине пролёта и обратно. Из 128 измеренных случаев ни один не прошёл в ожидаемом направлении. Два прошли в обратном.",
+      "decision": "The model distinguishes bright imposed motion. Two of 768 controls with motion frozen within each pulse also pass. We do not know the complete instrument response.",
+      "ru_decision": "Модель различает яркий добавленный сигнал. Прошли также два из 768 контролей с неизменным положением внутри импульса. Полный отклик аппаратуры неизвестен.",
+      "next_test": "Test the response of a finite pulse and measure the actual transmitted waveform.",
+      "ru_next_test": "Проверить отклик конечного импульса и измерить реальную форму излучаемого сигнала.",
+      "receipts": [
+        "tools/clock/chirp.py",
+        "tools/clock/chirp-plan.json",
+        "data/evidence/clock/chirp.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667319413",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667527190",
+        "https://nsgreg.nga.mil/doc/view?i=5388",
+        "https://github.com/capellaspace/jupyter-notebooks/blob/master/CPHD_by_Example.ipynb",
+        "tools/clock/chirp-plan.json",
+        "data/evidence/clock/chirp.json"
+      ],
+      "scene_ids": [
+        "capella-20240916",
+        "capella-20241004"
+      ],
+      "ru": "Предсказывают ли две части импульса друг друга?",
+      "url": "tools/clock/chirp.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-constant",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "A strong stable reflector at eight frequencies",
+      "ru_title": "Сильный устойчивый отражатель на восьми частотах",
+      "metric": "768 moving hits and 8 fixed hits",
+      "ru_metric": "768 срабатываний на движении и 8 на неподвижной точке",
+      "claim": "Can a stationary addition create a positive call?",
+      "ru_claim": "Может ли неподвижная точка дать положительный результат?",
+      "result": "A fixed rule predicted each half of a pass from the other. It caught every added 0.1 mm motion and eight of 768 static additions. A stationary point at the King's Chamber gave a call at 12.5 kHz in September.",
+      "ru_result": "По одному правилу прогнозировали каждую половину пролёта по другой. Нашли все добавленные движения амплитудой 0,1 мм и восемь из 768 неподвижных добавок. Статичная точка у Камеры царя дала срабатывание на 12,5 кГц в сентябре.",
+      "decision": "Yes. Changing the reference changes how the same return splits into phase and amplitude. The unmodified measurements never cleared the full rule in 128 cases.",
+      "ru_decision": "Да. При смене опоры тот же отклик иначе разделяется на фазу и амплитуду. В 128 случаях без добавок ни один не прошёл полное правило.",
+      "next_test": "Use disjoint bands to predict the sign of the time shift.",
+      "ru_next_test": "Проверить знак задержки между непересекающимися полосами.",
+      "receipts": [
+        "tools/clock/constant.py",
+        "tools/clock/constant-plan.json",
+        "data/evidence/clock/constant.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667120366",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667163071",
+        "https://nsgreg.nga.mil/doc/view?i=5388",
+        "tools/clock/constant-plan.json",
+        "data/evidence/clock/constant.json"
+      ],
+      "scene_ids": [
+        "capella-20240916",
+        "capella-20241004"
+      ],
+      "ru": "Сильный устойчивый отражатель на восьми частотах",
+      "url": "tools/clock/constant.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-vector",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Can one view recover three directions of motion?",
+      "ru_title": "Можно ли восстановить три направления движения по одному пролёту?",
+      "metric": "Weak directions lose a factor of 4,020 to 4,939",
+      "ru_metric": "Потеря чувствительности в 4 020-4 939 раз",
+      "claim": "Do two image axes and three colors provide three independent physical measurements?",
+      "ru_claim": "Дают ли две оси изображения и три цвета три независимых физических измерения?",
+      "result": "For an exact 2 Hz tone, curved orbits give six independent coefficients in principle. A 100 micrometer coefficient vector in the least visible direction gives only 14.3 and 17.5 nanometers along the measured direction on the two dates.",
+      "ru_result": "Для чистого тона 2 Гц кривизна орбиты позволяет определить шесть коэффициентов в идеальных условиях. В самом слабом направлении вектор коэффициентов длиной 100 мкм даёт всего 14,3 и 17,5 нм вдоль измеряемого направления.",
+      "decision": "One range per instant leaves two arbitrary components free. A steady tone changes the problem. Sharing its vector and phase across dates improves the ratio to 18.9. We have no such stability measurement.",
+      "ru_decision": "При одной дальности в каждый момент две произвольные компоненты остаются свободными. С чистым тоном задача другая. Общий для обеих дат вектор с неизменной фазой улучшает отношение до 18,9. Такая стабильность не измерена.",
+      "next_test": "Check independent simultaneous views against a three-axis instrument.",
+      "ru_next_test": "Сверить одновременные наблюдения с разных направлений с трёхосевым датчиком.",
+      "receipts": [
+        "tools/clock/direction.py",
+        "tools/clock/pulses.json",
+        "data/evidence/clock/directions.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667288924",
+        "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=3625s",
+        "https://sarpy.readthedocs.io/en/latest/io/phase_history/cphd1_elements/txrcv.html",
+        "https://link.springer.com/article/10.1007/s00190-024-01918-2",
+        "tools/clock/pulses.json",
+        "data/evidence/clock/directions.json"
+      ],
+      "scene_ids": [
+        "capella-20240916",
+        "capella-20241004"
+      ],
+      "ru": "Можно ли восстановить три направления движения по одному пролёту?",
+      "url": "tools/clock/direction.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-gap",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "What fits between usable pulses?",
+      "ru_title": "Что может остаться между полезными импульсами?",
+      "metric": "8 missing records in a row",
+      "ru_metric": "8 пропусков подряд",
+      "claim": "Would measuring continuously within each pulse solve the waveform problem?",
+      "ru_claim": "Спасёт ли непрерывное измерение внутри каждого импульса восстановление формы волны?",
+      "result": "Two October pulse centers are separated by 879.695 microseconds. A constructed signal spanning 10 to 40 kHz can peak between them. In every valid 40.5 microsecond window its amplitude stays below 0.000000485 of the peak.",
+      "ru_result": "В октябре между двумя полезными импульсами прошло 879,695 мкс. Можно построить сигнал в полосе 10-40 кГц с пиком между ними. В каждом доступном окне длиной 40,5 мкс его амплитуда ниже 0,000000485 от пика.",
+      "decision": "The example proves instability for direct measurements in these windows. It is a mathematical construction. It does not describe a measured event or cover every propagation model.",
+      "ru_decision": "Пример показывает неустойчивость при прямых измерениях в этих окнах. Это математическая конструкция. Она не описывает зарегистрированное событие и не охватывает все модели распространения.",
+      "next_test": "Check the full time response and any later arrivals.",
+      "ru_next_test": "Проверить полный отклик во времени и возможные запаздывающие волны.",
+      "receipts": [
+        "tools/clock/direction.py",
+        "data/evidence/clock/directions.json",
+        "tools/clock/pulses.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667288924",
+        "https://nsgreg.nga.mil/doc/view?i=5388",
+        "data/evidence/clock/directions.json",
+        "tools/clock/pulses.json"
+      ],
+      "scene_ids": [
+        "capella-20241004"
+      ],
+      "ru": "Что может остаться между полезными импульсами?",
+      "url": "tools/clock/direction.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-samples",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "One value per pulse leaves many possible waveforms",
+      "ru_title": "Одному ряду импульсов соответствует много форм волны",
+      "metric": "Over 322,000 free coefficients on each long pass",
+      "ru_metric": "Более 322 000 свободных коэффициентов на каждом длинном пролёте",
+      "claim": "Do uneven sampling times determine a general vibration waveform from one displacement per pulse?",
+      "ru_claim": "Определяют ли нерегулярные отсчёты произвольную вибрацию при одном смещении на импульс?",
+      "result": "At a 10 kHz upper limit a periodic model leaves at least 325,866 real coefficients free in September and 322,234 in October. The two shorter records leave 18,323 and 16,865. The calculation uses the actual pulse times.",
+      "ru_result": "При верхней границе 10 кГц в периодической модели свободны как минимум 325 866 вещественных коэффициентов в сентябре и 322 234 в октябре. На двух коротких записях остаются 18 323 и 16 865. Использованы реальные времена импульсов.",
+      "decision": "There are distinct signals with identical samples. A few fixed frequencies or independent measurements within a pulse require separate tests.",
+      "ru_decision": "Существуют разные сигналы с одинаковыми отсчётами. Несколько заданных частот и независимые измерения внутри импульса требуют отдельных проверок.",
+      "next_test": "Test a small set of tones with the exact clocks and separate frequency bands.",
+      "ru_next_test": "Проверить отдельные тоны по точным часам в разных полосах частот.",
+      "receipts": [
+        "tools/clock/spoken_bands.py",
+        "tools/clock/spoken_bands.json",
+        "tools/clock/pulses.json",
+        "data/evidence/clock/spoken_details.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667107017",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667021360",
+        "https://www.youtube.com/watch?v=ioRDPMeOymc&t=1494s",
+        "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=739s",
+        "https://www.youtube.com/watch?v=6BBWf19RMAk&t=3025s",
+        "tools/clock/spoken_bands.json",
+        "tools/clock/pulses.json",
+        "data/evidence/clock/spoken_details.json"
+      ],
+      "scene_ids": [
+        "capella-20240916",
+        "capella-20241004",
+        "umbra-20230207",
+        "umbra-20230208"
+      ],
+      "ru": "Одному ряду импульсов соответствует много форм волны",
+      "url": "tools/clock/spoken_bands.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pulse-neighbor",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Can we trust the comparison with neighboring pixels?",
+      "ru_title": "Можно ли доверять сравнению с соседними пикселями?",
+      "metric": "96 amplitudes recovered, 0 full passes",
+      "ru_metric": "96 амплитуд восстановлены, 0 полных совпадений",
+      "claim": "Can the original comparison recover its own positive controls at the band limits mentioned in talks?",
+      "ru_claim": "Обнаруживает ли исходное сравнение контрольный сигнал на границах полос из выступлений?",
+      "result": "We added 0.1 mm motion at 20, 30 and 40 kHz. Every recovered amplitude was within 25%. No added signal beat the required 31 of 32 neighbors. At best it beat 16.",
+      "ru_result": "Добавили колебание амплитудой 0,1 мм на 20, 30 и 40 кГц. Ошибка каждой восстановленной амплитуды была в пределах 25%. Требовалось обойти 31 соседа из 32. Максимум составил 16.",
+      "decision": "It fails on known motion. Dividing by a weak reference can inflate the neighbors. The speakers gave band limits. Those statements do not predict a pure tone at each limit.",
+      "ru_decision": "Проверка пропускает известное движение. Деление на слабую опору может завысить оценки соседей. В выступлениях названы границы полос. Из этого не следует наличие чистого тона на каждой границе.",
+      "next_test": "Use a stable reference and test predictions on separate pulses.",
+      "ru_next_test": "Использовать устойчивую опору и проверять прогноз по другим импульсам.",
+      "receipts": [
+        "tools/clock/spoken_bands.py",
+        "tools/clock/spoken_bands.json",
+        "data/evidence/clock/spoken_details.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667021360",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7667107017",
+        "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=739s",
+        "https://www.youtube.com/watch?v=6BBWf19RMAk&t=3025s",
+        "tools/clock/spoken_bands.json",
+        "data/evidence/clock/spoken_details.json"
+      ],
+      "scene_ids": [
+        "capella-20240916",
+        "capella-20241004"
+      ],
+      "ru": "Можно ли доверять сравнению с соседними пикселями?",
+      "url": "tools/clock/spoken_bands.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-locations",
+      "group": "shaker",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "replication",
+      "title": "Which image was used in the Glasgow bridge study?",
+      "ru_title": "Какой снимок использован в работе о мосте в Глазго?",
+      "metric": "Correlation of 0.999928 on held pixels",
+      "ru_metric": "Корреляция 0,999928 на отложенных пикселях",
+      "claim": "Can we locate the published bridge observations in public complex data?",
+      "ru_claim": "Можно ли найти точки из публикации в открытом комплексном снимке?",
+      "result": "We located the thesis figure in the public Umbra-04 image of 20 May 2024. A fractional shift fitted outside the markers predicts 117,280 withheld samples. Around ten markers the difference stays within one gray level.",
+      "ru_result": "Изображение из диссертации найдено в открытом снимке Umbra-04 от 20 мая 2024 года. Сдвиг на долю пикселя, найденный вне меток, предсказывает 117 280 отложенных отсчётов. Вокруг десяти меток разница в пределах одной градации серого.",
+      "decision": "The image and the chosen points are identified precisely. This checks where to measure. Velocities need their own check.",
+      "ru_decision": "Снимок и точки установлены с высокой точностью. Это проверка положения. Скорости требуют отдельного опыта.",
+      "next_test": "Compare the extracted velocities at exactly these points with the published series.",
+      "ru_next_test": "Сравнить скорости в этих точках с опубликованными рядами.",
+      "receipts": [
+        "tools/shaker/bridge_native.py",
+        "tools/shaker/bridge_fetch.py",
+        "data/evidence/shaker/bridge/native.json",
+        "data/evidence/shaker/bridge/swath.json",
+        "data/evidence/shaker/bridge/registration.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7665818769",
+        "https://iris.unitn.it/handle/11572/491650",
+        "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=16",
+        "https://registry.opendata.aws/umbra-open-data/",
+        "tools/shaker/bridge_fetch.py",
+        "data/evidence/shaker/bridge/native.json",
+        "data/evidence/shaker/bridge/swath.json",
+        "data/evidence/shaker/bridge/registration.json"
+      ],
+      "scene_ids": [],
+      "ru": "Какой снимок использован в работе о мосте в Глазго?",
+      "url": "tools/shaker/bridge_native.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-scores",
+      "group": "shaker",
+      "stage_ids": [
+        "track",
+        "validate"
+      ],
+      "design": "replication",
+      "title": "Rebuilding twelve published bridge correlations",
+      "ru_title": "Повтор расчёта двенадцати корреляций на мосту",
+      "metric": "All 12 within 0.000024",
+      "ru_metric": "Все 12 с ошибкой менее 0,000024",
+      "claim": "How were the reported correlations calculated?",
+      "ru_claim": "Как посчитаны опубликованные корреляции?",
+      "result": "We read the plotted radar dots and ground sensors. We matched the six time and spectrum scores for 20 May. The same calculation predicted all six for 16 May without refitting.",
+      "ru_result": "Считали точки радара и наземных датчиков с графиков. Совпали шесть оценок для временных рядов и спектров 20 мая. Та же формула без подстройки дала шесть оценок для 16 мая.",
+      "decision": "Interpolation and full spectrum magnitudes reproduce the scores. Keeping only the original radar band lowers every spectral correlation. Interpolation supplies no extra observations.",
+      "ru_decision": "Интерполяция и модули полного спектра воспроизводят оценки. В исходной полосе радара каждая спектральная корреляция ниже. Интерполяция не добавляет наблюдений.",
+      "next_test": "Recover the dots directly from the complex radar image.",
+      "ru_next_test": "Получить точки непосредственно из комплексного снимка.",
+      "receipts": [
+        "tools/shaker/bridge_plots.py",
+        "data/evidence/shaker/bridge/charts.json",
+        "data/evidence/shaker/bridge/fit_rows.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7665937864",
+        "https://iris.unitn.it/handle/11572/491650",
+        "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=16",
+        "data/evidence/shaker/bridge/charts.json",
+        "data/evidence/shaker/bridge/fit_rows.json"
+      ],
+      "scene_ids": [],
+      "ru": "Повтор расчёта двенадцати корреляций на мосту",
+      "url": "tools/shaker/bridge_plots.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-labels",
+      "group": "shaker",
+      "stage_ids": [
+        "track",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "A half-bin shift in a published frequency axis",
+      "ru_title": "Сдвиг шкалы частот на половину шага",
+      "metric": "1.786 Hz against a sensor peak of 1.771 Hz",
+      "ru_metric": "1,786 Гц при пике датчика 1,771 Гц",
+      "claim": "Are the ground and radar frequencies compared on matching scales?",
+      "ru_claim": "Согласованы ли шкалы частот радара и наземного датчика?",
+      "result": "Panel 6d has 35 samples. Its strongest plotted peak at 1.717 Hz occupies index 13. The ordinary scale gives 1.786 Hz. The second reported peak moves from 1.030 to 1.099 Hz.",
+      "ru_result": "На панели 6d есть 35 отсчётов. Указанному максимуму 1,717 Гц соответствует индекс 13. Обычная шкала даёт 1,786 Гц. Вторая указанная частота меняется с 1,030 до 1,099 Гц.",
+      "decision": "The main difference shrinks from 0.054 to 0.015 Hz. The other difference grows to 0.145 Hz. Both changes come from one correction. Frequency resolution stays the same.",
+      "ru_decision": "Основное расхождение уменьшается с 0,054 до 0,015 Гц. Второе увеличивается до 0,145 Гц. У обоих изменений одна причина. Разрешение по частоте остаётся прежним.",
+      "next_test": "Use the actual times and the original frequency list.",
+      "ru_next_test": "Сверить исходные времена и частотную сетку авторов.",
+      "receipts": [
+        "tools/shaker/bridge_conference.py",
+        "data/evidence/shaker/bridge/conference.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7665938234",
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7665984849",
+        "https://strathprints.strath.ac.uk/92689/1/Lotti-etal-EVACES-2025-Vibration-based-Structural-Health-Monitoring.pdf#page=8",
+        "data/evidence/shaker/bridge/conference.json"
+      ],
+      "scene_ids": [],
+      "ru": "Сдвиг шкалы частот на половину шага",
+      "url": "tools/shaker/bridge_conference.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-targets",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "preregistered",
+      "title": "A known vibration stands out on the bridge",
+      "ru_title": "Известная частота моста выделяется на снимке",
+      "metric": "3 of 10 peak in the required interval",
+      "ru_metric": "3 из 10 пиков в нужном интервале",
+      "claim": "Can the raw image recover a measured bridge frequency without being told where to peak?",
+      "ru_claim": "Восстанавливается ли измеренная частота моста без подсказки при выборе максимума?",
+      "result": "At 1.771 Hz a sinusoid explains a median 13.51% of the variation. It beats all 32 controls in each of three groups. Only three sites peak in the required interval. Six were required.",
+      "ru_result": "На 1,771 Гц синусоида объясняет по медиане 13,51% разброса. Это выше всех 32 сравнений в каждой из трёх групп. В нужный интервал попали пики трёх точек при требуемых шести.",
+      "decision": "The free search misses. Correlations with the three published radar waveforms are -0.243, -0.026 and 0.157. At one point spectral correlation with the sensor reaches 0.901 while time correlation is -0.049.",
+      "ru_decision": "Свободный поиск не прошёл. Корреляции с тремя опубликованными радарными рядами равны -0,243, -0,026 и 0,157. В одной точке корреляция спектров с датчиком достигает 0,901 при временной корреляции -0,049.",
+      "next_test": "Test a processing choice on separate bridge points.",
+      "ru_next_test": "Проверить выбранный способ обработки на других точках моста.",
+      "receipts": [
+        "tools/shaker/bridge_plan.json",
+        "tools/shaker/bridge_primary.py",
+        "data/evidence/shaker/bridge/primary.json",
+        "data/evidence/shaker/bridge/bridge_sites.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7666042705",
+        "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=16",
+        "https://iris.unitn.it/handle/11572/491650",
+        "tools/shaker/bridge_primary.py",
+        "data/evidence/shaker/bridge/primary.json",
+        "data/evidence/shaker/bridge/bridge_sites.json"
+      ],
+      "scene_ids": [],
+      "ru": "Известная частота моста выделяется на снимке",
+      "url": "tools/shaker/bridge_plan.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-transfer",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Do settings selected at one bridge mark transfer?",
+      "ru_title": "Переносятся ли настройки с одной отметки моста на другие?",
+      "metric": "0 of 2 pass on the remaining marks",
+      "ru_metric": "0 из 2 на оставшихся отметках",
+      "claim": "Can a single processing rule reproduce the other two radar series?",
+      "ru_claim": "Воспроизводит ли одно правило два других радарных ряда?",
+      "result": "After choosing settings at the first point, we obtained correlations of -0.136 and 0.528 at the other two. The required minimum was 0.95. Relative waveform errors were 1.006 and 0.946 against a limit of 0.10.",
+      "ru_result": "После выбора настроек на первой точке корреляции на двух других равны -0,136 и 0,528 при минимуме 0,95. Относительные ошибки формы сигнала составили 1,006 и 0,946 при пределе 0,10.",
+      "decision": "The same public file reproduces the bridge image closely. This procedure does not reproduce the velocity series. We still lack the exact window and shift implementation.",
+      "ru_decision": "Открытый файл точно воспроизводит изображение моста. Восстановить ряды скоростей этим способом не удалось. Нужны точные параметры окон и способ оценки сдвига.",
+      "next_test": "Obtain the processing code and one intermediate displacement series.",
+      "ru_next_test": "Получить код обработки и один промежуточный ряд смещений.",
+      "receipts": [
+        "tools/shaker/bridge_choices.py",
+        "data/evidence/shaker/bridge/selection.json",
+        "data/evidence/shaker/bridge/transfer.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7666085112",
+        "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=16",
+        "https://iris.unitn.it/handle/11572/491650",
+        "data/evidence/shaker/bridge/selection.json",
+        "data/evidence/shaker/bridge/transfer.json"
+      ],
+      "scene_ids": [],
+      "ru": "Переносятся ли настройки с одной отметки моста на другие?",
+      "url": "tools/shaker/bridge_choices.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-rows",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "What about the other bridge points?",
+      "ru_title": "Что видно на остальных точках моста?",
+      "metric": "444 samples on two lines",
+      "ru_metric": "444 точки на двух линиях",
+      "claim": "Is the bridge frequency strong away from the ten published points?",
+      "ru_claim": "Видна ли частота моста вдали от десяти опубликованных точек?",
+      "result": "At 1.771 Hz, measured shifts beat 28 of 32 displaced sets and 27 of 32 matched by brightness. The rule required 31 in both groups. Phase alone beat both groups at this frequency.",
+      "ru_result": "На 1,771 Гц сдвиги опередили 28 из 32 сдвинутых наборов и 27 из 32 похожих по яркости. Требовалось 31 в обеих группах. Сама фаза на этой частоте опередила обе группы.",
+      "decision": "Phase peaked at 1.905 Hz, just outside the fixed interval. The two lines peaked separately at 2.045 and 1.910 Hz. Seven seconds cannot resolve a tiny difference at the boundary.",
+      "ru_decision": "Пик фазы на 1,905 Гц едва вышел за заданный интервал. Отдельно линии дали 2,045 и 1,910 Гц. Семь секунд недостаточны для различения столь малой разницы на границе.",
+      "next_test": "Compare phase with a two-dimensional reconstruction.",
+      "ru_next_test": "Сравнить фазу с двумерной реконструкцией.",
+      "receipts": [
+        "tools/shaker/bridge_transect_plan.json",
+        "tools/shaker/bridge_transect.py",
+        "tools/shaker/bridge_strip.py",
+        "tools/shaker/bridge_positive.py",
+        "data/evidence/shaker/bridge/transect.json",
+        "data/evidence/shaker/bridge/bridge_positive.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7666182475",
+        "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=16",
+        "https://iris.unitn.it/handle/11572/491650",
+        "tools/shaker/bridge_transect.py",
+        "tools/shaker/bridge_strip.py",
+        "tools/shaker/bridge_positive.py",
+        "data/evidence/shaker/bridge/transect.json",
+        "data/evidence/shaker/bridge/bridge_positive.json"
+      ],
+      "scene_ids": [],
+      "ru": "Что видно на остальных точках моста?",
+      "url": "tools/shaker/bridge_transect_plan.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-angle",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Does two-dimensional processing preserve the peak?",
+      "ru_title": "Сохраняется ли пик при двумерной обработке?",
+      "metric": "Main peak at 1.590 Hz",
+      "ru_metric": "Основной пик на 1,590 Гц",
+      "claim": "Does a more detailed view of the radar footprint recover the measured vibration?",
+      "ru_claim": "Помогает ли более точный расчёт геометрии восстановить измеренную вибрацию?",
+      "result": "The known tone at 1.771 Hz beat 25 and 24 of 32 comparison sets. Neither tested pattern of bending or twisting passed. A wider search found a peak at 2.260 Hz above both groups of maxima.",
+      "ru_result": "На 1,771 Гц сигнал обошёл 25 и 24 из 32 наборов сравнения. Проверки формы изгиба и кручения не прошли. В широкой полосе пик 2,260 Гц превысил максимумы обеих групп.",
+      "decision": "The new peak is close to the 2.267 Hz expected from interference at the nominal separation. The agreement warrants a direct test of that explanation.",
+      "ru_decision": "Новый пик близок к 2,267 Гц, ожидаемым при интерференции на номинальном расстоянии между линиями. Эту гипотезу нужно проверить напрямую.",
+      "next_test": "Fit a pair of stationary reflectors and predict unseen data.",
+      "ru_next_test": "Подобрать пару неподвижных отражателей и проверить прогноз на отложенных данных.",
+      "receipts": [
+        "tools/shaker/bridge_polar_plan.json",
+        "tools/shaker/bridge_polar.py",
+        "tools/shaker/bridge_modes.py",
+        "data/evidence/shaker/bridge/bridge_modes.json",
+        "data/evidence/shaker/bridge/bridge_peak.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7666250651",
+        "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=16",
+        "tools/shaker/bridge_polar.py",
+        "tools/shaker/bridge_modes.py",
+        "data/evidence/shaker/bridge/bridge_modes.json",
+        "data/evidence/shaker/bridge/bridge_peak.json"
+      ],
+      "scene_ids": [],
+      "ru": "Сохраняется ли пик при двумерной обработке?",
+      "url": "tools/shaker/bridge_polar_plan.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-static",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Could two stationary reflectors explain the bridge peak?",
+      "ru_title": "Объясняют ли два неподвижных отражателя пик на мосту?",
+      "metric": "Error falls 1.53%, short of 10%",
+      "ru_metric": "Ошибка снизилась на 1,53% при пороге 10%",
+      "claim": "Is the agreement near 2.26 Hz sufficient evidence for interference?",
+      "ru_claim": "Достаточно ли совпадения около 2,26 Гц для вывода об интерференции?",
+      "result": "A model fitted on one half predicted the other. It helped 124 of 222 rows. The squared error improved by 5.37% early and worsened by 2.65% late. The shift in phase peaks across bands also missed its trend.",
+      "ru_result": "Модель по одной половине предсказывала другую. Она помогла в 124 из 222 строк. Квадратичная ошибка снизилась на 5,37% в начале и выросла на 2,65% в конце. Сдвиг пиков фазы по полосам также не совпал с прогнозом.",
+      "decision": "The simple alternative also fails. Intensity follows the predicted trend narrowly. Multiple returns and real motion can coexist.",
+      "ru_decision": "Простая альтернативная модель тоже не проходит. Яркость с небольшим запасом следует предсказанному тренду. Несколько отражений и реальное движение могут сосуществовать.",
+      "next_test": "Compare simultaneous signals at the same time and the same angle.",
+      "ru_next_test": "Сравнить синхронные измерения по времени и по углу обзора.",
+      "receipts": [
+        "tools/shaker/bridge_pair_plan.json",
+        "tools/shaker/bridge_pair.py",
+        "tools/shaker/bridge_frequency.py",
+        "data/evidence/shaker/bridge/bridge_mixing.json",
+        "data/evidence/shaker/bridge/bridge_frequency.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/18#issuecomment-7666307788",
+        "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=16",
+        "tools/shaker/bridge_pair.py",
+        "tools/shaker/bridge_frequency.py",
+        "data/evidence/shaker/bridge/bridge_mixing.json",
+        "data/evidence/shaker/bridge/bridge_frequency.json"
+      ],
+      "scene_ids": [],
+      "ru": "Объясняют ли два неподвижных отражателя пик на мосту?",
+      "url": "tools/shaker/bridge_pair_plan.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-pairs",
+      "group": "shaker",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Paired satellites and a moving bridge",
+      "ru_title": "Парная съёмка моста со спутников",
+      "metric": "All 10 sections favor the same angle",
+      "ru_metric": "Во всех 10 сечениях совпадение лучше по углу",
+      "claim": "Do two receivers agree on the same clock or the same view?",
+      "ru_claim": "Два приёмника лучше совпадают по времени или по направлению взгляда?",
+      "result": "For two longer pairs, correlations at the same time were 0.023 and -0.003. Using the same view angle gave 0.068 and 0.047. Similar changes occurred on controls matched for brightness.",
+      "ru_result": "Для двух длинных пар корреляции в один момент равны 0,023 и -0,003. При одном угле обзора получили 0,068 и 0,047. У похожих по яркости контролей изменения сопоставимы.",
+      "decision": "Neither pair passes for a common time signal or a viewing effect unique to the deck. We have no matching ground record for these pairs.",
+      "ru_decision": "Ни одна пара не прошла проверку общего временного сигнала или эффекта ракурса, характерного для моста. Синхронной наземной записи для них у нас нет.",
+      "next_test": "Vary the window width and add known motion to the measured backgrounds.",
+      "ru_next_test": "Изменить ширину окна и добавить известное движение в измеренный фон.",
+      "receipts": [
+        "tools/shaker/bridge_tandem_plan.json",
+        "tools/shaker/bridge_tandem.py",
+        "tools/shaker/bridge_tandem_scores.py",
+        "data/evidence/shaker/bridge/bridge_tandem_scores.json",
+        "data/evidence/shaker/bridge/bridge_tandem_response.json",
+        "data/evidence/shaker/bridge/bridge_crossreg.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7666713767",
+        "https://github.com/kravtsovd/giza-radar-check/issues/20",
+        "https://registry.opendata.aws/umbra-open-data/",
+        "tools/shaker/bridge_tandem.py",
+        "tools/shaker/bridge_tandem_scores.py",
+        "data/evidence/shaker/bridge/bridge_tandem_scores.json",
+        "data/evidence/shaker/bridge/bridge_tandem_response.json",
+        "data/evidence/shaker/bridge/bridge_crossreg.json"
+      ],
+      "scene_ids": [],
+      "ru": "Парная съёмка моста со спутников",
+      "url": "tools/shaker/bridge_tandem_plan.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-window",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Changing the duration of a radar window",
+      "ru_title": "Изменение длительности окна радара",
+      "metric": "1.680 Hz shifts to 1.025 and 1.040 Hz",
+      "ru_metric": "Сдвиг с 1,680 до 1,025 и 1,040 Гц",
+      "claim": "Does the peak follow one fixed tone or just the response of the filter?",
+      "ru_claim": "Следует ли пик за фиксированным тоном или за откликом фильтра?",
+      "result": "Both matched views of the later pair peaked at 1.680 Hz with 300 ms windows and common margins. At 500 ms both peaked near 1 Hz. An isolated added tone stayed at 1.655 Hz in all 14 checks.",
+      "ru_result": "У поздней пары при окне 300 мс и одинаковых краях оба ракурса дали пик 1,680 Гц. При 500 мс пики опустились к 1 Гц. Одиночный добавленный тон сохранил 1,655 Гц во всех 14 проверках.",
+      "decision": "Neither simple prediction clears the rule across widths. The isolated tone loses amplitude. In a mixture, another component can then become strongest.",
+      "ru_decision": "Ни один простой прогноз не проходит по всей сетке ширин. Одиночный тон теряет амплитуду. В смеси это может вывести на первое место другую компоненту.",
+      "next_test": "Test the same known motion in the recorded backgrounds.",
+      "ru_next_test": "Проверить то же заданное движение на записанном фоне.",
+      "receipts": [
+        "tools/shaker/bridge_width_plan.json",
+        "tools/shaker/bridge_width.py",
+        "data/evidence/shaker/bridge/bridge_width_all.json",
+        "data/evidence/shaker/bridge/bridge_width_check.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7666834370",
+        "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7666713767",
+        "https://registry.opendata.aws/umbra-open-data/",
+        "tools/shaker/bridge_width.py",
+        "data/evidence/shaker/bridge/bridge_width_all.json",
+        "data/evidence/shaker/bridge/bridge_width_check.json"
+      ],
+      "scene_ids": [],
+      "ru": "Изменение длительности окна радара",
+      "url": "tools/shaker/bridge_width_plan.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "bridge-mixture",
+      "group": "shaker",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "How bright must a synchronized bridge point be?",
+      "ru_title": "Какой яркости требует проверка синхронности на мосту?",
+      "metric": "0 of 64 at 10 times, 64 of 64 at 30 times",
+      "ru_metric": "0 из 64 при усилении в 10 раз, 64 из 64 при 30",
+      "claim": "Can the time check recover a moving point mixed with real returns?",
+      "ru_claim": "Находит ли проверка по времени движение на фоне реальных отражений?",
+      "result": "We added a 1.771 Hz motion with a peak speed of 1 mm/s to the two measured pairs. No combination passed both pairs through ten times the median amplitude. Both passed in every phase combination at 30 and 100 times.",
+      "ru_result": "К двум измеренным парам добавили колебание на 1,771 Гц с пиковой скоростью 1 мм/с. До десятикратной медианной амплитуды включительно совместных успехов нет. При множителях 30 и 100 обе пары прошли при каждом сочетании фаз.",
+      "decision": "Thirty times the amplitude is 900 times the squared median magnitude in power. It is the first tested passing level. Stationary additions never passed jointly. This test misses weaker imposed motion.",
+      "ru_decision": "При амплитуде в 30 раз выше медианы мощность в 900 раз выше квадрата медианы. Это первый успешный уровень на сетке. Неподвижные добавки не прошли совместно ни разу. Более слабое заданное движение тест пропускает.",
+      "next_test": "Record the actual strength of one surveyed reflector on a vibrating span.",
+      "ru_next_test": "Измерить реальную силу отклика отдельного привязанного отражателя на колеблющемся пролёте.",
+      "receipts": [
+        "tools/shaker/bridge_tandem_mixture_plan.json",
+        "tools/shaker/bridge_tandem_mixture.py",
+        "data/evidence/shaker/bridge/bridge_tandem_mixture.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7668320149",
+        "https://github.com/kravtsovd/giza-radar-check/issues/20#issuecomment-7668367633",
+        "https://registry.opendata.aws/umbra-open-data/",
+        "tools/shaker/bridge_tandem_mixture.py",
+        "data/evidence/shaker/bridge/bridge_tandem_mixture.json"
+      ],
+      "scene_ids": [],
+      "ru": "Какой яркости требует проверка синхронности на мосту?",
+      "url": "tools/shaker/bridge_tandem_mixture_plan.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "pitch-grid",
+      "group": "khafre",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "How six spacings in meters can come from image rows",
+      "ru_title": "Как шесть интервалов в метрах получаются из строк изображения",
+      "metric": "6 of 6 values match integer frequency bins",
+      "ru_metric": "Все 6 чисел совпали с целыми частотными отсчётами",
+      "claim": "Does the precision printed in a later paper require depth measured to tenths of a meter?",
+      "ru_claim": "Требуют ли десятые доли метра в таблицах последующей работы столь же точного измерения глубины?",
+      "result": "Use 1,200 m between the first and last sample. Divide 1,200 times the row count by the number of gaps between rows and then by the frequency bin. Bins 18, 20, 23 and 26, 18, 14 reproduce both tables after rounding.",
+      "ru_result": "Между первой и последней строкой принимаем 1 200 м. Умножаем на число строк, делим на число промежутков и на номер частотного отсчёта. Номера 18, 20, 23 и 26, 18, 14 воспроизводят обе таблицы после округления.",
+      "decision": "Assume one row count per table and no zero padding before the transform. Then 298 to 364 rows fit the first table and 482 to 632 fit the second. These are possible grids. The physical scale remains assumed.",
+      "ru_decision": "Пусть число строк общее внутри таблицы и перед преобразованием не добавлены нули. Тогда первой таблице подходят 298-364 строки, второй 482-632. Это возможные сетки. Физический масштаб остаётся принятым условием.",
+      "next_test": "Get the row counts, frequency bands and input traces used for each table.",
+      "ru_next_test": "Получить число строк, частотные полосы и входные ряды для каждой таблицы.",
+      "receipts": [
+        "tools/plates/pitch_grid.py",
+        "tools/plates/pitch_grid.json",
+        "tools/plates/field_readings.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7668936262",
+        "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau",
+        "https://api.datacite.org/dois/10.5281/zenodo.18157411",
+        "tools/plates/pitch_grid.json",
+        "tools/plates/field_readings.json"
+      ],
+      "scene_ids": [],
+      "ru": "Как шесть интервалов в метрах получаются из строк изображения",
+      "url": "tools/plates/pitch_grid.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "pitch-render",
+      "group": "khafre",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Two renderings of one Khafre image",
+      "ru_title": "Два варианта изображения Хефрена",
+      "metric": "60.2 and 52.3 m differ by 13.1%",
+      "ru_metric": "60,2 и 52,3 м расходятся на 13,1%",
+      "claim": "What changes when the same data are drawn differently?",
+      "ru_claim": "Что меняется при разном отображении одних данных?",
+      "result": "Section 4.2.2 describes a change of palette and contrast. Table 1 gives different spacings. In a separate fit, equation 37 gives 676.3 m for the center. Table 9 puts 523.7 m in that column and 676.3 in the reversed coordinate.",
+      "ru_result": "В разделе 4.2.2 описана смена палитры и контраста. В таблице 1 шаг различается. В другой оценке формула 37 даёт 676,3 м для центра. В таблице 9 на этом месте 523,7 м, а 676,3 м стоят в обратной координате.",
+      "decision": "Intensity spectra can change with color scaling. The two center values sum to the chosen span. Neither observation establishes a physical error of that size. The paper analyzes rendered images separately from the original radar team.",
+      "ru_decision": "При смене палитры спектр яркости может меняться. Две отметки центра в сумме дают принятую длину. Это не устанавливает физическую ошибку такого размера. Работа с изображениями выполнена отдельно от исходной радарной группы.",
+      "next_test": "Verify the direction of the vertical axis and run both renderings from one numerical array.",
+      "ru_next_test": "Проверить направление оси и получить оба изображения по одному числовому массиву.",
+      "receipts": [
+        "tools/plates/pitch_grid.json",
+        "tools/plates/field_readings.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7668936262",
+        "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau",
+        "tools/plates/field_readings.json"
+      ],
+      "scene_ids": [],
+      "ru": "Два варианта изображения Хефрена",
+      "url": "tools/plates/pitch_grid.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "pitch-transfer",
+      "group": "plates",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "design": "registered-follow-up",
+      "title": "Do the same three peaks appear on a public slide?",
+      "ru_title": "Есть ли те же три пика на слайде выступления?",
+      "metric": "0 of 270 settings match all three",
+      "ru_metric": "0 из 270 вариантов дали три совпадения",
+      "claim": "Can the rounded spacings be recovered on a related image from the talk?",
+      "ru_claim": "Воспроизводятся ли округлённые интервалы на похожем изображении из выступления?",
+      "result": "The prediction was 26, 18 and 14 cycles per panel height. In the main test the strongest peaks were 13, 13 and 15. The predicted peaks ranked 19th, 10th and 3rd of 19.",
+      "ru_result": "Прогноз составлял 26, 18 и 14 периодов по высоте панели. В основном варианте самые сильные пики пришлись на 13, 13 и 15. Предсказанные частоты заняли 19-е, 10-е и 3-е места из 19.",
+      "decision": "No joint match survived changes of crop, band, filter or color. The first panel has annotation rings. We cannot equate this slide with the paper's input files. This limits transfer to the screen.",
+      "ru_decision": "Совместного совпадения нет при смене обрезки, полосы, фильтра и цвета. На первой панели нанесены овалы. Соответствие кадра исходным файлам статьи не установлено. Вывод ограничен этим слайдом.",
+      "next_test": "Repeat with the original inputs and exact processing settings.",
+      "ru_next_test": "Повторить на исходных данных с точными настройками.",
+      "receipts": [
+        "tools/plates/pitch_grid.py",
+        "tools/plates/pitch_grid.json",
+        "tools/plates/pitch_rows.py",
+        "tools/plates/pitch_rows.json",
+        "tools/plates/display_pair_plan.json",
+        "tools/plates/display.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/23",
+        "https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7668936262",
+        "https://www.youtube.com/watch?v=wH792ihvbhk&t=8848s",
+        "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau",
+        "https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7669228640",
+        "tools/plates/pitch_grid.json",
+        "tools/plates/pitch_rows.py",
+        "tools/plates/pitch_rows.json",
+        "tools/plates/display_pair_plan.json",
+        "tools/plates/display.py"
+      ],
+      "scene_ids": [],
+      "ru": "Есть ли те же три пика на слайде выступления?",
+      "url": "tools/plates/pitch_grid.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "khafre-reading",
+      "group": "khafre",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "What the Italian book says about the lower rooms",
+      "ru_title": "Что в итальянской книге сказано о нижних комнатах",
+      "metric": "Two rows of four and two 80 m squares",
+      "ru_metric": "Два ряда по четыре и два квадрата по 80 м",
+      "claim": "Does the published story specify eight bottoms at 648 m and two cubes?",
+      "ru_claim": "Указаны ли в книге восемь отметок дна на 648 м и два куба?",
+      "result": "At 34:55 the publisher's reading recounts an earlier description with one room. At 35:42 the range is 600 to 1,000 m. From 37:36 the account describes two rows of four shafts and two square rooms.",
+      "ru_result": "На 34:55 в записи издателя пересказана ранняя версия с одной комнатой. На 35:42 назван диапазон 600-1 000 м. С 37:36 описаны два ряда по четыре ствола и две квадратные комнаты.",
+      "decision": "The side length is about 80 m. This passage gives no room height or eight bottom readings. The different descriptions must be kept with their context.",
+      "ru_decision": "Сторона около 80 м. В этом фрагменте не названы высота помещений и восемь отдельных отметок дна. У каждого описания свой контекст.",
+      "next_test": "Obtain the vertical scale and coordinates of each claimed bottom.",
+      "ru_next_test": "Получить вертикальную шкалу и координаты каждого предполагаемого дна.",
+      "receipts": [
+        "tools/plates/field_readings.json"
+      ],
+      "sources": [
+        "https://www.spreaker.com/episode/episodio-107-giza-la-citta-svelata-di-corrado-malanga--72431317",
+        "https://zeno.fm/podcast/spazio-interiore-libri-per-sognatori-svegli/episodes/episodio-107-giza-la-citta-svelata-di-corrado-malanga/"
+      ],
+      "scene_ids": [],
+      "ru": "Что в итальянской книге сказано о нижних комнатах",
+      "url": "tools/plates/field_readings.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "causeway-photos",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Which shafts do the December photos document?",
+      "ru_title": "Какие шахты показывают декабрьские фотографии?",
+      "metric": "5 images, no paired depths",
+      "ru_metric": "5 снимков без парных обмеров глубины",
+      "claim": "Are these a new independent survey of the eight deep structures?",
+      "ru_claim": "Появилась ли независимая съёмка восьми предполагаемых глубоких сооружений?",
+      "result": "The December 6 field note shows cut rock and shaft walls. It does not tie each opening to a named radar target and a measured bottom. The causeway page describes talks with researchers and further work subject to approval.",
+      "ru_result": "В записи от 6 декабря видны вырубки в скале и стенки шахт. Привязки каждого входа к радарной цели и обмеренному дну нет. Страница проекта дороги сообщает о переговорах и необходимых согласованиях.",
+      "decision": "The photographs document visible features. They do not connect these openings to the proposed deep shafts. A December interview gives no firm Giza measurement date.",
+      "ru_decision": "Снимки показывают доступные для осмотра детали. Связь этих входов с глубокими стволами не установлена. В декабрьском интервью точная дата измерений в Гизе не названа.",
+      "next_test": "Request entrance coordinates, bearings, depth logs and a dated survey.",
+      "ru_next_test": "Сопоставить координаты входов, направления, журналы глубин и дату обмера.",
+      "receipts": [
+        "tools/plates/field_readings.json",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://armandomei.blogspot.com/2026/12/the-shafts-of-giza-beyond-their-visible.html",
+        "https://armandomei.blogspot.com/p/khafre-causeway-research-project.html",
+        "https://www.youtube.com/watch?v=o1lKY-KZegY&t=5451s",
+        "data/media/listening.json"
+      ],
+      "scene_ids": [],
+      "ru": "Какие шахты показывают декабрьские фотографии?",
+      "url": "tools/plates/field_readings.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "osiris-screen",
+      "group": "plates",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Two broadcasts, one Osiris image",
+      "ru_title": "Два эфира с одним изображением Осириса",
+      "metric": "0.9917 correlation outside the fitted area",
+      "ru_metric": "Корреляция 0,9917 вне области подгонки",
+      "claim": "Does the second broadcast provide an independent measurement?",
+      "ru_claim": "Добавляет ли второй эфир отдельное измерение?",
+      "result": "We aligned the upper part of a marked image in two broadcasts. The lower part then matched in green at 0.99174 and 0.99161 on two frames. None of six shifted views reached 0.461.",
+      "ru_result": "Совместили верхнюю часть отмеченного рисунка в двух эфирах. Для нижней части по зелёному каналу получили 0,99174 и 0,99161 на двух кадрах. Ни один из шести сдвигов не достиг 0,461.",
+      "decision": "The graphic is shared. Its source acquisition remains unknown. In the interview 600 feet means 182.88 m. That number cannot replace the 648 m claim.",
+      "ru_decision": "В эфирах использован один рисунок. Исходная съёмка не установлена. Названные в интервью 600 футов равны 182,88 м. Подменять этим числом заявленные 648 м нельзя.",
+      "next_test": "Ask for the acquisition and the numerical section that produced the graphic.",
+      "ru_next_test": "Получить идентификатор съёмки и численный разрез, по которому построен рисунок.",
+      "receipts": [
+        "tools/plates/screen_paths.py",
+        "tools/plates/screen_paths_plan.json",
+        "tools/plates/screen_paths.json",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7668451183",
+        "https://www.youtube.com/watch?v=i4dbLZTJjZY&t=4258s",
+        "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2700s",
+        "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf#page=13",
+        "tools/plates/screen_paths_plan.json",
+        "tools/plates/screen_paths.json",
+        "data/media/listening.json"
+      ],
+      "scene_ids": [],
+      "ru": "Два эфира с одним изображением Осириса",
+      "url": "tools/plates/screen_paths.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "sphinx-arrow",
+      "group": "sphinx",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Does the red arrow locate the filmed borehole?",
+      "ru_title": "Совпадает ли красная стрелка со скважиной на видео?",
+      "metric": "6.37 m apart on the plan",
+      "ru_metric": "Расхождение на плане 6,37 м",
+      "claim": "Can a slide from the December debate fix the drilling coordinates?",
+      "ru_claim": "Уточняет ли слайд декабрьских дебатов координаты бурения?",
+      "result": "Across four debate frames and four red thresholds the median arrow tip reads 8.91 m west and 28.40 m north. The film estimate is 5.80 m west and 22.84 m north. Across registrations the difference ranges from 5.60 to 7.67 m.",
+      "ru_result": "По четырём кадрам и четырём порогам цвета острие стрелки указало 8,91 м к западу и 28,40 м к северу. Для видео оценка равна 5,80 и 22,84 м. При разных привязках расхождение составляет 5,60-7,67 м.",
+      "decision": "A pointer can be offset for readability. We cannot use it to move the hole or declare that it hit or missed a chamber.",
+      "ru_decision": "Стрелку могли сдвинуть ради читаемости. По ней нельзя переносить скважину или утверждать, что она попала в камеру либо прошла мимо.",
+      "next_test": "Check the surveyed start point, inclination, azimuth and drilled length.",
+      "ru_next_test": "Сверить обмеренные координаты устья, наклон, азимут и длину ствола.",
+      "receipts": [
+        "tools/plates/screen_paths.py",
+        "tools/plates/screen_paths_plan.json",
+        "tools/plates/screen_paths.json",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/13#issuecomment-7668450901",
+        "https://www.youtube.com/watch?v=a48zIgyWILg&t=2667s",
+        "https://www.youtube.com/watch?v=3qGzfZHWbZE&t=146s",
+        "tools/plates/screen_paths_plan.json",
+        "tools/plates/screen_paths.json",
+        "data/media/listening.json"
+      ],
+      "scene_ids": [],
+      "ru": "Совпадает ли красная стрелка со скважиной на видео?",
+      "url": "tools/plates/screen_paths.py",
+      "evidence_ids": []
+    },
+    {
+      "id": "sphinx-cores",
+      "group": "sphinx",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "design": "diagnostic",
+      "title": "Which forepaw was drilled in 1978?",
+      "ru_title": "Под какой лапой бурили в 1978 году?",
+      "metric": "1 of 5 holes went under the south forepaw",
+      "ru_metric": "1 из 5 скважин прошла под южной лапой",
+      "claim": "Did this campaign directly check the anomaly later proposed under the north forepaw?",
+      "ru_claim": "Проверила ли эта экспедиция позднее заявленную аномалию под северной передней лапой?",
+      "result": "Lehner places two cores in the temple court and two in the southeast corner. The fifth went diagonally under the south forepaw. The team attributed the tested anomalies to natural cavities in limestone.",
+      "ru_result": "Лэнер помещает две скважины во дворе храма и две в юго-восточном углу. Пятую провели наклонно под южной передней лапой. Исследованные аномалии группа связала с естественными пустотами известняка.",
+      "decision": "The documented paths do not establish that. A later groundwater project reports four 20 m holes. These campaigns require separate maps. Neither addresses the proposed second Sphinx.",
+      "ru_decision": "По описанным траекториям этого установить нельзя. Позднейший проект наблюдения за водой сообщает о четырёх скважинах по 20 м. Карту каждой экспедиции нужно рассматривать отдельно. Второго Сфинкса эти работы не касались.",
+      "next_test": "Put the borehole paths and seismic outline on the same survey grid.",
+      "ru_next_test": "Нанести траектории скважин и контур сейсмической аномалии на одну геодезическую сетку.",
+      "receipts": [
+        "tools/plates/field_readings.json",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://gizamedia.rc.fas.harvard.edu/documents/lehner_diss_1991.pdf#page=103",
+        "https://www.xylem.com/siteassets/brand/ysi/resources/case-study/a579-ysi-level-scouts-monitor-groundwater-beneath-the-sphinx.pdf#page=2",
+        "https://doi.org/10.1002/gea.3340070603",
+        "https://www.youtube.com/watch?v=a48zIgyWILg&t=2635s",
+        "data/media/listening.json"
+      ],
+      "scene_ids": [],
+      "ru": "Под какой лапой бурили в 1978 году?",
+      "url": "tools/plates/field_readings.json",
+      "evidence_ids": []
+    },
+    {
+      "id": "analyst-settings",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "track",
+        "focus"
+      ],
+      "design": "diagnostic",
+      "title": "Who supplied the two registration windows?",
+      "ru_title": "Кто назвал два размера окон совмещения?",
+      "metric": "128 by 128, then 24 by 32 pixels",
+      "ru_metric": "128 на 128, затем 24 на 32 пикселя",
+      "claim": "Are these disclosed settings of the original Khafre software?",
+      "ru_claim": "Являются ли эти числа опубликованными настройками исходной программы для Хефрена?",
+      "result": "At 55:13 the analysts discuss line direction. Seyfzadeh describes his own alignment windows. At 1:02:41 he describes elliptical motion in two dimensions. Biondi suggests separate inversions for the colors.",
+      "ru_result": "На 55:13 участники обсуждают направление линии. Сейфзаде описывает свои окна совмещения. На 1:02:41 он говорит о двумерном эллиптическом движении. Бионди предлагает отдельные инверсии для цветовых каналов.",
+      "decision": "They specify a reconstruction by another analyst. The discussion distinguishes his implementation from a proposed extension. It supplies no common parameter file or calibrated pair of sections.",
+      "ru_decision": "Это параметры реконструкции другого исследователя. Участники отдельно обсуждают его реализацию и предлагаемое расширение. Общего файла настроек и двух разрезов на единой шкале в этом фрагменте нет.",
+      "next_test": "Run both programs on the same complex scene, endpoints and depth grid.",
+      "ru_next_test": "Сравнить две программы на одном комплексном снимке с общими концами линии и сеткой глубины.",
+      "receipts": [
+        "data/media/listening.json",
+        "data/media/screening.json"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=1186s",
+        "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=3313s",
+        "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=3525s",
+        "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=3761s",
+        "https://archaeologicalrescue.org/biondi-validation/",
+        "data/media/screening.json"
+      ],
+      "scene_ids": [],
+      "ru": "Кто назвал два размера окон совмещения?",
+      "url": "data/media/listening.json",
+      "evidence_ids": []
+    },
     {
       "id": "second-depth",
       "group": "prediction",

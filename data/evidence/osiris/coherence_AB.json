@@ -1,0 +1,3224 @@
+{
+  "source": "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip",
+  "source_sha256": "0e8d92cf8323e911c03a9cd44dec7c7cd21016ae25727270f94ae20085cc443f",
+  "procedure": [
+    "PROTOCOLLO_INTERNO.md",
+    "ADDENDUM_GRIGLIA.md",
+    "regola_traslata/PROTOCOLLO.md"
+  ],
+  "translation_table": "regola_traslata/traslata.csv",
+  "support": "positive score, b/a > .30, at least P adjacent positions",
+  "dt_model": "16.193 / (0.746 * processing PRF)",
+  "wavelength_m": 0.0807,
+  "velocity_assumption": "single layer",
+  "grid_m": [
+    1.25,
+    1.75,
+    2.25,
+    2.75,
+    3.25,
+    3.75,
+    4.25,
+    4.75,
+    5.25,
+    5.75,
+    6.25,
+    6.75,
+    7.25,
+    7.75,
+    8.25,
+    8.75,
+    9.25,
+    9.75,
+    10.25,
+    10.75,
+    11.25,
+    11.75,
+    12.25,
+    12.75,
+    13.25,
+    13.75,
+    14.25,
+    14.75,
+    15.25,
+    15.75,
+    16.25,
+    16.75,
+    17.25,
+    17.75,
+    18.25,
+    18.75,
+    19.25,
+    19.75,
+    20.25,
+    20.75,
+    21.25,
+    21.75,
+    22.25,
+    22.75,
+    23.25,
+    23.75,
+    24.25,
+    24.75,
+    25.25,
+    25.75,
+    26.25,
+    26.75,
+    27.25,
+    27.75,
+    28.25,
+    28.75,
+    29.25,
+    29.75,
+    30.25,
+    30.75,
+    31.25,
+    31.75,
+    32.25,
+    32.75,
+    33.25,
+    33.75,
+    34.25,
+    34.75,
+    35.25,
+    35.75,
+    36.25,
+    36.75,
+    37.25,
+    37.75,
+    38.25,
+    38.75,
+    39.25,
+    39.75,
+    40.25,
+    40.75,
+    41.25,
+    41.75,
+    42.25,
+    42.75,
+    43.25,
+    43.75,
+    44.25,
+    44.75,
+    45.25,
+    45.75,
+    46.25,
+    46.75,
+    47.25,
+    47.75,
+    48.25,
+    48.75,
+    49.25,
+    49.75
+  ],
+  "local_positions": [
+    92,
+    148
+  ],
+  "statement": "These are reconstruction coordinates. A registration grid is not a calibration of physical depth.",
+  "cases": {
+    "raw": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.0539125955565396e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.029877598339226097,
+              "background": 0.0,
+              "above_zero": 11,
+              "quiet_above_zero": 0,
+              "position": 135,
+              "depth_m": 17.75,
+              "peak": 0.007373612839728594,
+              "depth_rows": 1,
+              "connected_share": 1.0,
+              "depth_extent": [
+                17.75,
+                17.75
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.7446056959961425,
+                "outside_at_least": 37
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "A_vera_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 12,
+                "union": 12,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 0.9986903845892812,
+              "background": 0.036406641988833144,
+              "above_zero": 314,
+              "quiet_above_zero": 36,
+              "position": 141,
+              "depth_m": 13.75,
+              "peak": 0.01041617151349783,
+              "depth_rows": 25,
+              "connected_share": 0.9059881753020886,
+              "depth_extent": [
+                9.75,
+                21.75
+              ],
+              "levels": [
+                0.00027508991479407996,
+                0.08132273238152266,
+                0.0
+              ],
+              "translations": {
+                "passing": 7,
+                "total": 102,
+                "offsets": [
+                  -10,
+                  -9,
+                  -4,
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    135,
+                    17.75
+                  ],
+                  [
+                    141,
+                    13.75
+                  ]
+                ],
+                "greatest_mass": 1.4046261558505648,
+                "outside_at_least": 5
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "A_vera_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 440,
+                "union": 440,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.4980018054066022e-15,
+          "gates": {
+            "10": {
+              "passes": true,
+              "mass": 104.89394452434499,
+              "background": 4.088622063398361,
+              "above_zero": 528,
+              "quiet_above_zero": 35,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.5007961988449097,
+              "depth_rows": 26,
+              "connected_share": 0.969945793146607,
+              "depth_extent": [
+                9.25,
+                21.75
+              ],
+              "levels": [
+                1.5433805249631405,
+                2.5079201124608517,
+                0.0
+              ],
+              "translations": {
+                "passing": 3,
+                "total": 102,
+                "offsets": [
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 105.83171900559682,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "B_vera_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 673,
+                "union": 673,
+                "jaccard": 1.0,
+                "r": 0.9999999999999998,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 119.5987599703949,
+              "background": 58.56662824633531,
+              "above_zero": 807,
+              "quiet_above_zero": 501,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.5007961988449097,
+              "depth_rows": 34,
+              "connected_share": 0.9437713613004528,
+              "depth_extent": [
+                5.75,
+                22.25
+              ],
+              "levels": [
+                1.9198643956333399,
+                2.8320576492697,
+                0.5360580440610647
+              ],
+              "translations": {
+                "passing": 1,
+                "total": 102,
+                "offsets": [
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 122.05246321926825,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/interno_vera.npz",
+                "member": "B_vera_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 1741,
+                "union": 1741,
+                "jaccard": 1.0,
+                "r": 0.9999999999999998,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "c1": {
+      "banks": {
+        "A": {
+          "input_sha256": "46b23945d71cd1c3d7ca87029ef825e982117d1516663ec98cfd6a0771708f5a",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.65994642876458e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9963876619719576,
+            "cluster_mean_coherence": 0.9961385365869104
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.886579864025407e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.38027139137193444,
+              "background": 0.45706570192123763,
+              "above_zero": 120,
+              "quiet_above_zero": 181,
+              "position": 134,
+              "depth_m": 14.25,
+              "peak": 0.01053579244762659,
+              "depth_rows": 11,
+              "connected_share": 1.0,
+              "depth_extent": [
+                11.25,
+                16.25
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 16,
+                "total": 102,
+                "offsets": [
+                  -42,
+                  -41,
+                  -40,
+                  -39,
+                  -38,
+                  -37,
+                  -36,
+                  -35,
+                  -34,
+                  -33,
+                  -20,
+                  -19,
+                  -18,
+                  -17,
+                  -16,
+                  -11
+                ],
+                "peak_locations": [
+                  [
+                    103,
+                    6.75
+                  ],
+                  [
+                    125,
+                    14.25
+                  ],
+                  [
+                    134,
+                    14.25
+                  ]
+                ],
+                "greatest_mass": 0.6603907436256122,
+                "outside_at_least": 23
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_c1_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 397,
+                "union": 397,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 1.0849587563857312,
+              "background": 0.9511678621856845,
+              "above_zero": 312,
+              "quiet_above_zero": 404,
+              "position": 146,
+              "depth_m": 13.75,
+              "peak": 0.010949256829917431,
+              "depth_rows": 4,
+              "connected_share": 0.16237685419799971,
+              "depth_extent": [
+                13.75,
+                15.25
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.033746508509921114
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -33,
+                  -29,
+                  -28,
+                  -27,
+                  -26,
+                  -25,
+                  -24,
+                  -20,
+                  -19,
+                  -18,
+                  -17
+                ],
+                "peak_locations": [
+                  [
+                    103,
+                    6.75
+                  ],
+                  [
+                    116,
+                    13.25
+                  ],
+                  [
+                    125,
+                    14.25
+                  ]
+                ],
+                "greatest_mass": 1.21022637107626,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_c1_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 906,
+                "union": 906,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 2.3283064365386963e-10
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "a0b5342617f6d6889c8a86e7c4f948bb8953ddea505f4b58d9a8fd94d5a47deb",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6655948757587023e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 1.3877787807814457e-17,
+            "mean_coherence": 0.8939883623059465,
+            "cluster_mean_coherence": 0.8828906835784214
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.3029134982598407e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 4.709249155595899,
+              "background": 20.296433811774477,
+              "above_zero": 47,
+              "quiet_above_zero": 218,
+              "position": 101,
+              "depth_m": 30.75,
+              "peak": 0.2656733989715576,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.34144673496484756,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 6,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -100,
+                  -99,
+                  -98,
+                  -97,
+                  -96
+                ],
+                "peak_locations": [
+                  [
+                    39,
+                    24.25
+                  ]
+                ],
+                "greatest_mass": 22.844008442480117,
+                "outside_at_least": 69
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_c1_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 335,
+                "union": 335,
+                "jaccard": 1.0,
+                "r": 0.9999999999999942,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 20.924254388955887,
+              "background": 57.951637301477604,
+              "above_zero": 261,
+              "quiet_above_zero": 658,
+              "position": 134,
+              "depth_m": 10.75,
+              "peak": 0.3861129879951477,
+              "depth_rows": 21,
+              "connected_share": 0.7521600854240506,
+              "depth_extent": [
+                1.25,
+                11.25
+              ],
+              "levels": [
+                0.5874077305197716,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 65.26994552175165,
+                "outside_at_least": 39
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_c1_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 1163,
+                "union": 1163,
+                "jaccard": 1.0,
+                "r": 0.999999999999997,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "c2": {
+      "banks": {
+        "A": {
+          "input_sha256": "e9969a561fc0c60c8f06567e6a3a173b3d9a2566069f2ae66e7d3b6136093246",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.596059566810518e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 6.938893903907228e-18,
+            "mean_coherence": 0.9968293851641487,
+            "cluster_mean_coherence": 0.9963748909236604
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.609024107869118e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.05050253274384886,
+              "background": 0.04670096734480467,
+              "above_zero": 24,
+              "quiet_above_zero": 25,
+              "position": 124,
+              "depth_m": 26.25,
+              "peak": 0.0063758958131074905,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -21,
+                  -20,
+                  -19,
+                  -18,
+                  -17,
+                  -16,
+                  -15,
+                  -14,
+                  -13,
+                  -12,
+                  -11
+                ],
+                "peak_locations": [
+                  [
+                    124,
+                    26.25
+                  ]
+                ],
+                "greatest_mass": 0.1874076178719406,
+                "outside_at_least": 6
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_c2_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 85,
+                "union": 85,
+                "jaccard": 1.0,
+                "r": 0.9999999999999997,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.35553367622196674,
+              "background": 0.31481304121916764,
+              "above_zero": 128,
+              "quiet_above_zero": 132,
+              "position": 144,
+              "depth_m": 8.75,
+              "peak": 0.007130627986043692,
+              "depth_rows": 12,
+              "connected_share": 0.7186138663026319,
+              "depth_extent": [
+                4.25,
+                9.75
+              ],
+              "levels": [
+                0.0654904504553997,
+                0.0,
+                0.002575546684965957
+              ],
+              "translations": {
+                "passing": 4,
+                "total": 102,
+                "offsets": [
+                  -70,
+                  -69,
+                  -68,
+                  -67
+                ],
+                "peak_locations": [
+                  [
+                    75,
+                    43.25
+                  ]
+                ],
+                "greatest_mass": 0.7650843295818959,
+                "outside_at_least": 10
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_c2_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 473,
+                "union": 473,
+                "jaccard": 1.0,
+                "r": 0.9999999999933376,
+                "largest_absolute_difference": 2.1799496607854962e-07
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "aa158536d1f4315923b80a90a0eb4c6a14ca388d71893ec95b21962b8ce917ff",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.5772287353302847e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8904637212036209,
+            "cluster_mean_coherence": 0.8828363546410333
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 8.1601392309949e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 4.792285623494536,
+              "background": 0.4753940007649362,
+              "above_zero": 45,
+              "quiet_above_zero": 12,
+              "position": 127,
+              "depth_m": 11.75,
+              "peak": 0.256513386964798,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 6,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -100,
+                  -99,
+                  -98,
+                  -97,
+                  -96
+                ],
+                "peak_locations": [
+                  [
+                    39,
+                    9.25
+                  ]
+                ],
+                "greatest_mass": 47.27129047818016,
+                "outside_at_least": 18
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_c2_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 87,
+                "union": 87,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 7.450580596923828e-09
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 48.781938383122906,
+              "background": 5.92918616195675,
+              "above_zero": 435,
+              "quiet_above_zero": 153,
+              "position": 131,
+              "depth_m": 14.25,
+              "peak": 0.32430359721183777,
+              "depth_rows": 13,
+              "connected_share": 0.2831850765904995,
+              "depth_extent": [
+                13.75,
+                19.75
+              ],
+              "levels": [
+                2.6637233272194862,
+                0.2124152034521103,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -48,
+                  -47,
+                  -46,
+                  -45,
+                  -44,
+                  -43,
+                  -42,
+                  -41,
+                  -40,
+                  -39,
+                  -38
+                ],
+                "peak_locations": [
+                  [
+                    97,
+                    5.25
+                  ]
+                ],
+                "greatest_mass": 78.25057475961512,
+                "outside_at_least": 14
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_c2_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 875,
+                "union": 875,
+                "jaccard": 1.0,
+                "r": 0.9999999999999997,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "noise": {
+      "banks": {
+        "A": {
+          "input_sha256": "a81a54178760a8ac944b5678ca9527c0e10194183616b1e763664274c75f1e94",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.629452416463716e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9977800914748053,
+            "cluster_mean_coherence": 0.997759609442839
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.4850594632374055e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.017684652219031705,
+              "background": 0.0,
+              "above_zero": 12,
+              "quiet_above_zero": 0,
+              "position": 142,
+              "depth_m": 25.75,
+              "peak": 0.0034198046196252108,
+              "depth_rows": 1,
+              "connected_share": 1.0,
+              "depth_extent": [
+                25.75,
+                25.75
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 4,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -100,
+                  -99,
+                  -98
+                ],
+                "peak_locations": [
+                  [
+                    41,
+                    20.25
+                  ]
+                ],
+                "greatest_mass": 0.2274510304996511,
+                "outside_at_least": 50
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_rumore_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 12,
+                "union": 12,
+                "jaccard": 1.0,
+                "r": 0.9999999999999999,
+                "largest_absolute_difference": 2.9103830456733704e-11
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.3669872779319121,
+              "background": 0.09363766708520416,
+              "above_zero": 177,
+              "quiet_above_zero": 46,
+              "position": 117,
+              "depth_m": 21.75,
+              "peak": 0.006575311068445444,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.050428559887222946
+              ],
+              "translations": {
+                "passing": 7,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -100,
+                  -99,
+                  -98,
+                  -97,
+                  -96,
+                  -95
+                ],
+                "peak_locations": [
+                  [
+                    41,
+                    18.25
+                  ]
+                ],
+                "greatest_mass": 0.87024897412266,
+                "outside_at_least": 42
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_rumore_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 306,
+                "union": 306,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 2.3283064365386963e-10
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "66bcf27283e8efb91950dfeb95986e513593f2ad4657a9cbeac25b319ad8cb56",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6814937647184325e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.898139662571979,
+            "cluster_mean_coherence": 0.9012541108776542
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.774758283725532e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 6.300852495478466,
+              "background": 2.4347714567556977,
+              "above_zero": 91,
+              "quiet_above_zero": 33,
+              "position": 106,
+              "depth_m": 15.75,
+              "peak": 0.20550839602947235,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.5398057280108333
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 43.06620130551164,
+                "outside_at_least": 44
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_rumore_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 140,
+                "union": 140,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 7.450580596923828e-09
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 37.32149432631559,
+              "background": 18.61641053389758,
+              "above_zero": 499,
+              "quiet_above_zero": 295,
+              "position": 135,
+              "depth_m": 10.25,
+              "peak": 0.2798489034175873,
+              "depth_rows": 38,
+              "connected_share": 0.7436666098581902,
+              "depth_extent": [
+                10.25,
+                28.75
+              ],
+              "levels": [
+                0.0,
+                2.2287193462252617,
+                0.972736238501966
+              ],
+              "translations": {
+                "passing": 4,
+                "total": 102,
+                "offsets": [
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    135,
+                    10.25
+                  ]
+                ],
+                "greatest_mass": 78.96338905117591,
+                "outside_at_least": 25
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_rumore_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 1066,
+                "union": 1066,
+                "jaccard": 1.0,
+                "r": 0.9999999999999991,
+                "largest_absolute_difference": 1.4901161193847656e-08
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1901": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 6.411537967210279e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1901_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.031178694680647823,
+              "above_zero": 0,
+              "quiet_above_zero": 32,
+              "position": 113,
+              "depth_m": 10.75,
+              "peak": 0.0029767947271466255,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 5,
+                "total": 102,
+                "offsets": [
+                  -47,
+                  -46,
+                  -45,
+                  -44,
+                  -43
+                ],
+                "peak_locations": [
+                  [
+                    92,
+                    4.75
+                  ]
+                ],
+                "greatest_mass": 0.13900443903548876,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1901_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 57,
+                "union": 57,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.5916157281026244e-12
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 6.300515664747763e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1901_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1901_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1902": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.0547118733938987e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1902_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.039796296747226734,
+              "background": 0.10863460961081728,
+              "above_zero": 35,
+              "quiet_above_zero": 89,
+              "position": 115,
+              "depth_m": 5.25,
+              "peak": 0.0038353705313056707,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 23,
+                "total": 102,
+                "offsets": [
+                  -64,
+                  -63,
+                  -62,
+                  -61,
+                  -60,
+                  -59,
+                  -58,
+                  -57,
+                  -56,
+                  -55,
+                  -43,
+                  -42,
+                  -41,
+                  -40,
+                  -39,
+                  -38,
+                  -37,
+                  -36,
+                  -35,
+                  -34,
+                  -30,
+                  -29,
+                  -28
+                ],
+                "peak_locations": [
+                  [
+                    81,
+                    24.75
+                  ],
+                  [
+                    101,
+                    8.25
+                  ],
+                  [
+                    115,
+                    5.25
+                  ]
+                ],
+                "greatest_mass": 0.12516432784468634,
+                "outside_at_least": 36
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1902_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 137,
+                "union": 137,
+                "jaccard": 1.0,
+                "r": 0.9999999999999997,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 7.605027718682322e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1902_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1902_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1903": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.219646771412954e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.07303505945310462,
+              "above_zero": 0,
+              "quiet_above_zero": 36,
+              "position": 109,
+              "depth_m": 18.25,
+              "peak": 0.004591819830238819,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.07303505945310462,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1903_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 36,
+                "union": 36,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 4.656612873077393e-10
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0022032992565073073,
+              "background": 0.2576275434857962,
+              "above_zero": 2,
+              "quiet_above_zero": 149,
+              "position": 125,
+              "depth_m": 46.75,
+              "peak": 0.006844718940556049,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 20,
+                "total": 102,
+                "offsets": [
+                  -99,
+                  -98,
+                  -97,
+                  -96,
+                  -95,
+                  -94,
+                  -93,
+                  -92,
+                  -91,
+                  -90,
+                  -89,
+                  -54,
+                  -53,
+                  -52,
+                  -51,
+                  -50,
+                  -49,
+                  -48,
+                  -47,
+                  -46
+                ],
+                "peak_locations": [
+                  [
+                    46,
+                    43.25
+                  ],
+                  [
+                    89,
+                    39.75
+                  ]
+                ],
+                "greatest_mass": 0.3211438894377352,
+                "outside_at_least": 64
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1903_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 206,
+                "union": 206,
+                "jaccard": 1.0,
+                "r": 0.9999999999999996,
+                "largest_absolute_difference": 4.656612873077393e-10
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 4.378442053365461e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1903_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1903_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1904": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 5.440092820663267e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1904_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.020176654354600032,
+              "above_zero": 0,
+              "quiet_above_zero": 30,
+              "position": 106,
+              "depth_m": 47.25,
+              "peak": 0.0028001812752336264,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 2,
+                "total": 102,
+                "offsets": [
+                  -54,
+                  -53
+                ],
+                "peak_locations": [
+                  [
+                    91,
+                    3.75
+                  ]
+                ],
+                "greatest_mass": 0.10997996578271341,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1904_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 68,
+                "union": 68,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.6833756610878936e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1904_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0006081984611228108,
+              "background": 0.0,
+              "above_zero": 1,
+              "quiet_above_zero": 0,
+              "position": 124,
+              "depth_m": 1.25,
+              "peak": 0.0031313670333474874,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.01029149245005101,
+                "outside_at_least": 4
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1904_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 5,
+                "union": 5,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1905": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.0531133177191805e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1905_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.04596613714147679,
+              "background": 0.044420082434953656,
+              "above_zero": 44,
+              "quiet_above_zero": 53,
+              "position": 115,
+              "depth_m": 49.25,
+              "peak": 0.0025305706076323986,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 16,
+                "total": 102,
+                "offsets": [
+                  -59,
+                  -54,
+                  -53,
+                  -52,
+                  -51,
+                  -50,
+                  -49,
+                  -48,
+                  -47,
+                  -46,
+                  -45,
+                  -44,
+                  -38,
+                  -37,
+                  -36,
+                  -35
+                ],
+                "peak_locations": [
+                  [
+                    86,
+                    41.25
+                  ],
+                  [
+                    91,
+                    40.75
+                  ],
+                  [
+                    105,
+                    5.75
+                  ]
+                ],
+                "greatest_mass": 0.0607014853221699,
+                "outside_at_least": 6
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1905_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 105,
+                "union": 105,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 9.894862706971708e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1905_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0037891295069130138,
+              "above_zero": 0,
+              "quiet_above_zero": 5,
+              "position": 114,
+              "depth_m": 1.25,
+              "peak": 0.0015948883956298232,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0037891295069130138,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1905_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 5,
+                "union": 5,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1906": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.1094237467877974e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1906_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 22,
+                "total": 102,
+                "offsets": [
+                  -86,
+                  -85,
+                  -84,
+                  -83,
+                  -82,
+                  -81,
+                  -80,
+                  -79,
+                  -78,
+                  -77,
+                  -76,
+                  -68,
+                  -67,
+                  -66,
+                  -65,
+                  -64,
+                  -63,
+                  -62,
+                  -61,
+                  -60,
+                  -59,
+                  -58
+                ],
+                "peak_locations": [
+                  [
+                    59,
+                    5.75
+                  ],
+                  [
+                    77,
+                    40.25
+                  ]
+                ],
+                "greatest_mass": 0.050872506724317645,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1906_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 5.995204332975845e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1906_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0011898347875103354,
+              "background": 0.0,
+              "above_zero": 1,
+              "quiet_above_zero": 0,
+              "position": 127,
+              "depth_m": 1.25,
+              "peak": 0.0015898519195616245,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.005593574547674507,
+                "outside_at_least": 4
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1906_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 5,
+                "union": 5,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1907": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 9.103828801926284e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1907_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.02804818482036353,
+              "background": 0.010077067357997294,
+              "above_zero": 30,
+              "quiet_above_zero": 15,
+              "position": 132,
+              "depth_m": 15.25,
+              "peak": 0.0021949911024421453,
+              "depth_rows": 4,
+              "connected_share": 0.8299659556910198,
+              "depth_extent": [
+                15.25,
+                16.75
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 22,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -100,
+                  -99,
+                  -98,
+                  -97,
+                  -96,
+                  -95,
+                  -94,
+                  -93,
+                  -92,
+                  -91,
+                  -13,
+                  -12,
+                  -11,
+                  -10,
+                  -9,
+                  -8,
+                  -7,
+                  -6,
+                  -5,
+                  -4,
+                  -3
+                ],
+                "peak_locations": [
+                  [
+                    44,
+                    22.75
+                  ],
+                  [
+                    132,
+                    15.25
+                  ]
+                ],
+                "greatest_mass": 0.04079026407271158,
+                "outside_at_least": 18
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1907_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 48,
+                "union": 48,
+                "jaccard": 1.0,
+                "r": 0.9999999999999977,
+                "largest_absolute_difference": 7.275957614183426e-12
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.1135870831301418e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1907_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1907_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1908": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.885780586188048e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1908_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -52,
+                  -51,
+                  -50,
+                  -49,
+                  -48,
+                  -47,
+                  -46,
+                  -45,
+                  -44,
+                  -43,
+                  -42
+                ],
+                "peak_locations": [
+                  [
+                    93,
+                    11.25
+                  ]
+                ],
+                "greatest_mass": 0.06269418231750024,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1908_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 36,
+                "union": 36,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 2.9103830456733704e-11
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.141448047192739e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1908_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0005968319601379335,
+              "background": 0.0,
+              "above_zero": 1,
+              "quiet_above_zero": 0,
+              "position": 125,
+              "depth_m": 1.25,
+              "peak": 0.0042406111024320126,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.010179115655773785,
+                "outside_at_least": 5
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1908_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 6,
+                "union": 6,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1909": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.552713678800501e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.009325553473900072,
+              "above_zero": 0,
+              "quiet_above_zero": 11,
+              "position": 113,
+              "depth_m": 3.75,
+              "peak": 0.00219705980271101,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.009325553473900072,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1909_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 11,
+                "union": 11,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.00028654123889282346,
+              "background": 0.024729615473916056,
+              "above_zero": 1,
+              "quiet_above_zero": 29,
+              "position": 125,
+              "depth_m": 26.25,
+              "peak": 0.002542184665799141,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.02752640533799422,
+                "outside_at_least": 31
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1909_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 38,
+                "union": 38,
+                "jaccard": 1.0,
+                "r": 0.9999999999999923,
+                "largest_absolute_difference": 1.4551915228366852e-11
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 8.049116928532385e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1909_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1909_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1910": {
+      "banks": {
+        "A": {
+          "input_sha256": "b05b4cab11333d49a3e173a3b17df3a535b01b3e211b9ba2a88a35cbea23a638",
+          "direct_grid": {
+            "gap_Hz": 2,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "mean_coherence": 0.9970528700878452,
+            "cluster_mean_coherence": 0.9973389724161086
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 5.440092820663267e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1910_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.019720015770872124,
+              "background": 0.0934914229579249,
+              "above_zero": 24,
+              "quiet_above_zero": 83,
+              "position": 114,
+              "depth_m": 31.25,
+              "peak": 0.0034410390071570873,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 22,
+                "total": 102,
+                "offsets": [
+                  -83,
+                  -82,
+                  -81,
+                  -80,
+                  -79,
+                  -78,
+                  -77,
+                  -76,
+                  -75,
+                  -74,
+                  -73,
+                  -54,
+                  -53,
+                  -52,
+                  -51,
+                  -50,
+                  -49,
+                  -48,
+                  -47,
+                  -46,
+                  -45,
+                  -44
+                ],
+                "peak_locations": [
+                  [
+                    62,
+                    49.75
+                  ],
+                  [
+                    91,
+                    6.75
+                  ]
+                ],
+                "greatest_mass": 0.2270712723836823,
+                "outside_at_least": 66
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "A_1910_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 113,
+                "union": 113,
+                "jaccard": 1.0,
+                "r": 0.9999999999999938,
+                "largest_absolute_difference": 5.820766091346741e-11
+              }
+            }
+          }
+        },
+        "B": {
+          "input_sha256": "238a91966e84650f512db1056a2f6cb78d90e55a15ce08935be5022325748415",
+          "direct_grid": {
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "mean_coherence": 0.8825795166849899,
+            "cluster_mean_coherence": 0.9015986421918587
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 9.159339953157541e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1910_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.003746615409909282,
+              "background": 0.0,
+              "above_zero": 5,
+              "quiet_above_zero": 0,
+              "position": 134,
+              "depth_m": 1.25,
+              "peak": 0.0012319620000198483,
+              "depth_rows": 1,
+              "connected_share": 1.0,
+              "depth_extent": [
+                1.25,
+                1.25
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.003746615409909282,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/interno_controlli.npz",
+                "member": "B_1910_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 5,
+                "union": 5,
+                "jaccard": 1.0,
+                "r": 0.9999999999999999,
+                "largest_absolute_difference": 7.275957614183426e-12
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    }
+  }
+}

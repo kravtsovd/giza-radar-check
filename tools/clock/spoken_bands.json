@@ -1,0 +1,24 @@
+{
+  "origin": "https://github.com/kravtsovd/giza-radar-check/issues/7",
+  "status": "The earlier 10, 11, 12.5, 22 and 25 kHz fits are known. No new images. Test the newly heard upper band limits as sensitivity checks. A band limit is not a prediction that a tone occurs at that limit.",
+  "recordings": [
+    "https://www.youtube.com/watch?v=ioRDPMeOymc&t=1494s",
+    "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=739s",
+    "https://www.youtube.com/watch?v=6BBWf19RMAk&t=3025s"
+  ],
+  "all_hz": [
+    10000,
+    11000,
+    20000,
+    30000,
+    40000
+  ],
+  "new_hz": [
+    20000,
+    30000,
+    40000
+  ],
+  "dimension": "Use one unknown real displacement per pulse at a fixed site. Choose T equal to the measured valid pulse span plus one mean valid interval. On the Fourier grid with spacing 1/T compare 1+2 floor(B T) independent real coefficients with the number of valid times. Report that dimension gap even for irregular sampling. Test all four public timing records. This is about arbitrary scalar motion without extra information.",
+  "tones": "A few known tones pose a different question. Apply the four existing 250 ms phase tests at each of eight existing sites, both long dates, at 20, 30 and 40 kHz. Keep the original time origin. Require phase greater than amplitude, agreement of the two half directions at least .8, superiority to all 16 offsets and at least 31 of 32 neighboring sites. Count a recurrence only at the same site and frequency on both dates. Repeat the earlier 10 and 11 kHz scores as an implementation check.",
+  "controls": "At each new frequency and site recover an imposed coherent point with peak 0.1 mm on the same actual signal, plus its unmoving counterpart. Scale it to one and ten times the site's median per-pulse magnitude. Keep initial phase .37 radians and use the earlier within-quarter, direction and quiet rules. Report when a null test lacks sensitivity."
+}
