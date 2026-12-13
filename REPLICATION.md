@@ -34,6 +34,45 @@ The checker reverses changed digest references in the data and compares the orig
 Original source comments cannot be recovered. Compare with the dated discussion before trusting a supplied digest.
 The [second survey plan](data/validation-code.json) records 33 portable file identities before scoring.
 
+## Check the second survey
+
+Read the [fixed rule](tools/validation/protocol.json), the [two public commitments](data/signed/validation/seals.json)
+and the [source review](data/survey_field.json). The text of the two forecast files is preserved.
+The release also includes six sets of calculated profiles, one for each date and registration setting.
+The following checks read those arrays. They require no satellite product or network connection.
+
+```sh
+python tools/check_survey.py
+python tools/check_geography.py
+python tools/check_survey_bounds.py
+python tools/check_calibration.py
+python tools/check_field.py
+```
+
+The first check reconstructs 6,240 entries before it reads the answers. It verifies the two sets of 80 predictions.
+Expect 23 and 22 hits within 3 m. The comparison median scores 45.
+The location study uses other surveyed buildings on purpose. It measures geographic structure.
+The next two checks let the outcome guide the best possible repair.
+They examine either a new scale or a new pairing. A different choice of peaks lies outside these bounds.
+The last check repeats nine subsets after opening the labels. The first exclusions leave 20 hits in 76.
+The printed depths agree with the 80 entries. Several locations and reference heights remain disputed.
+None of these checks independently measures the state of a mouth or the geolocation of a radar pixel.
+For code identities and times see the [survey log](https://github.com/kravtsovd/giza-radar-check/issues/2).
+The labels are now public. Repeating the calculation on these data cannot constitute a new blind trial.
+
+## Check the displayed scales
+
+```sh
+python tools/shaker/sampling_clock.py --check
+python tools/plates/anchor_transfer.py --check
+python tools/plates/turin_sound.py --check
+```
+
+The [instrument timing](tools/shaker/sampling_clock.json) lists the guide, the publications and the video timestamps.
+The [reference transfer](tools/plates/anchor_transfer.json) allows two different speeds.
+The [air and wall models](tools/plates/turin_sound.json) test the displayed arithmetic under explicit assumptions.
+These runs do not measure a new vibration or a depth.
+
 ## Recount the first survey
 
 The family adjustment counts tied alternatives together. The two C++ runs split the five blocks in different orders.
@@ -92,6 +131,7 @@ The fine 88.57 Hz run is an extension. Only the other three banks have compariso
 - Run builders only on a separate copy. Several rewrite the registers. The library and dataset builders accept --check.
   The older audit script reads live pages. Its answer can change as those pages change.
 - The code list grants no new rights to third-party sources. The [credits](assets/CREDITS.md) cover the supplied public media.
+
 
 
 

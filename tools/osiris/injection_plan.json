@@ -1,0 +1,43 @@
+{
+  "registry": "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662592434",
+  "sources": [
+    "https://dlmf.nist.gov/10.12",
+    "https://www.dpi-proceedings.com/index.php/shm2025/article/download/37524/36097",
+    "https://sar.iceye.com/6.0.6/productFormats/metadata/",
+    "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#pozzo-fine"
+  ],
+  "settings": {
+    "cases": [
+      "c1",
+      "c2",
+      "noise",
+      "raw"
+    ],
+    "indices": [
+      139,
+      111
+    ],
+    "origin": 139,
+    "gaps_Hz": [
+      2,
+      88.57
+    ],
+    "look_bins": 850,
+    "steps": 1701,
+    "starts": 402,
+    "window": 1300,
+    "threshold": 322,
+    "points": [
+      128,
+      148
+    ],
+    "beta_rad": 0.2,
+    "nominal_label": 13.25,
+    "template_span": "896 azimuth samples centered at index 139 or 111, 112 range samples. A raised-cosine taper covers the outer 32 and 16 samples per side respectively.",
+    "comparison": "Single, even and asymmetric copies have the same added spectral energy on each grid as the phase perturbation. Odd twins have the exact first Bessel coefficient at both signs. The order-eight sum includes the carrier correction.",
+    "stationary_point": "Sinc range response for rectangular 1.2 GHz bandwidth, unit azimuth response per Doppler bin. Set energy by the unmodulated central 128-pixel chip in the look centered nearest the middle of each pair. Average the two powers.",
+    "coefficient_convention": "Stationary phase with t = (row - center)/p - f * D. D is product dwell over processed bandwidth and p is the image processing frequency. Whole-strip phase uses relative time only. Lag = label*p*dt/s where dt is the reference recipe and s comes from the orbit. Physical frequency = lag/(p*D).",
+    "fixed_reference": "The comparison uses the same previously measured background for every finite patch and point. Whole-strip modulation changes the background too. A mask isolates an intervention, not the inferred extent of an archaeological object.",
+    "extras": "For the central raw and control patches use the 21-position comparison. Test strip-wide and point responses on the same line. Use the quieter patch at index 111 as a separate center-only comparison."
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "links": {
     "apextest": "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7656982679",
     "azref": "https://github.com/kravtsovd/giza-radar-check/issues/3#issuecomment-7653457656",
@@ -54,6 +54,1279 @@
     "veto": "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7656785674"
   },
   "tests": [
+    {
+      "id": "second-depth",
+      "group": "prediction",
+      "stage_ids": [
+        "focus",
+        "steer",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "preregistered",
+      "title": "Can radar predict depth at 80 new sites?",
+      "ru_title": "Слепой прогноз глубины ещё 80 шахт",
+      "metric": "23 hits, median 45",
+      "ru_metric": "23 попадания, медиана даёт 45",
+      "claim": "The first trial gave 11 hits in 30 after dropping two filters. Does that rule work on new buildings?",
+      "ru_claim": "В первом опыте после снятия двух фильтров получилось 11 попаданий из 30. Работает ли этот вариант на новых сооружениях?",
+      "result": "Radar came within 3 m at 23 of 80 entrances. The median outside each building did so at 45. Mean error was 10.75 m against 3.16 m. The target was 40 hits and at most 2.53 m error.",
+      "ru_result": "Радар попал в допуск 3 м у 23 из 80 входов. Медиана глубин других сооружений попала у 45. Средняя ошибка составила 10,75 м против 3,16 м. Требовалось 40 попаданий и ошибка до 2,53 м.",
+      "decision": "The rule failed on the fixed list. Both forecasts were public by hash before scoring. A later map check found three misplaced points and one disputed entrance.",
+      "ru_decision": "Зафиксированный метод не прошёл проверку на исходном списке. Хеши обоих прогнозов опубликованы до вскрытия ответов. Затем нашлись три ошибки привязки и один спорный вход.",
+      "next_test": "Keep this score. For a fresh trial, verify the mouths and their condition before imaging.",
+      "ru_next_test": "Сохранить исходный результат. В новом опыте подтвердить координаты и состояние входов до съёмки.",
+      "receipts": [
+        "data/signed/validation/seals.json",
+        "data/signed/validation/original/forecast.json",
+        "data/signed/validation/original/score.json",
+        "data/evidence/validation/key.json",
+        "data/evidence/validation/targets.json",
+        "tools/validation/protocol.json",
+        "tools/check_survey.py"
+      ],
+      "sources": [
+        "i2",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7661663642",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663683363",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663701017",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663808383"
+      ]
+    },
+    {
+      "id": "second-association",
+      "group": "prediction",
+      "stage_ids": [
+        "steer",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "preregistered",
+      "title": "Does radar at least rank the shafts?",
+      "ru_title": "Различает ли радар хотя бы порядок глубин",
+      "metric": "Rank correlation +0.067",
+      "ru_metric": "Ранговая корреляция +0,067",
+      "claim": "A positive ordering could survive even with the wrong units. Does it beat the fixed comparison?",
+      "ru_claim": "Даже при неверном масштабе можно угадать порядок глубин. Проходит ли он заданный порог?",
+      "result": "Across 53 building groups, mean error was 10.99 m at entrances. The average for both displaced controls was 11.89 m. But 5,160 of 19,999 allowed depth shuffles matched or beat the original.",
+      "ru_result": "При равном весе 53 сооружений ошибка у входов составила 10,99 м. В среднем по двум смещениям вышло 11,89 м. Из 19 999 перестановок 5 160 дали результат не хуже исходного.",
+      "decision": "Two criteria passed. The third required under 5%. The observed fraction was 25.805%, including the actual assignment. Nearby entrances share pixels, which limits the interpretation.",
+      "ru_decision": "Выполнены два из трёх условий. Третье требовало менее 5%. С исходной расстановкой получилось 25,805%. У соседних входов есть общие пиксели. Это ограничивает вывод.",
+      "next_test": "Test surveyed sites far enough apart to avoid shared pixels. Use new acquisitions.",
+      "ru_next_test": "Проверить новые снимки и удалённые друг от друга участки без общих пикселей.",
+      "receipts": [
+        "data/signed/validation/original/score.json",
+        "tools/validation/judge.py",
+        "tools/check_survey.py",
+        "tools/validation/protocol.json"
+      ],
+      "sources": [
+        "i2",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663701017"
+      ]
+    },
+    {
+      "id": "second-grid",
+      "group": "prediction",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "track",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "preregistered",
+      "title": "Does finer image registration help?",
+      "ru_title": "Поможет ли более точное совмещение",
+      "metric": "9 of 80 estimates changed",
+      "ru_metric": "Изменились 9 из 80 оценок",
+      "claim": "Could limited precision explain the failed depth result?",
+      "ru_claim": "Могла ли точность вычисления сдвига объяснить провал?",
+      "result": "One prediction moved 11.75 m. The finer setting gave 22 hits and 10.76 m error. The restricted shuffle fraction was 26.025%. Both settings recovered 80 of 80 waves inserted after tracking.",
+      "ru_result": "Один прогноз сдвинулся на 11,75 м. Точное совмещение дало 22 попадания и ошибку 10,76 м. Доля перестановок с результатом не хуже составила 26,025%. Оба варианта нашли 80 из 80 волн, добавленных после измерения сдвигов.",
+      "decision": "Both settings failed. A separate script rebuilt 6,240 forecasts from six stored arrays. The added waves test only the later calculations.",
+      "ru_decision": "Оба варианта провалили проверку. Отдельный расчёт воспроизвёл 6 240 прогнозов из шести массивов. Добавленные волны проверяют только последующие вычисления.",
+      "next_test": "Apply a known motion to the original signal before measuring the shifts.",
+      "ru_next_test": "Внести известное движение в исходный сигнал до измерения сдвигов.",
+      "receipts": [
+        "data/signed/validation/finer/forecast.json",
+        "data/signed/validation/finer/comparison.json",
+        "data/signed/validation/finer/score.json",
+        "tools/validation/precision_plan.json",
+        "tools/validation/refine.py",
+        "tools/check_survey.py"
+      ],
+      "sources": [
+        "i2",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663683363",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663701017"
+      ]
+    },
+    {
+      "id": "second-neighbors",
+      "group": "prediction",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "diagnostic",
+      "title": "How much can the map predict?",
+      "ru_title": "Сколько объясняет сама карта",
+      "metric": "64 hits from nearby depths",
+      "ru_metric": "64 попадания по глубинам соседей",
+      "claim": "Do geography and the survey area explain any apparent depth ordering?",
+      "ru_claim": "Сохраняется ли связь после учёта района и положения на карте?",
+      "result": "The original radar rule hit 23. Moving it 40 m north gave 34. Moving south gave 12. Five nearby groups farther than 16 m gave 64 hits and 2.11 m error using their known depths.",
+      "ru_result": "У входов вышло 23 попадания. При сдвиге на 40 м к северу получилось 34, к югу 12. Известные глубины пяти соседних групп дальше 16 м дали 64 попадания и ошибку 2,11 м.",
+      "decision": "Adjusting ranks for survey area, position and surface height changed +0.067 to -0.015. The comparison uses other surveyed depths. Just three sites had both controls clear of sampled mouths by 16 m.",
+      "ru_decision": "После учёта района, координат и высоты поверхности корреляция сменилась с +0,067 на -0,015. Для сравнения нужны обмеры соседей. Лишь у трёх шахт обе контрольные точки отстояли от всей выборки более чем на 16 м.",
+      "next_test": "Check intact rock independently. Moving a point cannot guarantee a clean control.",
+      "ru_next_test": "Независимо проверить целостность породы. Само смещение точки этого не гарантирует.",
+      "receipts": [
+        "data/signed/validation/original/spatial.json",
+        "data/signed/validation/finer/spatial.json",
+        "data/survey_geography.json",
+        "tools/validation/spatial_plan.json",
+        "tools/validation/spatial.py",
+        "tools/check_geography.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7651553176",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663775246"
+      ]
+    },
+    {
+      "id": "second-positions",
+      "group": "prediction",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "diagnostic",
+      "title": "Could switching the locations fix the error?",
+      "ru_title": "Спасёт ли перестановка координат",
+      "metric": "Best possible error 7.38 m",
+      "ru_metric": "Минимум ошибки 7,38 м",
+      "claim": "Could any one-to-one reassignment of the same 80 peaks rescue accuracy at the original scale?",
+      "ru_claim": "Можно ли заново распределить те же 80 пиков по входам и сохранить исходный масштаб?",
+      "result": "Pairing estimates and depths in sorted order gives the smallest possible absolute error. It is 7.38 m on the first grid and 7.33 m on the finer one. Both exceed 2.53 m.",
+      "ru_result": "Минимальную абсолютную ошибку даёт попарное сопоставление двух отсортированных списков. На исходной сетке вышло 7,38 м, на точной 7,33 м. Порог составил 2,53 м.",
+      "decision": "Even after deleting any ten on each side, the best errors are 3.74 and 3.70 m. A generous upper bound on the new target is 3.49 m. The bound loses force at eleven deletions.",
+      "ru_decision": "Даже если убрать по десять любых значений с обеих сторон, минимум равен 3,74 и 3,70 м. Щедрая верхняя граница нового порога равна 3,49 м. При одиннадцати исключениях этот довод уже не решает вопрос.",
+      "next_test": "Measuring different pixels can produce new peaks. The bound only applies to the original values.",
+      "ru_next_test": "В других пикселях могут появиться новые пики. Оценка относится только к исходным значениям.",
+      "receipts": [
+        "data/survey_bounds.json",
+        "tools/check_survey_bounds.py",
+        "data/signed/validation/original/score.json",
+        "data/signed/validation/finer/score.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663769375",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663701017"
+      ]
+    },
+    {
+      "id": "second-units",
+      "group": "prediction",
+      "stage_ids": [
+        "steer",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "diagnostic",
+      "title": "Could a new depth scale fix the peaks?",
+      "ru_title": "Спасёт ли другая шкала глубины",
+      "metric": "Best increasing fit 2.72 m",
+      "ru_metric": "Лучший монотонный пересчёт 2,72 м",
+      "claim": "Can a common conversion, including a different speed, rescue the 80 fixed peaks at their original entrances?",
+      "ru_claim": "Может ли общая шкала, включая другую скорость звука, исправить те же 80 пиков у исходных входов?",
+      "result": "With the answers visible, one multiplier gave 4.48 m mean error. Adding an offset gave 2.96 m. Allowing any conversion that kept the order gave 2.72 m. Reversing order gave 2.92 m.",
+      "ru_result": "С открытыми ответами один множитель дал ошибку 4,48 м. Со сдвигом нуля вышло 2,96 м. Любой пересчёт с сохранением порядка дал минимум 2,72 м. При обратном порядке минимум равен 2,92 м.",
+      "decision": "Every such fit missed 2.53 m. Allowing both new pairings and a new scale gives 2.09 m using the answers twice. That number cannot predict performance on new sites.",
+      "ru_decision": "Каждый пересчёт пропустил порог 2,53 м. Если разрешить и перестановку, и новую шкалу, выйдет 2,09 м. Эта подгонка дважды использует ответы и ничего не предсказывает для новых шахт.",
+      "next_test": "Test a physically fixed scale and peak selection on untouched sites. Both limits concern the saved peaks alone.",
+      "ru_next_test": "Зафиксировать шкалу и способ выбора пика до проверки новых участков. Обе границы относятся к сохранённым пикам.",
+      "receipts": [
+        "data/survey_calibration.json",
+        "tools/check_calibration.py",
+        "data/survey_bounds.json",
+        "tools/check_survey_bounds.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663769375",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663701017"
+      ]
+    },
+    {
+      "id": "second-field",
+      "group": "prediction",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "long",
+      "design": "diagnostic",
+      "title": "Checking the printed measurements and plans",
+      "ru_title": "Сверка обмеров и старых планов",
+      "metric": "20 of 76 after exclusions",
+      "ru_metric": "После исключений 20 из 76",
+      "claim": "Do mistakes in the archaeological comparison explain the missed target?",
+      "ru_claim": "Объясняют ли ошибки в археологических данных слабый результат?",
+      "result": "The 80 numbers match printed entries. The plan puts three assumed entrances at neighboring openings. All three counted as hits. Removing these and a disputed trench left 20 hits against 43 for the median.",
+      "ru_result": "Все 80 чисел совпали с печатными записями. Три входа на плане попали на соседние шахты. Все три зачлись как попадания. Без них и спорной траншеи осталось 20 попаданий против 43 у медианы.",
+      "decision": "Mean error stayed at 10.88 m against 3.06 m. None of nine overlapping checks rescued the association. The subsets were chosen after scoring. Depth references and present site conditions remain uncertain.",
+      "ru_decision": "Средняя ошибка составила 10,88 м против 3,06 м. Связь не подтвердилась ни на одной из девяти пересекающихся выборок. Выборки заданы после вскрытия. Нуль глубины и нынешнее состояние входов требуют проверки.",
+      "next_test": "Recompute at corrected map positions. Compare the result separately from the original forecast.",
+      "ru_next_test": "Повторить измерения в исправленных точках. Сравнить результат отдельно от исходного прогноза.",
+      "receipts": [
+        "data/w1-crosscheck.json",
+        "data/w2-crosscheck.json",
+        "data/survey_field.json",
+        "tools/check_field.py",
+        "data/evidence/validation/key.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663808383",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663847012",
+        "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663955377",
+        "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+        "reisner",
+        "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=97"
+      ]
+    },
+    {
+      "id": "giza-orbits",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Do the satellite passes fit the twelve image records?",
+      "ru_title": "Сходятся ли орбиты с 12 строками статьи?",
+      "metric": "7 of 12 at closest approach",
+      "ru_metric": "7 из 12 при ближайшем пролёте",
+      "claim": "Could the two second-generation satellites have supplied the listed viewing angles?",
+      "ru_claim": "Могли ли спутники второго поколения дать заявленные углы обзора?",
+      "result": "We compared historical orbits with the listed dates, directions and beam angles. Seven rows fit at closest approach. These include two of three outside pairs and three of six internal views. Allowing an extra degree adds no row.",
+      "ru_result": "Сверили даты, направления и углы лучей с архивом орбит. При ближайшем пролёте сходятся 7 строк. Это две из трёх внешних пар и три из шести внутренних снимков. Допуск ещё в один градус счёт не меняет.",
+      "decision": "Rows 1, 2, 5, 6, 7, 11 and 12 fit. An orbit can show that a view was possible. Only a catalogue or a product record can confirm the exposure.",
+      "ru_decision": "Подходят строки 1, 2, 5, 6, 7, 11 и 12. Орбита показывает возможность съёмки. Сам факт требует записи в каталоге или метаданных снимка.",
+      "next_test": "Recover the UTC time, satellite name and beam setting for each row.",
+      "ru_next_test": "Получить время UTC, название спутника и номер луча для каждой строки.",
+      "receipts": [
+        "tools/shaker/orbit_screen.json",
+        "tools/shaker/orbit_screen.py",
+        "tools/shaker/orbit_read.py",
+        "tools/shaker/vesuvius_orbit.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7663386519",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=16",
+        "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=23",
+        "https://huggingface.co/datasets/oxzoid/space-track-tle-history"
+      ]
+    },
+    {
+      "id": "giza-repeat-family",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Which nearby dates fit the same track?",
+      "ru_title": "Какие соседние даты дают повтор той же трассы?",
+      "metric": "96, 32 and 32 days apart",
+      "ru_metric": "Интервалы 96, 32 и 32 суток",
+      "claim": "Could two dates be a day off in opposite directions?",
+      "ru_claim": "Могут ли две даты быть смещены на сутки в разные стороны?",
+      "result": "Moving row 8 to November 17 and row 9 to February 21 gives four passes with rows 11 and 12. All four pass around 15:23 UTC. Their angles from the downward vertical fall between 51.65° and 51.68°.",
+      "ru_result": "Если перенести строку 8 на 17 ноября, а строку 9 на 21 февраля, получится одна серия со строками 11 и 12. Все четыре пролёта приходятся примерно на 15:23 UTC. Углы от вертикали спутника лежат между 51,65° и 51,68°.",
+      "decision": "Both dates are leads. No local midnight falls near the passes. The earlier satellite series also offers a possible view on February 22.",
+      "ru_decision": "Это две гипотезы. Время пролётов далеко от полуночи. На 22 февраля есть подходящая геометрия и у спутника первого поколения.",
+      "next_test": "Compare the product names with the four dates in the 16-day repeat cycle.",
+      "ru_next_test": "Сверить названия продуктов с четырьмя датами 16-дневного цикла.",
+      "receipts": [
+        "tools/shaker/orbit_screen.json",
+        "tools/shaker/orbit_screen.py",
+        "tools/shaker/orbit_read.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7663386519",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=16",
+        "https://huggingface.co/datasets/oxzoid/space-track-tle-history"
+      ]
+    },
+    {
+      "id": "giza-beam-sides",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Can pointing along the orbit explain the five exceptions?",
+      "ru_title": "Можно ли объяснить пять расхождений наклоном луча вдоль орбиты?",
+      "metric": "3 still miss across the visible arc",
+      "ru_metric": "3 не совпали на всей видимой дуге",
+      "claim": "Could special pointing remove the mismatch without changing any date?",
+      "ru_claim": "Может ли особое наведение устранить расхождение без сдвига дат?",
+      "result": "Rows 3 and 4 fit the listed beam on ascending passes. The paper says descending. Rows 9 and 10 reach the listed total angle only far from closest approach. This takes about 42° and 47° of forward or backward pointing.",
+      "ru_result": "В строках 3 и 4 луч подходит при восходящем пролёте. В статье указан нисходящий. Для строк 9 и 10 нужный полный угол появляется далеко от ближайшей точки. Потребуется отклонение вдоль трассы примерно на 42° и 47°.",
+      "decision": "Even this generous check leaves rows 3, 4 and 8 unmatched. No instrument setting for those extreme angles has been verified. At closest approach row 10 fits beam 008.",
+      "ru_decision": "Даже при такой уступке остаются строки 3, 4 и 8. Возможность съёмки под столь большими углами не подтверждена. В ближайшей точке строке 10 соответствует луч 008.",
+      "next_test": "Read the actual pointing angle and acquisition mode from each product.",
+      "ru_next_test": "Считать фактический угол и режим из каждого файла съёмки.",
+      "receipts": [
+        "tools/shaker/orbit_screen.json",
+        "tools/shaker/orbit_screen.py",
+        "tools/shaker/orbit_read.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7663386519",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=16",
+        "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=30"
+      ]
+    },
+    {
+      "id": "giza-track-angles",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "exploratory",
+      "title": "Does the angle across the track resolve the discrepancy?",
+      "ru_title": "Можно ли согласовать таблицу по углу поперёк трассы?",
+      "metric": "0 of the 5 disputed rows",
+      "ru_metric": "0 из 5 спорных строк",
+      "claim": "Could different angle conventions explain why five entries miss their beam at closest approach?",
+      "ru_claim": "Мог ли выбор осей объяснить пять несовпадений с указанным лучом?",
+      "result": "We projected the sight line across the orbit at one-second steps. At ordinary incidence angles none of the five rows matches its beam under three definitions of the axes.",
+      "ru_result": "Направление на пирамиду пересчитали поперёк трассы с шагом в секунду. В штатном диапазоне углов ни одна из пяти строк не совпала. Проверили три способа задать оси.",
+      "decision": "An alternative series fits rows 3, 4 and 10 at 03:36 UTC every one or six 16-day cycles. It uses ascending passes and beam 008. This changes three table entries.",
+      "ru_decision": "Строки 3, 4 и 10 согласуются с восходящими проходами в 03:36 UTC и лучом 008. Интервалы равны одному и шести циклам по 16 дней. Это требует трёх поправок к таблице.",
+      "next_test": "Check actual UTC, beam identifiers and directions against the product headers.",
+      "ru_next_test": "Сверить время, номера лучей и направления с заголовками снимков.",
+      "receipts": [
+        "tools/shaker/orbit_edges.json",
+        "tools/shaker/orbit_edges.py",
+        "tools/shaker/orbit_screen.json",
+        "tools/shaker/orbit_screen.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7663650831",
+        "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=23",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=16"
+      ]
+    },
+    {
+      "id": "giza-clock",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Can the two pulse settings describe one clock?",
+      "ru_title": "Совместимы ли частота и период импульсов",
+      "metric": "Rate times period is 0.46",
+      "ru_metric": "Частота × период = 0,46",
+      "claim": "Do the published settings define one uniform time grid for the measurements?",
+      "ru_claim": "Можно ли по статье восстановить равномерную сетку измерений во времени?",
+      "result": "Both tables list 2,000 pulses a second and 0.23 ms between pulses. At that rate the period must be 0.50 ms. At that period the rate must be 4,348 pulses a second.",
+      "ru_result": "В обеих таблицах стоят 2 000 импульсов в секунду и интервал 0,23 мс. При такой частоте нужен интервал 0,50 мс. При таком интервале нужна частота 4 348 импульсов в секунду.",
+      "decision": "The pair cannot describe one uniform clock. The acquisition mode, duration and chirp bandwidth in Table 1 changed between versions. The pulse entries stayed the same.",
+      "ru_decision": "Эти два числа несовместимы при равномерной съёмке. Между версиями таблицы 1 изменились режим, длительность и полоса сигнала. Пара чисел осталась прежней.",
+      "next_test": "Read original pulse times for each product. Check for multiple clocks or variable spacing.",
+      "ru_next_test": "Проверить метки отдельных импульсов. Уточнить, было ли несколько тактовых частот или менялся интервал.",
+      "receipts": [
+        "tools/shaker/sampling_clock.json",
+        "tools/shaker/sampling_clock.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7664147283",
+        "https://arxiv.org/html/2208.00811#S3",
+        "https://www.mdpi.com/2072-4292/14/20/5231#table_body_display_remotesensing-14-05231-t001",
+        "https://www.mdpi.com/2072-4292/18/16/2679"
+      ]
+    },
+    {
+      "id": "giza-listening",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "What can the satellite hear?",
+      "ru_title": "Какие колебания различает спутник",
+      "metric": "11 to 12 kHz claimed",
+      "ru_metric": "Названы 11-12 кГц",
+      "claim": "Does a focused image bandwidth establish the highest measurable ground vibration?",
+      "ru_claim": "Задаёт ли полоса готового снимка максимальную частоту различимого колебания грунта?",
+      "result": "In 2022 Biondi estimated a mechanical limit from half a 22 to 23 kHz Doppler band. The mission guide defines separate fields for pulse rate, processing bandwidth and image line spacing.",
+      "ru_result": "В 2022 году Бьонди оценил предел по половине доплеровской полосы 22-23 кГц. В документации спутника раздельно заданы частота импульсов, полоса обработки и интервал строк.",
+      "decision": "The bandwidth alone leaves this open. At 2,000 samples a second a 12.5 kHz tone and a 500 Hz tone agree at every pulse. The paper chose 12.5 kHz for its model.",
+      "ru_decision": "Одной полосы недостаточно. При 2 000 отсчётах в секунду тоны 12,5 кГц и 500 Гц совпадают в каждый момент отсчёта. В статье 12,5 кГц выбраны для модели.",
+      "next_test": "Use actual pulse times and a known moving reflector. Separate the processing rate from physical sampling.",
+      "ru_next_test": "Сопоставить реальные времена импульсов с движением опорного отражателя. Отделить темп обработки от частоты физических измерений.",
+      "receipts": [
+        "tools/shaker/sampling_clock.json",
+        "tools/shaker/sampling_clock.py",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=7880s",
+        "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7664147283",
+        "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=146",
+        "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=176",
+        "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=185"
+      ]
+    },
+    {
+      "id": "giza-asi-method",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "track",
+        "focus",
+        "steer"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "From Doppler windows to a depth map",
+      "ru_title": "От окон Доплера к карте глубины",
+      "metric": "Two sliding windows, then tracking",
+      "ru_metric": "Два скользящих окна и измерение сдвига",
+      "claim": "Does the original talk show the missing conversion from motion to metres?",
+      "ru_claim": "Есть ли в исходном докладе перевод измеренного движения в метры глубины?",
+      "result": "The 2022 talk shows overlapping windows. One arrow marks their separation. Another marks their joint movement. The next slide shows two filtered images, tracked shifts, a Fourier transform and depth mapping.",
+      "ru_result": "На слайде 2022 года показаны перекрывающиеся окна. Одна стрелка обозначает сдвиг между ними, вторая их совместное движение. Дальше идут два изображения, измерение сдвигов, преобразование Фурье и привязка глубины.",
+      "decision": "The earlier phase table fits a 3 cm radar wavelength in all ten rows. It illustrates range change. The subsequent diagram supplies no measured acoustic speed or depth reference.",
+      "ru_decision": "Все десять строк таблицы фазы согласуются с радиоволной 3 см. Это пример изменения дальности. На следующей схеме нет измеренной скорости звука и опорной глубины.",
+      "next_test": "Identify the exact mask width, step, pair spacing and time assigned to each tracked shift.",
+      "ru_next_test": "Получить ширину, шаг, интервал между окнами и время каждого измеренного сдвига.",
+      "receipts": [
+        "tools/shaker/sampling_clock.json",
+        "tools/shaker/sampling_clock.py",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=3993s",
+        "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=4257s",
+        "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=4341s",
+        "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=4629s",
+        "https://www.asi.it/wp-content/uploads/2022/09/Programma-Atelier-Tecnologici-ASI_Earth_Technology_Expo2022_v3.pdf#page=8"
+      ]
+    },
+    {
+      "id": "giza-asi-timeline",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "What was claimed in 2022?",
+      "ru_title": "Что утверждали в 2022 году",
+      "metric": "August preprint, October talk",
+      "ru_metric": "Августовский препринт и октябрьский доклад",
+      "claim": "Do the spoken and written accounts describe the same stage of completion?",
+      "ru_claim": "Одинаково ли описана готовность метода в устном ответе и публикации?",
+      "result": "The August 1 preprint describes a completed 3D reconstruction of Khufu. In the October 7 discussion Biondi names looking inside Khufu or Vesuvius as a possible future result. The journal article appeared October 19.",
+      "ru_result": "В препринте 1 августа авторы сообщают о готовой трёхмерной реконструкции Хеопса. На обсуждении 7 октября Бьонди говорит о возможности однажды заглянуть внутрь Хеопса или Везувия. Статья вышла 19 октября.",
+      "decision": "The wording differs. The remark could be rhetorical. It cannot date a particular experiment or establish whether a reconstruction is accurate.",
+      "ru_decision": "Формулировки расходятся. Реплика могла быть риторической. По ней нельзя датировать опыт или судить о точности реконструкции.",
+      "next_test": "Compare dated input records and original results, including the calibration for each version.",
+      "ru_next_test": "Сопоставить датированные входные данные, результаты и калибровку каждой версии.",
+      "receipts": [
+        "data/media/listening.json",
+        "tools/shaker/sampling_clock.json"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2208.00811v1",
+        "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=7966s",
+        "https://www.asi.it/2022/09/lagenzia-spaziale-italiana-a-earth-technology-expo-2022/",
+        "paper",
+        "https://www.mdpi.com/2072-4292/18/16/2679"
+      ]
+    },
+    {
+      "id": "vesuvius-pass",
+      "group": "shaker",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Does the stated Vesuvius pass fit the orbit?",
+      "ru_title": "Сходится ли пролёт над Везувием с описанием?",
+      "metric": "0 of 6 passes fit all conditions",
+      "ru_metric": "0 из 6 пролётов удовлетворяют условиям",
+      "claim": "Can we time the one-second comparison with ground instruments?",
+      "ru_claim": "Можно ли определить время секундного сравнения с наземными приборами?",
+      "result": "The study specifies a right-looking ascending pass on January 17, 2022. The nearest ascending approach put the volcano 107 km to the left of the track. The right-looking one required at least 81.53° of incidence. The ordinary limit is 60°.",
+      "ru_result": "В статье указан восходящий пролёт 17 января 2022 года с обзором вправо. В ближайшем восходящем пролёте вулкан был на 107 км левее трассы. Для правого обзора угол падения был не менее 81,53°. Штатный предел составляет 60°.",
+      "decision": "A left-looking descending pass fits the angle. An ascending pass fits the next day. The date in Table 1 also conflicts with the February statement in section 4.3.",
+      "ru_decision": "По углу подходит нисходящий пролёт с обзором влево. Восходящий подходит на следующий день. Дата в таблице 1 расходится с упоминанием февраля в разделе 4.3.",
+      "next_test": "Obtain the product name and sensing start and stop in UTC.",
+      "ru_next_test": "Получить название продукта и обе метки времени съёмки в UTC.",
+      "receipts": [
+        "tools/shaker/vesuvius_orbit.json",
+        "tools/shaker/vesuvius_orbit.py",
+        "tools/shaker/orbit_screen.json",
+        "tools/shaker/orbit_read.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/15#issuecomment-7663353913",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-03828/article_deploy/remotesensing-14-03828.pdf#page=9",
+        "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=20"
+      ]
+    },
+    {
+      "id": "vesuvius-sampling",
+      "group": "shaker",
+      "stage_ids": [
+        "inputs",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "How much ground vibration could the two stations record?",
+      "ru_title": "Какие частоты записали наземные станции?",
+      "metric": "Six channels at 100 samples per second",
+      "ru_metric": "6 каналов по 100 отсчётов в секунду",
+      "claim": "Can a trace from these stations independently establish frequencies above 50 Hz?",
+      "ru_claim": "Можно ли по этим сейсмограммам независимо установить частоты выше 50 Гц?",
+      "result": "We read 127,285 records containing 51,840,000 samples on the date in Table 1. Every 10 millisecond slot appears once per channel. The two detail plots show both colors beyond 1,000 Hz.",
+      "ru_result": "В 127 285 записях за дату из таблицы 1 оказалось 51 840 000 отсчётов. На каждом канале заполнены все интервалы в 10 миллисекунд. На двух увеличенных графиках обе кривые выходят за 1 000 Гц.",
+      "decision": "Ordinary sampling here only separates frequencies below 50 Hz. A new time grid cannot add bandwidth. The paper separately sets 200 Hz for the depth calculation.",
+      "ru_decision": "Обычная запись с таким шагом однозначно различает только частоты ниже 50 Гц. Интерполяция полосу не расширяет. Для отдельного расчёта глубины статья задаёт 200 Гц.",
+      "next_test": "Provide the frequency conversion and an independent faster measurement.",
+      "ru_next_test": "Указать пересчёт частот и независимое измерение с более частым отсчётом.",
+      "receipts": [
+        "tools/shaker/vesuvius_records.json",
+        "tools/shaker/vesuvius_records.py",
+        "tools/shaker/vesuvius_profiles.json",
+        "tools/shaker/vesuvius_digitize.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/15#issuecomment-7663460989",
+        "https://webservices.ingv.it/fdsnws/station/1/query?net=IV&sta=VCRE,VBKN&cha=HH%3F&start=2022-01-17&end=2022-01-18&level=channel&format=text",
+        "https://www.fdsn.org/networks/detail/IV/",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-03828/article_deploy/remotesensing-14-03828.pdf#page=18",
+        "https://www.academia.edu/180296367/On_the_Physical_and_Mathematical_Validity_of_SAR_Derived_Volcanic_Subsurface_Tomography"
+      ]
+    },
+    {
+      "id": "vesuvius-error",
+      "group": "shaker",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "What does the small plotted error measure?",
+      "ru_title": "Что измеряет малая ошибка на графике?",
+      "metric": "47% less squared discrepancy",
+      "ru_metric": "Сумма квадратов меньше на 47%",
+      "claim": "Would opposite directions count as different?",
+      "ru_claim": "Будут ли разные направления считаться ошибкой?",
+      "result": "The blue error in Figure 21c closely tracks the difference between the magnitudes of the two filtered lines in 21b. Correlation is 0.989 across 504 readable columns. Keeping only thin traces raises it to 0.999.",
+      "ru_result": "Синяя ошибка на рисунке 21c почти повторяет разность модулей двух кривых с фильтром на 21b. Корреляция по 504 читаемым столбцам равна 0,989. По тонким линиям она растёт до 0,999.",
+      "decision": "Values of +5 and -5 give zero under this calculation. It drops 47% of the squared difference in the plot. The caption calls the blue error unfiltered. The actual code remains unknown.",
+      "ru_decision": "При таком расчёте +5 и -5 дают ноль. На графике исчезает 47% суммы квадратов разностей. В легенде синяя ошибка указана до фильтрации. Исходного кода у нас нет.",
+      "next_test": "Check the signed samples and the order of filtering against the published error.",
+      "ru_next_test": "Сверить исходные знаки и порядок фильтрации с опубликованной ошибкой.",
+      "receipts": [
+        "tools/shaker/vesuvius_error.json",
+        "tools/shaker/vesuvius_error.py",
+        "tools/shaker/vesuvius_profiles.json",
+        "tools/shaker/vesuvius_digitize.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/15#issuecomment-7663460425",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-03828/article_deploy/remotesensing-14-03828.pdf#page=18"
+      ]
+    },
+    {
+      "id": "vesuvius-smoothing",
+      "group": "shaker",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "exploratory",
+      "title": "Can the blue error line explain the orange one?",
+      "ru_title": "Как из синей кривой ошибки получается оранжевая?",
+      "metric": "543 of 543 columns inside the stroke",
+      "ru_metric": "543 из 543 столбцов внутри линии",
+      "claim": "How much smaller could the displayed error become through smoothing alone?",
+      "ru_claim": "Насколько одно сглаживание могло уменьшить видимую ошибку?",
+      "result": "A moving cubic fit to the blue line reproduces the orange line in Figure 21c. The average miss in RMS terms is 0.55 image pixels. It works at three color thresholds.",
+      "ru_result": "В каждом окне подобрали кубическую кривую к синей линии. Получили оранжевую линию с рис. 21c. Среднеквадратичное отклонение составляет 0,55 пикселя рисунка. Результат устойчив к трём порогам выделения цвета.",
+      "decision": "Smoothing alone removes 66.7% of the sum of squares of the blue line. We selected the 259-column window after inspecting the figure. This cannot identify the original software.",
+      "ru_decision": "Сглаживание снимает 66,7% суммы квадратов синей кривой. Окно в 259 столбцов подобрано по рисунку. Точный фильтр авторов установить нельзя.",
+      "next_test": "Release the signed differences before and after filtering in sensor units.",
+      "ru_next_test": "Сверить знаковые разности до и после фильтрации в единицах датчиков.",
+      "receipts": [
+        "tools/shaker/vesuvius_smooth.json",
+        "tools/shaker/vesuvius_smooth.py",
+        "tools/shaker/vesuvius_profiles.json",
+        "tools/shaker/vesuvius_error.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/15#issuecomment-7663624508",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-03828/article_deploy/remotesensing-14-03828.pdf#page=18"
+      ]
+    },
+    {
+      "id": "vesuvius-search",
+      "group": "shaker",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Can we find the plotted second in the ground archive?",
+      "ru_title": "Нашлась ли секунда с графика в архиве станций?",
+      "metric": "Best joint score 0.411, cutoff 0.800",
+      "ru_metric": "Лучший совместный результат 0,411 при пороге 0,800",
+      "claim": "Do the two visible traces match raw station counts on the stated day?",
+      "ru_claim": "Совпадают ли две видимые кривые с записями станций за указанную дату?",
+      "result": "We checked 8,639,901 start times for each station. Either sign and three channels were allowed. The weaker match in the best pair reached 0.411. Shifting the second station by one minute gave 0.407.",
+      "ru_result": "Проверили 8 639 901 момент начала для каждой станции. Разрешили оба знака и три канала. Более слабое совпадение в лучшей паре достигло 0,411. Сдвиг второй станции на минуту дал 0,407.",
+      "decision": "The direct comparison failed even with a second of timing freedom. This leaves the source unresolved. Filtering, clipped plots, another date or a different time scale could change the answer.",
+      "ru_decision": "Даже с допуском в секунду прямое сравнение не прошло. Происхождение кривых остаётся открытым. Фильтры, обрезка графика, другая дата или масштаб времени могут изменить ответ.",
+      "next_test": "Get the two time intervals, component codes and processing steps.",
+      "ru_next_test": "Получить точные интервалы, коды каналов и порядок обработки.",
+      "receipts": [
+        "tools/shaker/vesuvius_search.json",
+        "tools/shaker/vesuvius_search.py",
+        "tools/shaker/vesuvius_records.py",
+        "tools/shaker/vesuvius_digitize.py",
+        "tools/shaker/vesuvius_error.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/15#issuecomment-7663460989",
+        "https://www.fdsn.org/networks/detail/IV/",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-03828/article_deploy/remotesensing-14-03828.pdf#page=18"
+      ]
+    },
+    {
+      "id": "vesuvius-direction",
+      "group": "shaker",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Could the sensor direction hide the match?",
+      "ru_title": "Могло ли направление датчика скрыть совпадение",
+      "metric": "Best joint score 0.452",
+      "ru_metric": "Лучшее совместное совпадение 0,452",
+      "claim": "Can we match the two published curves if we allow a new direction at every possible start?",
+      "ru_claim": "Совпадут ли две опубликованные кривые, если для каждого начала выбрать направление заново?",
+      "result": "Allowing any mix of three directions for each instrument raised the best joint match to 0.452 on January 17. Moving the second instrument by 60 seconds gave 0.450. Matching times exactly gave 0.388.",
+      "ru_result": "Свободная комбинация трёх направлений каждого прибора улучшила общее совпадение 17 января до 0,452. При смещении второго прибора на минуту вышло 0,450. При точном совпадении времени получилось 0,388.",
+      "decision": "None reached 0.8. The search allowed signs, offsets and up to a second between instruments. It covered 8,639,901 starts that day. Other processing could alter the traces.",
+      "ru_decision": "Порог 0,8 не достигнут. Допущены смена знака, сдвиг нуля и до секунды между приборами. Проверено 8 639 901 начальное положение за сутки. Другая обработка могла изменить кривые.",
+      "next_test": "Obtain the two input waveforms with timestamps and the exact synchronization steps.",
+      "ru_next_test": "Получить оба входных ряда с метками времени и точный порядок синхронизации.",
+      "receipts": [
+        "tools/shaker/vesuvius_mixture.json",
+        "tools/shaker/vesuvius_mixture.py",
+        "tools/shaker/vesuvius_profiles.json",
+        "tools/shaker/vesuvius_records.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/15#issuecomment-7663876069",
+        "https://github.com/kravtsovd/giza-radar-check/issues/15#issuecomment-7663667251",
+        "https://www.fdsn.org/networks/detail/IV/",
+        "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=4872s",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-03828/article_deploy/remotesensing-14-03828.pdf#page=18"
+      ]
+    },
+    {
+      "id": "zed-survey",
+      "group": "chambers",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Do the five rooms above the King line up?",
+      "ru_title": "Совпадают ли пять полостей над Камерой царя?",
+      "metric": "5 stone courses, 3 common dips",
+      "ru_metric": "5 перекрытий и 3 общих провала",
+      "claim": "Can the unmarked slide resolve every room in the two measured sections?",
+      "ru_claim": "Различимы ли на слайде без чертежа все комнаты обоих разрезов?",
+      "result": "We set the scale from the floor and ceiling of the King's Chamber. Five high points lie inside stone on both survey sections. Four low points fall inside rooms on the east view. Three do on the west view.",
+      "ru_result": "Задали масштаб по полу и потолку Камеры царя. Пять максимумов попали в каменные перекрытия на обоих разрезах. В пустоты попали четыре минимума на восточном разрезе и три на западном.",
+      "decision": "Davison, Wellington and Lady Arbuthnot match in both cuts. Campbell lacks a dip in either. Ten extra centimetres leave the counts unchanged. The display could represent another section.",
+      "ru_decision": "На обоих разрезах совпали камеры Дэвисона, Веллингтона и леди Арбатнот. Для камеры Кэмпбелла нет провала ни на одном. Допуск в 10 см ничего не меняет. На слайде может быть показано другое сечение.",
+      "next_test": "Specify where the section runs and what color a void should have.",
+      "ru_next_test": "Указать положение разреза и ожидаемый цвет полости.",
+      "receipts": [
+        "tools/plates/zed_test.json",
+        "tools/plates/zed_test.py",
+        "tools/plates/zed_profiles.json",
+        "tools/plates/zed_profiles.py",
+        "tools/plates/zed_sections.csv",
+        "tools/plates/zed_sections.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7663060224",
+        "https://youtu.be/fVsOidEbDYI?t=96",
+        "https://youtu.be/fVsOidEbDYI?t=92",
+        "https://pes.ff.cuni.cz/wp-content/uploads/sites/13/2026/11/PES_XXXVII_2026_web.pdf#page=106",
+        "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=134"
+      ]
+    },
+    {
+      "id": "zed-level-shift",
+      "group": "chambers",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Can a wrong floor give a better count?",
+      "ru_title": "Можно ли улучшить счёт, перепутав этаж?",
+      "metric": "Shift down 58 pixels, or 2.47 m",
+      "ru_metric": "Сдвиг вниз на 58 пикселей, или 2,47 м",
+      "claim": "Is a good count specific to the known location?",
+      "ru_claim": "Уникален ли хороший результат для правильной высоты?",
+      "result": "Moving the survey pattern down about one level gives five peaks and four dips in both cuts. Four peaks change floors. Row 757 inside the King's Chamber now counts as a stone roof.",
+      "ru_result": "Сдвиг примерно на этаж вниз даёт пять пиков и четыре провала в обоих разрезах. Четыре пика меняют этаж. Строка 757 внутри Камеры царя теперь засчитывается как каменное перекрытие.",
+      "decision": "Six vertical offsets improve a count without losing any. After inspection a shift ten pixels right and 58 down fits every interval. This is a deliberately wrong position. The shifts overlap.",
+      "ru_decision": "Шесть вертикальных сдвигов улучшили хотя бы один показатель без потерь по остальным. При дополнительном поиске сдвиг вправо на 10 и вниз на 58 пикселей дал полное совпадение. Это заведомо неверное положение.",
+      "next_test": "Predict each room with a fixed reference height before revealing the drawing.",
+      "ru_next_test": "Предсказать каждую камеру от заданной отметки до раскрытия чертежа.",
+      "receipts": [
+        "tools/plates/zed_extra.json",
+        "tools/plates/zed_extra.py",
+        "tools/plates/zed_clean.json",
+        "tools/plates/zed_clean.py",
+        "tools/plates/zed_test.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7663090589",
+        "https://youtu.be/fVsOidEbDYI?t=96",
+        "https://pes.ff.cuni.cz/wp-content/uploads/sites/13/2026/11/PES_XXXVII_2026_web.pdf#page=106"
+      ]
+    },
+    {
+      "id": "zed-conference",
+      "group": "chambers",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Is the projected section a new observation?",
+      "ru_title": "Видим ли мы на экране новое наблюдение?",
+      "metric": "0.956 color correlation",
+      "ru_metric": "Корреляция цветов 0,956",
+      "claim": "Does a conference image provide independent support?",
+      "ru_claim": "Даёт ли кадр выступления независимое подтверждение?",
+      "result": "We aligned the projected slide with Figure 28 of the paper. The fit used only the areas above and below the middle. On 4,725 points inside it, the color correlation reached 0.956. Local vertical changes reached 0.823.",
+      "ru_result": "Совместили кадр выступления с рисунком 28 статьи. Для подгонки использовали участки выше и ниже середины. По 4 725 точкам внутри корреляция цветов составила 0,956. Для местных изменений по вертикали получилось 0,823.",
+      "decision": "The center beat forty shifted comparisons. Count this as one display until different acquisitions are documented. The image had already been seen.",
+      "ru_decision": "В центре результат выше, чем при 40 сдвигах. Пока нет идентификаторов разных съёмок, учитываем этот пример один раз. Изображение было видно заранее.",
+      "next_test": "Compare the acquisition identifiers and the numerical arrays.",
+      "ru_next_test": "Сопоставить идентификаторы съёмок и числовые массивы.",
+      "receipts": [
+        "tools/plates/zed_projector.json",
+        "tools/plates/zed_projector.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7663137972",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=25",
+        "https://youtu.be/YVr8nkbian8?t=3960"
+      ]
+    },
+    {
+      "id": "zed-fig28",
+      "group": "chambers",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "How does the journal plot compare with Turin?",
+      "ru_title": "Как рисунок из статьи согласуется с обмерами?",
+      "metric": "3 eastern dips, 1 western dip",
+      "ru_metric": "3 провала на востоке, 1 на западе",
+      "claim": "Can the same reference height and smoothing width transfer to Figure 28?",
+      "ru_claim": "Работают ли та же опорная высота и ширина сглаживания на рисунке 28?",
+      "result": "The paper shows a drawing and a separate color plot. The panel offset is nine pixels in five checks. The measured sections give three peaks and three dips looking east. They give two peaks and one dip looking west.",
+      "ru_result": "В статье есть чертёж и отдельная цветовая карта. Смещение панелей равно девяти пикселям в пяти проверках. Обмеры дают три пика и три провала при взгляде на восток. На запад видны два пика и один провал.",
+      "decision": "Four strip widths give the same counts. None of 27 changes to the ruler and panel alignment resolves both sections. The paper was retracted. Its authors disagree.",
+      "ru_decision": "Результат одинаков для четырёх значений ширины полосы. Ни один из 27 вариантов шкалы и смещения не разделяет все полости обоих сечений. Статью отозвали. Авторы с этим не согласны.",
+      "next_test": "Release the section coordinates and expected response to a single boundary.",
+      "ru_next_test": "Получить координаты разреза и расчётный отклик на одну границу.",
+      "receipts": [
+        "tools/plates/zed_paper.json",
+        "tools/plates/zed_paper.py",
+        "tools/plates/zed_paper_profiles.json",
+        "tools/plates/zed_sections.csv"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7663137972",
+        "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=25",
+        "https://pes.ff.cuni.cz/wp-content/uploads/sites/13/2026/11/PES_XXXVII_2026_web.pdf#page=106",
+        "https://www.mdpi.com/2072-4292/18/16/2679"
+      ]
+    },
+    {
+      "id": "turin-scale",
+      "group": "khafre",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Measuring the Turin slide",
+      "ru_title": "Масштаб на слайде из Турина",
+      "metric": "881 or 686 m from the top",
+      "ru_metric": "881 или 686 м от вершины",
+      "claim": "Does the speaker's own ruler give the stated 1,200 to 1,300 m on a uniform scale?",
+      "ru_claim": "Даёт ли линейка докладчика заявленные 1 200-1 300 м при едином масштабе?",
+      "result": "Using 137 m for the upper reference gives 881 m from the apex to the bottom of the image. Taking the lower corner instead gives 686 m. Below the two possible bases the distances are 744 and 549 m.",
+      "ru_result": "Если принять высоту пирамиды за 137 м, от вершины до низа изображения выходит 881 м. При другом выборе нижнего угла выходит 686 м. От двух возможных оснований получается 744 и 549 м.",
+      "decision": "Neither reading reaches the label. We tracked the pointer in 615 of 1,290 frames. Its sweeps are incomplete and cannot identify the precise anchors. Screen distance alone leaves the physical scale open.",
+      "ru_decision": "Обе оценки ниже подписи. Указка найдена в 615 из 1 290 кадров. Неполные движения не позволяют точно определить опорные точки. Расстояние на экране не задаёт физический масштаб.",
+      "next_test": "Obtain the two reference points, antenna projection and the target endpoint in the original data.",
+      "ru_next_test": "Нужны обе опорные точки, проекция антенны и конечная точка в исходных данных.",
+      "receipts": [
+        "tools/plates/turin_laser.json",
+        "tools/plates/turin_laser.py",
+        "tools/plates/anchor_transfer.json",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=GTfgqGklnJQ&t=808s",
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=44s",
+        "https://github.com/kravtsovd/giza-radar-check/issues/5#issuecomment-7662791777"
+      ]
+    },
+    {
+      "id": "turin-layers",
+      "group": "khafre",
+      "stage_ids": [
+        "steer",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Could a faster lower layer explain 1,200 m?",
+      "ru_title": "Объяснит ли более быстрый нижний слой 1 200 м",
+      "metric": "A speed ratio of 1.43 can fit",
+      "ru_metric": "Подходит отношение скоростей 1,43",
+      "claim": "Could a change in the medium reconcile the speaker's estimate with the plotted heights?",
+      "ru_claim": "Может ли смена среды согласовать оценку докладчика с чертежом?",
+      "result": "Treat the display as proportional to travel time and count from the apex. The 881 m reading reaches 1,200 m with 4,000 m/s above and about 5,715 m/s below. Measuring from the base needs a ratio of 1.61.",
+      "ru_result": "Пусть вертикаль пропорциональна времени хода, а отсчёт идёт от вершины. Тогда 881 м превращаются в 1 200 м при 4 000 м/с сверху и 5 715 м/с снизу. От основания нужен коэффициент 1,61.",
+      "decision": "A fit is possible. The earlier 648 m diagram needs a ratio of 0.92. The intervals stay apart when each endpoint moves by four pixels. The paths may differ and neither speed was measured here.",
+      "ru_decision": "Подгонка возможна. На более ранней схеме для 648 м нужно отношение 0,92. Интервалы не пересекаются даже при сдвиге каждой границы на четыре пикселя. Пути могут различаться. Скорости здесь не измерены.",
+      "next_test": "Calibrate each path on a known depth. Predict another level before reading its survey.",
+      "ru_next_test": "Определить масштаб каждого пути по известной глубине. Предсказать другой уровень до открытия обмеров.",
+      "receipts": [
+        "tools/plates/anchor_transfer.json",
+        "tools/plates/anchor_transfer.py",
+        "tools/plates/turin_laser.json",
+        "tools/plates/bracket_results.json"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/5#issuecomment-7662791777",
+        "https://www.youtube.com/watch?v=IQ_S118_rxU&t=2176s",
+        "https://www.youtube.com/watch?v=IQ_S118_rxU&t=2233s",
+        "https://www.youtube.com/watch?v=x8QMW2i-iSA&t=4176s"
+      ]
+    },
+    {
+      "id": "turin-colors",
+      "group": "plates",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Does brightness keep the same order?",
+      "ru_title": "Сохраняется ли порядок яркости",
+      "metric": "4,426 of 22,144 pairs reverse",
+      "ru_metric": "4 426 из 22 144 пар меняют порядок",
+      "claim": "Can we rank the original physical signal using edited colors alone?",
+      "ru_claim": "Можно ли восстановить порядок исходных физических значений по изменённым цветам?",
+      "result": "I followed 270 spots through a display edit. In 9 by 9 pixel patches, one in five clearly separated pairs changed which spot was brighter. Changing patch size gave 19% to 22%.",
+      "ru_result": "Проследили 270 точек при редактировании изображения. Для участков 9 × 9 пикселей у каждой пятой различимой пары более светлая точка стала более тёмной. Другие размеры дали от 19% до 22%.",
+      "decision": "A single increasing brightness transform cannot explain these readings. Clear pairs differ by at least 15 display units in each frame. The pairs share points. The ranking of the original measurements remains unknown.",
+      "ru_decision": "Одна возрастающая функция яркости не объясняет результат. Различимые пары расходятся минимум на 15 единиц в обоих кадрах. У пар есть общие точки. Порядок исходных измерений неизвестен.",
+      "next_test": "Compare the numeric grid, the initial palette and the final display separately.",
+      "ru_next_test": "Сопоставить исходный числовой массив, первую палитру и окончательный рисунок.",
+      "receipts": [
+        "tools/plates/turin_color.json",
+        "tools/plates/turin_color.py"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=162s",
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=170s",
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=181s"
+      ]
+    },
+    {
+      "id": "turin-beam",
+      "group": "calibration",
+      "stage_ids": [
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Checking the stone wall calculation",
+      "ru_title": "Пересчёт колебаний каменной стены",
+      "metric": "69.13 Hz versus 17.5 Hz",
+      "ru_metric": "69,13 Гц против 17,5 Гц",
+      "claim": "Does the formula support the projected frequency for a 4.18 m wall?",
+      "ru_claim": "Даёт ли формула показанную частоту для стенки длиной 4,18 м?",
+      "result": "The Sardinian well slide treats a lateral wall as a beam fixed at one end. Inserting its numbers gives 69.13 Hz. Doubling the span gives 17.31 Hz. Using the weaker bending axis gives 34.62 Hz.",
+      "ru_result": "На слайде о колодце в Сардинии стенка представлена как балка с одним закреплённым концом. Подстановка даёт 69,13 Гц. Удвоение длины даёт 17,31 Гц. Изгиб по слабой оси даёт 34,62 Гц.",
+      "decision": "The arithmetic disagrees with the label. The separate air-column model gives the listed 24.5 Hz for 3.5 m of air. Neither is a measured frequency at Giza.",
+      "ru_decision": "Подстановка расходится с подписью. Отдельная модель воздушного столба даёт указанные 24,5 Гц при высоте 3,5 м. Оба числа получены расчётом для другого объекта.",
+      "next_test": "Check the span and supports against a drawing. Compare with vibration measurements.",
+      "ru_next_test": "Сверить длину и опоры с чертежом. Сопоставить с измерениями колебаний.",
+      "receipts": [
+        "tools/plates/turin_sound.json",
+        "tools/plates/turin_sound.py"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=438s",
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=443s",
+        "https://student.utrgv.edu/miguel.martinez09/TransverseVibration.pdf"
+      ]
+    },
+    {
+      "id": "turin-duct",
+      "group": "calibration",
+      "stage_ids": [
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "The 21 m corridor and the air chamber",
+      "ru_title": "Коридор 21 м и воздушная камера",
+      "metric": "5.88, 4.08 or 3.43 Hz",
+      "ru_metric": "5,88, 4,08 или 3,43 Гц",
+      "claim": "Is the expected tone robust to the assumed end conditions?",
+      "ru_claim": "Устойчива ли ожидаемая частота к граничным условиям?",
+      "result": "The separate Egyptian illustration gives a passage area of 2 square metres and a cavity of 8.2 cubic metres. The bottle formula gives 5.88 Hz. A pipe closed at one end gives 4.08 Hz.",
+      "ru_result": "В египетском примере площадь прохода равна 2 м², объём камеры 8,2 м³. Формула для горлышка бутылки даёт 5,88 Гц. Труба с закрытым концом даёт 4,08 Гц.",
+      "decision": "The air phase changes by 2.26 radians along that passage at 5.88 Hz. The short-neck approximation requires much less than one. A uniform duct ending in the air chamber gives 3.43 Hz.",
+      "ru_decision": "При 5,88 Гц набег фазы по длине равен 2,26 радиана. Приближение короткого горлышка требует значения много меньше единицы. Для равномерного канала с воздушной камерой на конце выходит 3,43 Гц.",
+      "next_test": "Record pressure at several points and compare the mode shapes. These are ideal models.",
+      "ru_next_test": "Измерить давление в нескольких точках и сравнить формы колебаний. Здесь рассмотрены идеальные модели.",
+      "receipts": [
+        "tools/plates/turin_sound.json",
+        "tools/plates/turin_sound.py"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=611s",
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=616s",
+        "https://www.youtube.com/watch?v=fVsOidEbDYI&t=631s",
+        "https://phys.unsw.edu.au/jw/Helmholtz.html"
+      ]
+    },
+    {
+      "id": "osiris-fine-controls",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "replication",
+      "title": "Repeating the fine Osiris control maps",
+      "ru_title": "Повтор точных контрольных карт Осириса",
+      "metric": "156,408 of 156,408 cells agree",
+      "ru_metric": "Совпали 156 408 из 156 408 ячеек",
+      "claim": "Can the published fine grid be recovered from the complex satellite image, including negative controls?",
+      "ru_claim": "Воспроизводится ли опубликованная точная сетка вместе с контролями из комплексного снимка?",
+      "result": "At 2 Hz separation the positive cells agree in 28 maps. They cover 14 series and two minimum run lengths. The largest absolute score difference was below 0.00000044. Every one of 2,856 box decisions agreed.",
+      "ru_result": "При интервале 2 Гц совпали положительные ячейки на 28 картах. Это 14 рядов и две минимальные длины участка. Максимальная разница оценок меньше 0,00000044. Совпали 2 856 решений о положении зоны.",
+      "decision": "The numerical reconstruction works. These are different operations on a single image. We extended the method to 88.57 Hz. That extension had no published fine map for comparison.",
+      "ru_decision": "Численный алгоритм воспроизведён. Это разные преобразования одного снимка. Мы расширили метод на интервал 88,57 Гц. Для него в исходном архиве нет точной карты для сравнения.",
+      "next_test": "Compare the output with a new acquisition on a known profile.",
+      "ru_next_test": "Сравнить результат с новой съёмкой вдоль обмеренного разреза.",
+      "receipts": [
+        "data/evidence/osiris/coherence_GF.json",
+        "tools/osiris/precision_map.py",
+        "tools/osiris/precision.py",
+        "tools/osiris/remeasure.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662068067",
+        "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#pozzo-fine",
+        "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip"
+      ]
+    },
+    {
+      "id": "osiris-same-start",
+      "group": "measurement",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "One window for both Osiris maps",
+      "ru_title": "Одно окно для обеих карт Осириса",
+      "metric": "124 of 402 starts pass both",
+      "ru_metric": "Обе проверки проходят 124 из 402 окон",
+      "claim": "Does the positive area remain when every position and both separations use the same start?",
+      "ru_claim": "Сохраняется ли положительная область при одинаковом начале ряда для всех точек и обоих интервалов?",
+      "result": "At the fixed target, 124 windows passed at 2 Hz separation and 376 at 88.57 Hz. Both passed together 124 times. Two displaced lines and the phase-randomized image gave zero joint passes at this position.",
+      "ru_result": "В исходной зоне прошли 124 окна при 2 Гц и 376 при 88,57 Гц. Совместно прошли 124 окна. Два сдвинутых профиля и случайные фазы в этой позиции дали ноль совместных прохождений.",
+      "decision": "Yes. Each window shares much of its data with the others. The two maps peaked at the 13.25 m label in 14 and 90 windows separately. They never did so together.",
+      "ru_decision": "Да. У окон большая часть данных общая. Пики двух карт совпали с меткой 13,25 м в 14 и 90 окнах по отдельности. Одновременных совпадений не было.",
+      "next_test": "Test the same zone and window rule on an independent pass.",
+      "ru_next_test": "Проверить ту же зону и правило выбора окна на независимом проходе.",
+      "receipts": [
+        "data/evidence/osiris/common_real.json",
+        "data/evidence/osiris/common_controls_GF.json",
+        "data/evidence/osiris/paired_real.json",
+        "data/evidence/osiris/paired_controls.json",
+        "tools/osiris/common_window.py",
+        "tools/osiris/paired_windows.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7660669310",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662068067",
+        "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#pozzo-fine"
+      ]
+    },
+    {
+      "id": "osiris-location",
+      "group": "measurement",
+      "stage_ids": [
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "Is the Osiris patch special on this line?",
+      "ru_title": "Выделяется ли участок Осириса на профиле",
+      "metric": "124 vs 17 joint passes",
+      "ru_metric": "124 совместных прохода против 17",
+      "claim": "Can the strongest positive patch be moved elsewhere without losing its score?",
+      "ru_claim": "Можно ли перенести область в другое место без потери результата?",
+      "result": "The original 21 positions passed 124 times. The best of 81 non-overlapping targets passed 17 times. In 71 windows both maps lit the same ten adjacent positions at 13.25 m. No separate target matched that condition.",
+      "ru_result": "Исходный участок из 21 точки прошёл 124 раза. Лучший из 81 непересекающегося с ним участка прошёл 17 раз. В 71 окне на отметке 13,25 м засветились одни и те же десять соседних точек. Вне участка таких случаев нет.",
+      "decision": "The original placement wins this comparison. Nearby overlapping placements can tie. The exact position and height of the strongest peak never coincide on the two maps.",
+      "ru_decision": "В этом сравнении исходная позиция выигрывает. Соседние перекрывающиеся участки могут дать столько же. Координата и высота максимума одновременно ни разу не совпали на двух картах.",
+      "next_test": "Separate a stable local scatterer from a surveyed underground level using another look direction.",
+      "ru_next_test": "Другой ракурс поможет отличить местный отражатель от подземного уровня с известной глубиной.",
+      "receipts": [
+        "data/evidence/osiris/translated_windows.json",
+        "data/evidence/osiris/paired_controls.json",
+        "tools/osiris/translated_windows.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662147369",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662168526"
+      ]
+    },
+    {
+      "id": "osiris-edges",
+      "group": "measurement",
+      "stage_ids": [
+        "looks",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "Moving along the Doppler band",
+      "ru_title": "Перемещение по доплеровской полосе",
+      "metric": "0, 124 and 376 common starts",
+      "ru_metric": "Совместных совпадений 0, 124 и 376",
+      "claim": "Does the original result persist in both adjacent blocks of 402 starts?",
+      "ru_claim": "Повторится ли исходный результат в обоих соседних блоках по 402 начала?",
+      "result": "Shifting the window range earlier gave zero joint passes. The original block gave 124. The next block gave 376. The same ten positions at the 13.25 m label passed 0, 71 and 192 times.",
+      "ru_result": "При более раннем начале ряда совместных совпадений не было. Исходный блок дал 124 совпадения, следующий 376. Десять общих точек у метки 13,25 м прошли 0, 71 и 192 раза.",
+      "decision": "The count depends strongly on the part of the band. Even the farthest windows share 95 samples. Replacing four shifts that differed by 0.0001 pixel changed none of the decisions.",
+      "ru_decision": "Счёт сильно зависит от участка полосы. Даже самые удалённые окна имеют 95 общих отсчётов. Замена четырёх сдвигов, различавшихся на 0,0001 пикселя, не изменила ни одного решения.",
+      "next_test": "Repeat a fixed start range with a measured target motion and a fixed reflector.",
+      "ru_next_test": "Повторить на заданном диапазоне с известным движением мишени и неподвижным отражателем.",
+      "receipts": [
+        "data/evidence/osiris/extension/extension_results.json",
+        "data/evidence/osiris/extension/extension_measurements.json",
+        "tools/osiris/extension_tests.py",
+        "tools/osiris/extend_line.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662179624",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662539261"
+      ]
+    },
+    {
+      "id": "osiris-reference",
+      "group": "measurement",
+      "stage_ids": [
+        "track",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "diagnostic",
+      "title": "Changing the reference motion",
+      "ru_title": "Выбор опорного движения",
+      "metric": "52 to 185 joint passes",
+      "ru_metric": "От 52 до 185 совпадений",
+      "claim": "Is the localized result tied to one reference point or the choice of a reference method?",
+      "ru_claim": "Результат зависит от отдельной опорной точки или от способа выбора опоры?",
+      "result": "Dropping any one of ten reference pairs left the target ahead. Taking only one side gave 233 passes. The opposite side gave seven. The mean gave 29. Using no reference gave zero.",
+      "ru_result": "При удалении любой из десяти опорных пар участок оставался впереди. Одна сторона дала 233 совпадения, противоположная семь. Среднее дало 29. Без опоры совпадений нет.",
+      "decision": "The choice of reference matters more than a single omission. With no reference a separate area reached 60. The original result is conditional on the local correction.",
+      "ru_decision": "Способ выбора опоры влияет сильнее, чем удаление одной пары. Без опоры другой участок дал 60 совпадений. Исходный результат зависит от локальной поправки.",
+      "next_test": "Use independently verified stable reflectors to define reference motion.",
+      "ru_next_test": "Определить опорное движение по независимо проверенным стабильным отражателям.",
+      "receipts": [
+        "data/evidence/osiris/extension/reference_results.json",
+        "tools/osiris/extension_tests.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662179624",
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7662539261"
+      ]
+    },
+    {
+      "id": "sphinx-monitor",
+      "group": "sphinx",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Is the filmed bore one of the four monitoring wells?",
+      "ru_title": "Попала ли в фильм одна из четырёх наблюдательных скважин?",
+      "metric": "7.38 m from the film location",
+      "ru_metric": "7,38 м от места бурения",
+      "claim": "Can the 20 m drilling depth in the note be used for the angled bore?",
+      "ru_claim": "Можно ли присвоить наклонной скважине глубину 20 м из отчёта?",
+      "result": "A plan in a 2009 equipment note links the drilling film. We aligned the Sphinx outline to a later survey. The closest green marker sits 0.32 m from point 20190 and 7.38 m from the filmed candidate, 20191. Twelve fits name the same four neighbors.",
+      "ru_result": "В отчёте 2009 года есть план и ссылка на фильм. Мы совместили очертания Сфинкса с более поздними обмерами. Ближайший значок стоит в 0,32 м от точки 20190 и в 7,38 м от предполагаемого места бурения 20191. Все 12 вариантов дали те же четыре ближайшие точки.",
+      "decision": "Keep the records separate. The plan positions differ. One height differs by 0.51 m and the measurement surfaces are unclear.",
+      "ru_decision": "План указывает на разные места. Для одной пары отметки высоты отличаются на 0,51 м. Неизвестно, какие поверхности сравнивают.",
+      "next_test": "Match the station labels to original drilling logs.",
+      "ru_next_test": "Сопоставить номера приборов с журналами бурения.",
+      "receipts": [
+        "tools/plates/forepaw_monitors.json",
+        "tools/plates/forepaw_monitors.py",
+        "tools/plates/forepaw_survey.py"
+      ],
+      "sources": [
+        "https://www.xylem.com/siteassets/brand/ysi/resources/case-study/a579-ysi-level-scouts-monitor-groundwater-beneath-the-sphinx.pdf#page=2",
+        "https://github.com/kravtsovd/giza-radar-check/issues/13#issuecomment-7662261465",
+        "https://web.archive.org/web/20230301id_/https://www.dashfoundation.org/archaeology/survey.html"
+      ]
+    },
+    {
+      "id": "sphinx-drill",
+      "group": "sphinx",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Could the drill have reached anomaly A?",
+      "ru_title": "Мог ли бур попасть в аномалию A?",
+      "metric": "5 m of drilling gives 3.54 m of depth",
+      "ru_metric": "5 м хода бура дают 3,54 м глубины",
+      "claim": "The authors placed the drill near a corner and described little or no overlap. Does their plan settle the question?",
+      "ru_claim": "Авторы поместили скважину у угла аномалии и допустили лишь небольшое пересечение. Решает ли их план вопрос?",
+      "result": "Two camera views give a nominal dip of 45.14 degrees. At 5 m vertically, the projected point lies outside the smallest outline but inside two larger ones. At 5 m along the drill, the point lies inside all three on the nominal plan.",
+      "ru_result": "По двум кадрам наклон составил 45,14°. На глубине 5 м проекция обходит самый малый контур и попадает внутрь двух больших. При ходе бура 5 м на основной схеме точка попадает внутрь всех трёх.",
+      "decision": "No. The drawing lacks a depth axis. No marked line defines a cavity roof. Wider camera and plan choices change the middle result.",
+      "ru_decision": "На рисунке нет оси глубины. Ни одна линия не обозначена как кровля полости. Результат по среднему контуру зависит от угла камеры и привязки плана.",
+      "next_test": "Recover the seismic grid, the depth reference and the drill log.",
+      "ru_next_test": "Нужны координаты сейсмического профиля, начало отсчёта глубин и журнал бурения.",
+      "receipts": [
+        "tools/plates/forepaw_overlap.json",
+        "tools/plates/forepaw_direction.json",
+        "tools/plates/forepaw_sensitivity.json",
+        "tools/plates/forepaw_direction.py",
+        "tools/plates/forepaw_overlap.py",
+        "tools/plates/forepaw_sensitivity.py"
+      ],
+      "sources": [
+        "https://content.scirp.org/pdf/ad_2019083015220504.pdf#page=36",
+        "https://youtu.be/3qGzfZHWbZE?t=63",
+        "https://youtu.be/3qGzfZHWbZE?t=170",
+        "https://github.com/kravtsovd/giza-radar-check/issues/13#issuecomment-7662218371"
+      ]
+    },
+    {
+      "id": "sphinx-sketch",
+      "group": "sphinx",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "retrospective",
+      "title": "Where did the angled bore start?",
+      "ru_title": "Где начали наклонное бурение?",
+      "metric": "One of 21 centers within 25 cm",
+      "ru_metric": "1 из 21 точки ближе 25 см",
+      "claim": "Can a sketch in the 2009 film identify a surveyed mark near the north forepaw of the Great Sphinx?",
+      "ru_claim": "Можно ли по схеме из фильма 2009 года узнать метку возле северной лапы Большого Сфинкса?",
+      "result": "The field sketch and speech give 2.85 to 2.90 m back from the toe tip, 3.20 m from the step and 1 m outside. The survey gives 2.81, 3.16 and 0.94 m. Its next drilling feature lies 7.34 m from the estimate.",
+      "ru_result": "По схеме и словам исследователя получаем 2,85-2,90 м от носка, 3,20 м от уступа и 1 м от края. Обмеры дают 2,81, 3,16 и 0,94 м. Следующая точка бурения в 7,34 м от оценки.",
+      "decision": "Point 20191 fits best. The 9 cm agreement depends on the chosen landmarks. The comparison measures the starting point only.",
+      "ru_decision": "Лучше всего подходит точка 20191. Совпадение до 9 см зависит от выбранных ориентиров. Проверено только место начала.",
+      "next_test": "Compare the projected drill path with the three outlines on the seismic plan.",
+      "ru_next_test": "Сопоставить проекцию хода бура с тремя контурами на сейсмическом плане.",
+      "receipts": [
+        "tools/plates/forepaw_survey.json",
+        "tools/plates/forepaw_survey.py",
+        "data/media/listening.json"
+      ],
+      "sources": [
+        "https://youtu.be/3qGzfZHWbZE?t=81",
+        "https://youtu.be/3qGzfZHWbZE?t=94",
+        "https://youtu.be/3qGzfZHWbZE?t=146",
+        "https://web.archive.org/web/20230301id_/https://www.dashfoundation.org/archaeology/survey.html",
+        "https://github.com/kravtsovd/giza-radar-check/issues/13"
+      ]
+    },
     {
       "id": "blind-bottom",
       "group": "prediction",
@@ -112,10 +1385,10 @@
       "ru_claim": "Сохраняется ли связь с глубиной с учётом выбора способа расчёта?",
       "result": "Without filters, 11 shafts matched. Mean absolute error was 11.39 m per shaft or 11.75 m giving each building equal weight. For the latter score, 1.44% of allowed shuffles did as well. Counting 12 rules raised this to 5.34%.",
       "ru_result": "Без фильтров совпали 11 шахт. Средняя абсолютная ошибка составила 11,39 м по шахтам и 11,75 м при равном весе сооружений. По второму показателю не хуже оказались 1,44% допустимых перестановок. При учёте 12 правил доля выросла до 5,34%.",
-      "decision": "Two exact counts agreed across 16,855,282,483,200 arrangements. The error still exceeded the median baseline. Nearby shafts share pixels. The open score merits a new blind test.",
-      "ru_decision": "Два точных расчёта совпали на 16 855 282 483 200 перестановках. Ошибка выше, чем у медианы. У соседних шахт есть общие пиксели. Вариант без фильтров заслуживает новой слепой проверки.",
-      "next_test": "Fix the unfiltered method and compare each real position with two displaced positions in new buildings.",
-      "ru_next_test": "Зафиксировать метод без фильтров. В новых сооружениях сравнить каждый вход с двумя смещёнными точками.",
+      "decision": "Two exact counts agreed across 16,855,282,483,200 arrangements. The median performed better. Nearby shafts share pixels. The rule failed on 80 new openings.",
+      "ru_decision": "Два точных расчёта совпали на 16 855 282 483 200 перестановках. Медиана точнее. У соседних шахт есть общие пиксели. На 80 новых входах метод не прошёл проверку.",
+      "next_test": "See the second trial for the full transfer, controls and map corrections.",
+      "ru_next_test": "Во втором опыте приведены перенос, контрольные точки и поправки к карте.",
       "receipts": [
         "data/evidence/blind/postcheck.json",
         "data/evidence/blind/exact_bounds.json",

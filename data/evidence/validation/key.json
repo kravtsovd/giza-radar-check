@@ -1,0 +1,4036 @@
+{
+  "created_utc": "2026-12-12T11:05:03Z",
+  "target_file_sha256": "45cf00c5c66c6505013c46c62c6ecb1375c3ccc7fcb8e96f682e6b278579574f",
+  "release_rule": "Keep this file sealed until the forecast on this target file and evaluation rules is fixed and separately committed. The matching target file may be provided independently.",
+  "primary_endpoint": "Positive geometric depth in metres from the original bedrock rim to the reached floor of a completed vertical funerary shaft.",
+  "protocol": [
+    "Second blinded archaeological holdout: coverage rule fixed before individual transcription and selection.",
+    "Primary series W1: Reisner 1942 Appendix D in full (p. 454\u2013524), with mouth positions restricted to names and shaft symbols in his Map 6 or to individually surveyed, georeferenceable plans of those same structures.",
+    "Primary series W2: the complete G 6000 inventory in Giza Mastabas 5, Part Three, with names, mouth positions and structure boundaries taken from its archaeological plans or separately registered matching Digital Giza excavation plans.",
+    "Map each primary series against identified public Harvard GIS footprints and check on an independently published optical basemap. Series are kept distinct and apply the same criteria. Do not borrow a structure centroid for a shaft. Prefer survey-sheet ties with controls on multiple sides, documented residual checks, and a defensible upper planning radius. Exclude geometry without a resolved mouth and reliable identity or that fails an 8 m planning-uncertainty ceiling. Preserve grouping for connected/shared structures and keep every eligible shaft from a building together.",
+    "Use measured, originally cut vertical rock segments only. Require the rock surface datum and reached original bottom, explicit rock-depth notation established by the report or a complete section with labelled geometry. Subtract a lining only if its full thickness above the rock and the total shaft datum are explicit. Exclude recut/obliterated mouths, unresolved steps, inclined approaches without a vertical shaft depth, unfinished cuttings, clearance only to a limit, no verified rock penetration, and any depth inferred from chamber size. No rejection based on magnitude. Preserve all named blanket exclusions, including both earlier appendix inventories and training geometry where identified from allowed non-result materials.",
+    "Include the whole qualifying corpus up to 80. Preferred range 30\u201360, including multisite and multishaft representation where the source provides it. If capping becomes necessary, reserve both primary series with up to 40 slots each, keeping first complete eligible buildings in the printed order within each series; offer spare capacity in the same order to the remaining series without splitting buildings. Source page/figure, negative rock-depth sign convention and units are independently checked against the scans before freezing. If the two primary inventories yield fewer than 30, document scouting for a third geographically separate bounded printed inventory before any choice or transcription in it."
+  ],
+  "coverage": {
+    "frozen_coverage_utc": "2026-12-12T10:49:53Z",
+    "frozen_coverage_sha256": "c99f7a095a7fa17a75258e6666a475c3fd217a7261a6d69276598c692b5581ee",
+    "eligible_before_cap_by_area": {
+      "W1": 46,
+      "W2": 47
+    },
+    "retained_by_area": {
+      "W2": 39,
+      "W1": 41
+    },
+    "groups": 53,
+    "target_count": 80,
+    "physical_structures": 59,
+    "multi_shaft_structures": 15,
+    "multi_shaft_groups": 15,
+    "cap_rule_application": "Apply the frozen 40-slot reservation to each area in its printed order. Stop before the next whole connected building that does not fit. Move unused slots in printed order. Carry all eligible dependent structures at the first appearance of their group.",
+    "nearest_inter_area_m": 72.8,
+    "inter_area_centroid_separation_m": 162.5,
+    "exclusions": {
+      "prior_or_ineligible_corpus": [
+        {
+          "objects": "Entire Reisner Appendix A and C inventories, including G 1200 and G 2100 intermediate mastabas",
+          "reason": "First blinded validation series. Entire inventories blocked before selection."
+        },
+        {
+          "objects": "Pyramids, Osiris Shaft, Campbell's Tomb, Roman control, G 7000 X, and Kawab mastaba",
+          "reason": "Named controls or formerly exposed archaeology. Outside both admitted printed inventories."
+        },
+        {
+          "objects": "Known training and prior Eastern Cemetery holdout targets",
+          "reason": "Restricted to two Western Cemetery inventories outside the published Eastern Cemetery shaft layer and checked against the previous target/key geometry. Other undisclosed training exposure cannot be audited from archaeological sources."
+        },
+        {
+          "objects": "Other excavation inventories, including Fisher's Minor Cemetery, east-field Simpson inventories, and separate Junker and Reisner manuscript inventories",
+          "reason": "Scouted to assess accessible sources. The two frozen primary printed inventories met reach and cap. Other publications were not pooled into them except as corroborating plans."
+        }
+      ],
+      "W1": [
+        {
+          "objects": "G 4000 S",
+          "pages": "456",
+          "reason": "Explicitly unfinished; the completed north shaft is separately identified."
+        },
+        {
+          "objects": "G 4140 B",
+          "pages": "464",
+          "reason": "No chamber, possibly unused. The annex plan and text do not establish a completed intended cutting."
+        },
+        {
+          "objects": "G 4631 D",
+          "pages": "498",
+          "reason": "The shaft floor descends sharply toward the chamber; floor datum ambiguous."
+        },
+        {
+          "objects": "G 4631 E",
+          "pages": "499",
+          "reason": "Rock fall and decay obscured the lower excavation and chamber, with uncertain use or integrity."
+        },
+        {
+          "objects": "G 4631 F, G, H",
+          "pages": "499",
+          "reason": "The recorded segments are lining; no measured rock penetration to original bottom."
+        },
+        {
+          "objects": "G 4730 A",
+          "pages": "499",
+          "reason": "No chamber and specifically described as unused. Completion of the originally intended cutting not established."
+        },
+        {
+          "objects": "Other Map 6 mouths and Appendix D incidental neighboring constructions, including G 4121, G 4122, G 4220, G 4241, G 4311-4313, G 4321, G 4331-4333, G 4341, G 4412-4416, G 4421-4424, G 4431-4433, G 4441-4442, G 4511-4519, G 4521-4525, G 4541-4544, G 4611-4616, G 4621-4624, G 4632-4634, G 4641-4646, G 4711-4714, G 4721-4725, G 4731-4734, G 4741-4742, G 4751-4752, G 4761-4765, G 4811-4818, G 4821-4822, G 4831-4833",
+          "pages": "454-524; Map 6",
+          "reason": "Map marks, structure descriptions, objects or construction references alone do not establish an individual rock-mouth to cleared floor depth in the selected printed inventory."
+        }
+      ],
+      "W2": [
+        {
+          "objects": "G 6010 A",
+          "pages": "65; Figures 58-59",
+          "reason": "The signed measure does not state the rock-mouth zero and the section breaks the shaft scale; the transition at the bottom is stepped."
+        },
+        {
+          "objects": "G 6010 X",
+          "pages": "65 note 8",
+          "reason": "Explicit unfinished intrusive cutting, with sloping rock surface."
+        },
+        {
+          "objects": "G 6011 A-C; G 6012 B; G 6014 B",
+          "pages": "67-68",
+          "reason": "No complete rock interval, or no reliable bedrock datum for the quoted depth."
+        },
+        {
+          "objects": "G 6013 B-C",
+          "pages": "68; Figures 61-62",
+          "reason": "Probable or explicit unfinished cutting; C also has a descending irregular floor."
+        },
+        {
+          "objects": "G 6014 C-E; G 6021 B-C; G 6025a C; G 6027 B-C, G; G 6028 A-E; G 6031 C-E; G 6032 C; G 6033 B-C",
+          "pages": "68, 74-77, 81-82",
+          "reason": "End at the rock surface rather than a measured rock interval."
+        },
+        {
+          "objects": "G 6015-6016; unused G 6017-6019, G 6038-6039 and G 6045-6049",
+          "pages": "69, 84, 93",
+          "reason": "No qualifying identified excavated shaft or the numbers were unused."
+        },
+        {
+          "objects": "G 6023 D",
+          "pages": "75",
+          "reason": "Mostly destroyed and no bedrock-to-floor depth."
+        },
+        {
+          "objects": "G 6025 A, C, F; G 6026a A; G 6027 F, H",
+          "pages": "75-77",
+          "reason": "Unfinished chamber or cutting, or no chamber and no evidence of an intended completed rock floor."
+        },
+        {
+          "objects": "G 6025a A",
+          "pages": "76; Figure 2",
+          "reason": "Text's announced north-to-south order does not match terminal labels on the plan. B is central under either ordering. C also ends at rock."
+        },
+        {
+          "objects": "G 6027 D",
+          "pages": "77",
+          "reason": "Older shaft altered by two upper chambers. No measured total bedrock interval to the older lower floor."
+        },
+        {
+          "objects": "G 6028 F; G 6036 A; G 6044 B; G 6051 A",
+          "pages": "77, 84, 92, 96",
+          "reason": "Uneven original rock mouth or reported side depths conflict without a single stated reference."
+        },
+        {
+          "objects": "G 6034 A-G, I-J, M-R; G 6035 A-H",
+          "pages": "82-84",
+          "reason": "Stop at or above rock, or no rock depth is given. Lower side chambers are not shaft intervals."
+        },
+        {
+          "objects": "G 6037 interior shafts and X-Y",
+          "pages": "84; Figures 105-106",
+          "reason": "Interior shafts unexcavated; X-Y have no clear measured rock depth and are at an abrupt dip in the surface."
+        },
+        {
+          "objects": "G 6040 A, C; G 6041 B-D, Y; G 6042 E-H, K-L, X-Y; G 6043 C-I; G 6044 C-F, X-Y; G 6050 B-C; G 6051 B-F, H-K; G 6052 B",
+          "pages": "86-97",
+          "reason": "Stop at rock or in fill/debris; or an individual rock interval is unreported."
+        },
+        {
+          "objects": "G 6041 A; G 6042 I; G 6044 A; G 6052 serdab",
+          "pages": "89, 91-92, 97",
+          "reason": "Respectively abandoned while being cut, original upper structure altered and no completed chamber, descends into a fissure with chamber never cut, and a serdab rather than a shaft."
+        },
+        {
+          "objects": "G 6042 J",
+          "pages": "91",
+          "reason": "No depth or clearance details."
+        }
+      ],
+      "eligible_after_print_order_cap": [
+        {
+          "object": "G 4410 A",
+          "survey_area": "W1",
+          "printed_page": 514
+        },
+        {
+          "object": "G 4411 A",
+          "survey_area": "W1",
+          "printed_page": 517
+        },
+        {
+          "object": "G 4510 A",
+          "survey_area": "W1",
+          "printed_page": 518
+        },
+        {
+          "object": "G 4610 A",
+          "survey_area": "W1",
+          "printed_page": 519
+        },
+        {
+          "object": "G 4710 A",
+          "survey_area": "W1",
+          "printed_page": 523
+        },
+        {
+          "object": "G 6042 A",
+          "survey_area": "W2",
+          "printed_page": 90
+        },
+        {
+          "object": "G 6042 B",
+          "survey_area": "W2",
+          "printed_page": 90
+        },
+        {
+          "object": "G 6042 C",
+          "survey_area": "W2",
+          "printed_page": 91
+        },
+        {
+          "object": "G 6042 D",
+          "survey_area": "W2",
+          "printed_page": 91
+        },
+        {
+          "object": "G 6043 A",
+          "survey_area": "W2",
+          "printed_page": 91
+        },
+        {
+          "object": "G 6043 B",
+          "survey_area": "W2",
+          "printed_page": 91
+        },
+        {
+          "object": "G 6050 A",
+          "survey_area": "W2",
+          "printed_page": 95
+        },
+        {
+          "object": "G 6051 G",
+          "survey_area": "W2",
+          "printed_page": 96
+        }
+      ]
+    }
+  },
+  "independence_scope": {
+    "scope": "No radar estimate, radar labels from the prior results, forecasts, scores or result files were inspected. Public plans/GIS are used only for geometry. Old sealed archaeology files were used only for format, methods and disjointness from the first set.",
+    "closest_to_first_holdout_target_m": 32.7,
+    "source_dependence": "The two archaeological series share a modern reference GIS and some survey lineage. The depth labels are independent of instrument estimates. Multiple shafts in one joined structure and neighboring structures can be correlated.",
+    "building_rule": "Group shared structural complexes and additions. A separate archeological structure that merely abuts another remains separate unless the archaeological plan shows a shared structural enclosure or chapel beyond the contact."
+  },
+  "vertical_accuracy": {
+    "units": "Metres throughout. Reisner prints decimal middle dots and minus signs as relative offsets below the rock datum; normalize these as positive depths. Weeks uses signed metres and separates above-rock construction.",
+    "roof_to_rock_check": "For explicitly negative depths without the words in rock, the only admitted cases are G 6012 A, G 6013 A and G 6014 A. The continuous scaled sections show rock intervals about 3.8, 1.65 and 3.55 m respectively and exclude the upper masonry. Printed values, not distances inferred from room dimensions, are stored.",
+    "floor_rules": "Do not include a downhill access passage, a burial trench in a shaft floor, a chamber floor below entrance, or a higher side chamber. For a vertical shaft with a ledge and continuous documented lower contraction, use the printed total at the final shaft floor.",
+    "precision": "Printed increment records the precision of the printed token. Archaeological reports do not provide surveyed statistical vertical errors or absolute mouth elevations for these entries. The least digit is not an accuracy estimate."
+  },
+  "horizontal_registration": {
+    "crs": "EPSG:4326, WGS84 geographic coordinates. JSON uses named lat and lon fields and degrees.",
+    "estimand": "Horizontal center of the bedrock opening. Standard shaft axes are plotted on the original excavation map. The documented offset is included when a recessed rock mouth is offset from the visible masonry opening.",
+    "method": "Separate affine least-squares ties from surveyed map footprint core centers to named, unambiguous bounding-box centers of Harvard public GIS polygons. Fit in east and north local metres. Check signed map orientation, scale bars, overlays and leave-one-out residuals; optical imagery is a separate check and does not contribute to fit.",
+    "local_origin_lon_lat_deg": [
+      31.13,
+      29.98
+    ],
+    "east_north_metres_per_degree": [
+      96495.0,
+      110852.0
+    ],
+    "gis_metadata": "https://services1.arcgis.com/qN3V93cYGMKQCOxL/ArcGIS/rest/services/Giza_Cemetery__Search_From_Above__WFL1/FeatureServer/18?f=pjson",
+    "gis_snapshot_query": "https://services1.arcgis.com/qN3V93cYGMKQCOxL/ArcGIS/rest/services/Giza_Cemetery__Search_From_Above__WFL1/FeatureServer/18/query?geometry=31.125%2C29.974%2C31.14%2C29.982&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&f=geojson",
+    "gis_snapshot_sha256": "a4251e67cfb88fe991882e945a1e8de136efcde5efda2baa4348a419f2168a6e",
+    "prior_shaft_layer_extent_metadata_only": "https://services1.arcgis.com/qN3V93cYGMKQCOxL/ArcGIS/rest/services/GIZA_Vectors_for_Web/FeatureServer/1?f=json",
+    "optical_tiles_template": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "optical_zoom": 19,
+    "uncertainty": "The 8 m planning allowance covers observed core-transfer and optical offsets, conservatively sized allowances for lateral mouth offsets, drawing/point picking and local fit interpolation. It is an engineering allowance, not a statistical confidence bound. No modern surveyed ground-control point establishes the remaining common absolute offset. Individual W2 mouths are generally reconstructed from excavation geometry beneath degraded or covered surfaces; optical checks are at wall corners, not purported present-day openings.",
+    "registrations": {
+      "W1": {
+        "title": "Reisner Map 6, Cemetery G 4000, Floroff survey",
+        "catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+        "scan": "https://ids.lib.harvard.edu/ids/iiif/472218047/full/2400,/0/default.jpg",
+        "scan_sha256": "36a7d75a9cca2cc27972ef36ed11aa0837570cedf922520d56cec9b13f18f523",
+        "coordinate_raster": {
+          "image": "Public IIIF scan resized with preserved aspect ratio",
+          "bounds_px": [
+            980,
+            950
+          ],
+          "axes": "Zero-based x right, y down. These plans print north to the right."
+        },
+        "scale_bar_m_and_px": [
+          20,
+          135
+        ],
+        "affine_scale_m_per_px": [
+          0.1497298,
+          0.1486251
+        ],
+        "affine_rows_x_y_constant_to_east_north_m": [
+          [
+            0.0005939446,
+            0.1497286266
+          ],
+          [
+            0.1486202137,
+            0.0012058339
+          ],
+          [
+            10.8655861327,
+            -218.8957053922
+          ]
+        ],
+        "fit_controls": [
+          {
+            "object": "G 4240",
+            "historic_core_center_xy_px": [
+              808.0,
+              162.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13037747,
+              29.97913019
+            ],
+            "fit_residual_m": 1.64,
+            "leave_one_out_m": 2.15
+          },
+          {
+            "object": "G 4340",
+            "historic_core_center_xy_px": [
+              806.0,
+              273.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13053507,
+              29.97911548
+            ],
+            "fit_residual_m": 0.33,
+            "leave_one_out_m": 0.4
+          },
+          {
+            "object": "G 4440",
+            "historic_core_center_xy_px": [
+              813.0,
+              385.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13070032,
+              29.9791266
+            ],
+            "fit_residual_m": 1.0,
+            "leave_one_out_m": 1.14
+          },
+          {
+            "object": "G 4540",
+            "historic_core_center_xy_px": [
+              818.0,
+              492.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13087145,
+              29.97913238
+            ],
+            "fit_residual_m": 0.52,
+            "leave_one_out_m": 0.58
+          },
+          {
+            "object": "G 4640",
+            "historic_core_center_xy_px": [
+              820.0,
+              604.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13106289,
+              29.97913384
+            ],
+            "fit_residual_m": 1.57,
+            "leave_one_out_m": 1.78
+          },
+          {
+            "object": "G 4740",
+            "historic_core_center_xy_px": [
+              823.0,
+              713.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13120853,
+              29.97914412
+            ],
+            "fit_residual_m": 0.71,
+            "leave_one_out_m": 0.83
+          },
+          {
+            "object": "G 4840",
+            "historic_core_center_xy_px": [
+              829.0,
+              838.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13141599,
+              29.9791513
+            ],
+            "fit_residual_m": 0.8,
+            "leave_one_out_m": 1.02
+          },
+          {
+            "object": "G 4330",
+            "historic_core_center_xy_px": [
+              608.0,
+              283.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13054927,
+              29.97884606
+            ],
+            "fit_residual_m": 0.49,
+            "leave_one_out_m": 0.55
+          },
+          {
+            "object": "G 4430",
+            "historic_core_center_xy_px": [
+              611.0,
+              390.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13071563,
+              29.97885575
+            ],
+            "fit_residual_m": 0.17,
+            "leave_one_out_m": 0.18
+          },
+          {
+            "object": "G 4530",
+            "historic_core_center_xy_px": [
+              618.0,
+              501.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13088126,
+              29.97886162
+            ],
+            "fit_residual_m": 0.78,
+            "leave_one_out_m": 0.82
+          },
+          {
+            "object": "G 4630",
+            "historic_core_center_xy_px": [
+              621.0,
+              607.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13104834,
+              29.97886799
+            ],
+            "fit_residual_m": 0.42,
+            "leave_one_out_m": 0.44
+          },
+          {
+            "object": "G 4730",
+            "historic_core_center_xy_px": [
+              625.0,
+              718.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13122176,
+              29.97887801
+            ],
+            "fit_residual_m": 0.09,
+            "leave_one_out_m": 0.1
+          },
+          {
+            "object": "G 4830",
+            "historic_core_center_xy_px": [
+              626.0,
+              841.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13140389,
+              29.97888452
+            ],
+            "fit_residual_m": 0.91,
+            "leave_one_out_m": 1.07
+          },
+          {
+            "object": "G 4220",
+            "historic_core_center_xy_px": [
+              428.0,
+              198.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13042327,
+              29.97860473
+            ],
+            "fit_residual_m": 0.31,
+            "leave_one_out_m": 0.37
+          },
+          {
+            "object": "G 4420",
+            "historic_core_center_xy_px": [
+              403.0,
+              398.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13072234,
+              29.97859412
+            ],
+            "fit_residual_m": 2.3,
+            "leave_one_out_m": 2.49
+          },
+          {
+            "object": "G 4520",
+            "historic_core_center_xy_px": [
+              423.0,
+              508.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.1309101,
+              29.97859773
+            ],
+            "fit_residual_m": 1.3,
+            "leave_one_out_m": 1.38
+          },
+          {
+            "object": "G 4620",
+            "historic_core_center_xy_px": [
+              427.0,
+              615.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.1310617,
+              29.97860634
+            ],
+            "fit_residual_m": 0.28,
+            "leave_one_out_m": 0.3
+          },
+          {
+            "object": "G 4720",
+            "historic_core_center_xy_px": [
+              431.0,
+              721.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13122678,
+              29.9786168
+            ],
+            "fit_residual_m": 0.19,
+            "leave_one_out_m": 0.21
+          },
+          {
+            "object": "G 4820",
+            "historic_core_center_xy_px": [
+              432.0,
+              846.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13142635,
+              29.97862367
+            ],
+            "fit_residual_m": 1.0,
+            "leave_one_out_m": 1.19
+          },
+          {
+            "object": "G 4310",
+            "historic_core_center_xy_px": [
+              206.0,
+              299.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13057424,
+              29.97830123
+            ],
+            "fit_residual_m": 0.62,
+            "leave_one_out_m": 0.77
+          },
+          {
+            "object": "G 4410",
+            "historic_core_center_xy_px": [
+              236.0,
+              407.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13074288,
+              29.97834124
+            ],
+            "fit_residual_m": 0.83,
+            "leave_one_out_m": 0.97
+          },
+          {
+            "object": "G 4510",
+            "historic_core_center_xy_px": [
+              224.0,
+              513.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13090451,
+              29.97832889
+            ],
+            "fit_residual_m": 0.51,
+            "leave_one_out_m": 0.59
+          },
+          {
+            "object": "G 4610",
+            "historic_core_center_xy_px": [
+              229.0,
+              622.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13106922,
+              29.97834162
+            ],
+            "fit_residual_m": 0.27,
+            "leave_one_out_m": 0.31
+          },
+          {
+            "object": "G 4710",
+            "historic_core_center_xy_px": [
+              235.0,
+              729.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13123321,
+              29.97835582
+            ],
+            "fit_residual_m": 0.67,
+            "leave_one_out_m": 0.8
+          }
+        ],
+        "controls_withheld_or_unavailable": {
+          "G 4140": "GIS includes annex; footprint differs from selected core.",
+          "G 4320": "Exact simple catalog polygon absent; hold out of fit."
+        },
+        "loo_rmse_m": 1.04,
+        "loo_max_m": 2.49,
+        "optical_check_kind": "Visually exposed upper square openings; a shifted upper lining may differ from the bedrock mouth.",
+        "optical_mosaic": {
+          "z": 19,
+          "origin_global_pixel": [
+            78714999,
+            55383779
+          ],
+          "size": [
+            575,
+            599
+          ]
+        },
+        "optical_checks": [
+          {
+            "object": "G 4140 A",
+            "plan_preview_xy_px": [
+              825.0,
+              51.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13021806,
+              29.9791375
+            ],
+            "plan_to_visible_offset_m": 2.13
+          },
+          {
+            "object": "G 4340 A",
+            "plan_preview_xy_px": [
+              820.0,
+              276.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13056004,
+              29.97913402
+            ],
+            "plan_to_visible_offset_m": 1.68
+          },
+          {
+            "object": "G 4440 A",
+            "plan_preview_xy_px": [
+              831.0,
+              385.0
+            ],
+            "visible_lon_lat_deg": [
+              31.130725,
+              29.97914564
+            ],
+            "plan_to_visible_offset_m": 1.55
+          },
+          {
+            "object": "G 4540 A",
+            "plan_preview_xy_px": [
+              832.0,
+              492.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13089666,
+              29.97915609
+            ],
+            "plan_to_visible_offset_m": 2.05
+          },
+          {
+            "object": "G 4640 A",
+            "plan_preview_xy_px": [
+              837.0,
+              606.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13106564,
+              29.97916306
+            ],
+            "plan_to_visible_offset_m": 1.4
+          },
+          {
+            "object": "G 4740 A",
+            "plan_preview_xy_px": [
+              839.0,
+              713.0
+            ],
+            "visible_lon_lat_deg": [
+              31.1312373,
+              29.97916422
+            ],
+            "plan_to_visible_offset_m": 2.08
+          },
+          {
+            "object": "G 4840 A",
+            "plan_preview_xy_px": [
+              850.0,
+              837.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13142639,
+              29.97918049
+            ],
+            "plan_to_visible_offset_m": 1.89
+          },
+          {
+            "object": "G 4620 A",
+            "plan_preview_xy_px": [
+              439.0,
+              613.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13107771,
+              29.97862753
+            ],
+            "plan_to_visible_offset_m": 1.79
+          }
+        ],
+        "upper_planning_radius_m": 8.0
+      },
+      "W2": {
+        "title": "Weeks Figure 2, Cemetery G 6000, Floroff survey and Melnikoff tracing",
+        "catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+        "scan": "https://ids.lib.harvard.edu/ids/iiif/472324986/full/2400,/0/default.jpg",
+        "scan_sha256": "6368469ab0dd91de9f247d8e1c457d966db0da21d5db3b6ed14bab6badcd5dc0",
+        "coordinate_raster": {
+          "image": "Public IIIF scan resized with preserved aspect ratio",
+          "bounds_px": [
+            1100,
+            804
+          ],
+          "axes": "Zero-based x right, y down. These plans print north to the right."
+        },
+        "scale_bar_m_and_px": [
+          15,
+          185
+        ],
+        "affine_scale_m_per_px": [
+          0.0822253,
+          0.0814096
+        ],
+        "affine_rows_x_y_constant_to_east_north_m": [
+          [
+            0.0010554749,
+            0.0822185609
+          ],
+          [
+            0.0814077284,
+            -0.0005524851
+          ],
+          [
+            -99.3600754976,
+            -183.5670781383
+          ]
+        ],
+        "fit_controls": [
+          {
+            "object": "G 6020",
+            "historic_core_center_xy_px": [
+              535.0,
+              286.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12921386,
+              29.97873769
+            ],
+            "fit_residual_m": 0.4,
+            "leave_one_out_m": 0.43
+          },
+          {
+            "object": "G 6030",
+            "historic_core_center_xy_px": [
+              551.0,
+              430.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12933893,
+              29.97874513
+            ],
+            "fit_residual_m": 0.6,
+            "leave_one_out_m": 0.73
+          },
+          {
+            "object": "G 6050",
+            "historic_core_center_xy_px": [
+              311.0,
+              200.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12914736,
+              29.97857449
+            ],
+            "fit_residual_m": 0.48,
+            "leave_one_out_m": 0.58
+          },
+          {
+            "object": "G 6027",
+            "historic_core_center_xy_px": [
+              475.0,
+              75.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12903928,
+              29.97869774
+            ],
+            "fit_residual_m": 0.2,
+            "leave_one_out_m": 0.26
+          },
+          {
+            "object": "G 6028",
+            "historic_core_center_xy_px": [
+              339.0,
+              117.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12906892,
+              29.9785958
+            ],
+            "fit_residual_m": 0.38,
+            "leave_one_out_m": 0.5
+          },
+          {
+            "object": "G 6021",
+            "historic_core_center_xy_px": [
+              761.0,
+              178.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12913095,
+              29.97890832
+            ],
+            "fit_residual_m": 0.22,
+            "leave_one_out_m": 0.25
+          },
+          {
+            "object": "G 6022",
+            "historic_core_center_xy_px": [
+              878.0,
+              164.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12911652,
+              29.97899006
+            ],
+            "fit_residual_m": 0.51,
+            "leave_one_out_m": 0.61
+          },
+          {
+            "object": "G 6023",
+            "historic_core_center_xy_px": [
+              955.0,
+              159.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12911187,
+              29.97905105
+            ],
+            "fit_residual_m": 0.3,
+            "leave_one_out_m": 0.37
+          },
+          {
+            "object": "G 6033",
+            "historic_core_center_xy_px": [
+              873.0,
+              312.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12923679,
+              29.9789964
+            ],
+            "fit_residual_m": 0.94,
+            "leave_one_out_m": 1.13
+          },
+          {
+            "object": "G 6041",
+            "historic_core_center_xy_px": [
+              775.0,
+              518.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.1294246,
+              29.97891674
+            ],
+            "fit_residual_m": 0.85,
+            "leave_one_out_m": 1.4
+          },
+          {
+            "object": "G 6051",
+            "historic_core_center_xy_px": [
+              633.0,
+              179.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12912945,
+              29.97881321
+            ],
+            "fit_residual_m": 0.13,
+            "leave_one_out_m": 0.15
+          },
+          {
+            "object": "G 6052",
+            "historic_core_center_xy_px": [
+              509.0,
+              166.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12912221,
+              29.97871771
+            ],
+            "fit_residual_m": 0.69,
+            "leave_one_out_m": 0.78
+          },
+          {
+            "object": "G 6032",
+            "historic_core_center_xy_px": [
+              956.0,
+              215.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12916231,
+              29.97905324
+            ],
+            "fit_residual_m": 0.14,
+            "leave_one_out_m": 0.17
+          },
+          {
+            "object": "G 6014",
+            "historic_core_center_xy_px": [
+              106.0,
+              396.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12930714,
+              29.97842172
+            ],
+            "fit_residual_m": 0.19,
+            "leave_one_out_m": 0.28
+          },
+          {
+            "object": "G 6012",
+            "historic_core_center_xy_px": [
+              186.0,
+              516.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12940066,
+              29.97848054
+            ],
+            "fit_residual_m": 0.69,
+            "leave_one_out_m": 1.1
+          }
+        ],
+        "controls_withheld_or_unavailable": {
+          "G 6010": "GIS polygon includes attachments.",
+          "G 6040": "GIS excludes later east extension; used as an optical outline check."
+        },
+        "loo_rmse_m": 0.69,
+        "loo_max_m": 1.4,
+        "optical_check_kind": "Standing-wall corners only. Buried, capped or degraded openings did not reliably resolve.",
+        "optical_mosaic": {
+          "z": 19,
+          "origin_global_pixel": [
+            78714570,
+            55383861
+          ],
+          "size": [
+            288,
+            384
+          ]
+        },
+        "optical_checks": [
+          {
+            "object": "G 6020 northwest outer corner",
+            "plan_preview_xy_px": [
+              652,
+              217
+            ],
+            "visible_lon_lat_deg": [
+              31.12917066,
+              29.97883547
+            ],
+            "plan_to_visible_offset_m": 1.39
+          },
+          {
+            "object": "G 6040 northwest outer corner",
+            "plan_preview_xy_px": [
+              846,
+              219
+            ],
+            "visible_lon_lat_deg": [
+              31.12917602,
+              29.97897719
+            ],
+            "plan_to_visible_offset_m": 1.36
+          },
+          {
+            "object": "G 6010 southwest outer corner",
+            "plan_preview_xy_px": [
+              165,
+              289
+            ],
+            "visible_lon_lat_deg": [
+              31.12921491,
+              29.97847767
+            ],
+            "plan_to_visible_offset_m": 1.41
+          },
+          {
+            "object": "G 6050 northwest outer corner",
+            "plan_preview_xy_px": [
+              406,
+              155
+            ],
+            "visible_lon_lat_deg": [
+              31.12909421,
+              29.9786496
+            ],
+            "plan_to_visible_offset_m": 1.23
+          },
+          {
+            "object": "G 6027 northwest outer corner",
+            "plan_preview_xy_px": [
+              569,
+              39
+            ],
+            "visible_lon_lat_deg": [
+              31.12901643,
+              29.97877506
+            ],
+            "plan_to_visible_offset_m": 1.22
+          }
+        ],
+        "upper_planning_radius_m": 8.0
+      },
+      "W1J": {
+        "title": "Junker Topographical Plan 3, German-Austrian concession, central strip",
+        "catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+        "scan": "https://ids.lib.harvard.edu/ids/iiif/474982231/full/full/0/default.jpg",
+        "scan_sha256": "3377c997158799102a37154e4562aea80bfcf81f065bec6f26fcdb77aa7e615d",
+        "coordinate_raster": {
+          "image": "Public IIIF scan resized with preserved aspect ratio",
+          "bounds_px": [
+            1031,
+            1280
+          ],
+          "axes": "Zero-based x right, y down. These plans print north to the right."
+        },
+        "scale_bar_m_and_px": [
+          50,
+          335
+        ],
+        "affine_scale_m_per_px": [
+          0.1473776,
+          0.1486841
+        ],
+        "affine_rows_x_y_constant_to_east_north_m": [
+          [
+            -0.0054871794,
+            0.1472754083
+          ],
+          [
+            0.1484435268,
+            0.0084543126
+          ],
+          [
+            -24.398299316,
+            -127.4803031306
+          ]
+        ],
+        "fit_controls": [
+          {
+            "object": "G 4000",
+            "historic_core_center_xy_px": [
+              373.0,
+              134.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.12995291,
+              29.97936123
+            ],
+            "fit_residual_m": 2.1,
+            "leave_one_out_m": 2.98
+          },
+          {
+            "object": "G 4150",
+            "historic_core_center_xy_px": [
+              380.0,
+              296.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13017548,
+              29.97937493
+            ],
+            "fit_residual_m": 0.59,
+            "leave_one_out_m": 0.73
+          },
+          {
+            "object": "G 4160",
+            "historic_core_center_xy_px": [
+              571.0,
+              294.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13016207,
+              29.97963352
+            ],
+            "fit_residual_m": 0.55,
+            "leave_one_out_m": 0.72
+          },
+          {
+            "object": "G 4250",
+            "historic_core_center_xy_px": [
+              382.0,
+              405.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13034623,
+              29.97938511
+            ],
+            "fit_residual_m": 0.42,
+            "leave_one_out_m": 0.49
+          },
+          {
+            "object": "G 4260",
+            "historic_core_center_xy_px": [
+              573.0,
+              405.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13033025,
+              29.97963966
+            ],
+            "fit_residual_m": 0.76,
+            "leave_one_out_m": 0.93
+          },
+          {
+            "object": "G 4350",
+            "historic_core_center_xy_px": [
+              368.0,
+              515.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13052175,
+              29.97937848
+            ],
+            "fit_residual_m": 0.32,
+            "leave_one_out_m": 0.36
+          },
+          {
+            "object": "G 4360",
+            "historic_core_center_xy_px": [
+              573.0,
+              515.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13050746,
+              29.9796485
+            ],
+            "fit_residual_m": 0.23,
+            "leave_one_out_m": 0.28
+          },
+          {
+            "object": "G 4450",
+            "historic_core_center_xy_px": [
+              371.0,
+              626.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13068572,
+              29.9793855
+            ],
+            "fit_residual_m": 0.65,
+            "leave_one_out_m": 0.74
+          },
+          {
+            "object": "G 4460",
+            "historic_core_center_xy_px": [
+              571.0,
+              624.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13067811,
+              29.9796577
+            ],
+            "fit_residual_m": 0.38,
+            "leave_one_out_m": 0.43
+          },
+          {
+            "object": "G 4550",
+            "historic_core_center_xy_px": [
+              368.0,
+              740.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13085807,
+              29.97939532
+            ],
+            "fit_residual_m": 0.63,
+            "leave_one_out_m": 0.72
+          },
+          {
+            "object": "G 4560",
+            "historic_core_center_xy_px": [
+              569.0,
+              738.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13084605,
+              29.97966492
+            ],
+            "fit_residual_m": 0.49,
+            "leave_one_out_m": 0.56
+          },
+          {
+            "object": "G 4650",
+            "historic_core_center_xy_px": [
+              368.0,
+              849.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13102443,
+              29.97940409
+            ],
+            "fit_residual_m": 0.76,
+            "leave_one_out_m": 0.9
+          },
+          {
+            "object": "G 4660",
+            "historic_core_center_xy_px": [
+              568.0,
+              850.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13101777,
+              29.97966998
+            ],
+            "fit_residual_m": 0.46,
+            "leave_one_out_m": 0.53
+          },
+          {
+            "object": "G 4750",
+            "historic_core_center_xy_px": [
+              367.0,
+              963.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13119838,
+              29.97941251
+            ],
+            "fit_residual_m": 0.92,
+            "leave_one_out_m": 1.15
+          },
+          {
+            "object": "G 4760",
+            "historic_core_center_xy_px": [
+              570.0,
+              963.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13119654,
+              29.97968152
+            ],
+            "fit_residual_m": 0.09,
+            "leave_one_out_m": 0.12
+          },
+          {
+            "object": "G 4850",
+            "historic_core_center_xy_px": [
+              368.0,
+              1074.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13138908,
+              29.97942373
+            ],
+            "fit_residual_m": 1.08,
+            "leave_one_out_m": 1.47
+          },
+          {
+            "object": "G 4860",
+            "historic_core_center_xy_px": [
+              570.0,
+              1075.0
+            ],
+            "gis_bbox_center_lon_lat_deg": [
+              31.13138498,
+              29.97968623
+            ],
+            "fit_residual_m": 1.63,
+            "leave_one_out_m": 2.16
+          }
+        ],
+        "controls_withheld_or_unavailable": {
+          "G 4840": "Only partial core at sheet edge; used as a cross-sheet visual check."
+        },
+        "loo_rmse_m": 1.14,
+        "loo_max_m": 2.98,
+        "optical_check_kind": "Visually exposed upper square openings; a shifted upper lining may differ from the bedrock mouth.",
+        "optical_mosaic": {
+          "z": 19,
+          "origin_global_pixel": [
+            78714853,
+            55383380
+          ],
+          "size": [
+            757,
+            632
+          ]
+        },
+        "optical_checks": [
+          {
+            "object": "G 4000 N",
+            "plan_preview_xy_px": [
+              416.0,
+              139.0
+            ],
+            "visible_lon_lat_deg": [
+              31.12996459,
+              29.97939423
+            ],
+            "plan_to_visible_offset_m": 3.37
+          },
+          {
+            "object": "G 4260 A",
+            "plan_preview_xy_px": [
+              576.0,
+              408.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13034546,
+              29.97964748
+            ],
+            "plan_to_visible_offset_m": 0.35
+          },
+          {
+            "object": "G 4360 A",
+            "plan_preview_xy_px": [
+              593.0,
+              517.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13052115,
+              29.97967884
+            ],
+            "plan_to_visible_offset_m": 1.21
+          },
+          {
+            "object": "G 4460 A",
+            "plan_preview_xy_px": [
+              591.0,
+              624.0
+            ],
+            "visible_lon_lat_deg": [
+              31.1307022,
+              29.97968
+            ],
+            "plan_to_visible_offset_m": 2.79
+          },
+          {
+            "object": "G 4560 A",
+            "plan_preview_xy_px": [
+              592.0,
+              736.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13086715,
+              29.97969975
+            ],
+            "plan_to_visible_offset_m": 2.21
+          },
+          {
+            "object": "G 4750 A",
+            "plan_preview_xy_px": [
+              381.0,
+              968.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13123059,
+              29.97943257
+            ],
+            "plan_to_visible_offset_m": 1.57
+          },
+          {
+            "object": "G 4760 A",
+            "plan_preview_xy_px": [
+              593.0,
+              963.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13121048,
+              29.97971602
+            ],
+            "plan_to_visible_offset_m": 1.59
+          },
+          {
+            "object": "G 4860 A",
+            "plan_preview_xy_px": [
+              590.0,
+              1077.0
+            ],
+            "visible_lon_lat_deg": [
+              31.13139823,
+              29.97972066
+            ],
+            "plan_to_visible_offset_m": 2.73
+          }
+        ],
+        "upper_planning_radius_m": 8.0
+      }
+    },
+    "auxiliary_drawings": [
+      {
+        "title": "Original pencil plan of Cemetery G 6000",
+        "catalog": "https://giza.fas.harvard.edu/mapsandplans/53251/full/",
+        "scan_sha256": "c393b822e83ceaccbd64d8040add4e2ace06cbe486cbd16b69353faf841c6c37"
+      },
+      {
+        "title": "Labelled ink tracing of Cemetery G 6000",
+        "catalog": "https://giza.fas.harvard.edu/mapsandplans/53252/full/",
+        "scan_sha256": "00265f49ca4c073380f774d402f24c31ddc3cdd47b924f3162eea50fc0d52c4a"
+      }
+    ]
+  },
+  "series": [
+    {
+      "survey_area": "W1",
+      "name": "Cemetery G 4000",
+      "inventory": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+      "pages": [
+        454,
+        524
+      ],
+      "registrations": [
+        "W1",
+        "W1J"
+      ]
+    },
+    {
+      "survey_area": "W2",
+      "name": "Cemetery G 6000",
+      "inventory": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+      "pages": [
+        63,
+        98
+      ],
+      "registrations": [
+        "W2"
+      ]
+    }
+  ],
+  "answers": {
+    "U29D5782929890A5B": {
+      "object": "G 6022 A",
+      "structure_group": "CDA759BE282121444",
+      "structure_group_name": "G 6022",
+      "survey_area": "W2",
+      "depth_m": 3.275,
+      "measurement_token": "-3.275 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 74,
+        "pdf_page": 104,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=104",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 70"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.001,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        881.0,
+        171.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789966,
+        "lon": 31.1291242
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Northern square."
+    },
+    "U4C9089AE8C8296C5": {
+      "object": "G 4720 A",
+      "structure_group": "C3762FCCF0C9F978D",
+      "structure_group_name": "G 4720",
+      "survey_area": "W1",
+      "depth_m": 5.0,
+      "measurement_token": "-5.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 510,
+        "pdf_page": 6,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp505to524.pdf#page=6",
+        "scan_sha256": "fb137c5f37320bfc1defa349448ed4fd80a97e032123bd1891a1fe30b4d13dd2",
+        "figure_or_plan": "Reisner Figure 313 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        455.0,
+        722.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9786478,
+        "lon": 31.1312274
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Smaller rock mouth inset northwest; offset from the mapped masonry opening."
+    },
+    "UA9F9148DD6734608": {
+      "object": "G 6022 B",
+      "structure_group": "CDA759BE282121444",
+      "structure_group_name": "G 6022",
+      "survey_area": "W2",
+      "depth_m": 0.8,
+      "measurement_token": "-0.8 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 74,
+        "pdf_page": 104,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=104",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 71"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        862.0,
+        171.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789825,
+        "lon": 31.129124
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Southern square; explicitly described as plundered."
+    },
+    "U9B7308FD083CC5E1": {
+      "object": "G 4430 A",
+      "structure_group": "C9120DFC4E85D9E8A",
+      "structure_group_name": "G 4430",
+      "survey_area": "W1",
+      "depth_m": 4.05,
+      "measurement_token": "-4.05 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 487,
+        "pdf_page": 17,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=17",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Reisner Figure 5 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        630.0,
+        391.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788805,
+        "lon": 31.1307187
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U8A8A71F74D39D1D8": {
+      "object": "G 4740 A",
+      "structure_group": "CE53B8D96EB33AD3C",
+      "structure_group_name": "G 4740",
+      "survey_area": "W1",
+      "depth_m": 9.81,
+      "measurement_token": "-9.81 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 484,
+        "pdf_page": 14,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=14",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        839.0,
+        713.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9791663,
+        "lon": 31.1312159
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U5B542FB0790AF0A5": {
+      "object": "G 6034 K",
+      "structure_group": "C1CB3E5572618A2A1",
+      "structure_group_name": "G 6034",
+      "survey_area": "W2",
+      "depth_m": 0.52,
+      "measurement_token": "-0.52 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 83,
+        "pdf_page": 113,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=113",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 95"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        930.0,
+        391.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790319,
+        "lon": 31.1293103
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "South row, east of J, south of P."
+    },
+    "UDB860375CD846C2B": {
+      "object": "G 6030 B",
+      "structure_group": "C6851E0E4F6DBFC01",
+      "structure_group_name": "G 6020",
+      "survey_area": "W2",
+      "depth_m": 4.95,
+      "measurement_token": "-4.95 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 80,
+        "pdf_page": 110,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=110",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figures 77-81"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        588.0,
+        477.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9787778,
+        "lon": 31.1293792
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "At the east/front addition, the opening is labelled B prime in Figure 2; compare the dedicated section."
+    },
+    "U3CB94724D33155D1": {
+      "object": "G 6014 A",
+      "structure_group": "C297C8EB263965343",
+      "structure_group_name": "G 6014",
+      "survey_area": "W2",
+      "depth_m": 3.55,
+      "measurement_token": "-3.55 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 68,
+        "pdf_page": 98,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=98",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 63, PDF p. 234"
+      },
+      "vertical_reference": "Signed depth checked against continuous section: the top of diagonal rock hatching fixes the bedrock crossing and the drawn shaft fixes the lower endpoint. The dotted or masonry interval is above the reference.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        124.0,
+        401.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.978434,
+        "lon": 31.12931
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Rock interval confirmed independently in the continuous section. The three upper lining intervals are separate."
+    },
+    "U1A896E4EC4C9BDE8": {
+      "object": "G 6026 A",
+      "structure_group": "C3BDEBA50096409E3",
+      "structure_group_name": "G 6026",
+      "survey_area": "W2",
+      "depth_m": 3.0,
+      "measurement_token": "-3.0 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 76,
+        "pdf_page": 106,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=106",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        626.0,
+        122.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788077,
+        "lon": 31.1290801
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Eastern square."
+    },
+    "U6D97521794B23B36": {
+      "object": "G 6040 D",
+      "structure_group": "CE98D06B55DF0CFE8",
+      "structure_group_name": "G 6040",
+      "survey_area": "W2",
+      "depth_m": 4.55,
+      "measurement_token": "-4.55 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 87,
+        "pdf_page": 117,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=117",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figures 5 and 111; ink tracing 53252"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        783.0,
+        270.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789234,
+        "lon": 31.1292067
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "West of B."
+    },
+    "U90E83FA2AF5EFC3C": {
+      "object": "G 4140 A",
+      "structure_group": "C7A0A49B13B33B803",
+      "structure_group_name": "G 4140",
+      "survey_area": "W1",
+      "depth_m": 10.63,
+      "measurement_token": "-10.63 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 462,
+        "pdf_page": 9,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=9",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Reisner Figure 20 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        825.0,
+        51.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9791402,
+        "lon": 31.1301962
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U81565BC879D36606": {
+      "object": "G 6020 A",
+      "structure_group": "C6851E0E4F6DBFC01",
+      "structure_group_name": "G 6020",
+      "survey_area": "W2",
+      "depth_m": 12.38,
+      "measurement_token": "-12.38 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 72,
+        "pdf_page": 102,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=102",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 68, PDF p. 235"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        537.0,
+        295.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9787409,
+        "lon": 31.1292251
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "UA76CAE3D3CD25B34": {
+      "object": "G 4450 A",
+      "structure_group": "C53F14FCBCE9C07DB",
+      "structure_group_name": "G 4450",
+      "survey_area": "W1",
+      "depth_m": 8.18,
+      "measurement_token": "-8.18 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 459,
+        "pdf_page": 6,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=6",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        382.0,
+        625.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9794052,
+        "lon": 31.1306869
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "UB989A21F026C331A": {
+      "object": "G 4460 A",
+      "structure_group": "C6227088F19B2A7A2",
+      "structure_group_name": "G 4460",
+      "survey_area": "W1",
+      "depth_m": 8.0,
+      "measurement_token": "-8.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 458,
+        "pdf_page": 5,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=5",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        591.0,
+        624.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9796828,
+        "lon": 31.1306735
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U80D5B7BBE6D8E0FA": {
+      "object": "G 6031 B",
+      "structure_group": "C5F52A30D384CCBB6",
+      "structure_group_name": "G 6031",
+      "survey_area": "W2",
+      "depth_m": 0.52,
+      "measurement_token": "-0.52 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 81,
+        "pdf_page": 111,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=111",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 83"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        869.0,
+        247.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789873,
+        "lon": 31.1291882
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Separate burial trench below shaft floor is excluded."
+    },
+    "U6AB242B6D97930FC": {
+      "object": "G 4540 A",
+      "structure_group": "C717F6749D7F1B4B7",
+      "structure_group_name": "G 4540",
+      "survey_area": "W1",
+      "depth_m": 12.8,
+      "measurement_token": "-12.8 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 480,
+        "pdf_page": 10,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=10",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        832.0,
+        492.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9791545,
+        "lon": 31.1308755
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Stair beyond the shaft is excluded."
+    },
+    "U3095BCB49C246A2A": {
+      "object": "G 6041 X",
+      "structure_group": "C2E7B3829D4D3302E",
+      "structure_group_name": "G 6041",
+      "survey_area": "W2",
+      "depth_m": 1.65,
+      "measurement_token": "-1.65 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 89,
+        "pdf_page": 119,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=119",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 117"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        706.0,
+        518.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788651,
+        "lon": 31.129415
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Southernmost, in rubble addition."
+    },
+    "U0776AE72DC997C1F": {
+      "object": "G 6012 A",
+      "structure_group": "CC34276F4B234C3E7",
+      "structure_group_name": "G 6012",
+      "survey_area": "W2",
+      "depth_m": 3.85,
+      "measurement_token": "-3.85 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 67,
+        "pdf_page": 97,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=97",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 60, PDF p. 233"
+      },
+      "vertical_reference": "Signed depth checked against continuous section: the top of diagonal rock hatching fixes the bedrock crossing and the drawn shaft fixes the lower endpoint. The dotted or masonry interval is above the reference.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        160.0,
+        499.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9784602,
+        "lon": 31.129393
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Rock depth supported by intact bedrock boundary and floor in the continuous drawn section. Do not subtract the separately illustrated rubble lining."
+    },
+    "U2D307483FC1B28CC": {
+      "object": "G 6032 B",
+      "structure_group": "C3F06E38E627AC26E",
+      "structure_group_name": "G 6032",
+      "survey_area": "W2",
+      "depth_m": 6.45,
+      "measurement_token": "-6.45 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 81,
+        "pdf_page": 111,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=111",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 85"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        957.0,
+        220.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790527,
+        "lon": 31.1291664
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Middle opening."
+    },
+    "U1A7765AEB3759E76": {
+      "object": "G 4250 A",
+      "structure_group": "C8C4C6B6507B2FF37",
+      "structure_group_name": "G 4250",
+      "survey_area": "W1",
+      "depth_m": 7.5,
+      "measurement_token": "-7.5 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 457,
+        "pdf_page": 4,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=4",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Reisner Figure 2; Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        397.0,
+        406.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9794084,
+        "lon": 31.1303492
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U0C0CB9A8BD4291C9": {
+      "object": "G 4440 A",
+      "structure_group": "C475D33BE3148BB66",
+      "structure_group_name": "G 4440",
+      "survey_area": "W1",
+      "depth_m": 9.4,
+      "measurement_token": "-9.4 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 477,
+        "pdf_page": 7,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=7",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        831.0,
+        385.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.979152,
+        "lon": 31.1307107
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Ramp beyond the shaft is excluded."
+    },
+    "U947EE39EAE2B3925": {
+      "object": "G 4420 A",
+      "structure_group": "CBF4FBF47F0F746C1",
+      "structure_group_name": "G 4420",
+      "survey_area": "W1",
+      "depth_m": 4.95,
+      "measurement_token": "-4.95 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 502,
+        "pdf_page": 15,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=15",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Figure 307 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        429.0,
+        393.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9786091,
+        "lon": 31.1307205
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Smaller rock mouth inset northwest; offset from the mapped masonry opening."
+    },
+    "UC71E144584D02012": {
+      "object": "G 6013 A",
+      "structure_group": "CC34276F4B234C3E7",
+      "structure_group_name": "G 6012",
+      "survey_area": "W2",
+      "depth_m": 1.7,
+      "measurement_token": "-1.7 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 68,
+        "pdf_page": 98,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=98",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 61, PDF p. 234"
+      },
+      "vertical_reference": "Signed depth checked against continuous section: the top of diagonal rock hatching fixes the bedrock crossing and the drawn shaft fixes the lower endpoint. The dotted or masonry interval is above the reference.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        98.0,
+        506.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9784142,
+        "lon": 31.1293983
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Southern shaft. Figure confirms comparable positive rock penetration and a level excavated floor; unlined interval matches the signed measure."
+    },
+    "UD09F45713EE94384": {
+      "object": "G 6024 A",
+      "structure_group": "C9E1EBDA7D7CDD7D2",
+      "structure_group_name": "G 6025",
+      "survey_area": "W2",
+      "depth_m": 1.8,
+      "measurement_token": "-1.8 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        785.0,
+        124.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789256,
+        "lon": 31.1290835
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Southern square, built against G 6025."
+    },
+    "UA09CFE402E643C6E": {
+      "object": "G 6031 A",
+      "structure_group": "C5F52A30D384CCBB6",
+      "structure_group_name": "G 6031",
+      "survey_area": "W2",
+      "depth_m": 4.45,
+      "measurement_token": "-4.45 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 81,
+        "pdf_page": 111,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=111",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 82"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        869.0,
+        217.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789875,
+        "lon": 31.1291629
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U98DCFB3A3BA49943": {
+      "object": "G 6025a B",
+      "structure_group": "CA7BC2BE79821F1B3",
+      "structure_group_name": "G 6025a",
+      "survey_area": "W2",
+      "depth_m": 3.45,
+      "measurement_token": "-3.45 into bedrock; metres supplied by the inventory measurement convention",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 76,
+        "pdf_page": 106,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=106",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2 and original plan 53251"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        667.0,
+        108.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788382,
+        "lon": 31.1290687
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Middle square in the three-mouth row. Text directions conflict for terminal squares, but B is unambiguously the middle reading in both variants of the drawing."
+    },
+    "U9105F591D93D4BDA": {
+      "object": "G 4631 B",
+      "structure_group": "C71CE7DE56487B72E",
+      "structure_group_name": "G 4630",
+      "survey_area": "W1",
+      "depth_m": 8.2,
+      "measurement_token": "-8.2 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 497,
+        "pdf_page": 10,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=10",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Figure 301 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        670.0,
+        651.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789374,
+        "lon": 31.1311194
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Northern end of medial row."
+    },
+    "UB8F279F8687EF86B": {
+      "object": "G 4340 A",
+      "structure_group": "CA3F295758D53E607",
+      "structure_group_name": "G 4340",
+      "survey_area": "W1",
+      "depth_m": 9.2,
+      "measurement_token": "-9.2 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 471,
+        "pdf_page": 1,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=1",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        820.0,
+        276.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9791359,
+        "lon": 31.1305427
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Ramp beyond the shaft is excluded."
+    },
+    "U28E29EEA91F7B60E": {
+      "object": "G 6041 F",
+      "structure_group": "C2E7B3829D4D3302E",
+      "structure_group_name": "G 6041",
+      "survey_area": "W2",
+      "depth_m": 2.1,
+      "measurement_token": "-2.1 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 89,
+        "pdf_page": 119,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=119",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 116"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        730.0,
+        518.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788829,
+        "lon": 31.1294153
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Between E and X."
+    },
+    "U21E10CBF08760170": {
+      "object": "G 6026 B",
+      "structure_group": "C3BDEBA50096409E3",
+      "structure_group_name": "G 6026",
+      "survey_area": "W2",
+      "depth_m": 1.35,
+      "measurement_token": "-1.35 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 76,
+        "pdf_page": 106,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=106",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        625.0,
+        103.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788071,
+        "lon": 31.129064
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Western square."
+    },
+    "U8FF8B190D132B0C5": {
+      "object": "G 4860 B",
+      "structure_group": "CFA46E16417200604",
+      "structure_group_name": "G 4860",
+      "survey_area": "W1",
+      "depth_m": 3.25,
+      "measurement_token": "-3.25 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 501,
+        "pdf_page": 14,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=14",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        535.0,
+        1077.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9796429,
+        "lon": 31.1313735
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Smaller southern square."
+    },
+    "U63D07EBC0BC0A9F2": {
+      "object": "G 4830 A",
+      "structure_group": "C11B7EE8FF3BE8228",
+      "structure_group_name": "G 4830",
+      "survey_area": "W1",
+      "depth_m": 7.3,
+      "measurement_token": "-7.3 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 499,
+        "pdf_page": 12,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=12",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Figure 305 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        646.0,
+        839.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.978907,
+        "lon": 31.1314088
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Cut chamber and drawn shaft floor, found open and empty."
+    },
+    "U74C01F2A5C429AC7": {
+      "object": "G 6040 B",
+      "structure_group": "CE98D06B55DF0CFE8",
+      "structure_group_name": "G 6040",
+      "survey_area": "W2",
+      "depth_m": 14.14,
+      "measurement_token": "-14.14 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 86,
+        "pdf_page": 116,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=116",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figures 5 and 108; ink tracing 53252"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        782.0,
+        296.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789226,
+        "lon": 31.1292286
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "East row middle opening as marked B in the archival ink tracing."
+    },
+    "UB6AB10A428C72DB0": {
+      "object": "G 6024 B",
+      "structure_group": "C9E1EBDA7D7CDD7D2",
+      "structure_group_name": "G 6025",
+      "survey_area": "W2",
+      "depth_m": 4.25,
+      "measurement_token": "-4.25 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        803.0,
+        125.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.978939,
+        "lon": 31.1290845
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Northern square; same adjacent addition as A."
+    },
+    "U6228959F70D336D6": {
+      "object": "G 6026a B",
+      "structure_group": "C3BDEBA50096409E3",
+      "structure_group_name": "G 6026",
+      "survey_area": "W2",
+      "depth_m": 1.7,
+      "measurement_token": "-1.7 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 76,
+        "pdf_page": 106,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=106",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        597.0,
+        91.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9787864,
+        "lon": 31.1290536
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Western member of the immediately adjoining two-mouth construction. Separate from the larger G 6026 B."
+    },
+    "U7DE3C60099E23A07": {
+      "object": "G 6025 E",
+      "structure_group": "C9E1EBDA7D7CDD7D2",
+      "structure_group_name": "G 6025",
+      "survey_area": "W2",
+      "depth_m": 3.65,
+      "measurement_token": "-3.65 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        740.0,
+        98.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788924,
+        "lon": 31.1290611
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "North of D."
+    },
+    "U50A820D776274365": {
+      "object": "G 6023 B",
+      "structure_group": "C3615AF32A649518F",
+      "structure_group_name": "G 6023",
+      "survey_area": "W2",
+      "depth_m": 5.8,
+      "measurement_token": "-5.8 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 73"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        946.0,
+        164.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790449,
+        "lon": 31.129119
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Between D and C."
+    },
+    "U11DC10043B87FE4B": {
+      "object": "G 6025 B",
+      "structure_group": "C9E1EBDA7D7CDD7D2",
+      "structure_group_name": "G 6025",
+      "survey_area": "W2",
+      "depth_m": 4.25,
+      "measurement_token": "-4.25 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        763.0,
+        119.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789094,
+        "lon": 31.129079
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Use the lower of its two chambers to identify the shaft floor, without adding chamber drop."
+    },
+    "U617FC4C2F9C35709": {
+      "object": "G 6023 C",
+      "structure_group": "C3615AF32A649518F",
+      "structure_group_name": "G 6023",
+      "survey_area": "W2",
+      "depth_m": 6.85,
+      "measurement_token": "-6.85 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 74"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        926.0,
+        165.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.97903,
+        "lon": 31.1291196
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Southernmost square."
+    },
+    "UFE0E5A6D4D2DA2FC": {
+      "object": "G 4640 A",
+      "structure_group": "CC34316290323B0F0",
+      "structure_group_name": "G 4640",
+      "survey_area": "W1",
+      "depth_m": 12.05,
+      "measurement_token": "-12.05 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 482,
+        "pdf_page": 12,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=12",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        837.0,
+        606.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9791625,
+        "lon": 31.1310511
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U5C6B798ACA8851FE": {
+      "object": "G 4630 A",
+      "structure_group": "C71CE7DE56487B72E",
+      "structure_group_name": "G 4630",
+      "survey_area": "W1",
+      "depth_m": 6.7,
+      "measurement_token": "-6.7 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 492,
+        "pdf_page": 5,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=5",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        639.0,
+        610.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788951,
+        "lon": 31.131056
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Shared chapel complex with G 4631."
+    },
+    "UE2E3D3F6DEE336D3": {
+      "object": "G 4240 A",
+      "structure_group": "C1D91E76725DA1B51",
+      "structure_group_name": "G 4240",
+      "survey_area": "W1",
+      "depth_m": 11.4,
+      "measurement_token": "-11.4 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 466,
+        "pdf_page": 13,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=13",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        827.0,
+        163.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9791441,
+        "lon": 31.1303687
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Stair beyond the shaft is excluded."
+    },
+    "UC50110945BEAB94A": {
+      "object": "G 6025 D",
+      "structure_group": "C9E1EBDA7D7CDD7D2",
+      "structure_group_name": "G 6025",
+      "survey_area": "W2",
+      "depth_m": 1.5,
+      "measurement_token": "-1.5 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        723.0,
+        99.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788798,
+        "lon": 31.1290617
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "West of A."
+    },
+    "UB21E3B85EF64125E": {
+      "object": "G 6032 A",
+      "structure_group": "C3F06E38E627AC26E",
+      "structure_group_name": "G 6032",
+      "survey_area": "W2",
+      "depth_m": 7.1,
+      "measurement_token": "-7.1 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 81,
+        "pdf_page": 111,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=111",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 84"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        932.0,
+        219.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790342,
+        "lon": 31.1291653
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Southern opening."
+    },
+    "UF1A09B1566771EDD": {
+      "object": "G 4850 A",
+      "structure_group": "CE2A09B5AFAD045F4",
+      "structure_group_name": "G 4850",
+      "survey_area": "W1",
+      "depth_m": 9.6,
+      "measurement_token": "-9.6 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 500,
+        "pdf_page": 13,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=13",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        384.0,
+        1080.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9794425,
+        "lon": 31.1313867
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Complete cut with a defined chamber, found open and empty."
+    },
+    "UB1F61C43BE3E5844": {
+      "object": "G 6033 A",
+      "structure_group": "CB98D54039C24C39C",
+      "structure_group_name": "G 6033",
+      "survey_area": "W2",
+      "depth_m": 1.9,
+      "measurement_token": "-1.9 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 82,
+        "pdf_page": 112,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=112",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        887.0,
+        297.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790004,
+        "lon": 31.1292306
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Northwest opening; other nearby A labels belong to other mastabas."
+    },
+    "U31FA0545F3B75ACA": {
+      "object": "G 6040 E",
+      "structure_group": "CE98D06B55DF0CFE8",
+      "structure_group_name": "G 6040",
+      "survey_area": "W2",
+      "depth_m": 5.4,
+      "measurement_token": "-5.4 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 87,
+        "pdf_page": 117,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=117",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figures 5 and 112; ink tracing 53252"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        759.0,
+        284.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789056,
+        "lon": 31.1292182
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "South of D."
+    },
+    "U8571591CEDD79D84": {
+      "object": "G 6033 D",
+      "structure_group": "CB98D54039C24C39C",
+      "structure_group_name": "G 6033",
+      "survey_area": "W2",
+      "depth_m": 1.64,
+      "measurement_token": "-1.64 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 82,
+        "pdf_page": 112,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=112",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 86"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        869.0,
+        297.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789871,
+        "lon": 31.1292304
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Southwest opening."
+    },
+    "U4A77CAD87E611DE5": {
+      "object": "G 4320 A",
+      "structure_group": "C7C4001D10CAFDF2A",
+      "structure_group_name": "G 4320",
+      "survey_area": "W1",
+      "depth_m": 3.6,
+      "measurement_token": "-3.6 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 501,
+        "pdf_page": 14,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=14",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Figure 24 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        426.0,
+        289.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9786039,
+        "lon": 31.1305603
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Smaller rock mouth inset southeast; offset from the mapped masonry opening."
+    },
+    "U3F9589CB5E731038": {
+      "object": "G 6027 E",
+      "structure_group": "CA30AFD031E2EFA49",
+      "structure_group_name": "G 6027",
+      "survey_area": "W2",
+      "depth_m": 3.5,
+      "measurement_token": "-3.5 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 77,
+        "pdf_page": 107,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=107",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        419.0,
+        84.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9786544,
+        "lon": 31.1290458
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "South of D."
+    },
+    "UF502AA152395DC08": {
+      "object": "G 4550 A",
+      "structure_group": "CDC78AD281C8B6A9E",
+      "structure_group_name": "G 4550",
+      "survey_area": "W1",
+      "depth_m": 8.0,
+      "measurement_token": "-8.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 459,
+        "pdf_page": 6,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=6",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        389.0,
+        739.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9794232,
+        "lon": 31.1308619
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "UBA7987CF10ACBE77": {
+      "object": "G 4650 A",
+      "structure_group": "C936BDFCBE01CDF22",
+      "structure_group_name": "G 4650",
+      "survey_area": "W1",
+      "depth_m": 9.0,
+      "measurement_token": "-9.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 460,
+        "pdf_page": 7,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=7",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        389.0,
+        852.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9794318,
+        "lon": 31.1310357
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "UABC67E5C6A6A4026": {
+      "object": "G 4260 A",
+      "structure_group": "C89B70D83E1D52D61",
+      "structure_group_name": "G 4260",
+      "survey_area": "W1",
+      "depth_m": 6.45,
+      "measurement_token": "-6.45 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 457,
+        "pdf_page": 4,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=4",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        576.0,
+        408.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9796464,
+        "lon": 31.130342
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U23FFB0233B131C27": {
+      "object": "G 6034 H",
+      "structure_group": "C1CB3E5572618A2A1",
+      "structure_group_name": "G 6034",
+      "survey_area": "W2",
+      "depth_m": 0.5,
+      "measurement_token": "-0.5 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 82,
+        "pdf_page": 112,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=112",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 92"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        930.0,
+        348.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790321,
+        "lon": 31.1292741
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "South row, east of G; dug rock chamber."
+    },
+    "U1C197A4A2101A734": {
+      "object": "G 4150 A",
+      "structure_group": "C1AF4EE5DC918841A",
+      "structure_group_name": "G 4150",
+      "survey_area": "W1",
+      "depth_m": 6.4,
+      "measurement_token": "-6.4 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 457,
+        "pdf_page": 4,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=4",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        397.0,
+        296.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9794,
+        "lon": 31.1301799
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Main square, not northern subsidiary space."
+    },
+    "U8129CE45C5C76552": {
+      "object": "G 4000 N",
+      "structure_group": "CC7814BCC0A4304D3",
+      "structure_group_name": "G 4000",
+      "survey_area": "W1",
+      "depth_m": 15.0,
+      "measurement_token": "-15.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 456,
+        "pdf_page": 3,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=3",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Junker Topographical Plan 3, paired with the north/south wording in Reisner Appendix D"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        416.0,
+        139.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9794133,
+        "lon": 31.1299373
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Northern of two mapped openings; lined upper part is separate."
+    },
+    "U0FA722D1A7673A70": {
+      "object": "G 4760 A",
+      "structure_group": "C483BEB3A429262A7",
+      "structure_group_name": "G 4760",
+      "survey_area": "W1",
+      "depth_m": 10.0,
+      "measurement_token": "-10.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 485,
+        "pdf_page": 15,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=15",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        593.0,
+        963.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9797113,
+        "lon": 31.1311949
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U3E34C2991DB7B860": {
+      "object": "G 4860 A",
+      "structure_group": "CFA46E16417200604",
+      "structure_group_name": "G 4860",
+      "survey_area": "W1",
+      "depth_m": 8.5,
+      "measurement_token": "-8.5 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 501,
+        "pdf_page": 14,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=14",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        590.0,
+        1077.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.979716,
+        "lon": 31.1313704
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Northern square."
+    },
+    "U35F8412EDAEFBBC9": {
+      "object": "G 4750 A",
+      "structure_group": "C527432318D2B2E19",
+      "structure_group_name": "G 4750",
+      "survey_area": "W1",
+      "depth_m": 10.0,
+      "measurement_token": "-10.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 485,
+        "pdf_page": 15,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=15",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        381.0,
+        968.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.97943,
+        "lon": 31.1312146
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U3B42039AA50A406A": {
+      "object": "G 4631 A",
+      "structure_group": "C71CE7DE56487B72E",
+      "structure_group_name": "G 4630",
+      "survey_area": "W1",
+      "depth_m": 2.7,
+      "measurement_token": "-2.7 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 495,
+        "pdf_page": 8,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=8",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Figure 300 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        655.0,
+        650.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789171,
+        "lon": 31.1311178
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "South of B in the medial row."
+    },
+    "UF1E1D0B5E0E71936": {
+      "object": "G 4160 A",
+      "structure_group": "C72640FFE3754046B",
+      "structure_group_name": "G 4160",
+      "survey_area": "W1",
+      "depth_m": 6.5,
+      "measurement_token": "-6.5 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 456,
+        "pdf_page": 3,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=3",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        581.0,
+        296.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9796445,
+        "lon": 31.1301695
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U9BEF630960969B92": {
+      "object": "G 6034 L",
+      "structure_group": "C1CB3E5572618A2A1",
+      "structure_group_name": "G 6034",
+      "survey_area": "W2",
+      "depth_m": 0.55,
+      "measurement_token": "-0.55 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 83,
+        "pdf_page": 113,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=113",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 96"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        930.0,
+        406.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790318,
+        "lon": 31.129323
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "South row, between K and M."
+    },
+    "UAA82C56D2659326D": {
+      "object": "G 4631 C",
+      "structure_group": "C71CE7DE56487B72E",
+      "structure_group_name": "G 4630",
+      "survey_area": "W1",
+      "depth_m": 3.9,
+      "measurement_token": "-3.9 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 498,
+        "pdf_page": 11,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=11",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Figure 302 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        626.0,
+        651.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.978878,
+        "lon": 31.1311191
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Between A and E in the medial row."
+    },
+    "U501BC5826507BBAA": {
+      "object": "G 4330 A",
+      "structure_group": "C132C6759E6D4DEB1",
+      "structure_group_name": "G 4330",
+      "survey_area": "W1",
+      "depth_m": 11.3,
+      "measurement_token": "-11.3 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 486,
+        "pdf_page": 16,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp471to487.pdf#page=16",
+        "scan_sha256": "1ddf705f5042896cfc1dfa4e04ae27cca2ae7d3bdb0f57609345583c72178972",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        629.0,
+        280.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.978878,
+        "lon": 31.1305477
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "UE0779A118B0C7F89": {
+      "object": "G 4310 A",
+      "structure_group": "CCF6B93E0DF2039D1",
+      "structure_group_name": "G 4310",
+      "survey_area": "W1",
+      "depth_m": 5.0,
+      "measurement_token": "-5.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 513,
+        "pdf_page": 9,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp505to524.pdf#page=9",
+        "scan_sha256": "fb137c5f37320bfc1defa349448ed4fd80a97e032123bd1891a1fe30b4d13dd2",
+        "figure_or_plan": "Reisner Figure 316 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        225.0,
+        293.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9783324,
+        "lon": 31.1305653
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Smaller rock mouth inset southwest; deepest endpoint of the one vertical shaft."
+    },
+    "UF688D1DFAE4497A8": {
+      "object": "G 6030 A",
+      "structure_group": "C6851E0E4F6DBFC01",
+      "structure_group_name": "G 6020",
+      "survey_area": "W2",
+      "depth_m": 12.7,
+      "measurement_token": "-12.7 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 80,
+        "pdf_page": 110,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=110",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 76"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        569.0,
+        423.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.978764,
+        "lon": 31.1293334
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U7C01D245C4D9D7FB": {
+      "object": "G 4530 A",
+      "structure_group": "CA342837DC102734E",
+      "structure_group_name": "G 4530",
+      "survey_area": "W1",
+      "depth_m": 9.43,
+      "measurement_token": "-9.43 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 488,
+        "pdf_page": 1,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=1",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        633.0,
+        500.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788858,
+        "lon": 31.1308866
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U7B9E1D530F25955C": {
+      "object": "G 4660 A",
+      "structure_group": "C7A5467AA78EB40A3",
+      "structure_group_name": "G 4660",
+      "survey_area": "W1",
+      "depth_m": 7.0,
+      "measurement_token": "-7.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 458,
+        "pdf_page": 5,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=5",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        583.0,
+        849.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9796893,
+        "lon": 31.1310201
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U06C0B8A418814E38": {
+      "object": "G 6041 E",
+      "structure_group": "C2E7B3829D4D3302E",
+      "structure_group_name": "G 6041",
+      "survey_area": "W2",
+      "depth_m": 1.3,
+      "measurement_token": "-1.3 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 89,
+        "pdf_page": 119,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=119",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 115"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        752.0,
+        518.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9788992,
+        "lon": 31.1294155
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Between D and F."
+    },
+    "U35EFFCD9B1A4A073": {
+      "object": "G 4840 A",
+      "structure_group": "C5A08007EEF3D4F8D",
+      "structure_group_name": "G 4840",
+      "survey_area": "W1",
+      "depth_m": 10.0,
+      "measurement_token": "-10.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 500,
+        "pdf_page": 13,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp488to504.pdf#page=13",
+        "scan_sha256": "5312025bec0fabe60455f7813e719425ea5f6f9c2a85dee5658df2dc7dc80056",
+        "figure_or_plan": "Reisner Map 6 and Junker Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        850.0,
+        837.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9791825,
+        "lon": 31.131407
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Unfinished chamber, but the measured shaft itself was cut to its bottom and the chamber was plundered."
+    },
+    "UA86F34122649DAD7": {
+      "object": "G 6021 A",
+      "structure_group": "C505BDB513B3CFF73",
+      "structure_group_name": "G 6021",
+      "survey_area": "W2",
+      "depth_m": 2.05,
+      "measurement_token": "-2.05 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 74,
+        "pdf_page": 104,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=104",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 69, PDF p. 235"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        790.0,
+        172.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9789291,
+        "lon": 31.1291241
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Northernmost square."
+    },
+    "U08963390BC9877A6": {
+      "object": "G 4520 A",
+      "structure_group": "C540D0D51614C348E",
+      "structure_group_name": "G 4520",
+      "survey_area": "W1",
+      "depth_m": 6.2,
+      "measurement_token": "6.2 m total in rock",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 505,
+        "pdf_page": 1,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp505to524.pdf#page=1",
+        "scan_sha256": "fb137c5f37320bfc1defa349448ed4fd80a97e032123bd1891a1fe30b4d13dd2",
+        "figure_or_plan": "Reisner Figure 309 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        437.0,
+        505.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9786211,
+        "lon": 31.1308931
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Smaller opening inset southwest; use total shaft cut through lower contraction, excluding chamber."
+    },
+    "U1E7B45BE24104A01": {
+      "object": "G 4360 A",
+      "structure_group": "C0E99C907E0683CBA",
+      "structure_group_name": "G 4360",
+      "survey_area": "W1",
+      "depth_m": 8.0,
+      "measurement_token": "-8.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 458,
+        "pdf_page": 5,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=5",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        593.0,
+        517.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9796773,
+        "lon": 31.1305088
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "UD1B0AD4F93B83E2A": {
+      "object": "G 6027 A",
+      "structure_group": "CA30AFD031E2EFA49",
+      "structure_group_name": "G 6027",
+      "survey_area": "W2",
+      "depth_m": 6.5,
+      "measurement_token": "-6.5 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 76,
+        "pdf_page": 106,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=106",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 2"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        508.0,
+        73.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9787205,
+        "lon": 31.1290375
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Use recorded shaft bottom, not the chamber above it."
+    },
+    "U7A47DC96241B5806": {
+      "object": "G 4350 A",
+      "structure_group": "CD2A75021C30554C4",
+      "structure_group_name": "G 4350",
+      "survey_area": "W1",
+      "depth_m": 7.9,
+      "measurement_token": "-7.9 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 459,
+        "pdf_page": 6,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=6",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        381.0,
+        517.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9793956,
+        "lon": 31.1305208
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U73D77A85D1C9526C": {
+      "object": "G 4820 A",
+      "structure_group": "CD73DD865B01139C5",
+      "structure_group_name": "G 4820",
+      "survey_area": "W1",
+      "depth_m": 3.7,
+      "measurement_token": "-3.7 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 512,
+        "pdf_page": 8,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp505to524.pdf#page=8",
+        "scan_sha256": "fb137c5f37320bfc1defa349448ed4fd80a97e032123bd1891a1fe30b4d13dd2",
+        "figure_or_plan": "Reisner Figure 315 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        456.0,
+        844.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9786504,
+        "lon": 31.1314153
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Smaller rock mouth inset southwest; deeper cut in bad rock recorded to the bottom."
+    },
+    "UDB5DEEB8F38F4518": {
+      "object": "G 4620 A",
+      "structure_group": "CFF0F0349BECE7A96",
+      "structure_group_name": "G 4620",
+      "survey_area": "W1",
+      "depth_m": 5.2,
+      "measurement_token": "-5.20 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 508,
+        "pdf_page": 4,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp505to524.pdf#page=4",
+        "scan_sha256": "fb137c5f37320bfc1defa349448ed4fd80a97e032123bd1891a1fe30b4d13dd2",
+        "figure_or_plan": "Reisner Figure 311 and Map 6"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1",
+      "plan_mouth_pixel": [
+        439.0,
+        613.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.978625,
+        "lon": 31.1310594
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    },
+    "U6522D51246341BB5": {
+      "object": "G 6023 A",
+      "structure_group": "C3615AF32A649518F",
+      "structure_group_name": "G 6023",
+      "survey_area": "W2",
+      "depth_m": 4.4,
+      "measurement_token": "-4.4 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 75,
+        "pdf_page": 105,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=105",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 72"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        984.0,
+        162.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9790731,
+        "lon": 31.1291177
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Northernmost square; the lining above is damaged, rock depth was individually recorded."
+    },
+    "UF96E31E60C4F7177": {
+      "object": "G 6052 A",
+      "structure_group": "C6851E0E4F6DBFC01",
+      "structure_group_name": "G 6020",
+      "survey_area": "W2",
+      "depth_m": 3.65,
+      "measurement_token": "-3.65 m",
+      "source": {
+        "citation": "Kent R. Weeks, Mastabas of Cemetery G 6000, Giza Mastabas 5, Museum of Fine Arts, Boston, 1994, Part Three, pp. 63-98.",
+        "printed_page": 97,
+        "pdf_page": 127,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/giza_mastabas/giza_mastabas_5/giza_mastabas_5.pdf#page=127",
+        "scan_sha256": "31cc48a813b6d1f3fb594695d2dac470f12736a56f03961dd73c54e808f040c4",
+        "figure_or_plan": "Weeks Figure 126"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.01,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W2",
+      "plan_mouth_pixel": [
+        524.0,
+        166.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9787319,
+        "lon": 31.1291161
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/51079/full/",
+      "interpretation": "Built against and structurally dependent on the western face of G 6020."
+    },
+    "U19AA4F3E58C4B437": {
+      "object": "G 4560 A",
+      "structure_group": "C9049741EAF90BA33",
+      "structure_group_name": "G 4560",
+      "survey_area": "W1",
+      "depth_m": 7.0,
+      "measurement_token": "-7.0 m",
+      "source": {
+        "citation": "George A. Reisner, A History of the Giza Necropolis, volume I, Harvard University Press, 1942, Appendix D, pp. 454-524.",
+        "printed_page": 458,
+        "pdf_page": 5,
+        "url": "https://www.gizapyramids.org/static/pdf%20library/reisner_gn_books/giza_necropolis_1/app_d_pp454to470.pdf#page=5",
+        "scan_sha256": "9b975c907c202d60c188aa27c26b7f8538d78b7699c4789e2541875697603d19",
+        "figure_or_plan": "Topographical Plan 3"
+      },
+      "vertical_reference": "Bedrock crossing to the measured excavated vertical shaft floor. Lining above rock, lateral chambers and pits below the shaft floor are separate.",
+      "printed_increment_m": 0.1,
+      "reported_vertical_uncertainty_m": null,
+      "absolute_rock_mouth_elevation_m": null,
+      "map_registration": "W1J",
+      "plan_mouth_pixel": [
+        592.0,
+        736.0
+      ],
+      "mouth_wgs84": {
+        "lat": 29.9796926,
+        "lon": 31.1308457
+      },
+      "horizontal_planning_uncertainty_m": 8.0,
+      "plan_catalog": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "interpretation": "Labelled square in the cited site plan; reading checked against the vertical excavation entry."
+    }
+  },
+  "verification": {
+    "depth_and_identity": "First pass used the individual shaft prose and recorded printed page and label. Second pass read rendered scan excerpts, checked repeated depth tokens against their own shaft paragraphs and used figure scales for the three inferred datum cases. Mouth letters were checked again on enlarged plan crops and against neighboring shaft labels and the text order, using the ink tracing for the three obscured printed labels.",
+    "coordinates": "Checked maps with fitted footprint overlays, separate optical observations, printed map scale bars, leave-one-out transfer errors and forward/back calculations from both serialized files. All target IDs join one-to-one and only through opaque group and target IDs.",
+    "independent_reread_limit": "Both checks were performed by the same analyst. Public optical and GIS alignment share possible imagery geolocation offsets."
+  }
+}
