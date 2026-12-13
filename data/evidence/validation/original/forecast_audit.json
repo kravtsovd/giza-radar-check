@@ -1,0 +1,2607 @@
+{
+  "public_record": "https://github.com/kravtsovd/giza-radar-check/issues/2",
+  "signed_code": "d6c1165c00ef1bdb3c62cd5bd8e24fa44d2f81b4d45e7f950b202ac522320d68",
+  "coordinate_digest": "45cf00c5c66c6505013c46c62c6ecb1375c3ccc7fcb8e96f682e6b278579574f",
+  "first_trial_digest": "e21249d590b802f46d206ad484d64ce73831302fcc6753aba3e9f61593f71ab6",
+  "field_code": {
+    "targets.json": "45cf00c5c66c6505013c46c62c6ecb1375c3ccc7fcb8e96f682e6b278579574f",
+    "key.json": "ea79fb733b39e9632fd90cab4552ffefc762edf351a5042be09a14dac7a4d988"
+  },
+  "positions": "b372fe8d06c8e47ed6b66ddc2bc4e539f8647855ea439c89cefc484fb736165c",
+  "new": 80,
+  "old": 30,
+  "building_size_counts": {
+    "1": 38,
+    "2": 7,
+    "3": 5,
+    "4": 2,
+    "5": 1
+  },
+  "radius_m_counts": {
+    "8.0": 80
+  },
+  "largest_offset_error_m": 1.2538166060949152e-09,
+  "notes": [
+    "No field answers enter these calculations.",
+    "The coordinate radius is a horizontal uncertainty, not a change to the signed decision.",
+    "Support counts use nominal rectangular chips before tracking. Filtering in azimuth can mix distant pixels sharing range columns.",
+    "Touching supports can share input. Disjoint rectangles alone do not show statistical independence.",
+    "A component is a connected set of openings under the given footprint rule. No effective sample size is inferred."
+  ],
+  "distances": {
+    "center_center": {
+      "pairs": 3160,
+      "minimum_m": 1.2256834122799705,
+      "within_1_m": 0,
+      "within_5_m": 43,
+      "intersect_uncertainty": 255,
+      "intersect_other_building": 213,
+      "exact_duplicates": 0
+    },
+    "center_north": {
+      "pairs": 6400,
+      "minimum_m": 1.8684766669680382,
+      "within_1_m": 0,
+      "within_5_m": 4,
+      "intersect_uncertainty": 118,
+      "intersect_other_building": 118,
+      "exact_duplicates": 0
+    },
+    "center_south": {
+      "pairs": 6400,
+      "minimum_m": 1.8684832416097525,
+      "within_1_m": 0,
+      "within_5_m": 4,
+      "intersect_uncertainty": 118,
+      "intersect_other_building": 118,
+      "exact_duplicates": 0
+    },
+    "center_trial1": {
+      "pairs": 2400,
+      "minimum_m": 32.70960185053293,
+      "within_1_m": 0,
+      "within_5_m": 0,
+      "intersect_uncertainty": 0,
+      "intersect_other_building": 0,
+      "exact_duplicates": 0
+    },
+    "north_north": {
+      "pairs": 3160,
+      "minimum_m": 1.2256789821086482,
+      "within_1_m": 0,
+      "within_5_m": 43,
+      "intersect_uncertainty": 255,
+      "intersect_other_building": 213,
+      "exact_duplicates": 0
+    },
+    "north_south": {
+      "pairs": 6400,
+      "minimum_m": 3.7535813593540026,
+      "within_1_m": 0,
+      "within_5_m": 1,
+      "intersect_uncertainty": 28,
+      "intersect_other_building": 28,
+      "exact_duplicates": 0
+    },
+    "north_trial1": {
+      "pairs": 2400,
+      "minimum_m": 2.0484290018206845,
+      "within_1_m": 0,
+      "within_5_m": 1,
+      "intersect_uncertainty": 6,
+      "intersect_other_building": 6,
+      "exact_duplicates": 0
+    },
+    "south_south": {
+      "pairs": 3160,
+      "minimum_m": 1.2256878423708264,
+      "within_1_m": 0,
+      "within_5_m": 43,
+      "intersect_uncertainty": 255,
+      "intersect_other_building": 213,
+      "exact_duplicates": 0
+    },
+    "south_trial1": {
+      "pairs": 2400,
+      "minimum_m": 72.66847187982027,
+      "within_1_m": 0,
+      "within_5_m": 0,
+      "intersect_uncertainty": 0,
+      "intersect_other_building": 0,
+      "exact_duplicates": 0
+    }
+  },
+  "scenes": {
+    "20240916": {
+      "geometry": {
+        "center_center": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 1,
+              "same_group": 1,
+              "different_group": 0,
+              "connected_sets": 79,
+              "largest_set": 2,
+              "sites_with_shared_inputs": 2
+            },
+            "pixel_all_35": {
+              "any": 10,
+              "same_group": 4,
+              "different_group": 6,
+              "connected_sets": 70,
+              "largest_set": 5,
+              "sites_with_shared_inputs": 16
+            },
+            "fine_center": {
+              "any": 16,
+              "same_group": 6,
+              "different_group": 10,
+              "connected_sets": 66,
+              "largest_set": 5,
+              "sites_with_shared_inputs": 22
+            },
+            "fine_middle_five": {
+              "any": 78,
+              "same_group": 29,
+              "different_group": 49,
+              "connected_sets": 49,
+              "largest_set": 14,
+              "sites_with_shared_inputs": 37
+            },
+            "fine_all_35": {
+              "any": 386,
+              "same_group": 43,
+              "different_group": 343,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_center": {
+              "any": 211,
+              "same_group": 36,
+              "different_group": 175,
+              "connected_sets": 17,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 74
+            },
+            "coarse_middle_five": {
+              "any": 310,
+              "same_group": 40,
+              "different_group": 270,
+              "connected_sets": 5,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_all_35": {
+              "any": 690,
+              "same_group": 44,
+              "different_group": 646,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_center": {
+              "any": 1534,
+              "same_group": 44,
+              "different_group": 1490,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1595,
+              "same_group": 44,
+              "different_group": 1551,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1861,
+              "same_group": 44,
+              "different_group": 1817,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "center_north": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 3,
+              "same_group": 0,
+              "different_group": 3,
+              "left_sites_with_overlap": 2,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 6,
+              "same_group": 0,
+              "different_group": 6,
+              "left_sites_with_overlap": 6,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 21,
+              "same_group": 0,
+              "different_group": 21,
+              "left_sites_with_overlap": 18,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 269,
+              "same_group": 0,
+              "different_group": 269,
+              "left_sites_with_overlap": 63,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 230,
+              "same_group": 0,
+              "different_group": 230,
+              "left_sites_with_overlap": 61,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 323,
+              "same_group": 1,
+              "different_group": 322,
+              "left_sites_with_overlap": 64,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 891,
+              "same_group": 11,
+              "different_group": 880,
+              "left_sites_with_overlap": 74,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 3095,
+              "same_group": 168,
+              "different_group": 2927,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_middle_five": {
+              "any": 3190,
+              "same_group": 168,
+              "different_group": 3022,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 3699,
+              "same_group": 168,
+              "different_group": 3531,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "center_south": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 3,
+              "same_group": 0,
+              "different_group": 3,
+              "left_sites_with_overlap": 3,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 7,
+              "same_group": 0,
+              "different_group": 7,
+              "left_sites_with_overlap": 7,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 20,
+              "same_group": 0,
+              "different_group": 20,
+              "left_sites_with_overlap": 9,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 261,
+              "same_group": 0,
+              "different_group": 261,
+              "left_sites_with_overlap": 47,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 227,
+              "same_group": 0,
+              "different_group": 227,
+              "left_sites_with_overlap": 52,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 319,
+              "same_group": 1,
+              "different_group": 318,
+              "left_sites_with_overlap": 56,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 885,
+              "same_group": 11,
+              "different_group": 874,
+              "left_sites_with_overlap": 75,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 3078,
+              "same_group": 168,
+              "different_group": 2910,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_middle_five": {
+              "any": 3167,
+              "same_group": 168,
+              "different_group": 2999,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 3691,
+              "same_group": 168,
+              "different_group": 3523,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "center_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_middle_five": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1
+            },
+            "coarse_all_35": {
+              "any": 6,
+              "same_group": 0,
+              "different_group": 6,
+              "left_sites_with_overlap": 4
+            },
+            "shared_range_center": {
+              "any": 799,
+              "same_group": 0,
+              "different_group": 799,
+              "left_sites_with_overlap": 68
+            },
+            "shared_range_middle_five": {
+              "any": 818,
+              "same_group": 0,
+              "different_group": 818,
+              "left_sites_with_overlap": 68
+            },
+            "shared_range_all_35": {
+              "any": 932,
+              "same_group": 0,
+              "different_group": 932,
+              "left_sites_with_overlap": 76
+            }
+          }
+        },
+        "north_north": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "connected_sets": 79,
+              "largest_set": 2,
+              "sites_with_shared_inputs": 2
+            },
+            "pixel_all_35": {
+              "any": 9,
+              "same_group": 5,
+              "different_group": 4,
+              "connected_sets": 71,
+              "largest_set": 3,
+              "sites_with_shared_inputs": 16
+            },
+            "fine_center": {
+              "any": 16,
+              "same_group": 5,
+              "different_group": 11,
+              "connected_sets": 66,
+              "largest_set": 5,
+              "sites_with_shared_inputs": 20
+            },
+            "fine_middle_five": {
+              "any": 78,
+              "same_group": 29,
+              "different_group": 49,
+              "connected_sets": 49,
+              "largest_set": 14,
+              "sites_with_shared_inputs": 37
+            },
+            "fine_all_35": {
+              "any": 390,
+              "same_group": 43,
+              "different_group": 347,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_center": {
+              "any": 212,
+              "same_group": 37,
+              "different_group": 175,
+              "connected_sets": 17,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 74
+            },
+            "coarse_middle_five": {
+              "any": 311,
+              "same_group": 40,
+              "different_group": 271,
+              "connected_sets": 5,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_all_35": {
+              "any": 695,
+              "same_group": 44,
+              "different_group": 651,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_center": {
+              "any": 1549,
+              "same_group": 44,
+              "different_group": 1505,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1611,
+              "same_group": 44,
+              "different_group": 1567,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1865,
+              "same_group": 44,
+              "different_group": 1821,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "north_south": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 11,
+              "same_group": 0,
+              "different_group": 11,
+              "left_sites_with_overlap": 11,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 65,
+              "same_group": 0,
+              "different_group": 65,
+              "left_sites_with_overlap": 22,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 41,
+              "same_group": 0,
+              "different_group": 41,
+              "left_sites_with_overlap": 21,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 65,
+              "same_group": 0,
+              "different_group": 65,
+              "left_sites_with_overlap": 24,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 256,
+              "same_group": 0,
+              "different_group": 256,
+              "left_sites_with_overlap": 39,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 2430,
+              "same_group": 45,
+              "different_group": 2385,
+              "left_sites_with_overlap": 80,
+              "paired": 10
+            },
+            "shared_range_middle_five": {
+              "any": 2667,
+              "same_group": 145,
+              "different_group": 2522,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 3434,
+              "same_group": 167,
+              "different_group": 3267,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "north_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_middle_five": {
+              "any": 3,
+              "same_group": 0,
+              "different_group": 3,
+              "left_sites_with_overlap": 3
+            },
+            "fine_all_35": {
+              "any": 12,
+              "same_group": 0,
+              "different_group": 12,
+              "left_sites_with_overlap": 6
+            },
+            "coarse_center": {
+              "any": 11,
+              "same_group": 0,
+              "different_group": 11,
+              "left_sites_with_overlap": 7
+            },
+            "coarse_middle_five": {
+              "any": 14,
+              "same_group": 0,
+              "different_group": 14,
+              "left_sites_with_overlap": 7
+            },
+            "coarse_all_35": {
+              "any": 44,
+              "same_group": 0,
+              "different_group": 44,
+              "left_sites_with_overlap": 9
+            },
+            "shared_range_center": {
+              "any": 763,
+              "same_group": 0,
+              "different_group": 763,
+              "left_sites_with_overlap": 77
+            },
+            "shared_range_middle_five": {
+              "any": 809,
+              "same_group": 0,
+              "different_group": 809,
+              "left_sites_with_overlap": 78
+            },
+            "shared_range_all_35": {
+              "any": 983,
+              "same_group": 0,
+              "different_group": 983,
+              "left_sites_with_overlap": 79
+            }
+          }
+        },
+        "south_south": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_all_35": {
+              "any": 9,
+              "same_group": 4,
+              "different_group": 5,
+              "connected_sets": 71,
+              "largest_set": 5,
+              "sites_with_shared_inputs": 14
+            },
+            "fine_center": {
+              "any": 14,
+              "same_group": 4,
+              "different_group": 10,
+              "connected_sets": 67,
+              "largest_set": 5,
+              "sites_with_shared_inputs": 20
+            },
+            "fine_middle_five": {
+              "any": 77,
+              "same_group": 29,
+              "different_group": 48,
+              "connected_sets": 49,
+              "largest_set": 14,
+              "sites_with_shared_inputs": 37
+            },
+            "fine_all_35": {
+              "any": 382,
+              "same_group": 43,
+              "different_group": 339,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_center": {
+              "any": 212,
+              "same_group": 36,
+              "different_group": 176,
+              "connected_sets": 17,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 74
+            },
+            "coarse_middle_five": {
+              "any": 311,
+              "same_group": 40,
+              "different_group": 271,
+              "connected_sets": 5,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_all_35": {
+              "any": 691,
+              "same_group": 44,
+              "different_group": 647,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_center": {
+              "any": 1536,
+              "same_group": 44,
+              "different_group": 1492,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1605,
+              "same_group": 44,
+              "different_group": 1561,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1860,
+              "same_group": 44,
+              "different_group": 1816,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "south_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "shared_range_center": {
+              "any": 716,
+              "same_group": 0,
+              "different_group": 716,
+              "left_sites_with_overlap": 60
+            },
+            "shared_range_middle_five": {
+              "any": 745,
+              "same_group": 0,
+              "different_group": 745,
+              "left_sites_with_overlap": 61
+            },
+            "shared_range_all_35": {
+              "any": 826,
+              "same_group": 0,
+              "different_group": 826,
+              "left_sites_with_overlap": 65
+            }
+          }
+        }
+      },
+      "unique": 8335,
+      "total": 8400,
+      "horizontal_m_for_3_m_vertical_error": [
+        3.0126742403605946,
+        3.0135362903621705,
+        3.0137975075795915
+      ],
+      "dt": 0.0002407996595382113,
+      "prf": 155338.31356298504,
+      "alias_period_m_median": 13320.366465310148,
+      "one_cycle_at_W_median": 10.246435742546268,
+      "signature": "be2f57868a6a328153c44429f766aaad0acafbc0c7a33eabd18934fb1a52e3c2"
+    },
+    "20241004": {
+      "geometry": {
+        "center_center": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_all_35": {
+              "any": 3,
+              "same_group": 2,
+              "different_group": 1,
+              "connected_sets": 77,
+              "largest_set": 2,
+              "sites_with_shared_inputs": 6
+            },
+            "fine_center": {
+              "any": 15,
+              "same_group": 6,
+              "different_group": 9,
+              "connected_sets": 66,
+              "largest_set": 4,
+              "sites_with_shared_inputs": 23
+            },
+            "fine_middle_five": {
+              "any": 72,
+              "same_group": 32,
+              "different_group": 40,
+              "connected_sets": 49,
+              "largest_set": 20,
+              "sites_with_shared_inputs": 38
+            },
+            "fine_all_35": {
+              "any": 372,
+              "same_group": 42,
+              "different_group": 330,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_center": {
+              "any": 201,
+              "same_group": 38,
+              "different_group": 163,
+              "connected_sets": 21,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 73
+            },
+            "coarse_middle_five": {
+              "any": 293,
+              "same_group": 42,
+              "different_group": 251,
+              "connected_sets": 16,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 78
+            },
+            "coarse_all_35": {
+              "any": 670,
+              "same_group": 44,
+              "different_group": 626,
+              "connected_sets": 3,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_center": {
+              "any": 1253,
+              "same_group": 44,
+              "different_group": 1209,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1281,
+              "same_group": 44,
+              "different_group": 1237,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1391,
+              "same_group": 44,
+              "different_group": 1347,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "center_north": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 2,
+              "same_group": 0,
+              "different_group": 2,
+              "left_sites_with_overlap": 2,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 3,
+              "same_group": 0,
+              "different_group": 3,
+              "left_sites_with_overlap": 3,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 15,
+              "same_group": 0,
+              "different_group": 15,
+              "left_sites_with_overlap": 10,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 207,
+              "same_group": 0,
+              "different_group": 207,
+              "left_sites_with_overlap": 64,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 127,
+              "same_group": 0,
+              "different_group": 127,
+              "left_sites_with_overlap": 57,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 198,
+              "same_group": 0,
+              "different_group": 198,
+              "left_sites_with_overlap": 61,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 633,
+              "same_group": 1,
+              "different_group": 632,
+              "left_sites_with_overlap": 75,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 2370,
+              "same_group": 168,
+              "different_group": 2202,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_middle_five": {
+              "any": 2477,
+              "same_group": 168,
+              "different_group": 2309,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 2854,
+              "same_group": 168,
+              "different_group": 2686,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "center_south": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 3,
+              "same_group": 0,
+              "different_group": 3,
+              "left_sites_with_overlap": 3,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 16,
+              "same_group": 0,
+              "different_group": 16,
+              "left_sites_with_overlap": 7,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 211,
+              "same_group": 0,
+              "different_group": 211,
+              "left_sites_with_overlap": 44,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 127,
+              "same_group": 0,
+              "different_group": 127,
+              "left_sites_with_overlap": 40,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 199,
+              "same_group": 0,
+              "different_group": 199,
+              "left_sites_with_overlap": 42,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 633,
+              "same_group": 2,
+              "different_group": 631,
+              "left_sites_with_overlap": 69,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 2409,
+              "same_group": 168,
+              "different_group": 2241,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_middle_five": {
+              "any": 2506,
+              "same_group": 168,
+              "different_group": 2338,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 2849,
+              "same_group": 168,
+              "different_group": 2681,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "center_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_all_35": {
+              "any": 4,
+              "same_group": 0,
+              "different_group": 4,
+              "left_sites_with_overlap": 3
+            },
+            "shared_range_center": {
+              "any": 329,
+              "same_group": 0,
+              "different_group": 329,
+              "left_sites_with_overlap": 76
+            },
+            "shared_range_middle_five": {
+              "any": 368,
+              "same_group": 0,
+              "different_group": 368,
+              "left_sites_with_overlap": 79
+            },
+            "shared_range_all_35": {
+              "any": 546,
+              "same_group": 0,
+              "different_group": 546,
+              "left_sites_with_overlap": 80
+            }
+          }
+        },
+        "north_north": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_all_35": {
+              "any": 7,
+              "same_group": 2,
+              "different_group": 5,
+              "connected_sets": 74,
+              "largest_set": 4,
+              "sites_with_shared_inputs": 10
+            },
+            "fine_center": {
+              "any": 15,
+              "same_group": 6,
+              "different_group": 9,
+              "connected_sets": 66,
+              "largest_set": 4,
+              "sites_with_shared_inputs": 23
+            },
+            "fine_middle_five": {
+              "any": 71,
+              "same_group": 31,
+              "different_group": 40,
+              "connected_sets": 50,
+              "largest_set": 20,
+              "sites_with_shared_inputs": 37
+            },
+            "fine_all_35": {
+              "any": 364,
+              "same_group": 42,
+              "different_group": 322,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_center": {
+              "any": 202,
+              "same_group": 38,
+              "different_group": 164,
+              "connected_sets": 21,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 73
+            },
+            "coarse_middle_five": {
+              "any": 293,
+              "same_group": 42,
+              "different_group": 251,
+              "connected_sets": 16,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 78
+            },
+            "coarse_all_35": {
+              "any": 671,
+              "same_group": 44,
+              "different_group": 627,
+              "connected_sets": 3,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_center": {
+              "any": 1250,
+              "same_group": 44,
+              "different_group": 1206,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1276,
+              "same_group": 44,
+              "different_group": 1232,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1391,
+              "same_group": 44,
+              "different_group": 1347,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "north_south": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 2,
+              "same_group": 0,
+              "different_group": 2,
+              "left_sites_with_overlap": 2,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 54,
+              "same_group": 0,
+              "different_group": 54,
+              "left_sites_with_overlap": 18,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 77,
+              "same_group": 0,
+              "different_group": 77,
+              "left_sites_with_overlap": 24,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 108,
+              "same_group": 0,
+              "different_group": 108,
+              "left_sites_with_overlap": 25,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 243,
+              "same_group": 0,
+              "different_group": 243,
+              "left_sites_with_overlap": 26,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 1674,
+              "same_group": 57,
+              "different_group": 1617,
+              "left_sites_with_overlap": 79,
+              "paired": 22
+            },
+            "shared_range_middle_five": {
+              "any": 1877,
+              "same_group": 135,
+              "different_group": 1742,
+              "left_sites_with_overlap": 80,
+              "paired": 77
+            },
+            "shared_range_all_35": {
+              "any": 2566,
+              "same_group": 166,
+              "different_group": 2400,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "north_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 2,
+              "same_group": 0,
+              "different_group": 2,
+              "left_sites_with_overlap": 2
+            },
+            "fine_middle_five": {
+              "any": 2,
+              "same_group": 0,
+              "different_group": 2,
+              "left_sites_with_overlap": 2
+            },
+            "fine_all_35": {
+              "any": 12,
+              "same_group": 0,
+              "different_group": 12,
+              "left_sites_with_overlap": 6
+            },
+            "coarse_center": {
+              "any": 10,
+              "same_group": 0,
+              "different_group": 10,
+              "left_sites_with_overlap": 8
+            },
+            "coarse_middle_five": {
+              "any": 15,
+              "same_group": 0,
+              "different_group": 15,
+              "left_sites_with_overlap": 9
+            },
+            "coarse_all_35": {
+              "any": 44,
+              "same_group": 0,
+              "different_group": 44,
+              "left_sites_with_overlap": 15
+            },
+            "shared_range_center": {
+              "any": 490,
+              "same_group": 0,
+              "different_group": 490,
+              "left_sites_with_overlap": 79
+            },
+            "shared_range_middle_five": {
+              "any": 541,
+              "same_group": 0,
+              "different_group": 541,
+              "left_sites_with_overlap": 80
+            },
+            "shared_range_all_35": {
+              "any": 752,
+              "same_group": 0,
+              "different_group": 752,
+              "left_sites_with_overlap": 80
+            }
+          }
+        },
+        "south_south": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_all_35": {
+              "any": 7,
+              "same_group": 2,
+              "different_group": 5,
+              "connected_sets": 73,
+              "largest_set": 4,
+              "sites_with_shared_inputs": 12
+            },
+            "fine_center": {
+              "any": 15,
+              "same_group": 6,
+              "different_group": 9,
+              "connected_sets": 65,
+              "largest_set": 4,
+              "sites_with_shared_inputs": 24
+            },
+            "fine_middle_five": {
+              "any": 74,
+              "same_group": 32,
+              "different_group": 42,
+              "connected_sets": 49,
+              "largest_set": 20,
+              "sites_with_shared_inputs": 38
+            },
+            "fine_all_35": {
+              "any": 372,
+              "same_group": 42,
+              "different_group": 330,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_center": {
+              "any": 201,
+              "same_group": 38,
+              "different_group": 163,
+              "connected_sets": 21,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 73
+            },
+            "coarse_middle_five": {
+              "any": 293,
+              "same_group": 42,
+              "different_group": 251,
+              "connected_sets": 16,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 78
+            },
+            "coarse_all_35": {
+              "any": 669,
+              "same_group": 44,
+              "different_group": 625,
+              "connected_sets": 3,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_center": {
+              "any": 1254,
+              "same_group": 44,
+              "different_group": 1210,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1278,
+              "same_group": 44,
+              "different_group": 1234,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1391,
+              "same_group": 44,
+              "different_group": 1347,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "south_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "shared_range_center": {
+              "any": 327,
+              "same_group": 0,
+              "different_group": 327,
+              "left_sites_with_overlap": 59
+            },
+            "shared_range_middle_five": {
+              "any": 352,
+              "same_group": 0,
+              "different_group": 352,
+              "left_sites_with_overlap": 63
+            },
+            "shared_range_all_35": {
+              "any": 466,
+              "same_group": 0,
+              "different_group": 466,
+              "left_sites_with_overlap": 71
+            }
+          }
+        }
+      },
+      "unique": 8379,
+      "total": 8400,
+      "horizontal_m_for_3_m_vertical_error": [
+        3.7573208425063145,
+        3.7586305384129957,
+        3.759538643952702
+      ],
+      "dt": 0.0002232117793983157,
+      "prf": 172380.2740290793,
+      "alias_period_m_median": 11718.119288651349,
+      "one_cycle_at_W_median": 9.013937914347192,
+      "signature": "d6692ce2db1ae339dc1a0642c67ba23157a0d58259f1cb762795a72510a27b3d"
+    },
+    "20250602": {
+      "geometry": {
+        "center_center": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "connected_sets": 79,
+              "largest_set": 2,
+              "sites_with_shared_inputs": 2
+            },
+            "pixel_all_35": {
+              "any": 4,
+              "same_group": 1,
+              "different_group": 3,
+              "connected_sets": 76,
+              "largest_set": 5,
+              "sites_with_shared_inputs": 5
+            },
+            "fine_center": {
+              "any": 17,
+              "same_group": 9,
+              "different_group": 8,
+              "connected_sets": 65,
+              "largest_set": 6,
+              "sites_with_shared_inputs": 23
+            },
+            "fine_middle_five": {
+              "any": 34,
+              "same_group": 19,
+              "different_group": 15,
+              "connected_sets": 56,
+              "largest_set": 9,
+              "sites_with_shared_inputs": 32
+            },
+            "fine_all_35": {
+              "any": 278,
+              "same_group": 41,
+              "different_group": 237,
+              "connected_sets": 16,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 75
+            },
+            "coarse_center": {
+              "any": 230,
+              "same_group": 43,
+              "different_group": 187,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_middle_five": {
+              "any": 247,
+              "same_group": 43,
+              "different_group": 204,
+              "connected_sets": 8,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 79
+            },
+            "coarse_all_35": {
+              "any": 539,
+              "same_group": 44,
+              "different_group": 495,
+              "connected_sets": 7,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 79
+            },
+            "shared_range_center": {
+              "any": 793,
+              "same_group": 43,
+              "different_group": 750,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 870,
+              "same_group": 44,
+              "different_group": 826,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1133,
+              "same_group": 44,
+              "different_group": 1089,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "center_north": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 2,
+              "same_group": 0,
+              "different_group": 2,
+              "left_sites_with_overlap": 2,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 5,
+              "same_group": 0,
+              "different_group": 5,
+              "left_sites_with_overlap": 3,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 141,
+              "same_group": 0,
+              "different_group": 141,
+              "left_sites_with_overlap": 59,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 80,
+              "same_group": 0,
+              "different_group": 80,
+              "left_sites_with_overlap": 48,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 96,
+              "same_group": 0,
+              "different_group": 96,
+              "left_sites_with_overlap": 55,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 452,
+              "same_group": 0,
+              "different_group": 452,
+              "left_sites_with_overlap": 73,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 1595,
+              "same_group": 165,
+              "different_group": 1430,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1841,
+              "same_group": 166,
+              "different_group": 1675,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 2247,
+              "same_group": 168,
+              "different_group": 2079,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "center_south": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 5,
+              "same_group": 0,
+              "different_group": 5,
+              "left_sites_with_overlap": 5,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 140,
+              "same_group": 0,
+              "different_group": 140,
+              "left_sites_with_overlap": 41,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 82,
+              "same_group": 0,
+              "different_group": 82,
+              "left_sites_with_overlap": 31,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 96,
+              "same_group": 0,
+              "different_group": 96,
+              "left_sites_with_overlap": 31,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 456,
+              "same_group": 0,
+              "different_group": 456,
+              "left_sites_with_overlap": 47,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 1627,
+              "same_group": 166,
+              "different_group": 1461,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1874,
+              "same_group": 166,
+              "different_group": 1708,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 2281,
+              "same_group": 168,
+              "different_group": 2113,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "center_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "shared_range_center": {
+              "any": 244,
+              "same_group": 0,
+              "different_group": 244,
+              "left_sites_with_overlap": 35
+            },
+            "shared_range_middle_five": {
+              "any": 287,
+              "same_group": 0,
+              "different_group": 287,
+              "left_sites_with_overlap": 37
+            },
+            "shared_range_all_35": {
+              "any": 406,
+              "same_group": 0,
+              "different_group": 406,
+              "left_sites_with_overlap": 40
+            }
+          }
+        },
+        "north_north": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_all_35": {
+              "any": 4,
+              "same_group": 1,
+              "different_group": 3,
+              "connected_sets": 76,
+              "largest_set": 3,
+              "sites_with_shared_inputs": 7
+            },
+            "fine_center": {
+              "any": 18,
+              "same_group": 10,
+              "different_group": 8,
+              "connected_sets": 65,
+              "largest_set": 6,
+              "sites_with_shared_inputs": 23
+            },
+            "fine_middle_five": {
+              "any": 34,
+              "same_group": 19,
+              "different_group": 15,
+              "connected_sets": 56,
+              "largest_set": 9,
+              "sites_with_shared_inputs": 32
+            },
+            "fine_all_35": {
+              "any": 277,
+              "same_group": 41,
+              "different_group": 236,
+              "connected_sets": 15,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 75
+            },
+            "coarse_center": {
+              "any": 231,
+              "same_group": 43,
+              "different_group": 188,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_middle_five": {
+              "any": 247,
+              "same_group": 43,
+              "different_group": 204,
+              "connected_sets": 8,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 79
+            },
+            "coarse_all_35": {
+              "any": 538,
+              "same_group": 44,
+              "different_group": 494,
+              "connected_sets": 7,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 79
+            },
+            "shared_range_center": {
+              "any": 783,
+              "same_group": 43,
+              "different_group": 740,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 863,
+              "same_group": 44,
+              "different_group": 819,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1118,
+              "same_group": 44,
+              "different_group": 1074,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "north_south": {
+          "pairs": 6400,
+          "same_group": 168,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0,
+              "paired": 0
+            },
+            "fine_center": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1,
+              "paired": 0
+            },
+            "fine_middle_five": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1,
+              "paired": 0
+            },
+            "fine_all_35": {
+              "any": 39,
+              "same_group": 0,
+              "different_group": 39,
+              "left_sites_with_overlap": 17,
+              "paired": 0
+            },
+            "coarse_center": {
+              "any": 25,
+              "same_group": 0,
+              "different_group": 25,
+              "left_sites_with_overlap": 15,
+              "paired": 0
+            },
+            "coarse_middle_five": {
+              "any": 32,
+              "same_group": 0,
+              "different_group": 32,
+              "left_sites_with_overlap": 15,
+              "paired": 0
+            },
+            "coarse_all_35": {
+              "any": 148,
+              "same_group": 0,
+              "different_group": 148,
+              "left_sites_with_overlap": 25,
+              "paired": 0
+            },
+            "shared_range_center": {
+              "any": 1473,
+              "same_group": 161,
+              "different_group": 1312,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_middle_five": {
+              "any": 1686,
+              "same_group": 165,
+              "different_group": 1521,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            },
+            "shared_range_all_35": {
+              "any": 2171,
+              "same_group": 167,
+              "different_group": 2004,
+              "left_sites_with_overlap": 80,
+              "paired": 80
+            }
+          }
+        },
+        "north_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1
+            },
+            "fine_middle_five": {
+              "any": 1,
+              "same_group": 0,
+              "different_group": 1,
+              "left_sites_with_overlap": 1
+            },
+            "fine_all_35": {
+              "any": 9,
+              "same_group": 0,
+              "different_group": 9,
+              "left_sites_with_overlap": 5
+            },
+            "coarse_center": {
+              "any": 9,
+              "same_group": 0,
+              "different_group": 9,
+              "left_sites_with_overlap": 6
+            },
+            "coarse_middle_five": {
+              "any": 9,
+              "same_group": 0,
+              "different_group": 9,
+              "left_sites_with_overlap": 6
+            },
+            "coarse_all_35": {
+              "any": 18,
+              "same_group": 0,
+              "different_group": 18,
+              "left_sites_with_overlap": 7
+            },
+            "shared_range_center": {
+              "any": 259,
+              "same_group": 0,
+              "different_group": 259,
+              "left_sites_with_overlap": 35
+            },
+            "shared_range_middle_five": {
+              "any": 297,
+              "same_group": 0,
+              "different_group": 297,
+              "left_sites_with_overlap": 35
+            },
+            "shared_range_all_35": {
+              "any": 420,
+              "same_group": 0,
+              "different_group": 420,
+              "left_sites_with_overlap": 39
+            }
+          }
+        },
+        "south_south": {
+          "pairs": 3160,
+          "same_group": 44,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "connected_sets": 80,
+              "largest_set": 1,
+              "sites_with_shared_inputs": 0
+            },
+            "pixel_all_35": {
+              "any": 8,
+              "same_group": 1,
+              "different_group": 7,
+              "connected_sets": 74,
+              "largest_set": 6,
+              "sites_with_shared_inputs": 8
+            },
+            "fine_center": {
+              "any": 17,
+              "same_group": 9,
+              "different_group": 8,
+              "connected_sets": 65,
+              "largest_set": 6,
+              "sites_with_shared_inputs": 23
+            },
+            "fine_middle_five": {
+              "any": 35,
+              "same_group": 20,
+              "different_group": 15,
+              "connected_sets": 55,
+              "largest_set": 9,
+              "sites_with_shared_inputs": 34
+            },
+            "fine_all_35": {
+              "any": 282,
+              "same_group": 41,
+              "different_group": 241,
+              "connected_sets": 15,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 75
+            },
+            "coarse_center": {
+              "any": 231,
+              "same_group": 43,
+              "different_group": 188,
+              "connected_sets": 10,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 77
+            },
+            "coarse_middle_five": {
+              "any": 249,
+              "same_group": 43,
+              "different_group": 206,
+              "connected_sets": 8,
+              "largest_set": 36,
+              "sites_with_shared_inputs": 79
+            },
+            "coarse_all_35": {
+              "any": 542,
+              "same_group": 44,
+              "different_group": 498,
+              "connected_sets": 7,
+              "largest_set": 39,
+              "sites_with_shared_inputs": 79
+            },
+            "shared_range_center": {
+              "any": 797,
+              "same_group": 43,
+              "different_group": 754,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_middle_five": {
+              "any": 875,
+              "same_group": 44,
+              "different_group": 831,
+              "connected_sets": 2,
+              "largest_set": 41,
+              "sites_with_shared_inputs": 80
+            },
+            "shared_range_all_35": {
+              "any": 1128,
+              "same_group": 44,
+              "different_group": 1084,
+              "connected_sets": 1,
+              "largest_set": 80,
+              "sites_with_shared_inputs": 80
+            }
+          }
+        },
+        "south_trial1": {
+          "pairs": 2400,
+          "same_group": 0,
+          "rules": {
+            "pixel_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "pixel_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "fine_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_center": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_middle_five": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "coarse_all_35": {
+              "any": 0,
+              "same_group": 0,
+              "different_group": 0,
+              "left_sites_with_overlap": 0
+            },
+            "shared_range_center": {
+              "any": 221,
+              "same_group": 0,
+              "different_group": 221,
+              "left_sites_with_overlap": 34
+            },
+            "shared_range_middle_five": {
+              "any": 270,
+              "same_group": 0,
+              "different_group": 270,
+              "left_sites_with_overlap": 36
+            },
+            "shared_range_all_35": {
+              "any": 378,
+              "same_group": 0,
+              "different_group": 378,
+              "left_sites_with_overlap": 39
+            }
+          }
+        }
+      },
+      "unique": 8338,
+      "total": 8400,
+      "horizontal_m_for_3_m_vertical_error": [
+        4.203549343383838,
+        4.204534385637475,
+        4.206268990639786
+      ],
+      "dt": 0.00020528420536417816,
+      "prf": 105899.339,
+      "alias_period_m_median": 10625.736887756288,
+      "one_cycle_at_W_median": 8.17364375981253,
+      "signature": "2f1a4e312cb4bc059e2a8a474a4fe7afdf1165ba40742ecb6a3bb2ad0c7b558b"
+    }
+  },
+  "checker": "9599253002d3b3da71034f41c39e4db8e8cdb8e0f7ea2fb23a384bc1125b90ac",
+  "forecast_audit": {
+    "forecast": "6725a9047f9d00711ba33db055eb08df57b7341c7974c0241eabb67dfc67aa35",
+    "checked": 3120,
+    "locations": 3,
+    "targets": 80,
+    "variants": 13,
+    "tests_per_date": [
+      33344,
+      33536,
+      33376
+    ]
+  }
+}

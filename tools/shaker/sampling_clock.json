@@ -1,0 +1,189 @@
+{
+  "sources": {
+    "preprint": "https://arxiv.org/html/2208.00811#S3",
+    "paper": "https://www.mdpi.com/2072-4292/14/20/5231#table_body_display_remotesensing-14-05231-t001",
+    "withdrawal": "https://www.mdpi.com/2072-4292/18/16/2679",
+    "talk": "https://www.youtube.com/watch?v=2nBhs0ReAlo&t=7880s",
+    "program": "https://www.asi.it/wp-content/uploads/2022/09/Programma-Atelier-Tecnologici-ASI_Earth_Technology_Expo2022_v3.pdf#page=8",
+    "vesuvius": "https://www.mdpi.com/2072-4292/14/15/3828#table_body_display_remotesensing-14-03828-t001",
+    "vesuvius_mode": "https://arxiv.org/html/2206.09200#S3",
+    "instrument_clock": "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=146",
+    "processing_band": "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=176",
+    "image_lines": "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf#page=185"
+  },
+  "tables": {
+    "Giza_preprint": {
+      "table": 1,
+      "mode": "Stripmap",
+      "duration_s": 5,
+      "chirp_MHz": 250,
+      "polarization": [
+        "HH"
+      ],
+      "prf_Hz": 2000,
+      "prt_ms": 0.23
+    },
+    "Giza_journal": {
+      "table": 1,
+      "mode": "Spotlight",
+      "duration_s": 15,
+      "chirp_MHz": 400,
+      "polarization": [
+        "HH",
+        "VV"
+      ],
+      "doppler_kHz": 22,
+      "prf_Hz": 2000,
+      "prt_ms": 0.23
+    },
+    "Vesuvius": {
+      "table": 1,
+      "date": "2022-01-17",
+      "mode_text": "Spotlight-2A",
+      "duration_s": 14,
+      "chirp_MHz": 450,
+      "polarization": [
+        "HH"
+      ],
+      "doppler_table_kHz": 22,
+      "doppler_text_kHz": 22.5,
+      "prf_table_multiple": 2,
+      "implied_rate_Hz": 44000
+    }
+  },
+  "talk": {
+    "date": "2022-10-07",
+    "start_s": 7880,
+    "mode": "CSG Spotlight 2A example",
+    "low_example_Hz": 0.2,
+    "Doppler_band_kHz": [
+      22,
+      23
+    ],
+    "spoken_upper_estimate_kHz": [
+      11,
+      12
+    ],
+    "half_band_kHz": [
+      11,
+      11.5
+    ]
+  },
+  "interferometry_slide": {
+    "second": 3993,
+    "displacement_mm": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "phase_rad": [
+      0.418,
+      0.837,
+      1.256,
+      1.675,
+      2.094,
+      2.513,
+      2.932,
+      3.351,
+      3.769,
+      4.188
+    ],
+    "wavelength_m": 0.03,
+    "computed_rad": [
+      0.4188790204786391,
+      0.8377580409572782,
+      1.2566370614359172,
+      1.6755160819145565,
+      2.0943951023931957,
+      2.5132741228718345,
+      2.9321531433504737,
+      3.351032163829113,
+      3.7699111843077517,
+      4.188790204786391
+    ],
+    "operation": "truncate to three decimal places",
+    "scope": "A 3 cm radar wavelength for a line-of-sight illustration. No acoustic velocity or depth calibration enters."
+  },
+  "window_slide": {
+    "second": 4257,
+    "axis_Hz": [
+      0,
+      2500
+    ],
+    "diagram": "Overlapping looks move across the band. This diagram does not identify an acquisition."
+  },
+  "processing_slide": {
+    "second": 4341,
+    "steps": [
+      "complex image",
+      "2D transform",
+      "two band-pass filters",
+      "two inverse transforms",
+      "pixel tracking",
+      "series",
+      "Fourier transform",
+      "map",
+      "tomographic filtering and depth mapping"
+    ]
+  },
+  "model": {
+    "speed_m_s": 6000,
+    "selected_in_text_Hz": 12500,
+    "preprint_divisor_Hz": 12500,
+    "journal_divisor_Hz": 25000,
+    "acoustic_wavelength_m": [
+      0.48,
+      0.24
+    ]
+  },
+  "printed_product": 0.46,
+  "consistent_with_one_uniform_clock": false,
+  "Giza_if_prf": {
+    "rate_Hz": 2000.0,
+    "interval_ms": 0.5,
+    "real_sinusoid_half_rate_Hz": 1000.0,
+    "uniform_sample_examples": [
+      {
+        "tone_Hz": 12500,
+        "alias_signed_Hz": 500.0,
+        "whole_cycles_per_pulse": 6
+      },
+      {
+        "tone_Hz": 25000,
+        "alias_signed_Hz": -1000.0,
+        "whole_cycles_per_pulse": 13
+      }
+    ]
+  },
+  "Giza_if_prt": {
+    "rate_Hz": 4347.826086956522,
+    "interval_ms": 0.23,
+    "real_sinusoid_half_rate_Hz": 2173.913043478261,
+    "uniform_sample_examples": [
+      {
+        "tone_Hz": 12500,
+        "alias_signed_Hz": -543.4782608695652,
+        "whole_cycles_per_pulse": 3
+      },
+      {
+        "tone_Hz": 25000,
+        "alias_signed_Hz": -1086.9565217391305,
+        "whole_cycles_per_pulse": 6
+      }
+    ]
+  },
+  "scope": [
+    "Frequency in the model may have been chosen. The examples do not turn it into an observation.",
+    "A pulse rate and a pulse interval for the same uniform clock must multiply to one.",
+    "Instrument sampling, processed look bandwidth, focused image line spacing and acoustic frequency are distinct.",
+    "Different modes, several clocks, nonuniform pulses or a prior can resolve aliases. Their use needs evidence.",
+    "No choice between the printed numbers is made. Original echo times and processing metadata are required."
+  ]
+}

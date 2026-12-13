@@ -1119,7 +1119,7 @@ def build():
         if any(urlsplit(url).scheme != "https" or not urlsplit(url).hostname for url in urls):
             raise ValueError(f"Expected an HTTPS source for {item['id']}")
     return {
-        "as_of": "2026-12-12",
+        "as_of": "2026-12-13",
         "scope": "Giza radar scenes, historical acquisition records, ground surveys and external controls used in the evidence review. Each record labels the meaning of its date. One pass can have several products. Archive counts reflect the dated searches.",
         "items": output,
     }

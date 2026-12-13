@@ -1,0 +1,3052 @@
+{
+  "source": "https://www.accadradinuovo.com/Lab/giza_sar/pozzo_12dic/pozzo_12dic.zip",
+  "source_sha256": "0e8d92cf8323e911c03a9cd44dec7c7cd21016ae25727270f94ae20085cc443f",
+  "procedure": [
+    "PROTOCOLLO_INTERNO.md",
+    "ADDENDUM_GRIGLIA.md",
+    "regola_traslata/PROTOCOLLO.md"
+  ],
+  "translation_table": "regola_traslata/traslata.csv",
+  "support": "positive score, b/a > .30, at least P adjacent positions",
+  "dt_model": "16.193 / (0.746 * processing PRF)",
+  "wavelength_m": 0.0807,
+  "velocity_assumption": "single layer",
+  "grid_m": [
+    1.25,
+    1.75,
+    2.25,
+    2.75,
+    3.25,
+    3.75,
+    4.25,
+    4.75,
+    5.25,
+    5.75,
+    6.25,
+    6.75,
+    7.25,
+    7.75,
+    8.25,
+    8.75,
+    9.25,
+    9.75,
+    10.25,
+    10.75,
+    11.25,
+    11.75,
+    12.25,
+    12.75,
+    13.25,
+    13.75,
+    14.25,
+    14.75,
+    15.25,
+    15.75,
+    16.25,
+    16.75,
+    17.25,
+    17.75,
+    18.25,
+    18.75,
+    19.25,
+    19.75,
+    20.25,
+    20.75,
+    21.25,
+    21.75,
+    22.25,
+    22.75,
+    23.25,
+    23.75,
+    24.25,
+    24.75,
+    25.25,
+    25.75,
+    26.25,
+    26.75,
+    27.25,
+    27.75,
+    28.25,
+    28.75,
+    29.25,
+    29.75,
+    30.25,
+    30.75,
+    31.25,
+    31.75,
+    32.25,
+    32.75,
+    33.25,
+    33.75,
+    34.25,
+    34.75,
+    35.25,
+    35.75,
+    36.25,
+    36.75,
+    37.25,
+    37.75,
+    38.25,
+    38.75,
+    39.25,
+    39.75,
+    40.25,
+    40.75,
+    41.25,
+    41.75,
+    42.25,
+    42.75,
+    43.25,
+    43.75,
+    44.25,
+    44.75,
+    45.25,
+    45.75,
+    46.25,
+    46.75,
+    47.25,
+    47.75,
+    48.25,
+    48.75,
+    49.25,
+    49.75
+  ],
+  "local_positions": [
+    92,
+    148
+  ],
+  "statement": "These are reconstruction coordinates. A registration grid is not a calibration of physical depth.",
+  "cases": {
+    "raw": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.164135620181696e-15,
+          "gates": {
+            "10": {
+              "passes": true,
+              "mass": 1.8194470566286327,
+              "background": 0.0,
+              "above_zero": 441,
+              "quiet_above_zero": 0,
+              "position": 135,
+              "depth_m": 13.25,
+              "peak": 0.011834602802991867,
+              "depth_rows": 27,
+              "connected_share": 1.0,
+              "depth_extent": [
+                9.25,
+                22.25
+              ],
+              "levels": [
+                0.0,
+                0.09275026348768733,
+                0.0
+              ],
+              "translations": {
+                "passing": 12,
+                "total": 102,
+                "offsets": [
+                  -17,
+                  -10,
+                  -9,
+                  -8,
+                  -7,
+                  -6,
+                  -5,
+                  -4,
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    128,
+                    13.25
+                  ],
+                  [
+                    135,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 1.8194470566286327,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/griglia_vera.npz",
+                "member": "G_vera_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 445,
+                "union": 445,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 4.656612873077393e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.5082696336321533e-06
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 1.9274180598090425,
+              "background": 0.04332654408062808,
+              "above_zero": 489,
+              "quiet_above_zero": 28,
+              "position": 135,
+              "depth_m": 13.25,
+              "peak": 0.011834602802991867,
+              "depth_rows": 30,
+              "connected_share": 0.9947929241502848,
+              "depth_extent": [
+                7.75,
+                22.25
+              ],
+              "levels": [
+                0.007730645884294063,
+                0.09275026348768733,
+                0.004104223367448867
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -10,
+                  -9,
+                  -8,
+                  -7,
+                  -6,
+                  -5,
+                  -4,
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    135,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 2.1406629737230105,
+                "outside_at_least": 10
+              },
+              "comparison": {
+                "source": "esiti/griglia_vera.npz",
+                "member": "G_vera_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 581,
+                "union": 581,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 4.656612873077393e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.5110417734831572e-06
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 6.328271240363392e-15,
+          "gates": {
+            "10": {
+              "passes": true,
+              "mass": 104.94543068399071,
+              "background": 3.949857810512185,
+              "above_zero": 528,
+              "quiet_above_zero": 33,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.49998435378074646,
+              "depth_rows": 26,
+              "connected_share": 0.9699824257484564,
+              "depth_extent": [
+                9.25,
+                21.75
+              ],
+              "levels": [
+                1.5451291501522064,
+                2.5048685930669308,
+                0.0
+              ],
+              "translations": {
+                "passing": 3,
+                "total": 102,
+                "offsets": [
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 105.89940738593577,
+                "outside_at_least": 0
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 120.25548834842766,
+              "background": 58.584430364193395,
+              "above_zero": 812,
+              "quiet_above_zero": 504,
+              "position": 143,
+              "depth_m": 13.25,
+              "peak": 0.49998435378074646,
+              "depth_rows": 34,
+              "connected_share": 0.9393427972047821,
+              "depth_extent": [
+                5.75,
+                22.25
+              ],
+              "levels": [
+                1.9404264241456985,
+                2.8244092976674438,
+                0.6127350211609155
+              ],
+              "translations": {
+                "passing": 1,
+                "total": 102,
+                "offsets": [
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    143,
+                    13.25
+                  ]
+                ],
+                "greatest_mass": 122.73064741778217,
+                "outside_at_least": 0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "c1": {
+      "banks": {
+        "G": {
+          "input_sha256": "1749d0c1fa939b3574574076de17b4348eb2df03656e44c4c0cff553210bea73",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.65994642876458e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.9963882729839241,
+            "cluster_mean_coherence": 0.9961392511057873
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 8.881784197001252e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.12967478641076013,
+              "background": 0.41200148630514377,
+              "above_zero": 40,
+              "quiet_above_zero": 182,
+              "position": 134,
+              "depth_m": 13.25,
+              "peak": 0.00897414144128561,
+              "depth_rows": 4,
+              "connected_share": 1.0,
+              "depth_extent": [
+                11.75,
+                13.25
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -98,
+                  -97,
+                  -96,
+                  -95,
+                  -94,
+                  -93,
+                  -92,
+                  -91,
+                  -90,
+                  -89,
+                  -88
+                ],
+                "peak_locations": [
+                  [
+                    47,
+                    9.25
+                  ]
+                ],
+                "greatest_mass": 1.2506741122924723,
+                "outside_at_least": 65
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_c1_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 272,
+                "union": 272,
+                "jaccard": 1.0,
+                "r": 0.9999999999246613,
+                "largest_absolute_difference": 2.9650982469320297e-07
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.1612573871389031e-06
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 1.404938023440991,
+              "background": 0.8206622926240925,
+              "above_zero": 351,
+              "quiet_above_zero": 365,
+              "position": 145,
+              "depth_m": 13.25,
+              "peak": 0.014158545061945915,
+              "depth_rows": 20,
+              "connected_share": 0.4933753649290911,
+              "depth_extent": [
+                8.75,
+                18.25
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.00631689747388009
+              ],
+              "translations": {
+                "passing": 17,
+                "total": 102,
+                "offsets": [
+                  -98,
+                  -97,
+                  -96,
+                  -95,
+                  -94,
+                  -93,
+                  -92,
+                  -91,
+                  -90,
+                  -89,
+                  -88,
+                  -80,
+                  -79,
+                  -78,
+                  -33,
+                  -32,
+                  -31
+                ],
+                "peak_locations": [
+                  [
+                    47,
+                    9.25
+                  ],
+                  [
+                    65,
+                    44.25
+                  ],
+                  [
+                    104,
+                    7.25
+                  ]
+                ],
+                "greatest_mass": 1.783510464891151,
+                "outside_at_least": 20
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_c1_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 928,
+                "union": 928,
+                "jaccard": 1.0,
+                "r": 0.9999999999500065,
+                "largest_absolute_difference": 4.3585896492004395e-07
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.2345481081865728e-06
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "9754de1e22b68f1e54a2b03efad00b015ec0b9bf9592a3e946d4b8b1eb9d52b6",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.0816681711721685e-17,
+            "max_direct_look_error": 2.6655948757587023e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8939886174098147,
+            "cluster_mean_coherence": 0.8828911167900687
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 6.5503158452884236e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 4.707340839318931,
+              "background": 19.001729698618874,
+              "above_zero": 47,
+              "quiet_above_zero": 205,
+              "position": 101,
+              "depth_m": 30.75,
+              "peak": 0.26662829518318176,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.3414824903011322,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 6,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -100,
+                  -99,
+                  -98,
+                  -97,
+                  -96
+                ],
+                "peak_locations": [
+                  [
+                    39,
+                    24.25
+                  ]
+                ],
+                "greatest_mass": 21.390338540135417,
+                "outside_at_least": 69
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 20.89306026167469,
+              "background": 56.21258233988192,
+              "above_zero": 261,
+              "quiet_above_zero": 647,
+              "position": 134,
+              "depth_m": 10.75,
+              "peak": 0.38490137457847595,
+              "depth_rows": 21,
+              "connected_share": 0.7527575224049233,
+              "depth_extent": [
+                1.25,
+                11.25
+              ],
+              "levels": [
+                0.5879811942577362,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 63.34389865389676,
+                "outside_at_least": 38
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "c2": {
+      "banks": {
+        "G": {
+          "input_sha256": "1d12ee44cfa58b8e252c185fc73c01730d7a65ce847a68a03d7693d813468dd4",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 6.938893903907228e-18,
+            "max_direct_look_error": 2.596059566810518e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.9968298865660942,
+            "cluster_mean_coherence": 0.9963752239908927
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.608224830031759e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.1531831920146942,
+              "background": 0.08375180053917575,
+              "above_zero": 42,
+              "quiet_above_zero": 40,
+              "position": 123,
+              "depth_m": 25.75,
+              "peak": 0.006318322382867336,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.050522742443718016,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -22,
+                  -21,
+                  -20,
+                  -19,
+                  -18,
+                  -17,
+                  -16,
+                  -15,
+                  -14,
+                  -13,
+                  -12
+                ],
+                "peak_locations": [
+                  [
+                    123,
+                    25.75
+                  ]
+                ],
+                "greatest_mass": 0.2257512117503211,
+                "outside_at_least": 3
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_c2_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 123,
+                "union": 123,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 4.656612873077393e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 9.924406185746193e-09
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.5325507820816711,
+              "background": 0.38142802740549087,
+              "above_zero": 170,
+              "quiet_above_zero": 181,
+              "position": 121,
+              "depth_m": 27.75,
+              "peak": 0.007358249742537737,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.06504795094951987,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 7,
+                "total": 102,
+                "offsets": [
+                  -83,
+                  -82,
+                  -81,
+                  -80,
+                  -79,
+                  -78,
+                  -77
+                ],
+                "peak_locations": [
+                  [
+                    58,
+                    14.75
+                  ]
+                ],
+                "greatest_mass": 1.1608823053829838,
+                "outside_at_least": 44
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_c2_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 586,
+                "union": 586,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 4.656612873077393e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.0385701898485422e-07
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "f5631337d3459b26b8e7e4c929810f69423783c26ed120c53f7b02b12f294ba7",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.5772287353302847e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8904641007495356,
+            "cluster_mean_coherence": 0.8828368629766774
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.9984014443252818e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 4.803992233239114,
+              "background": 0.4798623640090227,
+              "above_zero": 45,
+              "quiet_above_zero": 12,
+              "position": 127,
+              "depth_m": 11.75,
+              "peak": 0.2569350004196167,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 6,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -100,
+                  -99,
+                  -98,
+                  -97,
+                  -96
+                ],
+                "peak_locations": [
+                  [
+                    39,
+                    9.25
+                  ]
+                ],
+                "greatest_mass": 47.37233419716358,
+                "outside_at_least": 18
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 48.86494721285999,
+              "background": 5.673355643521063,
+              "above_zero": 435,
+              "quiet_above_zero": 143,
+              "position": 131,
+              "depth_m": 14.25,
+              "peak": 0.32655271887779236,
+              "depth_rows": 13,
+              "connected_share": 0.2822228703527886,
+              "depth_extent": [
+                13.75,
+                19.75
+              ],
+              "levels": [
+                2.6686133183538914,
+                0.21365280263125896,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -48,
+                  -47,
+                  -46,
+                  -45,
+                  -44,
+                  -43,
+                  -42,
+                  -41,
+                  -40,
+                  -39,
+                  -38
+                ],
+                "peak_locations": [
+                  [
+                    97,
+                    5.25
+                  ]
+                ],
+                "greatest_mass": 78.53946518420707,
+                "outside_at_least": 14
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "noise": {
+      "banks": {
+        "G": {
+          "input_sha256": "03c49c64b531b94ad2e415731dc73dde0fc90f9e4eeb6fbd61b435e1bb47d968",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 6.938893903907228e-18,
+            "max_direct_look_error": 2.629452416463716e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.9977806084513733,
+            "cluster_mean_coherence": 0.997760108437835
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.8596235662471372e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.058262766076950356,
+              "background": 0.0,
+              "above_zero": 33,
+              "quiet_above_zero": 0,
+              "position": 143,
+              "depth_m": 26.75,
+              "peak": 0.0029977525118738413,
+              "depth_rows": 3,
+              "connected_share": 1.0,
+              "depth_extent": [
+                25.75,
+                26.75
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.9748833535231824,
+                "outside_at_least": 39
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_rumore_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 33,
+                "union": 33,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 3.557579475454986e-08
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.3136937840149585,
+              "background": 0.45590370757599885,
+              "above_zero": 171,
+              "quiet_above_zero": 184,
+              "position": 106,
+              "depth_m": 14.75,
+              "peak": 0.00763239711523056,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.02317649673204869,
+                0.0648360537688859
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 1.8038508241033924,
+                "outside_at_least": 55
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_rumore_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 386,
+                "union": 386,
+                "jaccard": 1.0,
+                "r": 0.9999999999999986,
+                "largest_absolute_difference": 4.656612873077393e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 8.206188795156777e-08
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "8a60d1d7ef278863840b60f6a1a726d637a5c505f23c13cb00ae55c77fe8db09",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6814937647184325e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8981402235056102,
+            "cluster_mean_coherence": 0.9012546429510405
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.3314683517128287e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 6.2502001668617595,
+              "background": 2.4506040099076927,
+              "above_zero": 90,
+              "quiet_above_zero": 33,
+              "position": 106,
+              "depth_m": 15.75,
+              "peak": 0.20570285618305206,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.5246153525076807
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 39.44895376311615,
+                "outside_at_least": 44
+              }
+            },
+            "5": {
+              "passes": true,
+              "mass": 37.58808577608579,
+              "background": 18.709020930808038,
+              "above_zero": 502,
+              "quiet_above_zero": 297,
+              "position": 135,
+              "depth_m": 10.25,
+              "peak": 0.2810882031917572,
+              "depth_rows": 38,
+              "connected_share": 0.7395702434184483,
+              "depth_extent": [
+                10.25,
+                28.75
+              ],
+              "levels": [
+                0.0,
+                2.2138901837170124,
+                0.9471710338257253
+              ],
+              "translations": {
+                "passing": 4,
+                "total": 102,
+                "offsets": [
+                  -3,
+                  -2,
+                  -1,
+                  0
+                ],
+                "peak_locations": [
+                  [
+                    135,
+                    10.25
+                  ]
+                ],
+                "greatest_mass": 78.89826064130466,
+                "outside_at_least": 25
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1901": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.9984014443252818e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1901_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.12044113284446212,
+              "background": 0.11231051923095947,
+              "above_zero": 87,
+              "quiet_above_zero": 87,
+              "position": 113,
+              "depth_m": 12.25,
+              "peak": 0.004028662573546171,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -91,
+                  -90,
+                  -89,
+                  -88,
+                  -87,
+                  -86,
+                  -85,
+                  -84,
+                  -83,
+                  -82,
+                  -81
+                ],
+                "peak_locations": [
+                  [
+                    54,
+                    23.75
+                  ]
+                ],
+                "greatest_mass": 0.14058951728020475,
+                "outside_at_least": 13
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1901_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 197,
+                "union": 197,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 2.3283064365386963e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.0324411050532945e-06
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.914335439641036e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1902": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.8596235662471372e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.014056581218028441,
+              "above_zero": 0,
+              "quiet_above_zero": 10,
+              "position": 115,
+              "depth_m": 5.75,
+              "peak": 0.0045364536345005035,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.014056581218028441,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1902_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 10,
+                "union": 10,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.076841726899147e-09
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.1375967301610217,
+              "background": 0.10450201097955869,
+              "above_zero": 103,
+              "quiet_above_zero": 69,
+              "position": 115,
+              "depth_m": 6.25,
+              "peak": 0.004823310300707817,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.007578008204291109
+              ],
+              "translations": {
+                "passing": 6,
+                "total": 102,
+                "offsets": [
+                  -101,
+                  -30,
+                  -29,
+                  -28,
+                  -27,
+                  -20
+                ],
+                "peak_locations": [
+                  [
+                    44,
+                    29.25
+                  ],
+                  [
+                    115,
+                    6.25
+                  ]
+                ],
+                "greatest_mass": 0.22771404127524875,
+                "outside_at_least": 0
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1902_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 204,
+                "union": 204,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 2.3283064365386963e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.67910911841318e-08
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 5.88418203051333e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1903": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 6.25888230132432e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1903_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.07610149266110966,
+              "background": 0.0005212947226027609,
+              "above_zero": 66,
+              "quiet_above_zero": 3,
+              "position": 131,
+              "depth_m": 37.75,
+              "peak": 0.00335729424841702,
+              "depth_rows": 8,
+              "connected_share": 0.7868842840837669,
+              "depth_extent": [
+                35.25,
+                38.75
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -14,
+                  -13,
+                  -12,
+                  -11,
+                  -10,
+                  -9,
+                  -8,
+                  -7,
+                  -6,
+                  -5,
+                  -4
+                ],
+                "peak_locations": [
+                  [
+                    131,
+                    37.75
+                  ]
+                ],
+                "greatest_mass": 0.08352723156713182,
+                "outside_at_least": 1
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1903_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 88,
+                "union": 88,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 9.022187441587448e-09
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 9.145462165349727e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1904": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.8318679906315083e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1904_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0003495362398098223,
+              "above_zero": 0,
+              "quiet_above_zero": 4,
+              "position": 104,
+              "depth_m": 8.75,
+              "peak": 0.00016021337069105357,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.11986316747743331,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1904_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 45,
+                "union": 45,
+                "jaccard": 1.0,
+                "r": 0.9999999999999856,
+                "largest_absolute_difference": 1.4551915228366852e-11
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.3528551789931953e-07
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.609823385706477e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.00059841529946425,
+              "background": 0.0,
+              "above_zero": 2,
+              "quiet_above_zero": 0,
+              "position": 124,
+              "depth_m": 1.25,
+              "peak": 0.0034671917092055082,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.010660879812348867,
+                "outside_at_least": 4
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1905": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 4.440892098500626e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1905_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.015242094904351688,
+              "background": 0.06047519298772386,
+              "above_zero": 25,
+              "quiet_above_zero": 40,
+              "position": 114,
+              "depth_m": 36.75,
+              "peak": 0.0030704953242093325,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 11,
+                "total": 102,
+                "offsets": [
+                  -69,
+                  -68,
+                  -67,
+                  -66,
+                  -65,
+                  -64,
+                  -63,
+                  -62,
+                  -61,
+                  -60,
+                  -59
+                ],
+                "peak_locations": [
+                  [
+                    76,
+                    37.75
+                  ]
+                ],
+                "greatest_mass": 0.1688545408542268,
+                "outside_at_least": 67
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1905_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 96,
+                "union": 96,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 2.9103830456733704e-11
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.461012288928032e-08
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.4460654895742664e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.003974903651396744,
+              "above_zero": 0,
+              "quiet_above_zero": 5,
+              "position": 114,
+              "depth_m": 1.25,
+              "peak": 0.0016452952986583114,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.003974903651396744,
+                "outside_at_least": 81
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1906": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 4.524158825347513e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1906_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.002003090448852163,
+              "background": 0.03265517073577939,
+              "above_zero": 5,
+              "quiet_above_zero": 36,
+              "position": 105,
+              "depth_m": 5.25,
+              "peak": 0.0027121161110699177,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.1541385630584955,
+                "outside_at_least": 72
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1906_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 71,
+                "union": 71,
+                "jaccard": 1.0,
+                "r": 0.9999999999999909,
+                "largest_absolute_difference": 9.094947017729282e-13
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 8.352344593731686e-09
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.0103029524088925e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0012740438105538487,
+              "background": 0.0,
+              "above_zero": 1,
+              "quiet_above_zero": 0,
+              "position": 127,
+              "depth_m": 1.25,
+              "peak": 0.0015838391846045852,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.005757473816629499,
+                "outside_at_least": 4
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1907": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 2.220446049250313e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1907_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.023502664460465894,
+              "background": 0.017057038050552364,
+              "above_zero": 24,
+              "quiet_above_zero": 16,
+              "position": 106,
+              "depth_m": 3.75,
+              "peak": 0.002381513360887766,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.1102867831432377,
+                "outside_at_least": 52
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1907_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 56,
+                "union": 56,
+                "jaccard": 1.0,
+                "r": 0.9999999999999991,
+                "largest_absolute_difference": 2.9103830456733704e-11
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.0892108548432589e-08
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.0533240946131173e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1908": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 3.913536161803677e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1908_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.08642355583651806,
+              "above_zero": 0,
+              "quiet_above_zero": 71,
+              "position": 114,
+              "depth_m": 41.75,
+              "peak": 0.0045104436576366425,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 18,
+                "total": 102,
+                "offsets": [
+                  -73,
+                  -72,
+                  -71,
+                  -70,
+                  -69,
+                  -68,
+                  -67,
+                  -31,
+                  -30,
+                  -29,
+                  -28,
+                  -27,
+                  -26,
+                  -25,
+                  -24,
+                  -23,
+                  -22,
+                  -21
+                ],
+                "peak_locations": [
+                  [
+                    68,
+                    36.75
+                  ],
+                  [
+                    114,
+                    41.75
+                  ]
+                ],
+                "greatest_mass": 0.08642355583651806,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1908_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 71,
+                "union": 71,
+                "jaccard": 1.0,
+                "r": 0.9999999999999919,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 7.013150025159121e-07
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.826663820203578e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0005614194669760764,
+              "background": 0.0,
+              "above_zero": 1,
+              "quiet_above_zero": 0,
+              "position": 125,
+              "depth_m": 1.25,
+              "peak": 0.0042904154397547245,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.010121636478288565,
+                "outside_at_least": 5
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1909": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 5.342948306008566e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1909_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.017229028937435942,
+              "background": 0.06720258027780801,
+              "above_zero": 21,
+              "quiet_above_zero": 54,
+              "position": 125,
+              "depth_m": 24.25,
+              "peak": 0.005953255575150251,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 22,
+                "total": 102,
+                "offsets": [
+                  -35,
+                  -34,
+                  -33,
+                  -32,
+                  -31,
+                  -30,
+                  -29,
+                  -28,
+                  -27,
+                  -26,
+                  -25,
+                  -20,
+                  -19,
+                  -18,
+                  -17,
+                  -16,
+                  -15,
+                  -14,
+                  -13,
+                  -12,
+                  -11,
+                  -10
+                ],
+                "peak_locations": [
+                  [
+                    110,
+                    39.75
+                  ],
+                  [
+                    125,
+                    24.25
+                  ]
+                ],
+                "greatest_mass": 0.1476763783430215,
+                "outside_at_least": 39
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1909_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 117,
+                "union": 117,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.382431946694851e-08
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.1962653090336062e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    },
+    "perm1910": {
+      "banks": {
+        "G": {
+          "input_sha256": "72bcb60cab3491b3cd8ee719ec0a445e6e8940d7f60b588f32e6ae0fb504c009",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 2.0,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 3.469446951953614e-18,
+            "max_direct_look_error": 2.587742352694571e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.997053409327893,
+            "cluster_mean_coherence": 0.9973394570675245
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 5.162537064506978e-15,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1910_P10",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 0,
+                "union": 0,
+                "jaccard": null,
+                "r": null,
+                "largest_absolute_difference": 0.0
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 0.0
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.0016719416998967063,
+              "background": 0.07533507445987198,
+              "above_zero": 4,
+              "quiet_above_zero": 68,
+              "position": 117,
+              "depth_m": 29.25,
+              "peak": 0.0023896945640444756,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                2.1099211153341457e-05
+              ],
+              "translations": {
+                "passing": 12,
+                "total": 102,
+                "offsets": [
+                  -67,
+                  -66,
+                  -65,
+                  -64,
+                  -63,
+                  -62,
+                  -61,
+                  -60,
+                  -47,
+                  -46,
+                  -45,
+                  -44
+                ],
+                "peak_locations": [
+                  [
+                    78,
+                    6.25
+                  ],
+                  [
+                    91,
+                    6.25
+                  ]
+                ],
+                "greatest_mass": 0.2023188719576865,
+                "outside_at_least": 72
+              },
+              "comparison": {
+                "source": "esiti/griglia_controlli.npz",
+                "member": "G_1910_P5",
+                "cells": 5586,
+                "changed_support": 0,
+                "shared_positive": 98,
+                "union": 98,
+                "jaccard": 1.0,
+                "r": 1.0,
+                "largest_absolute_difference": 1.1641532182693481e-10
+              },
+              "translation_comparison": {
+                "rows": 102,
+                "disagree": 0,
+                "max_abs_mass_change": 1.58470356836915e-08
+              }
+            }
+          }
+        },
+        "F": {
+          "input_sha256": "71cb0324cf92ea294772406d2e217d01f4415ab1a5d0c3c59b0285ded26619da",
+          "direct_grid": {
+            "context_px": 0.0001,
+            "core_px": 0.0001,
+            "gap_Hz": 88.57,
+            "bins": 850,
+            "pairs": 1701,
+            "grid_checks": 704,
+            "grid_disagreements": 0,
+            "grid_max_error_px": 2.7755575615628914e-17,
+            "max_direct_look_error": 2.6006347085020957e-15,
+            "context_disagreements": 0,
+            "mean_coherence": 0.8825799888216244,
+            "cluster_mean_coherence": 0.9015988595598823
+          },
+          "step_s": 0.00020497233052940857,
+          "max_direct_fit_error": 1.2670420268534599e-14,
+          "gates": {
+            "10": {
+              "passes": false,
+              "mass": 0.0,
+              "background": 0.0,
+              "above_zero": 0,
+              "quiet_above_zero": 0,
+              "position": null,
+              "depth_m": null,
+              "peak": 0.0,
+              "depth_rows": 0,
+              "connected_share": 0.0,
+              "depth_extent": null,
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.0,
+                "outside_at_least": 81
+              }
+            },
+            "5": {
+              "passes": false,
+              "mass": 0.006085305656597484,
+              "background": 0.0,
+              "above_zero": 5,
+              "quiet_above_zero": 0,
+              "position": 133,
+              "depth_m": 1.25,
+              "peak": 0.0020959468092769384,
+              "depth_rows": 1,
+              "connected_share": 1.0,
+              "depth_extent": [
+                1.25,
+                1.25
+              ],
+              "levels": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "translations": {
+                "passing": 0,
+                "total": 102,
+                "offsets": [],
+                "peak_locations": [],
+                "greatest_mass": 0.006085305656597484,
+                "outside_at_least": 0
+              }
+            }
+          }
+        }
+      },
+      "precision_effect": {}
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+ "files": {
+  "preprint": {
+   "source": "https://arxiv.org/pdf/2208.00811v1",
+   "sha256": "906b9c64e2537a24d8e473a9dbce00c2a866a8e4dd98d6e6042cd0575c53d35c",
+   "pages": 37,
+   "checked_pages": [
+    5,
+    11,
+    29
+   ]
+  },
+  "journal": {
+   "source": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872",
+   "sha256": "29d7be57ed9522e916ca347724f1f427e74a63a8eb349d8016dd384e7977c79d",
+   "pages": 46,
+   "checked_pages": [
+    6,
+    16,
+    21,
+    38
+   ]
+  },
+  "revised": {
+   "source": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231-v2.pdf",
+   "sha256": "e987c54facf2f04826b9dfe6b24813a990416399d025c07f29b567a4f98e21c0",
+   "pages": 44,
+   "checked_pages": [
+    6,
+    15,
+    21,
+    36
+   ]
+  },
+  "building": {
+   "source": "https://strathprints.strath.ac.uk/82820/1/Fiscante_etal_IGARSS_2022_Towards_3D_synthetic_aperture_radar_echography.pdf",
+   "sha256": "ccd79fc8bfc7e97735597c9d21e8baada7daa92b399c232fd076c08eb0ead740",
+   "pages": 4,
+   "checked_pages": [
+    2
+   ]
+  },
+  "handbook": {
+   "source": "https://www.asi.it/wp-content/uploads/2021/02/CSG-Mission-and-Products-Description_issue-A-1.pdf",
+   "sha256": "f1cd28ec8f68112e9eb72cb599bd2edb322d715e35fa3e35d6d1336842606ca2",
+   "pages": 217,
+   "checked_pages": [
+    20,
+    64
+   ]
+  }
+ },
+ "readings": {
+  "azimuth_and_range": {
+   "source": "building",
+   "listed_m": 0.8,
+   "calculated_half_aperture_azimuth_m": 1.6,
+   "band_kHz": 24,
+   "description": "The building paper reports a synthesized band. It gives about 1000 overlapping views and half the azimuth band."
+  },
+  "handbook": {
+   "mode": "Spotlight-2C",
+   "nominal_resolution_m": [
+    0.8,
+    0.8
+   ],
+   "also_using_001_to_049": [
+    "2A",
+    "2B"
+   ],
+   "implication": "A beam number in this interval does not establish 2C by itself. The building experiment does not identify a pass over Khufu."
+  },
+  "preprint": {
+   "mode_table": "Stripmap",
+   "chirp_MHz": 250,
+   "duration_s": 5,
+   "depth_example": 3.7142857142857144
+  },
+  "both_journal_pdfs": {
+   "mode_table": "Spotlight",
+   "chirp_MHz": 400,
+   "duration_s": 15,
+   "bandwidth_kHz": 22,
+   "depth_example": 0.9285714285714286,
+   "claimed_spatial_m_per_pixel": 1.0,
+   "manual_scale": "Pyramid base for the measured drawing"
+  },
+  "timing": {
+   "rate_Hz": 2000,
+   "interval_ms": 0.23,
+   "interval_implied_ms": 0.5,
+   "rate_implied_Hz": 4347.826086956522
+  }
+ },
+ "status": "https://www.mdpi.com/2072-4292/18/16/2679",
+ "conclusion": "The half-aperture explanation has a published precedent along azimuth. A vertical point response or a documented grid export would test the depth axis.",
+ "limits": [
+  "Timing values disagree for a single periodic stream. A synthesized bandwidth is a separate quantity.",
+  "Nominal resolution and digital grid spacing are distinct. A later resampling step could set a different spacing.",
+  "Both complete journal PDFs inspected here give the revised numerical example. Stripmap and the 3.71 m example were verified in the preprint."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "plan": "c4233c182149e9d379ecdd4670d50dbbe9ad0e2f94752a09a8af1d958f31ee01",
+  "targets": "45cf00c5c66c6505013c46c62c6ecb1375c3ccc7fcb8e96f682e6b278579574f",
+  "locations": 80,
+  "buildings": 53,
+  "radius_m": 16.0,
+  "subsets": {
+    "all": {
+      "n": 80,
+      "buildings": 53
+    },
+    "alone": {
+      "n": 27,
+      "buildings": 27
+    },
+    "near_any": {
+      "n": 53,
+      "buildings": 26
+    },
+    "only_own_building": {
+      "n": 33,
+      "buildings": 29
+    },
+    "near_other_building": {
+      "n": 47,
+      "buildings": 24
+    },
+    "both_controls_clear": {
+      "n": 3,
+      "buildings": 2
+    }
+  },
+  "orders_hash": "cb06b2490cd3063f28ab5759fb6908a8b6f46f62c319a81bf2d7272758f2ddf5",
+  "thinned": {
+    "16": {
+      "hash": "ae0626f16ce87285e2a4841471d90177881d7759b4c32041b36aa6166ca65ce3",
+      "number": 2048,
+      "distinct": 2041,
+      "sizes": {
+        "defined": 2048,
+        "values_10_50_90": [
+          38.0,
+          39.0,
+          40.0
+        ],
+        "positive": 2048,
+        "negative": 0,
+        "zero": 0
+      }
+    },
+    "32": {
+      "hash": "a9f249db73a40521b64a2b9bcd60abbf8d514c60c2d5ac791dca9a5633a1fab7",
+      "number": 2048,
+      "distinct": 2044,
+      "sizes": {
+        "defined": 2048,
+        "values_10_50_90": [
+          16.0,
+          18.0,
+          20.0
+        ],
+        "positive": 2048,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  "conventions": [
+    "One list of permutations for both separation limits and both forecasts.",
+    "Height is the Copernicus surface model without the geoid correction.",
+    "Use one observation per building in each thinned set. No area or radar adjustment in thinning.",
+    "Shifts are predictions of the same labels. Use the central coordinates to detrend each.",
+    "Panel count is not an independent sample size or a confidence level."
+  ]
+}
