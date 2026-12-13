@@ -1,5 +1,5 @@
-"""Repeat the Figure 24 comparison using either of two published ZIPs.
-Read no executable content from those archives. See package24.json for the pins.
+"""Repeat the Figure 24 comparison using any of four checked ZIPs.
+Read no executable content from those archives. See package24.json and the single note update below.
 """
 from __future__ import annotations
 import argparse
@@ -13,6 +13,9 @@ from paired_outlines import check as outlines
 def checked_package(file):
     # a revised note changed the container digest. Check each member before numerical input.
     expected=json.loads((HERE/'package24.json').read_text())
+    # the December 13 revision changes only the note. Leave the earlier frozen manifest intact.
+    expected['archives']['abcf90a7707b5466feec92b41b6d79915241c864528590aae74746bf1347c730']='7762795320455ffdfb680b4893314e206830383c3d8ed614f654d36d8c43e4d3'
+    expected['archives']['8effe086b5bcc13fa42443be41430be321a285afcede815a9f0c0e6eadeb722d']='2bbe494055850d5622c9da49fd22654810cd4642fdf8d1f0209eb10271df4e71'
     rev=digest(file)
     if rev not in expected['archives']:
         raise ValueError('New revision. Audit member digests before use.')
@@ -63,4 +66,5 @@ if __name__=='__main__':
     p.add_argument('--journal',required=True,type=Path)
     a=p.parse_args()
     reproduce(a.package,a.journal)
+
 

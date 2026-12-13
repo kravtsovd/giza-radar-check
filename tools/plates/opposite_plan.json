@@ -1,0 +1,88 @@
+{
+  "title": "Do opposite profiles in the Khafre interview put the same pattern at the same northing?",
+  "design": "Exploratory print check after viewing. A similar appearance need not mean matched locations. This deliberately tests a stronger spatial reading.",
+  "sources": [
+    {
+      "name": "east",
+      "link": "https://www.flickr.com/photos/manu_seyfzadeh/55674025048/",
+      "file": "55674025048.image",
+      "size": [
+        1024,
+        410
+      ],
+      "sha256": "656e8df45a5faee73a011d3e2c67fd8a4715d239bd0603f05cb893dfa5b04039",
+      "plot": [
+        32,
+        47,
+        953,
+        381
+      ],
+      "top": 0.3569,
+      "P": 8,
+      "order": "SE to NE"
+    },
+    {
+      "name": "west",
+      "link": "https://www.flickr.com/photos/manu_seyfzadeh/55674022583/",
+      "file": "55674022583.image",
+      "size": [
+        1024,
+        410
+      ],
+      "sha256": "33b82ff89a1c4171d5fe83a646bdd9362f2f28df3ccde770f658266879024872",
+      "plot": [
+        32,
+        49,
+        942,
+        380
+      ],
+      "top": 0.4368,
+      "P": 7,
+      "order": "north to south"
+    },
+    {
+      "name": "east screen",
+      "link": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=4848s",
+      "file": "004848.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "6b3a789717ac9420efd48d99f30c24786d7838aeec25150a62cc3aa2c1b60055",
+      "plot": [
+        138,
+        299,
+        1518,
+        798
+      ],
+      "top": 0.3569,
+      "P": 8,
+      "order": "SE to NE"
+    },
+    {
+      "name": "west screen",
+      "link": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=4912s",
+      "file": "004912.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "4d492b1de8d7e9bb8eb8836dfadc4d7ae28fb63648c1dbe8f0515809de6ca65e",
+      "plot": [
+        57,
+        287,
+        1546,
+        826
+      ],
+      "top": 0.4368,
+      "P": 7,
+      "order": "north to south"
+    }
+  ],
+  "testimony": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=4861s",
+  "settings": "X33, K=295, W=175, b/a>0.1, 217 positions approx one metre, adjusted R squared, nominal 0-50 metres. Separate color ranges. East P8, west P7. No common absolute cutoff.",
+  "read": "Axes located by the dark rectangle. For each P0..216 take the median central three RGB columns. Invert magma with nearest RGB, reject near grey (span<5) and dark (max<=12). Interpolate to centers from 0.125 to 49.875 m by 0.25 m. Compare the same plate in the video as a positive control. One acquisition may yield both sides. Do not call reprints new data.",
+  "primary": "Use the two photo uploads. Compare east to horizontally reversed west at equal nominal depth, south to north. Remove mean within each depth. Compute cosine over pixels between 5 and 30 m. Rank against 216 nonzero circular shifts. Also compare at each position the mean score across that band and after 5 m horizontal Gaussian smoothing. Controls describe placement only.",
+  "diagnostic": "Non-reversed screen order, ranks, raw cosine, horizontal shifts of up to three positions counted together, position-smoothing widths 0,2,5 positions and bands 0-50,0-10,10-30,20-40,30-50. Identify if the two directions separate. Check whether visible horizontal support, widths near 20-25 m and maxima are stable across floors 6,12,18,24 and independent frame reads. Robustness under one pixel translation either way.",
+  "limit": "Neither proximity nor disagreement is a direct test of shaft diameter or 648 m. The panels stop at 50 nominal metres. The drawings have no registered pillar coordinates. A physical match would require a defined plane at each side, matching filters and independent geometry."
+}

@@ -55,6 +55,1051 @@
   },
   "tests": [
     {
+      "id": "khufu-connector",
+      "group": "plates",
+      "stage_ids": [
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "replication",
+      "title": "How high is the south connector in the authors' own model?",
+      "ru_title": "На какой высоте в модели авторов проходит южная перемычка?",
+      "metric": "55 m vs about 90 m",
+      "ru_metric": "55 м против примерно 90 м",
+      "claim": "Section 5.5 puts connector 3 at about 90 m. We use the base plane as zero and a 230.4 m side.",
+      "ru_claim": "В разделе 5.5 перемычка 3 находится на высоте около 90 м. За ноль принята плоскость основания со стороной 230,4 м.",
+      "result": "We used 30 views from above and below and checked 27 more from the side. The center is 54.8 m above the base. The top edge is 59.3 m. The stills alone put it at 59.2 m.",
+      "ru_result": "По 30 ракурсам сверху и снизу центр перемычки находится на высоте 54,8 м, верхний край на 59,3 м. Проверены ещё 27 видов сбоку. По рисункам статьи верхний край на высоте 59,2 м.",
+      "decision": "The illustrations agree with each other. With this height origin they conflict with the text. The drawings share one model. A radar measurement of the height is still missing.",
+      "ru_decision": "Изображения одной модели согласуются друг с другом. При отсчёте от основания они расходятся с текстом. Высоту по радару ещё предстоит проверить.",
+      "next_test": "Identify the height origin and supply the underlying section with calibrated axes.",
+      "ru_next_test": "Уточнить ноль высот и получить исходное сечение с масштабом по обеим осям.",
+      "receipts": [
+        "tools/plates/khufu_metric.json",
+        "tools/plates/khufu_read.json",
+        "data/evidence/plates/khufu_stills.json",
+        "tools/plates/khufu_frames.py",
+        "tools/plates/base_seeds.json",
+        "tools/plates/khufu_camera.py",
+        "tools/plates/khufu_side.py",
+        "tools/plates/khufu_stills.py"
+      ],
+      "sources": [
+        "https://www.harmonicsar.com/The_Great_Pyramid.html",
+        "https://www.mdpi.com/2072-4292/14/20/5231",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7673972524",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7674172112"
+      ]
+    },
+    {
+      "id": "khufu-stairs",
+      "group": "plates",
+      "stage_ids": [
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "replication",
+      "title": "Can a 42 degree incline fit the drawn stairways?",
+      "ru_title": "Соответствует ли наклон 42° лестницам на рисунках?",
+      "metric": "19.5° and 19.3°",
+      "ru_metric": "19,5° и 19,3°",
+      "claim": "Section 5.4 describes ramps 1 and 2 rising about 42 degrees. Compare the full rise and the straight underside separately.",
+      "ru_claim": "В разделе 5.4 для подъёмов 1 и 2 указано около 42°. Проверяем весь подъём и прямую нижнюю грань отдельно.",
+      "result": "Both flights have six steps reaching about 59 m. They span 165 and 168 m in plan. At 42 degrees the required rises would be 149 and 151 m. The estimated apex is at 145 m.",
+      "ru_result": "Обе лестницы имеют шесть ступеней и поднимаются примерно на 59 м. Их проекции на основание тянутся на 165 и 168 м. Для 42° нужен подъём на 149 и 151 м. Вершина модели на 145 м.",
+      "decision": "The lower edges give 17.4 and 19.1 degrees. A separate reading of the stills gives 16.5 and 18.7. Changing the overall scale preserves both angles.",
+      "ru_decision": "У нижних граней получились углы 17,4° и 19,1°. По рисункам статьи отдельно вышло 16,5° и 18,7°. Изменение общего масштаба углы сохраняет.",
+      "next_test": "Compare corresponding endpoints in the raw sections. The stair widths were poorly constrained.",
+      "ru_next_test": "Сравнить те же концы отрезков на исходных сечениях. Ширина ступеней определилась плохо.",
+      "receipts": [
+        "tools/plates/khufu_read.json",
+        "tools/plates/khufu_metric.json",
+        "tools/plates/khufu_stairs.py",
+        "tools/plates/khufu_stills.py",
+        "data/evidence/plates/khufu_stills.json"
+      ],
+      "sources": [
+        "https://arxiv.org/html/2208.00811v1#S7.SS2",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7674036073",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7674172112"
+      ]
+    },
+    {
+      "id": "khufu-lengths",
+      "group": "plates",
+      "stage_ids": [
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Do the 40 printed dimensions match the rotation?",
+      "ru_title": "Совпадают ли 40 размеров в статье с моделью из ролика?",
+      "metric": "21 of 22 within tolerance",
+      "ru_metric": "21 из 22 в допуске",
+      "claim": "We fixed the movie estimates before opening a separate transcription of figures 57 to 59. They include surrounding material. We had seen related material earlier.",
+      "ru_claim": "Оценки по фильму зафиксировали до сверки с отдельной расшифровкой рисунков 57-59. Размеры включают окружающий материал. Часть связанных публикаций мы видели раньше.",
+      "result": "Of 40 labels, 22 have clear paired endpoints and sufficient views. The test allowed 3 m or 10%, whichever was larger. Only 17 matched within 10% alone. At 5% the count falls to eight.",
+      "ru_result": "У 22 из 40 размеров можно сопоставить концы отрезков на разных видах. Допуск равен большему из 3 м и 10%. При допуске 10% совпали 17 размеров, при 5% только восемь.",
+      "decision": "The movie gave smaller values in 21 of 22 comparisons. The 113 m span against 126 m misses by just over 10%. A different camera center passes. Leave 18 ambiguous labels open.",
+      "ru_decision": "В 21 из 22 сравнений оценка по ролику меньше. Для пролёта 113 м против 126 м расхождение чуть больше 10%. При другом центре проекции он проходит. Ещё 18 размеров остаются открытыми.",
+      "next_test": "Check for the original drawing file or export with units. Printed decimals do not certify precision.",
+      "ru_next_test": "Нужна исходная модель с единицами длины. Количество цифр после запятой не определяет точность.",
+      "receipts": [
+        "tools/plates/khufu_read.json",
+        "tools/plates/khufu_metric.json",
+        "tools/plates/khufu_read.py",
+        "tools/plates/khufu_metric.py",
+        "tools/plates/khufu_views.py",
+        "tools/plates/khufu_parts.py",
+        "tools/plates/khufu_check.py"
+      ],
+      "sources": [
+        "https://arxiv.org/html/2208.00811v1#S7.SS17",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7673972524",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7674036073"
+      ]
+    },
+    {
+      "id": "khufu-width",
+      "group": "plates",
+      "stage_ids": [
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Would the illustrated connector fit inside the frame at 90 m?",
+      "ru_title": "Поместится ли показанная перемычка на высоте 90 м?",
+      "metric": "89 m available for 126 m",
+      "ru_metric": "89 м для пролёта 126 м",
+      "claim": "The argument assumes the east-west direction in figure 57 and a horizontal connector inside the straight pyramid frame.",
+      "ru_claim": "Расчёт предполагает, что горизонтальная перемычка расположена внутри каркаса и идёт с востока на запад, как на рисунке 57.",
+      "result": "For the straight frame the width at height z is 230.4 × (1 − z / 146.6) m. At 90 m that leaves 88.95 m. The 126.086 m transverse span fits only at or below 66.37 m.",
+      "ru_result": "У каркаса с прямыми рёбрами ширина на высоте z равна 230,4 × (1 − z / 146,6) м. На 90 м остаётся 88,95 м. Пролёт 126,086 м помещается только до высоты 66,37 м.",
+      "decision": "Even at 81 m the width is 103.1 m. Reducing the length by 10% still requires 113.5 m. A different frame or height origin needs separate coordinates.",
+      "ru_decision": "Даже на высоте 81 м ширина составляет 103,1 м. Если укоротить перемычку на 10%, ей всё равно нужно 113,5 м. Для другой формы или точки отсчёта нужны координаты.",
+      "next_test": "Locate both ends and the four corners of the base in the same coordinate system.",
+      "ru_next_test": "Получить координаты обоих концов перемычки и четырёх углов основания в одной системе.",
+      "receipts": [
+        "tools/plates/khufu_read.py",
+        "tools/plates/khufu_read.json"
+      ],
+      "sources": [
+        "https://arxiv.org/html/2208.00811v1/Figures/Cad_con_Misure_6.jpeg",
+        "https://www.mdpi.com/2072-4292/14/20/5231",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7674036073"
+      ]
+    },
+    {
+      "id": "khufu-comb",
+      "group": "plates",
+      "stage_ids": [
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "replication",
+      "title": "Which parts can be measured from opposite sides?",
+      "ru_title": "Какие детали видны с противоположных сторон?",
+      "metric": "6 front teeth and 5 rear",
+      "ru_metric": "6 зубцов спереди и 5 сзади",
+      "claim": "The overhead drawing hides parts of the second row. Compare outer tips and clear gaps separately from hidden joints.",
+      "ru_claim": "На виде сверху второй ряд частично скрыт. Раздельно проверяем внешние концы и просветы между зубцами. Места соединений видны хуже.",
+      "result": "The center gap is 31.6 m against 33.4 m in print. The long lower bar measures 277.4 m against 288.1 m. The green block is 54.1 by 21.5 by 8.6 m against 56.8 by 22.9 by 9.4 m.",
+      "ru_result": "Центральный просвет составил 31,6 м против 33,4 м на схеме. Нижняя перекладина имеет длину 277,4 м против 288,1 м. Зелёный блок имеет размеры 54,1 × 21,5 × 8,6 м против 56,8 × 22,9 × 9,4 м.",
+      "decision": "The two staggered rows span 57.8 m from front to back. The bar with the teeth and the other long bar have separate centers 47.5 m apart.",
+      "ru_decision": "От передних до задних концов двух рядов 57,8 м. Расстояние между осями гребёнки и отдельной длинной перекладины 47,5 м.",
+      "next_test": "Compare an original radar slice through each row, with one common scale and origin.",
+      "ru_next_test": "Сопоставить радарные срезы через оба ряда с общим масштабом и началом координат.",
+      "receipts": [
+        "tools/plates/khufu_metric.json",
+        "tools/plates/khufu_hull.py",
+        "tools/plates/khufu_axis.py",
+        "tools/plates/khufu_parts.py",
+        "tools/plates/khufu_check.py"
+      ],
+      "sources": [
+        "https://www.harmonicsar.com/The_Great_Pyramid.html",
+        "https://arxiv.org/html/2208.00811v1/Figures/Cad_con_Misure_3.jpeg",
+        "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7674036073"
+      ]
+    },
+    {
+      "id": "sound-resize",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "exploratory",
+      "title": "How many values explain the entire audio file?",
+      "ru_title": "Сколько чисел нужно, чтобы воспроизвести весь звук?",
+      "metric": "30,000 of 30,000 samples",
+      "ru_metric": "30 000 из 30 000 отсчётов",
+      "claim": "The largest tone makes 327 cycles in the block. Its physical frequency depends on the time the original block took.",
+      "ru_claim": "Главный тон делает 327 циклов за блок. Его физическая частота зависит от исходной длительности блока.",
+      "result": "We fit 1,189 values, expanded them to 10,000 with a cubic curve and rounded once. Repeating the block three times gives the exact file samples. A second calculation agrees.",
+      "ru_result": "Мы подобрали 1 189 чисел, растянули ряд до 10 000 кубической кривой и округлили. Три повтора дают исходную запись с точностью до каждого отсчёта. Второй расчёт дал тот же результат.",
+      "decision": "At one second the tone means 327 Hz. At playback speed it means 38.88 Hz. Both fit the same samples. Other export methods may also fit.",
+      "ru_decision": "При длительности в секунду это 327 Гц. На скорости проигрывания это 38,88 Гц. Оба варианта совместимы с записью. Возможны и другие способы её получения.",
+      "next_test": "Obtain the original time step and the rule that sets playback speed.",
+      "ru_next_test": "Узнать исходный шаг времени и способ выбора скорости воспроизведения.",
+      "receipts": [
+        "data/evidence/clock/resize.json",
+        "tools/clock/sound_resize.py",
+        "data/evidence/clock/sound_grid.json",
+        "tools/clock/sound_grid.py"
+      ],
+      "sources": [
+        "https://www.harmonicsar.com/HarmonicSAR/Sound_1.wav",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7672490931"
+      ]
+    },
+    {
+      "id": "sound-date",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "replication",
+      "title": "When did the author link the recording to Khafre?",
+      "ru_title": "Когда автор связал эту запись с Хефреном?",
+      "metric": "27 July 2024",
+      "ru_metric": "27 июля 2024",
+      "claim": "Can the two September and October 2024 radar passes identify the source of this sound?",
+      "ru_claim": "Могли ли проходы сентября и октября 2024 года быть источником этой записи?",
+      "result": "The author's announcement links to the sound. The public file today and a copy from 5 April 2025 have the same 60,044 bytes. The server reports a July 2024 change time.",
+      "ru_result": "Ссылка из сообщения автора ведёт на звуковой файл. Нынешние 60 044 байта совпали с копией от 5 апреля 2025 года. Сервер указывает дату изменения в июле 2024 года.",
+      "decision": "The announcement predates both passes. We can test repeatability on those dates. We could not check the July bytes or identify the original acquisition.",
+      "ru_decision": "Публикация предшествует обоим проходам. На них можно проверить повторяемость. Сверить байты за июль и определить исходный снимок пока не удалось.",
+      "next_test": "Match an acquisition ID and an export log to the recording.",
+      "ru_next_test": "Сопоставить номер съёмки и журнал экспорта с записью.",
+      "receipts": [
+        "data/evidence/clock/sound_provenance.json",
+        "tools/clock/sound_provenance.py"
+      ],
+      "sources": [
+        "https://www.linkedin.com/posts/filippo-biondi-ph-d-52254b40_harmonicsar-activity-7223040678295945216-4C5f",
+        "https://www.harmonicsar.com/HarmonicSAR/Sound_1.wav",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7673423883"
+      ]
+    },
+    {
+      "id": "sound-spacing",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "registered-follow-up",
+      "title": "Do the other tones point to a 4.32 Hz spacing?",
+      "ru_title": "Выделяют ли остальные тоны шаг 4,32 Гц?",
+      "metric": "13th, then 274th of 1,001",
+      "ru_metric": "13-е, затем 274-е место из 1 001",
+      "claim": "We compared 20 multiples for each proposed spacing. We then dropped the third and ninth multiples from each set. Both were near peaks already seen.",
+      "ru_claim": "Для каждого шага мы сравнили 20 кратных частот. Затем убрали из всех наборов третью и девятую. Обе были близки к уже замеченным пикам.",
+      "result": "On playback the strongest tone is very close to nine times 4.32 Hz. It explains 4.01% of the variation. The 4.32 Hz tone explains 0.19%.",
+      "ru_result": "На записи главный тон почти точно равен девяти частотам по 4,32 Гц. Он объясняет 4,01% разброса. На саму частоту 4,32 Гц приходится 0,19%.",
+      "decision": "The remaining tones give little preference to 4.32. The rank describes one 8.41 second recording. It gives no probability of an underground signal.",
+      "ru_decision": "Оставшиеся тоны слабо выделяют шаг 4,32. Ранг описывает один отрезок длиной 8,41 секунды. Вероятность подземного источника из него не следует.",
+      "next_test": "Compare another recording with a known sample clock and the same frozen test.",
+      "ru_next_test": "Повторить тот же тест на другой записи с известным шагом времени.",
+      "receipts": [
+        "data/evidence/clock/sound_audit.json",
+        "tools/clock/sound.py",
+        "tools/clock/sound_plan.txt"
+      ],
+      "sources": [
+        "https://www.harmonicsar.com/HarmonicSAR/Sound_1.wav",
+        "https://www.youtube.com/watch?v=iYaH7cHli-c&t=1169s",
+        "canini",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7672320944"
+      ]
+    },
+    {
+      "id": "sound-pairs",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "scene_set": "capella",
+      "design": "registered-follow-up",
+      "title": "Did any sound frequency stand out twice at the same place?",
+      "ru_title": "Выделилась ли одна частота дважды в одной точке?",
+      "metric": "2 single hits, 0 of 40 pairs",
+      "ru_metric": "2 отдельных попадания, 0 из 40 пар",
+      "claim": "We tested five exact frequencies at eight fixed sites on two dates. This comparison uses surface positions. It does not measure chamber height.",
+      "ru_claim": "Проверили пять точных частот в восьми заданных точках на двух датах. Сравнение по координатам на поверхности не измеряет высоту камеры.",
+      "result": "At the King's plan position, 4.32 Hz beat 31 of 32 neighbors in September and two in October. A second site at 12.96 Hz passed only in October.",
+      "ru_result": "В плане над Камерой царя частота 4,32 Гц опередила 31 из 32 соседей в сентябре и двоих в октябре. Во второй точке 12,96 Гц прошли только в октябре.",
+      "decision": "The same spatial rule missed every added motion of 100 micrometers at both brightness levels. The first test cannot exclude a tone.",
+      "ru_decision": "Тот же критерий по соседям пропустил каждое заданное движение в 100 мкм при обоих уровнях яркости. Первый тест не позволяет исключить тон.",
+      "next_test": "Compare each site to its own nearby frequencies before comparing sites.",
+      "ru_next_test": "Сначала сравнить каждую точку с её соседними частотами, затем сопоставить точки.",
+      "receipts": [
+        "data/evidence/clock/sound_radar.json",
+        "tools/clock/sound_radar.py",
+        "tools/clock/sound_plan.txt",
+        "tools/clock/motion-plan.json"
+      ],
+      "sources": [
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7673542660"
+      ]
+    },
+    {
+      "id": "sound-local",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "scene_set": "capella",
+      "design": "registered-follow-up",
+      "title": "What changed when we adjusted for local noise?",
+      "ru_title": "Что изменилось после поправки на местный шум?",
+      "metric": "40 of 40 planted, 0 observed",
+      "ru_metric": "40 из 40 заданных, 0 в наблюдениях",
+      "claim": "Can this change restore sensitivity while leaving a stationary addition quiet?",
+      "ru_claim": "Можно ли вернуть чувствительность и исключить срабатывания на неподвижной добавке?",
+      "result": "We scaled each site by its median response at 16 nearby frequencies. The same moving point at 100 micrometers passed every pair at both strengths. At one micrometer it passed none.",
+      "ru_result": "В каждой точке разделили отклик на медиану 16 соседних частот. При 100 мкм одна движущаяся точка прошла все пары при обоих уровнях яркости. При 1 мкм не прошла ни одна.",
+      "decision": "Stationary additions gave zero repeats. With no additions there were zero repeats. This follow-up used the same two recordings and a fixed motion phase.",
+      "ru_decision": "Для неподвижной добавки повторов не было. В исходных записях повторов тоже нет. Здесь те же две съёмки и заданная фаза движения.",
+      "next_test": "Vary motion phase, brightness and the echo reaching the neighboring cells.",
+      "ru_next_test": "Проверить разные фазы, яркость и попадание отражения в соседние ячейки.",
+      "receipts": [
+        "data/evidence/clock/sound_local.json",
+        "tools/clock/sound_local.py",
+        "tools/clock/sound_recheck.txt"
+      ],
+      "sources": [
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7673581396"
+      ]
+    },
+    {
+      "id": "sound-spread",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "focus",
+        "track",
+        "validate"
+      ],
+      "scene_set": "capella",
+      "design": "registered-follow-up",
+      "title": "How strong must the moving point be?",
+      "ru_title": "Насколько сильным должно быть отражение движущейся точки?",
+      "metric": "6.6% to 98.1% recovered",
+      "ru_metric": "Нашли от 6,6% до 98,1%",
+      "claim": "Each added point can affect the 32 neighbors. We included that spread and tested 64 phase combinations per date over five frequencies.",
+      "ru_claim": "Каждая добавленная точка может влиять на 32 соседей. Учли это и проверили 64 сочетания фаз на дату для пяти частот.",
+      "result": "For 100 micrometers we recovered 6.6% at one tenth of the usual echo amplitude. At the median we recovered 95%. At ten times the median we recovered 98.1%.",
+      "ru_result": "При движении на 100 мкм и амплитуде в десятую часть медианы нашли 6,6% случаев. При медианной амплитуде нашли 95%. При десятикратной нашли 98,1%.",
+      "decision": "At the median strength 50 micrometers passed the 80% mark overall. At 4.32 Hz alone it took 100. The result applies to one ideal surface point.",
+      "ru_decision": "При медианной силе отражения для порога 80% в среднем хватило 50 мкм. Для 4,32 Гц потребовалось 100 мкм. Речь об идеальной точке на поверхности.",
+      "next_test": "Measure the true surface motion and echo strength with a synchronized instrument.",
+      "ru_next_test": "Одновременно измерить движение поверхности и силу отражения.",
+      "receipts": [
+        "data/evidence/clock/sound_spread.json",
+        "data/evidence/clock/sound_curve.json",
+        "data/evidence/clock/sound_checked.json",
+        "tools/clock/sound_curve.py",
+        "tools/clock/sound_footprint.py",
+        "tools/clock/sound_spread.py",
+        "tools/clock/sound_spread_check.py",
+        "tools/clock/sound_curve_plan.txt"
+      ],
+      "sources": [
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7674226379"
+      ]
+    },
+    {
+      "id": "sound-early",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "focus",
+        "track",
+        "validate"
+      ],
+      "scene_set": "umbra2",
+      "design": "registered-follow-up",
+      "title": "Did the two earlier passes find the same tones?",
+      "ru_title": "Нашли ли те же тоны в двух более ранних проходах?",
+      "metric": "0 of 40 repeats",
+      "ru_metric": "0 из 40 повторов",
+      "claim": "We used 6,920 and 6,616 pulses. We repeated the five frequency tests at the same eight map positions with two ways of comparing neighbors.",
+      "ru_claim": "Использовали 6 920 и 6 616 импульсов. В тех же восьми точках карты проверили пять частот двумя способами сравнения с соседями.",
+      "result": "The February 2023 passes lasted 1.26 and 1.17 seconds. None of the 80 original cases passed. A separate calculation checked 400 rankings, including the 80 original cases.",
+      "ru_result": "Проходы февраля 2023 года длились 1,26 и 1,17 секунды. Ни один из 80 исходных случаев не прошёл. Отдельный расчёт проверил 400 рангов, включая 80 исходных.",
+      "decision": "For 100 micrometers a typical added point passed only 3 of 40 pairs. A point ten times stronger in amplitude passed 39. Short passes miss many plausible signals.",
+      "ru_decision": "При 100 мкм добавка с типичной амплитудой прошла лишь 3 из 40 пар. При десятикратной амплитуде прошли 39. Короткие проходы часто пропускают сигнал.",
+      "next_test": "Test a longer record taken before the announcement with measured motion.",
+      "ru_next_test": "Проверить более длинную запись до публикации с независимым измерением движения.",
+      "receipts": [
+        "data/evidence/clock/sound_umbra.json",
+        "data/evidence/clock/sound_umbra_check.json",
+        "tools/clock/sound_umbra.py",
+        "tools/clock/sound_umbra_check.py",
+        "tools/clock/sound_umbra.txt"
+      ],
+      "sources": [
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7674257489",
+        "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7674321590"
+      ]
+    },
+    {
+      "id": "khafre-sides",
+      "group": "khafre",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "exploratory",
+      "title": "Do the east and west plots agree at the same depths?",
+      "ru_title": "Совпадают ли восточный и западный разрезы по глубине?",
+      "metric": "+0.294 across, -0.018 within",
+      "ru_metric": "+0,294 вдоль сторон, -0,018 по слоям",
+      "claim": "The two images resemble each other. Does the match depend on placing their bright streaks at the same depth?",
+      "ru_claim": "Два изображения похожи. Нужно ли для этого, чтобы яркие полосы совпали по глубине?",
+      "result": "Reading both sides from south to north gives a correlation of +0.294 after averaging over the 5 to 30 m labels. Only five of 216 other shifts did as well.",
+      "ru_result": "С юга на север после усреднения по отметкам от 5 до 30 м корреляция равна +0,294. Лишь пять из 216 других сдвигов дали не меньше.",
+      "decision": "Keeping both axes gives +0.042. After removing the average for each column, correlation falls to -0.018. Different sides can contain different objects. The plots stop at 50 m.",
+      "ru_decision": "С учётом обеих осей получили +0,042. После вычитания среднего каждого столбца осталось -0,018. На разных сторонах возможны разные объекты. Шкалы заканчиваются на 50 м.",
+      "next_test": "Recover both full sections with their coordinates, units and display settings.",
+      "ru_next_test": "Получить полные разрезы с координатами, единицами и правилами отображения.",
+      "receipts": [
+        "tools/plates/opposite_results.json",
+        "tools/plates/opposite_split_results.json",
+        "tools/plates/opposite_plan.json",
+        "tools/plates/opposite.py",
+        "tools/plates/opposite_split.py"
+      ],
+      "sources": [
+        "https://www.flickr.com/photos/manu_seyfzadeh/55674025048/",
+        "https://www.flickr.com/photos/manu_seyfzadeh/55674022583/",
+        "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=4848s",
+        "https://github.com/kravtsovd/giza-radar-check/issues/5#issuecomment-7671294308"
+      ]
+    },
+    {
+      "id": "detail-x",
+      "group": "plates",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "registered-follow-up",
+      "title": "Does a 52 pixel spacing repeat in the enlarged drawings?",
+      "ru_title": "Повторяется ли шаг 52 пикселя в увеличенных фрагментах?",
+      "metric": "288 of 288, plus 54 of 54",
+      "ru_metric": "288 из 288 и ещё 54 из 54",
+      "claim": "We removed strips from each detail and its parent region. We also moved the crop boundaries.",
+      "ru_claim": "Мы удаляли полосы из каждого фрагмента и исходного участка. Проверили и сдвиги границ.",
+      "result": "On the scale of Figure 24b the three enlargements give 52.00, 51.88 and 52.07 pixels. Both ways of subtracting the mean agree.",
+      "ru_result": "В масштабе рисунка 24b три увеличения дают 52,00, 51,88 и 52,07 пикселя. Оба способа вычитания среднего согласуются.",
+      "decision": "The horizontal spacing stayed within one pixel throughout. These comparisons reuse the same drawings. They establish a display spacing only.",
+      "ru_decision": "Отклонение по горизонтали везде осталось в пределах пикселя. Сравнения используют одни и те же рисунки. Установлен шаг на изображении.",
+      "next_test": "Find the same spacing in the original uncolored arrays and trace the resizing steps.",
+      "ru_next_test": "Проверить шаг в исходных массивах до раскраски и восстановить масштабирование.",
+      "receipts": [
+        "tools/plates/enlargements_results.json",
+        "tools/plates/zoom_transfer_results.json",
+        "tools/plates/enlargements.py",
+        "tools/plates/zoom_transfer.py",
+        "tools/plates/enlargements_plan.json"
+      ],
+      "sources": [
+        "paper",
+        "canini",
+        "https://github.com/kravtsovd/giza-radar-check/issues/8#issuecomment-7669638247"
+      ]
+    },
+    {
+      "id": "detail-row",
+      "group": "plates",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "registered-follow-up",
+      "title": "Why do two measurements give 18 and 21 pixels?",
+      "ru_title": "Откуда взялись два результата, 18 и 21 пиксель?",
+      "metric": "One row changes the result",
+      "ru_metric": "Достаточно одной строки",
+      "claim": "Does the vertical spacing survive a one-pixel change when the mean is removed along each line?",
+      "ru_claim": "Сохранится ли вертикальный шаг при сдвиге на пиксель, если среднее вычитается по каждой строке?",
+      "result": "On the published data for the 26c parent region, rows 407 to 511 give 18 pixels. Adding row 406 or 512 gives 21. Adding a column alone leaves 18.",
+      "ru_result": "В массиве для области 26c на исходном рисунке строки 407-511 дают 18 пикселей. Добавление строки 406 или 512 даёт 21. Один новый столбец оставляет 18.",
+      "decision": "One global mean gives 18 in all eight boxes. Both horizontal tests keep 52. Direct sums and the Fourier calculation agree.",
+      "ru_decision": "При одном общем среднем все восемь рамок дали 18. По горизонтали оба расчёта сохранили 52. Прямые суммы и расчёт через спектр совпали.",
+      "next_test": "Retain exact row limits and publish the unrounded numerical section.",
+      "ru_next_test": "Сохранить точные границы строк и получить числовое сечение до округления.",
+      "receipts": [
+        "tools/plates/crop_edges.json",
+        "tools/plates/crop_edges.py",
+        "tools/plates/repeat24.py"
+      ],
+      "sources": [
+        "paper",
+        "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#confronto",
+        "https://github.com/kravtsovd/giza-radar-check/issues/8#issuecomment-7673151046"
+      ]
+    },
+    {
+      "id": "detail-color",
+      "group": "plates",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Can the same colors yield different numbers?",
+      "ru_title": "Может ли один цвет давать разные значения?",
+      "metric": "130,678 different choices",
+      "ru_metric": "130 678 расхождений",
+      "claim": "Can colors alone explain differences between numerical copies?",
+      "ru_claim": "Может ли перевод цвета в число сам по себе дать разные копии?",
+      "result": "The five source images match byte for byte after decoding. For 264,137 of 831,025 valid pixels on 24b, more than one scale entry is equally close.",
+      "ru_result": "Изображения пяти рисунков после декодирования совпали побайтно. У 264 137 из 831 025 пригодных пикселей на 24b несколько отметок цветовой шкалы одинаково близки.",
+      "decision": "Two readers chose different values 130,678 times. For 26c the first switch moves between 0.043 and 0.134 under two tie rules. The reported 0.104 lies inside.",
+      "ru_decision": "Два алгоритма выбрали разные значения 130 678 раз. Для 26c первое переключение меняется от 0,043 до 0,134 при двух правилах выбора. Опубликованные 0,104 попадают внутрь.",
+      "next_test": "Compare the two full 26c arrays before assigning the remaining difference to color choices.",
+      "ru_next_test": "Сравнить оба массива 26c, прежде чем объяснять оставшуюся разницу выбором цвета.",
+      "receipts": [
+        "tools/plates/palette_ties.json",
+        "tools/plates/palette_ties.py",
+        "tools/plates/crop_edges.json"
+      ],
+      "sources": [
+        "canini",
+        "paper",
+        "https://github.com/kravtsovd/giza-radar-check/issues/8#issuecomment-7673151046"
+      ]
+    },
+    {
+      "id": "osiris-triples",
+      "group": "field",
+      "stage_ids": [
+        "looks",
+        "track",
+        "steer",
+        "validate"
+      ],
+      "scene_set": "umbra13",
+      "design": "replication",
+      "title": "Do two passes recover the three Osiris levels?",
+      "ru_title": "Находятся ли три уровня Осириса на двух проходах?",
+      "metric": "0 of 315 twice",
+      "ru_metric": "Дважды 0 из 315",
+      "claim": "We checked the published scoring of Test P. Using equal depth tolerances changes some comparison counts.",
+      "ru_claim": "Проверили опубликованный подсчёт теста P. Выравнивание допусков по глубине меняет часть результатов для сравнения.",
+      "result": "A second implementation reproduced zero matches at 10, 22 and 33 m on both dates. Replacing 22 by 24 did not change that. Added motion in the desert passed 57 and 82 settings.",
+      "ru_result": "Второй расчёт повторил ноль совпадений на 10, 22 и 33 м в обе даты. Замена 22 на 24 м ничего не изменила. Добавленное движение в пустыне прошло 57 и 82 настройки.",
+      "decision": "The known and added triples keep their counts. Six invented triples on the same line still passed on both dates with the literal tolerance. The 315 settings overlap.",
+      "ru_decision": "Счёт известных и добавленных троек сохранился. При точном допуске шесть произвольных троек на той же линии прошли в обе даты. Наборы из 315 настроек пересекаются.",
+      "next_test": "Require the best match to locate the added signal before interpreting a miss.",
+      "ru_next_test": "Проверить положение максимума на известной добавке, прежде чем толковать промах.",
+      "receipts": [
+        "data/evidence/osiris/levels_summary.json",
+        "tools/osiris/levels_grid.py",
+        "tools/osiris/levels_trace.py",
+        "tools/osiris/levels_fit.py",
+        "tools/osiris/levels_plan.json"
+      ],
+      "sources": [
+        "https://github.com/Hassanforeman/subsurface-sar-tomo/blob/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/src/test_p_fake_targets.py#L261-L268",
+        "https://github.com/Hassanforeman/subsurface-sar-tomo/blob/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/docs/RESULTS_FAKE_TARGETS_2026-11-12.md",
+        "https://github.com/kravtsovd/giza-radar-check/issues/26#issuecomment-7670090015"
+      ]
+    },
+    {
+      "id": "osiris-local",
+      "group": "field",
+      "stage_ids": [
+        "looks",
+        "track",
+        "validate"
+      ],
+      "scene_set": "umbra13",
+      "design": "registered-follow-up",
+      "title": "Where does the added motion look strongest?",
+      "ru_title": "Где отклик на добавленное движение сильнее всего?",
+      "metric": "Planted at 60, peaks near 105 and 80",
+      "ru_metric": "Добавили в 60, пики около 105 и 80",
+      "claim": "Changing part of an image also changes the threshold used across that image. Can a distant point appear to respond?",
+      "ru_claim": "При изменении части изображения меняется общий порог. Может ли это дать отклик вдали от добавки?",
+      "result": "The planted position passed 57 and 82 settings. The best positions passed 279 and 241. In March, 21 of 27 distant positions acquired two hits each.",
+      "ru_result": "В точке добавки прошли 57 и 82 настройки. В лучших точках прошли 279 и 241. В марте у 21 из 27 далёких точек появилось по два срабатывания.",
+      "decision": "On unchanged distant data the new threshold alone recreated all 42 hits. With the old threshold none survived. This identifies a source of distant hits in this test.",
+      "ru_decision": "На прежних дальних данных один новый порог воспроизвёл все 42 попадания. Со старым порогом не осталось ни одного. Так найден источник дальних срабатываний в этом тесте.",
+      "next_test": "Set a threshold on separate data and require a correct location on hidden additions.",
+      "ru_next_test": "Задать порог по другим данным и потребовать совпадения координат скрытых добавок.",
+      "receipts": [
+        "data/evidence/osiris/levels_influence.json",
+        "tools/osiris/levels_influence.py",
+        "tools/osiris/levels_influence_plan.json",
+        "data/evidence/osiris/levels_summary.json"
+      ],
+      "sources": [
+        "https://github.com/Hassanforeman/subsurface-sar-tomo/blob/cecb36cf6840435aa7deb3067bbc16aeccfc4bb7/src/test_p_fake_targets.py#L261-L268",
+        "https://github.com/kravtsovd/giza-radar-check/issues/26#issuecomment-7670210777"
+      ]
+    },
+    {
+      "id": "osiris-rebuild",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "looks",
+        "track",
+        "focus",
+        "steer",
+        "validate"
+      ],
+      "scene_set": "iceye",
+      "design": "replication",
+      "title": "Does the whole seven-step calculation repeat from scratch?",
+      "ru_title": "Повторяется ли весь расчёт из семи шагов с нуля?",
+      "metric": "10,277,424 equal entries",
+      "ru_metric": "10 277 424 совпавших значения",
+      "claim": "Could an earlier copy or small numerical change have changed a decision?",
+      "ru_claim": "Могла ли старая копия или численная погрешность изменить решение?",
+      "result": "We rebuilt the run in a clean folder from the June 2025 image. All 174 shared map and view layers matched the original values exactly.",
+      "ru_result": "Мы заново проделали расчёт по снимку июня 2025 года в чистой папке. Числа в 174 общих слоях карт и проекций совпали в точности.",
+      "decision": "Of 117 shared files, 92 matched byte for byte. Metadata and small numerical differences elsewhere changed no decision. This is one acquisition.",
+      "ru_decision": "Из 117 общих файлов 92 совпали побайтно. Различия в служебных полях и малые численные расхождения не изменили ни одного решения. Это одна съёмка.",
+      "next_test": "Repeat on a second acquisition using the same frozen settings.",
+      "ru_next_test": "Повторить на другой съёмке с теми же настройками.",
+      "receipts": [
+        "data/evidence/osiris/run_audit.json",
+        "data/evidence/osiris/receipt.json",
+        "tools/osiris/audit_run.py",
+        "tools/osiris/sealed_run.py"
+      ],
+      "sources": [
+        "https://github.com/kravtsovd/giza-radar-check/issues/6#issuecomment-7669898752"
+      ]
+    },
+    {
+      "id": "pulse-finite",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "focus",
+        "track",
+        "validate"
+      ],
+      "scene_set": "capella",
+      "design": "registered-follow-up",
+      "title": "Does modeling the whole pulse change the result?",
+      "ru_title": "Меняет ли учёт всей длины импульса вывод?",
+      "metric": "0 of 128 in both models",
+      "ru_metric": "0 из 128 для обеих моделей",
+      "claim": "The test allows motion during transmission and corrects the time when the pulse reaches each point.",
+      "ru_claim": "Расчёт допускает движение во время импульса и учитывает время его прихода в каждую точку.",
+      "result": "We used 646,220 pulse times at 264 locations. Two models of a finite radar pulse agreed on 128 measured cases and 5,760 controls. No measured case met the expected motion rule.",
+      "ru_result": "Мы учли время 646 220 импульсов в 264 точках. Две модели конечного импульса согласовались на 128 наблюдениях и 5 760 контролях. Ни одно наблюдение не прошло критерий ожидаемого движения.",
+      "decision": "At the median echo amplitude, 382 of 384 added motions passed. At one tenth of that amplitude only 36 passed. The result depends on the assumed waveform.",
+      "ru_decision": "При медианной амплитуде отражения прошли 382 из 384 добавленных движений. При вдесятеро меньшей прошли 36. Результат зависит от принятой формы импульса.",
+      "next_test": "Compare with a measured waveform and a reflector moving by a known amount.",
+      "ru_next_test": "Сверить с измеренной формой импульса и отражателем с известным движением.",
+      "receipts": [
+        "data/evidence/clock/finite_score.json",
+        "data/evidence/clock/finite_pulse.json",
+        "tools/clock/finite.py",
+        "tools/clock/finite_score.py",
+        "tools/clock/finite_blocks.py",
+        "tools/clock/finite-plan.json"
+      ],
+      "sources": [
+        "capfmt",
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7669706809"
+      ]
+    },
+    {
+      "id": "pulse-rival",
+      "group": "measurement",
+      "stage_ids": [
+        "focus",
+        "track",
+        "validate"
+      ],
+      "scene_set": "capella",
+      "design": "registered-follow-up",
+      "title": "Must a positive result mean that a point moved?",
+      "ru_title": "Обязательно ли при срабатывании точка движется?",
+      "metric": "382 versus 381 of 384",
+      "ru_metric": "382 против 381 из 384",
+      "claim": "Two frequency windows were kept. We tested a second signal constructed without fitting the observations.",
+      "ru_claim": "Мы оставили две полосы частот. Альтернативный сигнал построили без подгонки по данным наблюдений.",
+      "result": "An added moving point passed 382 times. Two nearby echoes with fixed travel times and changing complex gains passed 381 times. Those counts use the median return strength.",
+      "ru_result": "Добавленная движущаяся точка прошла 382 раза. Два близких эха с постоянным временем пути и меняющимися комплексными коэффициентами прошли 381 раз. Это при медианной силе отражения.",
+      "decision": "Across three strengths the two inputs gave the same decision in 1,150 of 1,152 cases. The rival needs changing gains. Its prevalence in real landscapes is unknown.",
+      "ru_decision": "При трёх уровнях сигнала решения совпали в 1 150 из 1 152 случаев. Второй вариант требует меняющихся коэффициентов. Как часто это встречается на местности, неизвестно.",
+      "next_test": "Retain the full radio spectrum and independently constrain how much the gains vary.",
+      "ru_next_test": "Сохранить весь радиоспектр и независимо ограничить изменения коэффициентов.",
+      "receipts": [
+        "data/evidence/clock/fixed_delays.json",
+        "data/evidence/clock/fixed_delays_check.json",
+        "tools/clock/alternatives_plan.json",
+        "tools/clock/fixed_delays.py",
+        "tools/clock/fixed_delays_check.py"
+      ],
+      "sources": [
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7669793727"
+      ]
+    },
+    {
+      "id": "pulse-full",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "focus",
+        "validate"
+      ],
+      "scene_set": "capella",
+      "design": "registered-follow-up",
+      "title": "What information did the two averages discard?",
+      "ru_title": "Какие различия скрывают две усреднённые полосы?",
+      "metric": "0.61% to 2.53% remains",
+      "ru_metric": "Остаётся от 0,61% до 2,53%",
+      "claim": "We compared the modeled motion of 0.1 mm to two fixed delays on the actual frequency grids.",
+      "ru_claim": "Мы сравнили модель движения на 0,1 мм с двумя постоянными задержками на реальных сетках частот.",
+      "result": "With two free echo strengths per pulse, the two averages fit exactly. Across 27,000 or 29,160 frequency samples a small difference remains. It spans 16 combinations of date and tone.",
+      "ru_result": "При двух свободных комплексных амплитудах на импульс оба средних совпадают точно. На 27 000 или 29 160 частотных отсчётах остаётся малая разница. Проверено 16 сочетаний дат и тонов.",
+      "decision": "The range is relative to the moving part alone. The difference is 63 to 75 dB below a unit steady return. Actual detectability also depends on noise and calibration.",
+      "ru_decision": "Доля указана относительно подвижной части. Разность на 63-75 дБ ниже единичного постоянного отклика. Возможность её измерить зависит от шума и калибровки.",
+      "next_test": "Measure noise and phase stability on the full spectrum before discarding frequencies.",
+      "ru_next_test": "Измерить шум и стабильность фазы по полному спектру до усреднения.",
+      "receipts": [
+        "data/evidence/clock/full_band.json",
+        "tools/clock/full_band.py",
+        "tools/clock/full_band_plan.json"
+      ],
+      "sources": [
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7669839670"
+      ]
+    },
+    {
+      "id": "pulse-fold",
+      "group": "measurement",
+      "stage_ids": [
+        "inputs",
+        "track",
+        "validate"
+      ],
+      "scene_set": "capella",
+      "design": "registered-follow-up",
+      "title": "Can a slow tone mimic the high frequency?",
+      "ru_title": "Может ли низкая частота имитировать высокую?",
+      "metric": "2.44% left at 12.5 kHz",
+      "ru_metric": "При 12,5 кГц остаётся 2,44%",
+      "claim": "The calculation allows the alternative tone to change in each time block. It tests the hardest phase to distinguish.",
+      "ru_claim": "Частоту конкурирующего сигнала можно менять от блока к блоку. Расчёт берёт фазу, при которой различить варианты сложнее всего.",
+      "result": "We fitted the closest frequency folded by the pulse clock in 16,640 quarter-second cases. If both bands share the same motion, the median energy left at 40 kHz is about 34%.",
+      "ru_result": "В 16 640 случаях по четверти секунды сравнили частоту с её низкочастотной копией. При общем движении в обеих полосах на 40 кГц медиана остатка составила около 34% энергии.",
+      "decision": "At 12.5 kHz the median is 2.44% on each date. With separate gains per band every case leaves less than 0.0064%. Pulse timing alone misses useful information within the sweep.",
+      "ru_decision": "При 12,5 кГц медиана на каждой дате равна 2,44%. С отдельными коэффициентами для полос везде остаётся меньше 0,0064%. Внутри импульса есть дополнительная информация.",
+      "next_test": "Test a fixed tone over an entire acquisition with calibrated response in both bands.",
+      "ru_next_test": "Проверить постоянный тон за весь проход с калибровкой обеих полос.",
+      "receipts": [
+        "data/evidence/clock/alias_blocks.json",
+        "tools/clock/alias_blocks.py",
+        "tools/clock/alternatives_plan.json"
+      ],
+      "sources": [
+        "cphd",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7669793727"
+      ]
+    },
+    {
+      "id": "khufu-ground",
+      "group": "calibration",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "replication",
+      "title": "What frequencies did instruments at Khufu record?",
+      "ru_title": "Какие частоты зарегистрировали приборы на Хуфу?",
+      "metric": "26 of 34 in 2.0 to 2.6 Hz",
+      "ru_metric": "26 из 34 в полосе 2,0-2,6 Гц",
+      "claim": "Can these measurements set the wavelength used to infer depth?",
+      "ru_claim": "Позволяют ли эти измерения задать длину волны для оценки глубины?",
+      "result": "We checked 37 plots and 111 table cells. Excluding three ground points, 26 frequencies fall in the stated band. Those 26 average 2.346 Hz. All 34 average 2.100 Hz.",
+      "ru_result": "Проверили 37 графиков и 111 ячеек таблицы. Без трёх точек на грунте 26 частот попадают в заявленную полосу. Среднее для этих 26 равно 2,346 Гц. Для 34 равно 2,100 Гц.",
+      "decision": "The table and captions disagree at four points. The plots give ratios of vibration components at 100 samples per second. They cannot supply absolute motion or a kilohertz clock.",
+      "ru_decision": "В четырёх точках подписи и таблица расходятся. Графики дают отношения составляющих колебаний при 100 отсчётах в секунду. Из них нельзя узнать абсолютное смещение или частоту в килогерцах.",
+      "next_test": "Obtain the three original motion channels and the processing settings.",
+      "ru_next_test": "Получить исходные три канала движения и настройки обработки.",
+      "receipts": [
+        "data/evidence/clock/ground.json",
+        "data/evidence/clock/ground_check.json",
+        "tools/clock/ground_plan.json",
+        "tools/clock/ground.py",
+        "tools/clock/ground_check.py"
+      ],
+      "sources": [
+        "elgabry",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7670926184"
+      ]
+    },
+    {
+      "id": "khufu-ratios",
+      "group": "calibration",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Which averaging rule fits the printed curves?",
+      "ru_title": "Какое усреднение соответствует кривым в статье?",
+      "metric": "3.9% vs 28.2% error",
+      "ru_metric": "Ошибка 3,9% против 28,2%",
+      "claim": "This check assumes that the other curves show the separate horizontal amplitudes divided by the vertical amplitude.",
+      "ru_claim": "Мы предполагаем, что две другие кривые показывают отдельные горизонтальные амплитуды, делённые на вертикальную.",
+      "result": "We could separate all three colors in 5,898 columns. The red curve was usually closer to the square root of the mean of squares than to the square root of the sum.",
+      "ru_result": "В 5 898 столбцах удалось разделить все три цвета. Красная кривая обычно ближе к корню из среднего квадратов, чем к корню из суммы.",
+      "decision": "A thinner trace gave median errors of 4.0% and 28.3%. A constant scale could explain the difference without moving any peaks. The columns are related.",
+      "ru_decision": "Более узкая линия дала медианные ошибки 4,0% и 28,3%. Разницу может объяснять общий множитель, который не сдвинет пики. Столбцы взаимосвязаны.",
+      "next_test": "Verify the component definitions and the order of averaging in equation 1.",
+      "ru_next_test": "Уточнить определения составляющих и порядок усреднения в формуле 1.",
+      "receipts": [
+        "data/evidence/clock/ground_check.json",
+        "data/evidence/clock/ground.json",
+        "tools/clock/ground_check.py",
+        "tools/clock/ground.py"
+      ],
+      "sources": [
+        "elgabry",
+        "https://github.com/kravtsovd/giza-radar-check/issues/7#issuecomment-7670926184"
+      ]
+    },
+    {
+      "id": "hawara-orbits",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "replication",
+      "title": "Did the seven Hawara images look from opposite directions?",
+      "ru_title": "Показывают ли семь снимков Хавары противоположные ракурсы?",
+      "metric": "7 of 7 ascending",
+      "ru_metric": "Все 7 на восходящих витках",
+      "claim": "We compared 121 dates in 2023 and 2024 for each panel. We fitted on alternating blocks and scored the withheld ones.",
+      "ru_claim": "Для каждого кадра сравнили 121 дату за 2023 и 2024 годы. Подгоняли по блокам через один и проверяли на оставшихся.",
+      "result": "The bottom four images in Figure 14 carry a descending label. Their texture matches four ascending passes on orbit 58. The top three match ascending passes on orbit 131.",
+      "ru_result": "Четыре нижних кадра рисунка 14 подписаны как нисходящие. По текстуре они совпадают с четырьмя восходящими проходами орбиты 58. Три верхних совпали с восходящей орбитой 131.",
+      "decision": "The seven correlations are 0.942 to 0.963. No runner-up exceeds 0.343. These repeats establish different dates and tracks. Opposite views need other data.",
+      "ru_decision": "Корреляции составили от 0,942 до 0,963. У вторых мест не выше 0,343. Здесь разные даты и трассы. Для проверки противоположных ракурсов нужны другие кадры.",
+      "next_test": "Compare the same areas on actual descending acquisitions.",
+      "ru_next_test": "Проверить те же участки на подлинных нисходящих проходах.",
+      "receipts": [
+        "data/evidence/plates/hawara_matches.json",
+        "data/evidence/plates/hawara_qc.json",
+        "tools/plates/hawara_matches.py",
+        "tools/plates/hawara_design.txt"
+      ],
+      "sources": [
+        "https://journalofscientificexploration.org/index.php/jse/article/view/3579/2493#page=13",
+        "https://registry.opendata.aws/sentinel-1/",
+        "https://github.com/kravtsovd/giza-radar-check/issues/27#issuecomment-7672008398",
+        "https://github.com/kravtsovd/giza-radar-check/issues/27#issuecomment-7673478054"
+      ]
+    },
+    {
+      "id": "hawara-date",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "replication",
+      "title": "Which image entered the Hawara example?",
+      "ru_title": "Какой снимок показан в примере с Хаварой?",
+      "metric": "29 June vs 6 July",
+      "ru_metric": "29 июня вместо 6 июля",
+      "claim": "We checked both radar channels on Figures 7 and 8 and a second way of scoring 2,760 points on Figure 15.",
+      "ru_claim": "Проверили оба радарных канала на рисунках 7 и 8. Для 2 760 точек рисунка 15 применили второй способ сравнения.",
+      "result": "The June 29 image scored 0.823 against the radar input in Figure 15. The July 6 image named in the appendix scored 0.007. Both dates are in 2023.",
+      "ru_result": "Для входного радарного кадра на рисунке 15 снимок 29 июня дал корреляцию 0,823. Снимок 6 июля из приложения дал 0,007. Обе даты относятся к 2023 году.",
+      "decision": "They point to June 29. The 2023 text lists that same product. We can identify the printed inputs. The internal calculation still needs its own record.",
+      "ru_decision": "Они указывают на 29 июня. В тексте 2023 года фигурирует тот же продукт. Установлены напечатанные исходные кадры. Для самого расчёта ещё нужен журнал.",
+      "next_test": "Recover the exact radar and optical grids used for the output panel.",
+      "ru_next_test": "Получить точные радарную и оптическую сетки для выходного изображения.",
+      "receipts": [
+        "data/evidence/plates/hawara_inputs.json",
+        "tools/plates/hawara_inputs.py",
+        "tools/plates/hawara_verify_input.py",
+        "data/evidence/plates/hawara_matches.json"
+      ],
+      "sources": [
+        "https://journalofscientificexploration.org/index.php/jse/article/view/3579/2493#page=16",
+        "https://www.researchgate.net/publication/374151908_Space-Based_Ground_Penetrating_Imaging_of_the_Ancient_Labyrinth_at_Hawara",
+        "https://github.com/kravtsovd/giza-radar-check/issues/27#issuecomment-7673478054"
+      ]
+    },
+    {
+      "id": "hawara-repeat",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "registered-follow-up",
+      "title": "Do the two bright shapes at Hawara repeat?",
+      "ru_title": "Повторяются ли две яркие области Хавары?",
+      "metric": "57 of 58 dates for each",
+      "ru_metric": "По 57 из 58 дат",
+      "claim": "This comparison uses one co-polarized radar channel on track 58. The shapes were fixed before measuring the series.",
+      "ru_claim": "Проверка относится к каналу VV на трассе 58. Контуры заданы до измерения серии.",
+      "result": "Using the published outlines, each site beat its local band and at least 90% of shifted controls on 57 dates. In 2024 median contrasts were +2.11 and +2.41 dB.",
+      "ru_result": "В опубликованных контурах оба участка ярче окружающей полосы и опережают не менее 90% сдвинутых контуров на 57 датах. Медианы 2024 года равны +2,11 и +2,41 дБ.",
+      "decision": "The brightness contrast repeats. Track 131 never had 24 usable shifts. The intended two-track check stays open. The measurement contains no depth information.",
+      "ru_decision": "Контраст повторяется. На трассе 131 ни разу не хватило 24 пригодных сдвигов. Проверка по двум трассам осталась открытой. В измерении нет шкалы глубины.",
+      "next_test": "Use historical descending scenes with complete coverage of the controls.",
+      "ru_next_test": "Сравнить с архивными нисходящими кадрами с полным покрытием контрольных зон.",
+      "receipts": [
+        "data/evidence/plates/transfer_vv.json",
+        "data/evidence/plates/transfer_vh.json",
+        "data/evidence/plates/geos_transfer.json",
+        "tools/plates/hawara_masks.json",
+        "tools/plates/hawara_transfer.py",
+        "tools/plates/hawara_geos.py",
+        "tools/plates/hawara_design.txt"
+      ],
+      "sources": [
+        "https://journalofscientificexploration.org/index.php/jse/article/view/3579/2493#page=11",
+        "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+        "https://github.com/kravtsovd/giza-radar-check/issues/27#issuecomment-7672214982"
+      ]
+    },
+    {
+      "id": "hawara-back",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "registered-follow-up",
+      "title": "What happens from the other side at Hawara?",
+      "ru_title": "Что видно в Хаваре с другой стороны?",
+      "metric": "97 brighter, 34 of 108 pass",
+      "ru_metric": "Ярче на 97, прошли 34 из 108",
+      "claim": "Does the repeated brightness meet the same annual test on both tracks in 2016, 2017 and 2018?",
+      "ru_claim": "Проходит ли контраст один годовой критерий на обеих трассах в 2016, 2017 и 2018 годах?",
+      "result": "In 108 descending observations from 2014 to 2018 the eastern area usually stayed bright. It beat 90% of the shifted controls only 34 times. The western site passed 59 times.",
+      "ru_result": "В 108 нисходящих наблюдениях 2014-2018 годов восточный участок обычно оставался ярким. Порог 90% сдвигов он преодолел 34 раза. Западный участок прошёл 59 раз.",
+      "decision": "Each outline passed five of six track and year pairs. In 2016 the east passed just two of 31 descending dates. The viewing direction matters.",
+      "ru_decision": "У каждого контура прошли пять из шести пар трассы и года. В 2016 году восток прошёл лишь две из 31 нисходящей даты. Результат зависит от ракурса.",
+      "next_test": "Compare land cover, irrigation and terrain against the change across years.",
+      "ru_next_test": "Сопоставить изменения растительности, полива и рельефа с разницей между годами.",
+      "receipts": [
+        "data/evidence/plates/historic_vv.json",
+        "data/evidence/plates/historic_vh.json",
+        "data/evidence/plates/geos_historic.json",
+        "tools/plates/hawara_opposite.py",
+        "tools/plates/hawara_followup.txt",
+        "tools/plates/hawara_geos.py"
+      ],
+      "sources": [
+        "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+        "https://search.asf.alaska.edu/",
+        "https://github.com/kravtsovd/giza-radar-check/issues/27#issuecomment-7672573711"
+      ]
+    },
+    {
+      "id": "hawara-light",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Does ordinary light pick the same two areas?",
+      "ru_title": "Видны ли те же области в обычном свете?",
+      "metric": "32 of 32 shifts for each",
+      "ru_metric": "У обеих лучше 32 из 32 сдвигов",
+      "claim": "We tested a variant of the appendix using public satellite colors. The original example used a different optical image.",
+      "ru_claim": "Проверили вариант метода из приложения на открытом спутниковом снимке. В исходном примере использовали другое оптическое изображение.",
+      "result": "Each visible color alone picked both shapes over every control. Joint prediction errors also picked both. Radar data came from 6 July 2023 and visible images from the next day.",
+      "ru_result": "Каждый видимый цвет по отдельности выделил оба контура сильнее всех сдвигов. Совместная ошибка предсказания тоже. Радарный снимок от 6 июля 2023 года, оптический на день позже.",
+      "decision": "The errors also stand out where the surface already looks different. This is compatible with ruins. The brightness alone cannot place a structure underground.",
+      "ru_decision": "Ошибка выделяет и те места, где поверхность уже выглядит иначе. Это совместимо с руинами. Одной яркости недостаточно, чтобы поместить объект под землю.",
+      "next_test": "Match comparison areas by surface type and compare with field surveys.",
+      "ru_next_test": "Сравнить места с одинаковой поверхностью и свериться с наземными измерениями.",
+      "receipts": [
+        "data/evidence/plates/conditional.json",
+        "tools/plates/hawara_conditional.py",
+        "tools/plates/hawara_masks.json",
+        "tools/plates/hawara_design.txt"
+      ],
+      "sources": [
+        "https://journalofscientificexploration.org/index.php/jse/article/view/3579/2493#page=16",
+        "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+        "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a",
+        "https://github.com/kravtsovd/giza-radar-check/issues/27#issuecomment-7672846771"
+      ]
+    },
+    {
+      "id": "hawara-error",
+      "group": "field",
+      "stage_ids": [
+        "inputs",
+        "validate"
+      ],
+      "scene_set": "none",
+      "design": "diagnostic",
+      "title": "Do squared errors remove the link to surface color?",
+      "ru_title": "Исключает ли квадрат ошибки связь с цветом поверхности?",
+      "metric": "0.41 to 1.64 across colors",
+      "ru_metric": "От 0,41 до 1,64 по группам",
+      "claim": "After subtracting a group mean, the differences average to zero. Their squares average to the variance in that group.",
+      "ru_claim": "После вычитания среднего разности внутри группы в среднем равны нулю. Их квадраты дают дисперсию этой группы.",
+      "result": "We divided visible colors into 105 occupied groups. The average signed radar error within each group was zero to rounding. Average squared errors differed across large groups.",
+      "ru_result": "Разделили цвета на 105 непустых групп. Средняя знаковая ошибка радара внутри каждой равна нулю с точностью до округления. Средние квадраты ошибок по крупным группам различались.",
+      "decision": "The color groups explain 3.33% of variation in squared radar error here. Squaring removes the guarantee of a zero group mean. It cannot identify the source of the error.",
+      "ru_decision": "В этом опыте цветовые группы объясняют 3,33% разброса квадрата радарной ошибки. После возведения в квадрат нулевое среднее уже не гарантировано. Причина ошибки остаётся неизвестной.",
+      "next_test": "Compare signed and squared output before applying any color stretch.",
+      "ru_next_test": "Сверить ошибки до и после возведения в квадрат до настройки контраста.",
+      "receipts": [
+        "data/evidence/plates/conditional.json",
+        "tools/plates/hawara_conditional.py"
+      ],
+      "sources": [
+        "https://journalofscientificexploration.org/index.php/jse/article/view/3579/2493#page=16",
+        "https://markcarlotto.com/wp-content/uploads/2023/05/2000oenlest.pdf#page=2",
+        "https://github.com/kravtsovd/giza-radar-check/issues/27#issuecomment-7672846771"
+      ]
+    },
+    {
       "id": "osiris-shuffle",
       "group": "measurement",
       "stage_ids": [

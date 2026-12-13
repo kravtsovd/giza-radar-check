@@ -1,0 +1,11 @@
+{
+  "basis": "https://github.com/kravtsovd/giza-radar-check/issues/8",
+  "source": "https://www.accadradinuovo.com/Lab/giza_sar/camere_dicembre/figura24_crop_outlines_offsets.zip",
+  "paper": "https://doi.org/10.3390/rs14205231",
+  "withdrawn": "https://doi.org/10.3390/rs18162679",
+  "history": "Both outcomes and a partial comparison of enlargements are known. This is an audit of numerical dependence on preprocessing, not a blind test of physical resolution.",
+  "inputs": "Use the three printed enlargements 25c, 26c and 27b and the three corresponding parts of 24b. Retain the published registration, journal image and bar, edge and ink masks from the prior public comparison. Round the reported main-image origin and opposite corner to the nearest pixel. Treat right and bottom as exclusive. No resampling within a region.",
+  "comparison": "Keep adjacent differences with both endpoints valid. Compare one mean versus one per transition with the same masks. Divide each dot product by total zero-lag power. For enlargements use the laboratory script limits, 10 native pixels horizontally and round(3 / sy) vertically through round(75 / scale) on each axis. For main-image regions use 10 to 75 and 3 to 75 respectively. Also repeat on the physical pixel intervals of issue 8, 2 to 90 and 2 to 40, rounding both after rescaling. Express every lag in the coordinates of Figure 24b.",
+  "stability": "For each crop repeat the original search after omitting each of twelve strips along each axis. Recompute valid pairs at every deletion. Also move all main-image boxes by every combination of -2, 0 and 2 pixels in both coordinates. Count a match within one main-image pixel of 18 or 22 vertically and 52 horizontally. Report every other winner. A stable endpoint must survive at least 20 of 24 deletions and both search ranges. A repeated drawing cannot supply an independent experiment.",
+  "additional": "Use the complete Figure 24b to check the switch points from exact quadratic crossings and direct pixel sums. Verify the independent color mapping and earlier per-transition offsets before interpreting any global-mean result."
+}

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "scope": "Public edition. Internal contributor stamps were removed from comments. An extra import priority line in tools/osiris/sealed_run.py resolves two files named measure.py. References to changed SHA-256 values were translated. Project data and scientific operations are unchanged. Code without those comments has a different byte digest. A numeric report can be restored to its recorded hash by inverting the digest substitutions. This is a correspondence record, not a proof of hidden comment contents.",
+  "scope": "Public edition. Internal contributor stamps were removed from comments and module documentation. An extra import priority line in tools/osiris/sealed_run.py resolves two files named measure.py. References to changed SHA-256 values were translated. Project data and scientific operations are unchanged. Code without those comments has a different byte digest. A numeric report can be restored to its recorded hash by inverting the digest substitutions. This is a correspondence record, not a proof of hidden comment contents.",
   "issues": "https://github.com/kravtsovd/giza-radar-check/issues",
   "changes": [
     {
@@ -21,6 +21,13 @@
       "file": "tools/blind/postcheck.py",
       "original": "d3ae20ffc0d79244005b5b4371e083e31633c745babe026916345196c2872ad6",
       "published": "e8c834d2e5068491408d5b16b1aabd657b3bb33b55e27ed98ebae99e251e3f1d",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/alias_blocks.py",
+      "original": "93414390ce5365b7228769809c9b4a4200feb21659b2c173e36fdd09a5cf576e",
+      "published": "0f388d37e5305d494a142c6669e45f4104495b7c12f71f5bbe1addc3293ae1d5",
       "comment_removed": true,
       "references": 0
     },
@@ -207,6 +214,27 @@
       "references": 0
     },
     {
+      "file": "tools/clock/finite.py",
+      "original": "8b6a9f69d646a550c3c94f4989ebe556df8c2217ec285406e8cd33cbeb880c29",
+      "published": "5cd6c958ef1aa8c023521f4b0e638d58d9b64da3770fbe8902e2dff145560fc5",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/finite_blocks.py",
+      "original": "f265f270742200f78d23bfcfd094197720dd4c37c94126637d1ca6e4eb115060",
+      "published": "65915c8a32208741a7c9ae1764c1bf7862c5a72d23e129bc645d1af60d7ba68b",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/fixed_delays.py",
+      "original": "1c48026600a2c34424549afd4105f98de5c274adb9107620d507d5c45bb7720d",
+      "published": "46640e3681f6eedc93b1462e50281c0c3ea167a465b7f76247a91cc229aa9ac9",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
       "file": "tools/clock/focus.cpp",
       "original": "8da5dc119578617719dcf4603736c9b0ab7be87bcc0f29770f4b786cf673ca8e",
       "published": "3ba7ecd7789e9411dbe1490eedb2f717b9b1656511aad0dc64298b9d2bd4f63f",
@@ -224,6 +252,20 @@
       "file": "tools/clock/geographic_score.py",
       "original": "4ef83c67cf4b93e792111becfaadf8eafb33accc1424a7a5ef2f2ec78b1c1b49",
       "published": "78896688129a8e0461ac84f2e50a655ed7e42d5f413002cf02e8e75b72fed76b",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/ground.py",
+      "original": "fc30d03115ce796845451bd823a4edf9697e0cb8b0bc8a76346a458e3884f777",
+      "published": "cfc3e918aa3ac105f1dd30095aa35d87de4cb2ebe20226b79f84eec6e41893c9",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/ground_check.py",
+      "original": "1de9db9043bc396306040bb1a2c31b5775d47ad417e8c047aaaa5b92f7bd903c",
+      "published": "739278c5959da295f1ad7f027e650a9594ec232b4cd51b0ba88d03f6d7ae5c4a",
       "comment_removed": true,
       "references": 0
     },
@@ -378,6 +420,90 @@
       "file": "tools/clock/sideband.py",
       "original": "0c243d4c5c877597b19522fd25cd6a94a155e60978f0dd1651d67aefcad124de",
       "published": "50217a5ea83585e4caf7f80499dcffa6bdacf399780f24451cc33ca551a84fd7",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound.py",
+      "original": "41e4b867ccd34b70f4dc1e1f48c4fb548ce2a53c1aa3b34b45b35b1974242864",
+      "published": "c65fa16212ae90143cbf105ea1120df849425910f33f719fe07b475eb3f0726f",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_curve.py",
+      "original": "cc81a327e7851eb2c5ed5910bafedefd3f857ee9c6218a816e974241040d37f8",
+      "published": "255618e708600e4bb7a6216b2425708b7735086706ca64fbfcdadd5e79c9960f",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_footprint.py",
+      "original": "b4a02e00a7ea2a9c2f10ad228bb4ee8a4f59d40ed5292e8ed1f7e0cc14d01b4c",
+      "published": "e91e8a02be294730426834e471065828e29c62d6918fe53c7fc81360e99581da",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_grid.py",
+      "original": "96b26b9d61206e569c6ce6a8a181d505c7355e5b12999e6a676afe312c370c8b",
+      "published": "19b2ada120c5f66b4e36900a280e6cb68f36cf2793a1ff0c979a581c04b8f394",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_local.py",
+      "original": "dd563fdcd21b18323bba436e3d250094da15cc7df8c4e0da1629e8c093312520",
+      "published": "d4f9f876d3a6a94bc80b4c00150065f84f3cafaf9f06065f56aff3f557e0602d",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_provenance.py",
+      "original": "76a35457f3601aaf4fd2c2995c9131aa21109c83f88914fc37be4baaefa0c427",
+      "published": "349fd4c34fd9d566c2e49539010f6c8bce50eac8f755f47b2b3d48d6cb704374",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_radar.py",
+      "original": "8c7a672115a08c5993526da96450ffbdd1728b344c853d76334bb7d0684b9a51",
+      "published": "6d401c17f6d12c7c3b36859c00182b26986e8a927adefefc89a82c1f2cc8f5ce",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_resize.py",
+      "original": "b55342dc17a8fc2e46326777a5c8478451d7d13b204220ddf71a289bc88fbafb",
+      "published": "2a457cb92107da1f59c780065f8e27197cac11be70d425842d770ba9b289eda4",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_spread.py",
+      "original": "f73d08b142eeea249b0c4860bd902d511f4e267cba3e39a6982396e22dc15604",
+      "published": "69993e48b47375d7b52092f36a04cfd5f8911f34ae863b470b48d761090ee03d",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_spread_check.py",
+      "original": "99a7635c934da46f827869368477d2199df7ad7c942a1f33b77c71e1cf37b594",
+      "published": "7b4c884783c381d134e40b34447a7c9e08f240e6653e402225a35f650b1bbda8",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_umbra.py",
+      "original": "a8db710b8212fdedc49102d85d3b76fa9d61ab4ed718586cbb679209aa07cc2a",
+      "published": "eed4be36935af77aaa960db2eb7497237c1509129396fdead2d43ff711e93ad6",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/clock/sound_umbra_check.py",
+      "original": "d57962c06d290128b7d819ca4d0e15191435ffa119c031ef72711697a8210512",
+      "published": "847394b0d30cf6012b4236c774987ce68970395918375822f4e84f566fe97220",
       "comment_removed": true,
       "references": 0
     },
@@ -690,6 +816,13 @@
       "references": 0
     },
     {
+      "file": "tools/osiris/audit_run.py",
+      "original": "41b128df0eb5c5bd091251247efa4693229d24f59c5b5174fcbdddc0ba75826d",
+      "published": "cdf7efe82835d1a75a23b42b094d4396e4cf42b2a59db0e8daa8970cb79f500b",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
       "file": "tools/osiris/campbell.py",
       "original": "66b7e9021d9bf460d4757d87283c8f5e6cd0bb91082993d0dc1ec5088358c586",
       "published": "bab06e467f38e72f98d5d33d9808221dec531dbf57c8d3e68384dfe3eb513ba0",
@@ -770,6 +903,34 @@
       "file": "tools/osiris/injection_field.py",
       "original": "b3039a9106722ab50ee3d26d8eda135d212e64e06f7755f126ec8c0ac2adec0d",
       "published": "a37a72bf9b849f1b4b78626ecdb101f95ee8b945d33085db3f8ac5435665fd0b",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/osiris/levels_fit.py",
+      "original": "111ed5fadd9fff95d5fadf5821c5dba3d8be5a57e13e3c9c6d704a08fc0c8e6c",
+      "published": "85e08f927551790367503cc6c98aebb4f6c36632c427a5211f8091fb177896ef",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/osiris/levels_grid.py",
+      "original": "85e627afb6bd9f098e865bb82b72a4ed199d1c64327205cde88de0e67e7a0fb1",
+      "published": "5c1b2ba59c2bf442680f01f5aacbaf593d3f5ba410aa26b48576cea6ba97c9f5",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/osiris/levels_influence.py",
+      "original": "68a70afbb60205fe01a88295b49d74c29df22e83bf67f4008af08603a3c7563a",
+      "published": "189eb2c5d923da9e5cf1dfaaebe3067769cef1b4f77de1df479a3569d85a5bad",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/osiris/levels_trace.py",
+      "original": "0381156dcf9eea48f080f6e93e248018e972b9893424e1408a2097edb3e56930",
+      "published": "1e9fabc90151d87dcb634abb2492223b0570dce30f772090e7895c7c38458425",
       "comment_removed": true,
       "references": 0
     },
@@ -1006,6 +1167,20 @@
       "references": 0
     },
     {
+      "file": "tools/plates/crop_edges.json",
+      "original": "a63b282889b05019efe563b62be7335d3369782e2037c5bc9343303333af44b0",
+      "published": "e68fae28ada73a56285170e57ca8492976354da7a5801ef45fde8bd38cd20b9b",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "tools/plates/crop_edges.py",
+      "original": "36d8590dbaec4412b5169bb4a6ecc485284933599185acade011f5370b48420b",
+      "published": "eafe3e82994019cce6a425f9bc6fe7aabab7573761c09c97b8c24fb356dbc665",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
       "file": "tools/plates/decompose.json",
       "original": "fafa481cf9ef516bfc4ee52b0c994ff35109a92aefb18c430eb4bf6b7f759c9a",
       "published": "6432258e7b852106b1521597af0c178e9242a185479ffa73fd9e5bd879dfbdf6",
@@ -1032,6 +1207,20 @@
       "published": "06fb82867d3a99efe366e4023d13473e3326d5b9b971375e2fc45dc2c5f85eb6",
       "comment_removed": false,
       "references": 2
+    },
+    {
+      "file": "tools/plates/enlargements.py",
+      "original": "f459973b8a5941c04e3115ae947a9980600b386f2cce9b559b05e6961b7fd9a0",
+      "published": "3e6bb13901a519364600ff37a96474268517480110e4f882799e377ebc9e05ed",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/enlargements_results.json",
+      "original": "970d9fd441d32ef46423572a2d7185dc231e89e0aab057e525120d1438fde78c",
+      "published": "e4e971c6703e41a7c59219ffd778ae814698a74b73b94a24a1e9cbd7a4e0fae0",
+      "comment_removed": false,
+      "references": 1
     },
     {
       "file": "tools/plates/forepaw_direction.py",
@@ -1097,9 +1286,163 @@
       "references": 1
     },
     {
+      "file": "tools/plates/hawara.py",
+      "original": "af1ba7234f62d4e91c1d7174197f1534af4fdfd743773fc931ba18cbf3a19697",
+      "published": "e0b41f08cd49e6a0ef1f6acea18033f89b600f7f75cb5cc0967985cdecd26893",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_chips.py",
+      "original": "d1ee295b02a64761eb5694522b7e2f922a927ad27f0dd45354fc3902caa8b56d",
+      "published": "e5994cfa780f64dfb19e047e098056599f7813a38cd9be486caf69279ad82d81",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_conditional.py",
+      "original": "2c09a3bf343c4bfdcc90f4a6c97d1fea7accd1168ecfc3ff2e330ed998b7c241",
+      "published": "0305a86a06b0c61bbf8a720935aab7cfd9802137495049c70e73b6619afb112b",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_earlier.py",
+      "original": "f627c077200a403c38f2f3b5d6152543e65fd212b201409cdfc42de6c54dc244",
+      "published": "43cb0436b22c101a0fac21a0d30eac31c90254073c5575e8c3d686c22c41ad30",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_geos.py",
+      "original": "5729e9a39463b3e6e7a8539389ecd7fd61ce394c2e7f021ebed73cc259b33fc1",
+      "published": "1d0cd06ae2f1084a96268f8ba2e665d4ff04d40cade856161101b7a86cf22b24",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_inputs.py",
+      "original": "1bf7a9865344112368ec91bbd01ac34ea4f90f7711156e7c4d05f85f32140bf8",
+      "published": "9cd357c34c498ec2c7a0629d29e10b255fd4df4d4fc35011028bb21ace5ecbd2",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_matches.py",
+      "original": "7ee7623e96c7c37d5185b47b5fb24b5d959315118d40f6dc29cf80668a121e77",
+      "published": "71813e508950f293b99d25f6b8483d3ad70d6d3401513c3c78646a390dd9bc1e",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_opposite.py",
+      "original": "b3fbac740f53244f1bc8465bc887336f595f75a40ea4f0b9327d780046d82f0d",
+      "published": "0c9cefd40cfe9caf3e613d2f00a7dacc1c212d8a57200d0dfb1286299ed89ba6",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_swaths.py",
+      "original": "e897aa2c2aa7f8318ba06d90d51946dc393f35d140ecff50dbcf2d506cf891c8",
+      "published": "994403d64442afd5fbd663b3a44faedf149a0ea5acc4ba74883db9387c607dd7",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_transfer.py",
+      "original": "e258e41c21bad8c8973e6a14189baf67df9dfe495942e586d75f5f518b216299",
+      "published": "fd8707ec2eae7387bd512165c4450f0688b3df7e2a29e069727a4ed78168e7dd",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/hawara_verify_input.py",
+      "original": "f6113e2c459d6a9c845d7fa0b5b0c93f5ba90db78471147981f79de92fcfcc9c",
+      "published": "cdff5c29a086b45a864223f0d4a492916a474327746a663f089dca474734ab80",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
       "file": "tools/plates/helix.py",
       "original": "5d281c4bbbda24a789c63f01272a3434155aaa267047870ea27dcaa1d4afca76",
       "published": "df17400e50f80d3ef1d2e74036e153e21c09913ef83142c94aef5e38d77435f6",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_axis.py",
+      "original": "5c8ac7214a5106cb133f4bb01844045c4dceeadf39654a928de31e07530069ec",
+      "published": "102cd2b5ce8dc784485700e5b35bd1ddddebea456c02fe8eb43a93aa9c5f0c7d",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_camera.py",
+      "original": "cfac26d6773326f1d886b6c43468ae834e4201e75fee4fadb54bde9cfab1adf4",
+      "published": "a0b8f827ddcdafd6d54faafd61dbec3ffb54db365f70369acb0982772a9b744d",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_check.py",
+      "original": "26a0e430a8216f357bc4f295a87bd9f611223552eb743b4da7375f259fa80c55",
+      "published": "6decf82218e06f10247d4dd992b294a535c93ae501feaa9f1d7c09f6a15284b2",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_frames.py",
+      "original": "de9168cb510e7b762480d69c62c4295d3a047da4f929c4493fe09d59488517ef",
+      "published": "c922a673a58e2b227b183e1669c9bac5c6a859fd2dd608bbb8267bdccc23c582",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_hull.py",
+      "original": "3c9d46cfd7c29656f86b01c671119e2585daa2d9485d2626e0a9ade07dec63f8",
+      "published": "462500e2850e8c6d4d8c8f170fd67b1db95f0262c5222276dc61959b71972357",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_metric.py",
+      "original": "4b40dcf1d14c24d7aa8b652f62bbf943de4eec672b97f83e1c302caec8cc8908",
+      "published": "1e417256dd607ec971c22aeec8cc305e07b3ffd609f725c8cd3c41a4cf4ad996",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_parts.py",
+      "original": "7fea20e4b17938db056cfa9424d3c2465aa8c071de88dbee55f16ed80c877213",
+      "published": "4a6d61f5470f400053553fe8cb6f40c202d06f74e35350b19c00829cb33b0903",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_read.py",
+      "original": "883f68b76863d9c2061e27f6ff92132399bfae2bc57508b6e1a87f8ff7d97a15",
+      "published": "4393ea4fba7e37d225084bc016515506edd1916cf48d3148fdfff9dd31f57b5b",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_stairs.py",
+      "original": "3995740b7e656639c45605df009f74e896d2d8b62099795d1736c3c1de95c6cd",
+      "published": "f657af4cbacc3ec73808474e78b1022d00bbc3672f338aba43be26e04e92ead7",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_stills.py",
+      "original": "68696f266a838904e3b2099d71c9b6ced09aca21212e476d34993f6e3f68f51e",
+      "published": "a1d1fedc7bfc114eb732b9c74200acc6a111cfd7cbf648d1c6146aa1d01a263d",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/khufu_views.py",
+      "original": "bb15d9b05d3897f164e902f312aefaeff36501fa6ccced06782660620e6a7c8a",
+      "published": "200fcb341fe544295317517ea2d1708bc8101c2f09a3cd997349dfc20890681e",
       "comment_removed": true,
       "references": 0
     },
@@ -1123,6 +1466,20 @@
       "published": "2622b1345c9e95d3c3b038dc22f41bb3d25a04e2f507014624e655a26754c232",
       "comment_removed": false,
       "references": 5
+    },
+    {
+      "file": "tools/plates/opposite.py",
+      "original": "5eae7cd90da143859bc2b14a2c4a0d8ea9529467045f8e3b4cff1d424ce33726",
+      "published": "1ae87b18309d79f59268fc92c490440811d2af25e9e56ab05b87787301d65e8f",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/opposite_split.py",
+      "original": "e75b9d0fe9c62b7234a40156afd79c42d5730b16acedef434fba26c866c25fb1",
+      "published": "cddec794c253e4d8df44d5ca1dddfc01926fc14678da513f0911a90d6fdef6ab",
+      "comment_removed": true,
+      "references": 0
     },
     {
       "file": "tools/plates/paired.py",
@@ -1151,6 +1508,20 @@
       "published": "9ef13893f274641321b7ce392b6c42d3e2ac0c8f46ec69c2c826ef0360435847",
       "comment_removed": false,
       "references": 1
+    },
+    {
+      "file": "tools/plates/palette_ties.json",
+      "original": "a4b802ce9a99f5389d9b058b34abefd269c512788c8e7684d0a8691e75ad2d38",
+      "published": "972bd58e4bdd193384a7cc04ff8def1250f58d640b308c5620477bac2c8090ce",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "tools/plates/palette_ties.py",
+      "original": "0a63cc9edfeca5c7aee4e4c19d7a4aefa65608f87b9bb79338694d8222860682",
+      "published": "2c29d6e2bc279757f211b7670477e2def34e074986c5ab7b1596b757c4fb0503",
+      "comment_removed": true,
+      "references": 0
     },
     {
       "file": "tools/plates/pauli.py",
@@ -1217,8 +1588,8 @@
     },
     {
       "file": "tools/plates/repeat24.py",
-      "original": "cceaabec5524cdceb54e72284bc6710fdd703f16e62400becf49b5281fa2fdae",
-      "published": "df81afe25bcca67c7a0135ac9d91dd9596a47292b0b2058a09383832a38bf232",
+      "original": "f2db6f1abdcdc88f2f6b04288970d2260b16ac37077e1008ec2b3cd7b4e66047",
+      "published": "017b6608e01db82f54f3207b38b74a9cb99fcc6a4668247225468ac4d2140c0e",
       "comment_removed": true,
       "references": 0
     },
@@ -1571,6 +1942,20 @@
       "published": "bd310a1f1b0e4f53b30ffc25828dbc332cc0a92f1c298a13da33e0e4b5381c52",
       "comment_removed": true,
       "references": 0
+    },
+    {
+      "file": "tools/plates/zoom_transfer.py",
+      "original": "a13f65974c2b7a57afe25b6c3718ffdf1add2b041518e0b47c08ef4b2a046d3f",
+      "published": "066ba383a100a37500168fa9622bdd7bfb54c78d812d44cd9155dd4c1c3c02f0",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/plates/zoom_transfer_results.json",
+      "original": "03f092226f3ed866f3ec0e31a6ee7a6c9f774fed5734b4457f4bc3895bdb7bd8",
+      "published": "57bc665846d6d4d2dc14ad099664cfa846a4974de24135e035151b5be24d211e",
+      "comment_removed": false,
+      "references": 2
     },
     {
       "file": "tools/shaker/active_limits.py",
@@ -1951,6 +2336,13 @@
       "references": 1
     },
     {
+      "file": "tools/shaker/rotor.py",
+      "original": "a912af3d9d97db6059e124f8f991a2f43c45309212895c6685ef3bc78185b727",
+      "published": "43ec0cf7ccb014f78903a61e7b4c932a4b635164f8450b181ecfabe23104bf6f",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
       "file": "tools/shaker/sampling_clock.py",
       "original": "2eba42725d960a2aa993a3740ead796e6ba58c358a919810e354b4fd0c9246e2",
       "published": "736cb0dfc2494231a2a1121274c563139de6d56c2cbcc9e096e74dcb5a873b55",
@@ -2201,6 +2593,118 @@
       "published": "b9e1f0497044ce836fac9c4c24a0d1cec73a83d4a47d9dff4edb835c419c7c24",
       "comment_removed": true,
       "references": 0
+    },
+    {
+      "file": "data/evidence/clock/finite_pulse.json",
+      "original": "9d70be4d3cc19cc6256d6ac7e767aaf48ce5c576ae9606da8a93214f9414bf09",
+      "published": "dadf663d81fd155fff81d0d1c938527b0825cf92102c6747b274ab991f77b476",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "data/evidence/clock/finite_score.json",
+      "original": "0ed8c1412ee844074575058c1cb82e5e61464cf645c91109f305ccd9f7cfec18",
+      "published": "074dbd8eca697a5c6174c5dcd9b8d97ca3c037d04d5ea96c1543fa72dbec8053",
+      "comment_removed": false,
+      "references": 5
+    },
+    {
+      "file": "data/evidence/clock/alias_blocks.json",
+      "original": "a17c269dbfceef923f4657eb1d76dffa5ec1b8c4d8e3412df3937aad25e4626a",
+      "published": "94d1e457a94e62f8e6ec2aaf2ec4c46447d4252c7241af33e6d81202cc29fc4d",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "data/evidence/clock/fixed_delays.json",
+      "original": "5397944549d51413c33cc3c940de6e22d69b7d99d61096e7548e6ced5eda2058",
+      "published": "2f95a81ff6a0bf9590b9a40af9db96fd99629ec7ff94c12bbfbd5b11b58f8085",
+      "comment_removed": false,
+      "references": 2
+    },
+    {
+      "file": "data/evidence/clock/fixed_delays_check.json",
+      "original": "20957ef9bf60c74e35a23dceb4501134aa68b6854ac1af11225a4d3d3bfcfbdf",
+      "published": "58c18df8cef4f5d982cef0fbdfad485cad6e99e6f57ea21211c768ba24a3c715",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "data/evidence/clock/full_band.json",
+      "original": "18cbe965cff1587aeb00b9952902eaea2cb5b9e96481360530e785b94efa09a3",
+      "published": "ebab7f357dd954a1effd41524d2d68c27e4659dd0e3d636c97af4fe872cf5771",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "data/evidence/clock/sound_radar.json",
+      "original": "b75a113adcaa82961c81e1360a95fee3fb6ffb5075c54beaab73d55ee4fdd8a7",
+      "published": "0fbee2db073c0fc8c1c35c15d71e6a70bc454ec059a43ea731d41c7cfa7d6ea3",
+      "comment_removed": false,
+      "references": 3
+    },
+    {
+      "file": "data/evidence/clock/sound_local.json",
+      "original": "3209b6f2c03fdc6b8bfa5546b16431a38b75f726309a05b54c31472c1b5635e1",
+      "published": "95cc0c6ba7df43656ea2f4e0a67bfc956e56cfbe6825135d7fcd1598cb9c836b",
+      "comment_removed": false,
+      "references": 2
+    },
+    {
+      "file": "data/evidence/clock/sound_curve.json",
+      "original": "b58f2adf4e927d05872f78e1dfacaec64940de03205a142cf7ce711d5c47efa9",
+      "published": "cb68c2dada84d3ca494e95af828393b372e6339b739e74643bbbccd56e46902f",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "data/evidence/clock/sound_spread.json",
+      "original": "897d3566dd2d3bc86507c5c30e9e22eb0670d5b0f11988d922d41c20b11a60c4",
+      "published": "1bdec464d151ae652559284f8e2cac67888786981dcda9ec1002897d77f9ccfc",
+      "comment_removed": false,
+      "references": 4
+    },
+    {
+      "file": "data/evidence/clock/sound_checked.json",
+      "original": "c14656bf3f97b2110a6cc7f0e79b9ff75490328d6ff93fd981a3cbed706ee515",
+      "published": "afd639939635cb45a64bd607855b9c4acf5f614464df183c44f1a8b3978f4131",
+      "comment_removed": false,
+      "references": 2
+    },
+    {
+      "file": "data/evidence/plates/hawara_matches.json",
+      "original": "8ee6c88768aec653c533268161b2fc31b8142b5218992d4c72f06fe08b5acbde",
+      "published": "95d1d907615adba918db873bcb857966cc7bed9c7cc89325c6db37dc157efdf0",
+      "comment_removed": false,
+      "references": 121
+    },
+    {
+      "file": "data/evidence/osiris/run_audit.json",
+      "original": "2cf9d73f109566c4d08a92b62a71611f30739994d3a44d50dc1296223150a424",
+      "published": "15eedb22da2108cc15c063429f87f83421b25884f24f7d545df1abe3143c6ff3",
+      "comment_removed": false,
+      "references": 1
+    },
+    {
+      "file": "data/evidence/osiris/receipt.json",
+      "original": "bb40e9c8fbfc794df03c59e3dec60737c10889b953034c27a319721961fd32df",
+      "published": "5b92718be783aa796ada7e9bd2ee70c0ea77a7af5dcac1278652ed80a51752f9",
+      "comment_removed": false,
+      "references": 2
+    },
+    {
+      "file": "data/evidence/osiris/levels_summary.json",
+      "original": "00acb97cc1c105d0e151547f59185bf68e070f4a3767fdd76e3a78cbdd0b0770",
+      "published": "a1b7a378089f695a43cb3e8795b0ad42fb70368148f67c07da67bb6db01e29d3",
+      "comment_removed": false,
+      "references": 17
+    },
+    {
+      "file": "data/evidence/osiris/levels_influence.json",
+      "original": "cfd4e5342bf41fec7e271e4180d2621b133b902f6270937a6532aacf943948f6",
+      "published": "aef32bd488858c85fa9d411f06b95f3f988d56c4b061cc60a011289962ae7d35",
+      "comment_removed": false,
+      "references": 2
     },
     {
       "file": "data/evidence/clock/geo_scored.json",
@@ -2892,6 +3396,13 @@
       "file": "tools/check_calibration.py",
       "original": "05173d242f24510c9a9560521017179d995abba9f9b653fcc036570408166f29",
       "published": "1ccb21d3a9a1c06031a8b5420c05a6729a5c10b1e5bab1da66583f45ec0f1ab4",
+      "comment_removed": true,
+      "references": 0
+    },
+    {
+      "file": "tools/check_extensions.py",
+      "original": "5ea43ca06856af12ad94d384bea0a3a1a9cbc792a039efd4cd88cdd7bab62f1f",
+      "published": "f22fab70bdfd585eb9601e2d0cfa64fa28e731c98e5f583a5b62608b141a444d",
       "comment_removed": true,
       "references": 0
     },

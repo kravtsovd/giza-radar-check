@@ -1,0 +1,170 @@
+{
+ "source": {
+  "url": "https://www.harmonicsar.com/HarmonicSAR/Sound_1.wav",
+  "sha256": "e4f47e7c4d3930d86751c058ebcb5d6e7632c6b697d84989700553917d9d6f25",
+  "samples": 30000,
+  "sample_rate_hz": 1189,
+  "shortest_exact_tiling_samples": 10000,
+  "tiling_sha256": [
+   "f8c3813e4c5dc9b7805faa297c2a25c9405c1b110c29031484dfd3006612771e",
+   "f8c3813e4c5dc9b7805faa297c2a25c9405c1b110c29031484dfd3006612771e",
+   "f8c3813e4c5dc9b7805faa297c2a25c9405c1b110c29031484dfd3006612771e"
+  ],
+  "seconds_per_piece": 8.410428931875526,
+  "total_s": 25.231286795626577
+ },
+ "integer_knots": "infeasible for integer knots on the same count scale",
+ "integer_rows_checked": 12,
+ "method": "1189 knots. Output coordinate (i+0.5) 1189/10000 - 0.5. Cubic Hermite, central difference tangent. Reflect indices across pixel edges. Round to nearest. Tile three times.",
+ "alternative_centered_models": {
+  "1187_cubic_symmetric": {
+   "rms": 222.48191642783294,
+   "peak": 1341.4695482182096,
+   "under_half": 49,
+   "n": 10000,
+   "under_one": 126,
+   "rms_proves_exclusion": true
+  },
+  "1188_cubic_symmetric": {
+   "rms": 223.56710666478975,
+   "peak": 1205.941292101546,
+   "under_half": 81,
+   "n": 10000,
+   "under_one": 144,
+   "rms_proves_exclusion": true
+  },
+  "1189_cubic_symmetric": {
+   "rms": 0.27035451184519177,
+   "peak": 0.697335349731361,
+   "under_half": 9678,
+   "n": 10000,
+   "under_one": 10000,
+   "rms_proves_exclusion": false
+  },
+  "1189_linear_symmetric": {
+   "rms": 87.43257470974459,
+   "peak": 744.8727260540982,
+   "under_half": 96,
+   "n": 10000,
+   "under_one": 167,
+   "rms_proves_exclusion": true
+  },
+  "1189_cubic_mirror": {
+   "rms": 4.42809557248908,
+   "peak": 250.49360523262112,
+   "under_half": 9634,
+   "n": 10000,
+   "under_one": 9963,
+   "rms_proves_exclusion": true
+  },
+  "1189_cubic_edge": {
+   "rms": 0.5383707426453257,
+   "peak": 32.557198832032554,
+   "under_half": 9641,
+   "n": 10000,
+   "under_one": 9972,
+   "rms_proves_exclusion": true
+  },
+  "1189_cubic_loop": {
+   "rms": 1.4980942672340847,
+   "peak": 84.27161729087948,
+   "under_half": 9626,
+   "n": 10000,
+   "under_one": 9958,
+   "rms_proves_exclusion": true
+  },
+  "1190_cubic_symmetric": {
+   "rms": 222.79891534177509,
+   "peak": 1198.8391393352551,
+   "under_half": 93,
+   "n": 10000,
+   "under_one": 169,
+   "rms_proves_exclusion": true
+  },
+  "1191_cubic_symmetric": {
+   "rms": 220.97601307402527,
+   "peak": 1349.3615662685474,
+   "under_half": 68,
+   "n": 10000,
+   "under_one": 137,
+   "rms_proves_exclusion": true
+  }
+ },
+ "odd_even_diagnostic": [
+  {
+   "test_parity": 0,
+   "train": {
+    "rms": 0.25431123800589606,
+    "peak": 0.666301722721073,
+    "under_half": 4867,
+    "n": 5000,
+    "under_one": 5000
+   },
+   "test": {
+    "rms": 0.3165781791880896,
+    "peak": 0.8166666214804081,
+    "under_half": 4461,
+    "n": 5000,
+    "under_one": 5000
+   }
+  },
+  {
+   "test_parity": 1,
+   "train": {
+    "rms": 0.25059051971283436,
+    "peak": 0.7296522781362,
+    "under_half": 4873,
+    "n": 5000,
+    "under_one": 5000
+   },
+   "test": {
+    "rms": 0.31953457203113644,
+    "peak": 0.9046373318371934,
+    "under_half": 4424,
+    "n": 5000,
+    "under_one": 5000
+   }
+  }
+ ],
+ "minimax": 0.4946414282531111,
+ "manual": {
+  "rms": 0.28564021419125246,
+  "peak": 0.49464142868515637,
+  "under_half": 10000,
+  "n": 10000,
+  "under_one": 10000
+ },
+ "manual_vs_matrix_peak": 9.072209650184959e-10,
+ "sha256_one_roundtrip": "f8c3813e4c5dc9b7805faa297c2a25c9405c1b110c29031484dfd3006612771e",
+ "byte_matches": 20000,
+ "pcm_codes_matching_all": 30000,
+ "min_diagonal_margin": 0.9270431328509185,
+ "maximum_pairwise_input_difference_bound_lsb": 1.0786984602590373,
+ "near_knot_constraints_excluding_integers_by_box": 0,
+ "latent": {
+  "latent_length": 1189,
+  "mean": -15.742587974284936,
+  "std": 2150.2771666711833,
+  "peak_bin": 327,
+  "cycles_per_point": 0.2750210260723297,
+  "conditional_hz_if_original_rate_equals_pcm": 327.0,
+  "conditional_hz_if_original_duration_equals_loop": 38.8803,
+  "highest_12_bins": [
+   327,
+   112,
+   110,
+   326,
+   117,
+   131,
+   14,
+   111,
+   2,
+   141,
+   1,
+   50
+  ],
+  "peak_share": 0.04500968109806991,
+  "latent_unconstrained_integer_rms": 0.2938936211199738
+ },
+ "limit": "The controls were compared after inspecting the file. The parity test checks interpolation from a subset, not a new recording. The fit does not identify software, source clock, physical unit or location."
+}
