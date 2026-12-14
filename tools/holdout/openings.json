@@ -1,0 +1,1865 @@
+{
+  "basis": "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7677656102",
+  "source": "0a53425df5b3dfaf84baebf3ad8d12fbe496e057487554e2f27ef297b139b741",
+  "convention": {
+    "pixel_bounds": "Hand read approximate west, north, east and south boundaries on north-up source grid, using the discrete aperture or inner wall instead of any adjoining long shadow. The polygon is a conservative north-up rectangle, not a digitized true irregular or rotated opening.",
+    "coordinate_basis": "All date-specific polygons are anchored to their original optical centre. The E,N vertex fields are relative to the original historical coordinate. Distances are ellipsoidal local widths derived from the inverse Web Mercator transformation of the source pixels.",
+    "edge_baseline_rule": "Give each edge one native GSD or 1.5 served grid steps, whichever is larger. For an edge interpreted from a partly obscured rim or from continuation, add one native GSD. These are deliberately generous reading/blur allowances rather than statistical margins.",
+    "two_date_combination": "For each axis, take the maximum outward allowance extent from either date, rounded upward to 0.10 m. This combines dimensions, not the two sets of positions. The horizontal offsets between date rasters do not enlarge the opening width.",
+    "uncertainty_types": {
+      "native_sensor_and_sampling": "WV03 0.31 m and WV02 0.50 m native GSD on nominal ~0.26 m delivered ground grid. Magnifying tiles adds no optical information.",
+      "manual_edge_location": "A few pixels under changing shadows, altered zenith and imperfect orthorectification.",
+      "unknown_geometry": "Top lining, recess and open lip can differ. The optical material does not resolve the narrowest throat or any bottleneck below the upper feature.",
+      "absolute_georeferencing": "Common position shifts are material to the location of an upper rim but largely cancel in its same-date span. Different tilt, parallax or mosaicking can still change the measured shape."
+    },
+    "interpretation": "The combined envelope is an optimistic top-aperture E/N input for a vertical prism scenario, conditional on the optical identity and plausible shape. It is not a measured rock-throat diameter, navigable opening, or a maximum on an unseen section. The geometry computation should keep the explicit measurement uncertainty and compare the two raw polygons or reported bounds. No line-of-sight prediction or derived sight depth is supplied."
+  },
+  "summary": {
+    "paired_records": 25,
+    "status_counts": {
+      "optical_top_envelope_sensitivity_only_least_one_edge_unverified_in_both_views": 10,
+      "optical_top_envelope_usable_as_generous_geometry_only": 15
+    },
+    "nominal_dimensions_m_by_capture": {
+      "archive": {
+        "E": {
+          "min": 1.812,
+          "median": 2.201,
+          "max": 2.976
+        },
+        "N": {
+          "min": 1.931,
+          "median": 2.061,
+          "max": 3.476
+        }
+      },
+      "latest": {
+        "E": {
+          "min": 1.941,
+          "median": 2.588,
+          "max": 3.883
+        },
+        "N": {
+          "min": 2.06,
+          "median": 2.318,
+          "max": 3.605
+        }
+      }
+    },
+    "between_date_absolute_span_difference_m": {
+      "E": {
+        "min": 0,
+        "median": 0.259,
+        "max": 0.907
+      },
+      "N": {
+        "min": 0,
+        "median": 0.257,
+        "max": 0.516
+      }
+    },
+    "conservative_optical_top_envelope_m": {
+      "E": {
+        "min": 3.1,
+        "median": 3.6,
+        "max": 4.9
+      },
+      "N": {
+        "min": 3.1,
+        "median": 3.6,
+        "max": 4.7
+      }
+    },
+    "dark_core_to_outer_median_grayscale_contrast": {
+      "min": 80.5,
+      "median": 123,
+      "max": 168.5
+    }
+  },
+  "records": [
+    {
+      "id": "T032",
+      "index": "R14",
+      "site": "G 2100 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/5646/full/",
+      "wide": {
+        "E": 3.5,
+        "N": 3.6
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 1.812,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 2.588,
+            "N": 3.15
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715265,
+            55383337
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4,
+            2.5,
+            4
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216341/307481",
+              "7bac4df004b26efb05d3390fc212c415c79a7718fd8ff1db306d4c9fe2a5482b"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 1.941,
+            "N": 2.06
+          },
+          "enlarged": {
+            "E": 3.446,
+            "N": 3.563
+          },
+          "assumed_sides": [
+            "E",
+            "S"
+          ],
+          "center_pixel": [
+            78715275,
+            55383334
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4,
+            3,
+            4
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216341/307481",
+              "c084d852bdaf81039d1a32a2473bf1017523a93b5aa0f0d8fafdaa1b77f7b6b4"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "T143",
+      "index": "R18",
+      "site": "G 2110 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/5646/full/",
+      "wide": {
+        "E": 3.9,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.2,
+            "N": 2.06
+          },
+          "enlarged": {
+            "E": 2.977,
+            "N": 3.145
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715257,
+            55383223
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            4,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216340/307481",
+              "604524285e77c46eb523275aa6fca47cc0920d0f3e23b676d3dcb486b18bf0ab"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.847,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.847,
+            "N": 3.316
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715272,
+            55383221
+          ],
+          "edges_wnes": [
+            -5.5,
+            -3.5,
+            5.5,
+            5.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216340/307481",
+              "215c998cea72fc4fdae1bd4c08ef8c5dfc215ffcdcb89cfd50a5c40bbd6a999c"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "T938",
+      "index": "R20",
+      "site": "G 2130 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/5646/full/",
+      "wide": {
+        "E": 4,
+        "N": 4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 3.416,
+            "N": 3.15
+          },
+          "assumed_sides": [
+            "W",
+            "S"
+          ],
+          "center_pixel": [
+            78715335,
+            55383268
+          ],
+          "edges_wnes": [
+            -6.5,
+            -3,
+            2.5,
+            5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216340/307481",
+              "604524285e77c46eb523275aa6fca47cc0920d0f3e23b676d3dcb486b18bf0ab"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.977,
+            "N": 2.446
+          },
+          "enlarged": {
+            "E": 3.98,
+            "N": 3.945
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715341,
+            55383267
+          ],
+          "edges_wnes": [
+            -5.5,
+            -5,
+            6,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216340/307481",
+              "215c998cea72fc4fdae1bd4c08ef8c5dfc215ffcdcb89cfd50a5c40bbd6a999c"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "T655",
+      "index": "R23",
+      "site": "G 2150 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/5646/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.6
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 1.941,
+            "N": 2.06
+          },
+          "enlarged": {
+            "E": 2.718,
+            "N": 3.142
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715403,
+            55383284
+          ],
+          "edges_wnes": [
+            -4.5,
+            -3.5,
+            3,
+            4.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216340/307481",
+              "604524285e77c46eb523275aa6fca47cc0920d0f3e23b676d3dcb486b18bf0ab"
+            ],
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216341/307481",
+              "7bac4df004b26efb05d3390fc212c415c79a7718fd8ff1db306d4c9fe2a5482b"
+            ],
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216340/307482",
+              "8f272ad142bd9ba1ee515dd03e77bb1835b0bd0c41f4bec6bd40e9a8b75e2140"
+            ],
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216341/307482",
+              "eab5f0eff49e0793104bc7d2e31668f9fc92c79d7297825aec082b6e35eed5cc"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.588,
+            "N": 2.576
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.578
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715415,
+            55383283
+          ],
+          "edges_wnes": [
+            -4.5,
+            -5.5,
+            5.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216340/307482",
+              "4ac70906e3d3c9683e15b11734227e78079c8aeeb686cdce390dc74e88c27694"
+            ],
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216341/307482",
+              "c99b0f00abd1e01971c30dccdf4f51c01c9b8522f4ed5f5c6e5315912864f46b"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "T994",
+      "index": "R28",
+      "site": "G 2210 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/5646/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.2
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 1.812,
+            "N": 2.06
+          },
+          "enlarged": {
+            "E": 2.589,
+            "N": 3.15
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715324,
+            55383143
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4,
+            2.5,
+            4
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216340/307481",
+              "604524285e77c46eb523275aa6fca47cc0920d0f3e23b676d3dcb486b18bf0ab"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.588,
+            "N": 2.189
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.191
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715336,
+            55383141
+          ],
+          "edges_wnes": [
+            -4.5,
+            -3.5,
+            5.5,
+            5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.1311%2C29.9805&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216340/307481",
+              "215c998cea72fc4fdae1bd4c08ef8c5dfc215ffcdcb89cfd50a5c40bbd6a999c"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "UB8F279F8687EF86B",
+      "index": "V06",
+      "site": "G 4340 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.2,
+        "N": 3.6
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.071,
+            "N": 1.931
+          },
+          "enlarged": {
+            "E": 3.157,
+            "N": 3.017
+          },
+          "assumed_sides": [
+            "E",
+            "S"
+          ],
+          "center_pixel": [
+            78715166,
+            55383893
+          ],
+          "edges_wnes": [
+            -5,
+            -4,
+            3,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307481",
+              "e5aef7213e004385226c12921a6ff3f1a8902ee98783c00cdd5b0dd3f2b94490"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.201,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 3.199,
+            "N": 3.558
+          },
+          "assumed_sides": [
+            "N"
+          ],
+          "center_pixel": [
+            78715175,
+            55383890
+          ],
+          "edges_wnes": [
+            -3,
+            -4,
+            5.5,
+            4
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307481",
+              "9f7d2c7397e2f82018fa1e6dfaea69be5b3c434a4cbeca351b2f98cace88c0ae"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U9B7308FD083CC5E1",
+      "index": "V08",
+      "site": "G 4430 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 4,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.2,
+            "N": 1.932
+          },
+          "enlarged": {
+            "E": 2.977,
+            "N": 3.017
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715232,
+            55384002
+          ],
+          "edges_wnes": [
+            -6,
+            -4,
+            2.5,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307481",
+              "e5aef7213e004385226c12921a6ff3f1a8902ee98783c00cdd5b0dd3f2b94490"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.459,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.958,
+            "N": 3.316
+          },
+          "assumed_sides": [
+            "E"
+          ],
+          "center_pixel": [
+            78715244,
+            55384000
+          ],
+          "edges_wnes": [
+            -5.5,
+            -6,
+            4,
+            3
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307481",
+              "9f7d2c7397e2f82018fa1e6dfaea69be5b3c434a4cbeca351b2f98cace88c0ae"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U0C0CB9A8BD4291C9",
+      "index": "V09",
+      "site": "G 4440 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.2
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.588,
+            "N": 1.932
+          },
+          "enlarged": {
+            "E": 3.365,
+            "N": 3.021
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715226,
+            55383886
+          ],
+          "edges_wnes": [
+            -5.5,
+            -3.5,
+            4.5,
+            4
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307481",
+              "e5aef7213e004385226c12921a6ff3f1a8902ee98783c00cdd5b0dd3f2b94490"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.588,
+            "N": 2.189
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.191
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715238,
+            55383884
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            4.5,
+            4
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307481",
+              "9f7d2c7397e2f82018fa1e6dfaea69be5b3c434a4cbeca351b2f98cace88c0ae"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U7C01D245C4D9D7FB",
+      "index": "V11",
+      "site": "G 4530 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 1.932
+          },
+          "enlarged": {
+            "E": 3.106,
+            "N": 3.017
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715293,
+            55383999
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            4.5,
+            3
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307481",
+              "e5aef7213e004385226c12921a6ff3f1a8902ee98783c00cdd5b0dd3f2b94490"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.589,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.316
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715306,
+            55383996
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            4.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307481",
+              "9f7d2c7397e2f82018fa1e6dfaea69be5b3c434a4cbeca351b2f98cace88c0ae"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U6AB242B6D97930FC",
+      "index": "V12",
+      "site": "G 4540 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 4,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.329,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 3.107,
+            "N": 3.15
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715290,
+            55383882
+          ],
+          "edges_wnes": [
+            -5.5,
+            -3.5,
+            3.5,
+            4.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307481",
+              "e5aef7213e004385226c12921a6ff3f1a8902ee98783c00cdd5b0dd3f2b94490"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.977,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.98,
+            "N": 3.32
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715302,
+            55383880
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            6,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307481",
+              "9f7d2c7397e2f82018fa1e6dfaea69be5b3c434a4cbeca351b2f98cace88c0ae"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U5C6B798ACA8851FE",
+      "index": "V14",
+      "site": "G 4630 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.2,
+        "N": 3.7
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 3.106,
+            "N": 2.836
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715355,
+            55383994
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            4.5,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307481",
+              "e5aef7213e004385226c12921a6ff3f1a8902ee98783c00cdd5b0dd3f2b94490"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.2,
+            "N": 2.189
+          },
+          "enlarged": {
+            "E": 3.2,
+            "N": 3.692
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715371,
+            55383993
+          ],
+          "edges_wnes": [
+            -5.5,
+            -5.5,
+            3,
+            3
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307481",
+              "9f7d2c7397e2f82018fa1e6dfaea69be5b3c434a4cbeca351b2f98cace88c0ae"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "UFE0E5A6D4D2DA2FC",
+      "index": "V18",
+      "site": "G 4640 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 4.2,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 1.931
+          },
+          "enlarged": {
+            "E": 3.106,
+            "N": 3.014
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715352,
+            55383880
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            3.5,
+            3
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307481",
+              "e5aef7213e004385226c12921a6ff3f1a8902ee98783c00cdd5b0dd3f2b94490"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 3.106,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 4.11,
+            "N": 3.316
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715365,
+            55383878
+          ],
+          "edges_wnes": [
+            -6.5,
+            -4.5,
+            5.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307481",
+              "9f7d2c7397e2f82018fa1e6dfaea69be5b3c434a4cbeca351b2f98cace88c0ae"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U8A8A71F74D39D1D8",
+      "index": "V20",
+      "site": "G 4740 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.4,
+        "N": 3.7
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.2,
+            "N": 2.189
+          },
+          "enlarged": {
+            "E": 2.977,
+            "N": 3.275
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715415,
+            55383877
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            3,
+            4
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307482",
+              "2717c301fda3bfa8d67c57d9a6ced779ca937f5e10c34731e380361fa1253587"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.329,
+            "N": 2.189
+          },
+          "enlarged": {
+            "E": 3.329,
+            "N": 3.686
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715431,
+            55383875
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            3.5,
+            4
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307482",
+              "3fbea8e67806fe7176765bdca241af1023c4e9e8eed0423ba3dd944317d42a52"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U73D77A85D1C9526C",
+      "index": "V21",
+      "site": "G 4820 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 3.106,
+            "N": 3.146
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715492,
+            55384097
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            3.5,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216344/307482",
+              "b92400d6d1eaaded80cbacd6d5f1a5551d8230cb8aeb945e125da7fd45342ea4"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.588,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.32
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715503,
+            55384096
+          ],
+          "edges_wnes": [
+            -5.5,
+            -5.5,
+            4.5,
+            3.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216344/307482",
+              "a5a49e3737c706a4d145504a0aa10e77b2f5d1bdc4dc2431b1d5a0338c3d1b23"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U63D07EBC0BC0A9F2",
+      "index": "V22",
+      "site": "G 4830 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.2,
+        "N": 3.9
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 2.704
+          },
+          "enlarged": {
+            "E": 3.106,
+            "N": 3.793
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715487,
+            55383986
+          ],
+          "edges_wnes": [
+            -4.5,
+            -6.5,
+            4.5,
+            4
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307482",
+              "2717c301fda3bfa8d67c57d9a6ced779ca937f5e10c34731e380361fa1253587"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.071,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.071,
+            "N": 3.815
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715501,
+            55383983
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            3.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307482",
+              "3fbea8e67806fe7176765bdca241af1023c4e9e8eed0423ba3dd944317d42a52"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U35EFFCD9B1A4A073",
+      "index": "V23",
+      "site": "G 4840 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/49660/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.9
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.2,
+            "N": 2.447
+          },
+          "enlarged": {
+            "E": 2.977,
+            "N": 3.225
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715486,
+            55383871
+          ],
+          "edges_wnes": [
+            -4.5,
+            -5,
+            4,
+            4.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216343/307482",
+              "2717c301fda3bfa8d67c57d9a6ced779ca937f5e10c34731e380361fa1253587"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.589,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.815
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715500,
+            55383868
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            4.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216343/307482",
+              "3fbea8e67806fe7176765bdca241af1023c4e9e8eed0423ba3dd944317d42a52"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U8129CE45C5C76552",
+      "index": "V24",
+      "site": "G 4000 N",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 4.7,
+        "N": 3.6
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.201,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 2.977,
+            "N": 3.403
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78714939,
+            55383778
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            4,
+            4.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307480",
+              "796494b42035fad2d3790090d0391f3bbb9948300bf45abd864532006223fe51"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 3.106,
+            "N": 2.575
+          },
+          "enlarged": {
+            "E": 4.606,
+            "N": 3.577
+          },
+          "assumed_sides": [
+            "E"
+          ],
+          "center_pixel": [
+            78714956,
+            55383777
+          ],
+          "edges_wnes": [
+            -6.5,
+            -4.5,
+            5.5,
+            5.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307480",
+              "9f3b65c1885e276760e0481723b63abe53dec0f0424447f3ed1bfe87389aa639"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U7A47DC96241B5806",
+      "index": "V29",
+      "site": "G 4350 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 3.1,
+        "N": 4.1
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.2,
+            "N": 2.576
+          },
+          "enlarged": {
+            "E": 2.977,
+            "N": 3.665
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715158,
+            55383777
+          ],
+          "edges_wnes": [
+            -4.5,
+            -5.5,
+            4,
+            4.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307481",
+              "2a94105e9cfd45034d4e07ff0dc1500df7a448d79390a5fa1b71450e2819e745"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.071,
+            "N": 2.575
+          },
+          "enlarged": {
+            "E": 3.07,
+            "N": 4.079
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715170,
+            55383775
+          ],
+          "edges_wnes": [
+            -4.5,
+            -6.5,
+            3.5,
+            3.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307481",
+              "bd4f1796ba4e592e34c075f6baaedbb14e868888dc2f895853133c422fd86c11"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U1E7B45BE24104A01",
+      "index": "V30",
+      "site": "G 4360 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.1
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.071,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 2.847,
+            "N": 3.094
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715151,
+            55383657
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            3.5,
+            4.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307481",
+              "2a94105e9cfd45034d4e07ff0dc1500df7a448d79390a5fa1b71450e2819e745"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.589,
+            "N": 2.06
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.059
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715165,
+            55383655
+          ],
+          "edges_wnes": [
+            -5.5,
+            -3.5,
+            4.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307481",
+              "bd4f1796ba4e592e34c075f6baaedbb14e868888dc2f895853133c422fd86c11"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "UB989A21F026C331A",
+      "index": "V32",
+      "site": "G 4460 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 4.2,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 3.106,
+            "N": 2.836
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715215,
+            55383656
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            4.5,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307481",
+              "2a94105e9cfd45034d4e07ff0dc1500df7a448d79390a5fa1b71450e2819e745"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 3.106,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 4.106,
+            "N": 3.32
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715231,
+            55383655
+          ],
+          "edges_wnes": [
+            -6.5,
+            -5.5,
+            5.5,
+            3.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307481",
+              "bd4f1796ba4e592e34c075f6baaedbb14e868888dc2f895853133c422fd86c11"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U19AA4F3E58C4B437",
+      "index": "V34",
+      "site": "G 4560 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 3.6,
+        "N": 3.6
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.2,
+            "N": 2.189
+          },
+          "enlarged": {
+            "E": 2.976,
+            "N": 3.278
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715277,
+            55383649
+          ],
+          "edges_wnes": [
+            -4,
+            -5,
+            4.5,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307481",
+              "2a94105e9cfd45034d4e07ff0dc1500df7a448d79390a5fa1b71450e2819e745"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.588,
+            "N": 2.576
+          },
+          "enlarged": {
+            "E": 3.588,
+            "N": 3.578
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715292,
+            55383647
+          ],
+          "edges_wnes": [
+            -5,
+            -5.5,
+            5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307481",
+              "bd4f1796ba4e592e34c075f6baaedbb14e868888dc2f895853133c422fd86c11"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U35F8412EDAEFBBC9",
+      "index": "V37",
+      "site": "G 4750 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 3.9,
+        "N": 3.4
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.071,
+            "N": 2.061
+          },
+          "enlarged": {
+            "E": 2.847,
+            "N": 3.146
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715412,
+            55383761
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            2.5,
+            3.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307482",
+              "c09d3f125869ad16be87bda85bb45727a15321788f1ee887cc0dce4b68ce9423"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.33,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.829,
+            "N": 3.316
+          },
+          "assumed_sides": [
+            "E"
+          ],
+          "center_pixel": [
+            78715426,
+            55383759
+          ],
+          "edges_wnes": [
+            -4.5,
+            -4.5,
+            4.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307482",
+              "fdacbcafba7c5c47f0393819703abcd26c5041b662e20d76479312914d4a1236"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U0FA722D1A7673A70",
+      "index": "V38",
+      "site": "G 4760 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 3.2,
+        "N": 3.6
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.329,
+            "N": 2.06
+          },
+          "enlarged": {
+            "E": 3.107,
+            "N": 2.836
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715410,
+            55383641
+          ],
+          "edges_wnes": [
+            -5.5,
+            -3.5,
+            3.5,
+            4.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307482",
+              "c09d3f125869ad16be87bda85bb45727a15321788f1ee887cc0dce4b68ce9423"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.07,
+            "N": 2.575
+          },
+          "enlarged": {
+            "E": 3.07,
+            "N": 3.573
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78715422,
+            55383639
+          ],
+          "edges_wnes": [
+            -4.5,
+            -5.5,
+            3.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307482",
+              "fdacbcafba7c5c47f0393819703abcd26c5041b662e20d76479312914d4a1236"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "U3E34C2991DB7B860",
+      "index": "V40",
+      "site": "G 4860 A",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38287/full/",
+      "wide": {
+        "E": 3.4,
+        "N": 3.9
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.33,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.106,
+            "N": 3.403
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715480,
+            55383639
+          ],
+          "edges_wnes": [
+            -5.5,
+            -3.5,
+            3.5,
+            5.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216342/307482",
+              "c09d3f125869ad16be87bda85bb45727a15321788f1ee887cc0dce4b68ce9423"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 2.329,
+            "N": 2.318
+          },
+          "enlarged": {
+            "E": 3.329,
+            "N": 3.815
+          },
+          "assumed_sides": [
+            "S"
+          ],
+          "center_pixel": [
+            78715490,
+            55383637
+          ],
+          "edges_wnes": [
+            -5.5,
+            -4.5,
+            3.5,
+            4.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.13115%2C29.97899&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216342/307482",
+              "fdacbcafba7c5c47f0393819703abcd26c5041b662e20d76479312914d4a1236"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "As_6f5b7541e4a470",
+      "index": "F14",
+      "site": "G 3030 B",
+      "plan": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+      "wide": {
+        "E": 4.9,
+        "N": 4.7
+      },
+      "dates": {
+        "2024-01-16": {
+          "upper": {
+            "E": 2.976,
+            "N": 3.476
+          },
+          "enlarged": {
+            "E": 4.064,
+            "N": 4.562
+          },
+          "assumed_sides": [
+            "W",
+            "S"
+          ],
+          "center_pixel": [
+            78714162,
+            55383274
+          ],
+          "edges_wnes": [
+            -5.5,
+            -7,
+            6,
+            6.5
+          ],
+          "reference": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2024_r11/MapServer/4/query?f=json&geometry=31.12825%2C29.9806&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/56450/19/216340/307477",
+              "21a9e162e4c7404c96c677fd163b8e727061b3520f586cb9798c1b9f9db72840"
+            ]
+          ]
+        },
+        "2025-04-17": {
+          "upper": {
+            "E": 3.883,
+            "N": 3.605
+          },
+          "enlarged": {
+            "E": 4.886,
+            "N": 4.604
+          },
+          "assumed_sides": [],
+          "center_pixel": [
+            78714173,
+            55383270
+          ],
+          "edges_wnes": [
+            -8.5,
+            -7.5,
+            6.5,
+            6.5
+          ],
+          "reference": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/9/query?f=json&geometry=31.12825%2C29.9806&geometryType=esriGeometryPoint&inSR=4326&outFields=%2A&returnGeometry=false",
+          "tiles": [
+            [
+              "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/216340/307477",
+              "2191476446b062355a79720fac17ed5ce11e8c7cfe86bc0e632395fd39aba82a"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

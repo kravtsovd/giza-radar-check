@@ -1,0 +1,43 @@
+{
+  "before_scan": "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7681048639",
+  "before_strips": "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7681284878",
+  "scope": "A display measurement. Upper fields, lower drawings and the final heat map are distinct tests. Repeated clips of the same simulation do not add independent physical data.",
+  "clips": [
+    {
+      "place": "Rome",
+      "clip": "https://www.youtube.com/watch?v=oXF4Y6q8bX0&t=4248s",
+      "sec": [
+        4248,
+        4326,
+        1
+      ],
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "place": "Torre",
+      "clip": "https://www.youtube.com/watch?v=YVr8nkbian8&t=4096s",
+      "sec": [
+        4096,
+        4234,
+        2
+      ],
+      "width": 854,
+      "height": 480,
+      "omit": "From 4178 the low pane shifts behind another window. At 4234 the high pane is closed. By 4236 the final map appears.",
+      "same_lecture": "https://www.youtube.com/watch?v=21I0oAjEIdk&t=4096s"
+    }
+  ],
+  "recovery": "Read ordinary public video at the listed second marks. Use JPEG samples in RGB. Hashes identify the observed renders, not stable assets. Re-encoding can move spectral estimates. With no images, the script checks summaries from per-frame numbers.",
+  "axis": "Top to bottom is the x coordinate from about -25 to +25 mm. Left to right is y. Panel edges and first occupied rows are in the script. Top-right tick label absent. A 50 mm plotted span is assumed. No ratio to the stone structure or solver time step on the panels.",
+  "criteria": "Remove one line from each column. Scan two cycles through 0.4 cycles per pixel. Use 1/32-cycle sampling. Require power over five times the median. For the pane peak, take the median spectrum across columns. Report peaks at either boundary. The median and quartiles are descriptive. Frames can repeat.",
+  "implementation": "Use the central 80 percent of the width with 4 rows removed at each end of the open height. Also test 2 and 6. To reject blank panels require at least half of columns to pass the ratio and a detrended RMS over five display values. This contrast floor, crop, quarter summaries and time splits are implementation choices after viewing the slides. An edge hit can be a trend. There is no threshold adjustment to recover a failure.",
+  "time": "The change field is mean absolute RGB change from the first view. The four intervals run from a strip near the bottom to the middle and two halves of the unobstructed region. The first two consecutive changes greater than 10 can also reflect auto exposure or the hand-held camera. Use the sustained contrasts and the spectral passes separately.",
+  "side": "Outside both bar ends. Use the two strips from three pixels inside to floor(0.04 times width) minus two. Combine power across strips. Use the last five unoccluded samples. At screen resolution color can be subsampled. A folded period shorter than 2.5 samples is outside the pass band.",
+  "physical": "Speed 343 m/s comes from the lens illustration source. The SAR article assumes 6000 m/s. Neither fixes the speed in the animations. The frequencies are four conditional examples, see frequency_sources.json. Ratios along a column can include the envelope, its harmonics, reflection and obliquity.",
+  "outside_sources": [
+    "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.923637/full",
+    "https://www.mdpi.com/2072-4292/14/20/5231",
+    "https://corradomalangaexperience.com/wp-content/uploads/Napoli_2023_pyramidion.pdf#page=42"
+  ]
+}

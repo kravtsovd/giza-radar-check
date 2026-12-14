@@ -1,0 +1,473 @@
+{
+  "checked_utc": "2026-12-14",
+  "scope": "Formula and reproducible implementation notes. No shaker data processing, no publication and no direct author contact.",
+  "urls": {
+    "journal": "https://doi.org/10.1109/TAES.2026.3733933",
+    "journal_html": "https://xplorestaging.ieee.org/document/11690844/",
+    "conference": "https://doi.org/10.1109/RADAR52380.2025.11031947",
+    "conference_text": "https://www.scribd.com/document/1067567930/Vibration-Induced-Micro-Doppler-Estimation-in-Spaceborne-SAR-Images-Using-Doppler-Centroid-Tracking-Across-Azimuth-Sub-Apertures",
+    "program": "https://confcats-siteplex.s3.us-east-1.amazonaws.com/radar25/IEEE_Radar_2025_Program_V9_050315bd11.pdf#page=64",
+    "ait": "https://aitmilan2025.irea.cnr.it/wp-content/uploads/2025/11/abstract_book_XII_AIT.pdf#page=81",
+    "midas": "https://lps25.esa.int/lps25-presentations/poster/MIcro-Doppler%20InfrAstructure%20Stability%20Assessment%20using%20SAR%20%28MIDAS%29%20-.pdf#page=1",
+    "madsen": "https://backend.orbit.dtu.dk/ws/files/3674614/Madsen.pdf#page=5",
+    "talk": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=4370s",
+    "giza": "https://www.mdpi.com/2072-4292/14/20/5231",
+    "echography": "https://strathprints.strath.ac.uk/82820/1/Fiscante_etal_IGARSS_2022_Towards_3D_synthetic_aperture_radar_echography.pdf#page=2",
+    "shaker": "https://strathprints.strath.ac.uk/95237/7/Vattulainen-etal-IEEE-Access-2026-Assessment-of-spaceborne-SAR-micro-motion-measurement.pdf#page=7",
+    "isce": "https://github.com/isce-framework/isce3/blob/eb8eaf6e1b7716e00f4b0038ce9535a8d776bcbb/python/packages/isce3/signal/doppler_est_func.py#L11-L97",
+    "fft": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/processing/sicd/fft_base.py#L198-L242",
+    "nga": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/processing/sicd/subaperture.py#L115-L179",
+    "mik": "https://github.com/mikhelif/SAR_signal_decomposition_toolkit/blob/1a9c593ace06bdec9e85ddb51d623873da564e5f/sar_decomposition.py#L55-L98",
+    "matlab": "https://github.com/ngageoint/MATLAB_SAR/blob/63f0401726840e82dadb7fdf937c7ec5603e70c5/Processing/IFP/PFA/pfa_inv_mem.m#L43-L87"
+  },
+  "authority": [
+    {
+      "source": "journal",
+      "url": "https://doi.org/10.1109/TAES.2026.3733933",
+      "full_text_url": "https://xplorestaging.ieee.org/document/11690844/",
+      "vol": 62,
+      "year": 2026,
+      "pages": [
+        17647,
+        17665
+      ],
+      "license": "CC BY 4.0 per Crossref version of record",
+      "read_method": "Indexed full-text IEEE Xplore HTML with equation-tagged TeX. Direct HTML and PDF retrieval did not return a usable article. Section and equation references are exact. Printed page numbers within the article were not independently verified.",
+      "search_terms": [
+        "site:xplorestaging.ieee.org/document/11690844/ \"pixelwise DCE\" \"PRF\" \"23\"",
+        "site:xplorestaging.ieee.org/document/11690844/ \"Fresnel remainder\" \"threshold\" edge trimming retained 21 0.01",
+        "site:xplorestaging.ieee.org/document/11690844/ \"PR\" \"0.5 Hz\" \"CFAR\" detection Fig. 13 subapertures detector mask",
+        "site:xplorestaging.ieee.org/document/11690844/ \"DCE\" \"averaging\" \"pixels\" size coprime range azimuth smoothing neighborhood bias",
+        "site:xplorestaging.ieee.org/document/11690844/ \"pixels\" \"window\" \"subapertures\" simulated real \"overlap\" Table II Nsa centered rectangular averaging kernel"
+      ]
+    },
+    {
+      "source": "conference",
+      "url": "https://doi.org/10.1109/RADAR52380.2025.11031947",
+      "pages": [
+        1,
+        6
+      ],
+      "read_method": "Publisher abstract, official conference program and indexed third-party text of pages 1-5. No trusted visual of Eq. 2 conjugation mark. Eq. 4 reads with a minus sign. Use journal equations as a self-contained convention.",
+      "text_url": "https://www.scribd.com/document/1067567930/Vibration-Induced-Micro-Doppler-Estimation-in-Spaceborne-SAR-Images-Using-Doppler-Centroid-Tracking-Across-Azimuth-Sub-Apertures"
+    },
+    {
+      "source": "madsen",
+      "doi": "10.1109/7.18675",
+      "pages": [
+        134,
+        140
+      ],
+      "locator": "DTU PDF page 5, printed p. 137, visual check of Eqs. 12-19, 22-26. Cited as [14] in conference and [34] in journal."
+    },
+    {
+      "source": "talk",
+      "locator": "Public Italian caption blocks from 4368 s through 4415 s. Summary only. The speaker refers to zero Doppler focusing and inversion of a centroid history. No estimator, lag, filter, axis convention or inversion recipe in that interval."
+    },
+    {
+      "source": "giza",
+      "locator": "Publisher flags retraction dated 2026-08-10. The historical text on pp. 5, 7 and 13 discusses centroid anomalies and master/slave subpixel tracking. It does not establish use of the later estimator.",
+      "sha256_pdf_v2": "e987c54facf2f04826b9dfe6b24813a990416399d025c07f29b567a4f98e21c0"
+    },
+    {
+      "source": "echography",
+      "locator": "Fiscante et al. including Biondi, IGARSS 2022, p. 2 before Section 2, Eqs. 2-5, and Section 3. Tracking and an inverse model of a complex vector are described separately."
+    },
+    {
+      "source": "program",
+      "locator": "IEEE RADAR 2025 program p. 64, presentation 1571099843, abstract. Supports overlapping subbands, sliding boxcar and a Fourier transform over looks."
+    },
+    {
+      "source": "ait",
+      "locator": "XII AIT proceedings booklet p. 75, PDF p. 81. Two-dimensional sliding window per look and amplitude-spectrum peak picking. Indexed conference text."
+    },
+    {
+      "source": "midas",
+      "locator": "ESA Living Planet Symposium 2025 poster Figs. 5-7. Indexed poster text. Direct TLS request failed. Bandwidth values quoted as printed."
+    },
+    {
+      "source": "shaker",
+      "locator": "Vattulainen et al. IEEE Access 2026, PDF pp. 6-7, printed 6048-6049, Eq. 6 and Fig. 6 steps 1-7. SPOT estimates subpixel displacement by image matching."
+    }
+  ],
+  "journal": [
+    [
+      "II, Eqs. 1,12-14",
+      "Matched-filter derivation. Quadratic chirp Ka and focused azimuth spectrum. Harmonics depend on f/Ka. Do not repeat the focusing operation on an input SLC."
+    ],
+    [
+      "III Fig. 4",
+      "Complex ROI -> azimuth FFT -> overlapping azimuth bands -> complex inverse transforms at original slant range support -> local DC per band -> temporal spectrum and purity."
+    ],
+    [
+      "III-A.1 Eqs. 17-19",
+      "D=1+(N-1)*(1-p). b=B/D, Tsa=T/D, dt=Tsa*(1-p). 1/((N-1)*dt) <= fv <= 1/(2*dt) before trimming."
+    ],
+    [
+      "III-A.2",
+      "Flat symmetric equiripple FIR. Frequency-shift the same prototype and demodulate each band to baseband. 0.01 dB ripple, 80 dB stop attenuation."
+    ],
+    [
+      "III-A.3 Eqs. 20-21",
+      "gap=B/2-abs(fk)-b/2. nu=gap/sqrt(abs(Ka)/2). rho=sqrt(2)*hypot(0.5-C(nu),0.5-S(nu)). Example keeps rho<=10^(-10/20)."
+    ],
+    [
+      "III-B Eqs. 22-23",
+      "Each band separately. r=s_k[r,n]*conj(s_k[r,n-1]). fDC=+PRF/(2*pi)*arg(conv2(w,r)). The lag acts along image azimuth. Rectangle or Gaussian."
+    ],
+    [
+      "III-B, paragraph after Eq. 23",
+      "Stationary-reference subtraction is an optional mitigation of common-mode antenna trends."
+    ],
+    [
+      "III-C Eqs. 24-34",
+      "Baseband profile. Harmonic phase 2*pi*q*fv*fk/Ka. Eq. 33 explains mixing bias. Eq. 34 projects the real sequence onto a candidate harmonic."
+    ],
+    [
+      "III-D Eqs. 35-39",
+      "Pool full DFT magnitude over nearby bins. Subtract pooled median and clip at zero. Normalize to unit mass p. Score=1-(1/sum(p^2)-1)/(N-1). Mean look magnitude supplies a GOCA-CFAR support mask."
+    ],
+    [
+      "III-D Fig. 8d",
+      "Empirical participation-ratio threshold near 0.74 from 1000 positive and 1000 negative examples. Transfer to other datasets is unverified."
+    ],
+    [
+      "IV-A",
+      "Dense simulated scene. MATLAB serial implementation reported."
+    ],
+    [
+      "IV-B Figs. 12-19",
+      "Real ICEYE spotlight point target, 0.5 Hz. Fig. 17 reports particularly clean spectra at second paired-echo positions. Different locations can emphasize different harmonics."
+    ]
+  ],
+  "protocols": [
+    {
+      "publication": "conference",
+      "locator": "Section III p. 4 and Figs. 4-7",
+      "N": 128,
+      "overlap": 0.9,
+      "dwell_s": [
+        4.81,
+        4.22
+      ],
+      "selection": "Complementary normalized entropy, threshold about 0.4. Spectrum normalization not fully specified."
+    },
+    {
+      "publication": "midas",
+      "N": 128,
+      "overlap": 0.95,
+      "azimuth_bandwidth_Hz": 30457,
+      "reported_subband_Hz": 4130
+    },
+    {
+      "publication": "journal",
+      "locator": "III-A and Fig. 6, IV-B",
+      "N": 100,
+      "overlap": 0.95,
+      "dwell_approx_s": 4.88,
+      "reported_sampling_approx_Hz": 24.37,
+      "reported_ICEYE_trim_count": 2,
+      "real_calibration_Hz": 0.5,
+      "LOS_amplitude_approx_mm": 5.4,
+      "mechanical_peak_to_peak_mm": 15
+    },
+    {
+      "publication": "journal",
+      "locator": "IV-A simulation",
+      "N": 524,
+      "overlap_approx": 0.995,
+      "hop_bins": 1,
+      "observation_approx_s": 3.55,
+      "patch_azimuth_range": [
+        1001,
+        201
+      ]
+    }
+  ],
+  "independent_implementation": {
+    "author_code_found": false,
+    "source": "Reference Python in source_ledger.md",
+    "defaults": {
+      "filter": "Symmetric odd remez, transition 10% of full allocation across each edge, minimum passing odd length on a 31+16j ladder. Set a documented maximum. Valid convolution only.",
+      "spatial_box_range_azimuth": [
+        3,
+        3
+      ],
+      "pooling_bins": 3,
+      "pooling_edge": "circular",
+      "statistics": "Full two-sided magnitude. Use retained M after trimming. Positive peaks exclude zero. Preserve uncentred history by default. Demeaning optional and separately labelled.",
+      "no_detection_claim": "No implementation of author GOCA-CFAR or proprietary support choices. Aim is one fixed-pixel sequence."
+    },
+    "checks": "Analytic roots of unity, carrier removal, conjugation sign, constant rejection and one theoretical filter specification. No measurement data.",
+    "code_sha256_without_final_newline": "4cbb4b9719fff62882849b766bf9b6421fcdb12fd855bd2e82b12fbef36186a7",
+    "verification_uses_radar_data": false,
+    "verification_script": "# Exact identities on roots of unity. These do not represent imagery.\nphase = np.tile(np.array([1, 1j, -1, -1j]), 8)[None,:]\ndelta = np.array([1.0])\na, quality, level = one_pixel(phase, 0, 15, [0, 0.25], delta, (1,3))\nb, _, _ = one_pixel(phase.conj(), 0, 15, [0], delta, (1,3))\nassert np.allclose(a, [0.25,0.0]) and np.allclose(b,[-0.25])\nassert np.allclose(quality,1.0) and np.isclose(level,1.0)\nmag, purity, peak = spectrum(phase.real[0],dt=1,pool=1)\nassert np.isclose(purity,1-1/31) and np.isclose(peak,.25)\nassert np.isnan(spectrum(np.zeros(9),dt=1)[1])\n# FIR construction check for a dimensionless bandwidth, no scene inputs.\nh = prototype(.2, 383)\nassert np.allclose(h,h[::-1])\nprint('Analytic identities pass',len(h))\n",
+    "normalization": "Full signed DFT of a real sequence. The spatial field is measured in cycles/sample before any optional scale conversion."
+  },
+  "unknowns": [
+    "Actual Biondi implementation, exact relation between centroid and tomographic input",
+    "2025 polarity and conjugated factor as a pair",
+    "FIR taps, transition width, phase delay handling and edge conventions",
+    "Exact spatial kernel dimensions, spectral pooling width and endpoints",
+    "Treatment of sample mean and zero-frequency bin, any detrending or phase-unwrapping settings",
+    "Whether a stationary reference was used for each run",
+    "GOCA-CFAR sizes and working probability for each experiment",
+    "Product-specific PRF and azimuth-grid scaling after focusing and resampling",
+    "Code and supplementary files outside checked public records"
+  ],
+  "requests": [
+    {
+      "name": "crossref26",
+      "url": "https://api.crossref.org/works/10.1109/TAES.2026.3733933",
+      "status": 200,
+      "type": "application/json",
+      "bytes": 7412,
+      "sha256": "f08b6fdccfffd97640127b7793af97510d67e3161640adcc752e90d323fdee97",
+      "title": [
+        "Microvibration Target Mapping in High-Resolution SAR Using Pixelwise Doppler Centroid Estimation From Subaperture Decomposition"
+      ],
+      "DOI": "10.1109/taes.2026.3733933",
+      "madsen_reference_numbers": [
+        34
+      ],
+      "relation_present": false
+    },
+    {
+      "name": "openalex26",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/TAES.2026.3733933",
+      "status": 200,
+      "type": "application/json",
+      "bytes": 25826,
+      "sha256": "b91bf40bdae5e84463a69e76bf6ac2fe93e018f1fe17e289242488e6883a05fc",
+      "id": "https://openalex.org/W7214171581",
+      "title": "Microvibration Target Mapping in High-Resolution SAR Using Pixelwise Doppler Centroid Estimation From Subaperture Decomposition",
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://ieeexplore.ieee.org/ielx8/7/11316225/11690844.pdf?arnumber=11690844",
+        "any_repository_has_fulltext": false
+      },
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      }
+    },
+    {
+      "name": "crossref25",
+      "url": "https://api.crossref.org/works/10.1109/RADAR52380.2025.11031947",
+      "status": 200,
+      "type": "application/json",
+      "bytes": 4947,
+      "sha256": "da5c49fe47e7d0166d87aaf477f68889b1c08a7b1c6a42363ff66cdef0b4ed3d",
+      "title": [
+        "Vibration-Induced Micro-Doppler Estimation in Spaceborne SAR Images Using Doppler Centroid Tracking Across Azimuth Sub-Apertures"
+      ],
+      "DOI": "10.1109/radar52380.2025.11031947",
+      "madsen_reference_numbers": [
+        14
+      ],
+      "relation_present": false
+    },
+    {
+      "name": "openalex25",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/RADAR52380.2025.11031947",
+      "status": 200,
+      "type": "application/json",
+      "bytes": 17193,
+      "sha256": "a853bd1e3cbd89ddd5d445dfe521c5fdfa21b5aba1b84056a35ac0f0eb4441f9",
+      "id": "https://openalex.org/W4411447681",
+      "title": "Vibration-Induced Micro-Doppler Estimation in Spaceborne SAR Images Using Doppler Centroid Tracking Across Azimuth Sub-Apertures",
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "has_content": {
+        "grobid_xml": false,
+        "pdf": false
+      }
+    },
+    {
+      "name": "xplore0",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11690844",
+      "status": 418,
+      "type": "text/html"
+    },
+    {
+      "name": "xplore1",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11031947",
+      "status": 418,
+      "type": "text/html"
+    },
+    {
+      "name": "xplore2",
+      "url": "https://ieeexplore.ieee.org/ielx8/7/11316225/11690844.pdf?arnumber=11690844",
+      "status": 418,
+      "type": "text/html"
+    },
+    {
+      "name": "oa26article",
+      "url": "https://content.openalex.org/works/W7214171581.pdf",
+      "status": 401,
+      "type": "application/json"
+    },
+    {
+      "name": "oa26xml",
+      "url": "https://content.openalex.org/works/W7214171581.grobid-xml",
+      "status": 401,
+      "type": "application/json"
+    },
+    {
+      "name": "oa26semantic",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TAES.2026.3733933?fields=title,openAccessPdf,externalIds,abstract",
+      "status": 200,
+      "type": "application/json",
+      "bytes": 3427,
+      "sha256": "f03a54d0b7aad028c7610198c36420abd941e23306a068dd5c51eb3f49ca77cd",
+      "license": "CCBY"
+    },
+    {
+      "name": "oa26openaire",
+      "url": "https://api.openaire.eu/search/publications?doi=10.1109/TAES.2026.3733933&format=json",
+      "status": 200,
+      "type": "application/json;charset=UTF-8",
+      "bytes": 13855,
+      "sha256": "b4c99b429e637da4b47a928904c3a14a4556930ff6b211753c386a9e838a27bb",
+      "status_note": "Publication index. The observed record linked to DBLP and DOI landing pages."
+    },
+    {
+      "name": "oa26doi",
+      "url": "https://doi.org/10.1109/TAES.2026.3733933",
+      "status": 202,
+      "type": "text/html; charset=UTF-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "oa26zenodo",
+      "url": "https://zenodo.org/api/records?q=%2210.1109/TAES.2026.3733933%22&size=5",
+      "error": "ReadTimeout"
+    },
+    {
+      "name": "oa26datacite",
+      "url": "https://api.datacite.org/dois?query=%2210.1109/TAES.2026.3733933%22&page%5Bsize%5D=5",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 163,
+      "sha256": "2d66d12c4c31c76c5d91a56bd4087fdafa727897e0ff2f9fc61a7da22a1fa2a6",
+      "count": 0
+    },
+    {
+      "name": "madsen",
+      "url": "https://backend.orbit.dtu.dk/ws/files/3674614/Madsen.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "bytes": 653369,
+      "sha256": "63bb27972e451f021314dfa250b0b122504e45de7b1167abe1f72779c5341a86",
+      "pages": 8,
+      "embedded_files": 0
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%2210.1109%2FTAES.2026.3733933%22+in%3Areadme&per_page=8",
+      "status": 200,
+      "name": "code-search",
+      "total": 0,
+      "repositories": []
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%2210.1109%2FRADAR52380.2025.11031947%22+in%3Areadme&per_page=8",
+      "status": 200,
+      "name": "code-search",
+      "total": 0,
+      "repositories": []
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%22Focsa%22+%22Doppler%22+in%3Areadme&per_page=8",
+      "status": 200,
+      "name": "code-search",
+      "total": 1,
+      "repositories": [
+        "sunhokr/space"
+      ]
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%22Doppler+centroid%22+SAR+microvibration+in%3Areadme&per_page=8",
+      "status": 200,
+      "name": "code-search",
+      "total": 0,
+      "repositories": []
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%22Doppler+centroid%22+%22subaperture%22+SAR+in%3Areadme&per_page=8",
+      "status": 200,
+      "name": "code-search",
+      "total": 1,
+      "repositories": [
+        "mikhelif/SAR_signal_decomposition_toolkit"
+      ]
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%22Doppler+centroid%22+SAR+estimation+autocorrelation+in%3Areadme&per_page=8",
+      "status": 200,
+      "name": "code-search",
+      "total": 0,
+      "repositories": []
+    },
+    {
+      "name": "isce",
+      "url": "https://api.github.com/repos/isce-framework/isce3/contents/python/packages/isce3/signal/doppler_est_func.py?ref=eb8eaf6e1b7716e00f4b0038ce9535a8d776bcbb",
+      "permalink": "https://github.com/isce-framework/isce3/blob/eb8eaf6e1b7716e00f4b0038ce9535a8d776bcbb/python/packages/isce3/signal/doppler_est_func.py",
+      "status": 200,
+      "bytes": 10602,
+      "sha256": "e2ff6334fd32931bd0cb277ac39196808482697f920403d2ec227b4bbc8654a5"
+    },
+    {
+      "name": "nga",
+      "url": "https://api.github.com/repos/ngageoint/sarpy/contents/sarpy/processing/sicd/subaperture.py?ref=19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c",
+      "permalink": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/processing/sicd/subaperture.py",
+      "status": 200,
+      "bytes": 34669,
+      "sha256": "d084129067e121cf3e2e83c66d111aba46f1544934c6dbbabd832d065b4c2201"
+    },
+    {
+      "name": "mik",
+      "url": "https://api.github.com/repos/mikhelif/SAR_signal_decomposition_toolkit/contents/sar_decomposition.py?ref=1a9c593ace06bdec9e85ddb51d623873da564e5f",
+      "permalink": "https://github.com/mikhelif/SAR_signal_decomposition_toolkit/blob/1a9c593ace06bdec9e85ddb51d623873da564e5f/sar_decomposition.py",
+      "status": 200,
+      "bytes": 13485,
+      "sha256": "bbc337555b464d2252dc3f94b067707674c3de748e0605ef27136183212837e5"
+    },
+    {
+      "name": "fft",
+      "url": "https://api.github.com/repos/ngageoint/sarpy/contents/sarpy/processing/sicd/fft_base.py?ref=19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c",
+      "permalink": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/processing/sicd/fft_base.py",
+      "status": 200,
+      "bytes": 7595,
+      "sha256": "b85c1ea84d7f1f187682ea5211ff5b715827c5f284f0f947848dbcace50efb7d"
+    },
+    {
+      "name": "MIDAS",
+      "url": "https://lps25.esa.int/lps25-presentations/poster/MIcro-Doppler%20InfrAstructure%20Stability%20Assessment%20using%20SAR%20%28MIDAS%29%20-.pdf",
+      "error": "SSLError"
+    },
+    {
+      "name": "Fiscante22",
+      "url": "https://strathprints.strath.ac.uk/82820/1/Fiscante_etal_IGARSS_2022_Towards_3D_synthetic_aperture_radar_echography.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "bytes": 2445548,
+      "sha256": "ccd79fc8bfc7e97735597c9d21e8baada7daa92b399c232fd076c08eb0ead740",
+      "pages": 4,
+      "embedded_files": 0
+    }
+  ],
+  "code_scope": {
+    "isce": "Lines 11-97 implement a generic lagged correlation estimate. It is not the full per-pixel algorithm.",
+    "nga": "Lines 115-179 show subaperture formation. Baseband alignment of selected bins must be checked separately.",
+    "fft": "Lines 198-242 respect SICD FFT sign metadata.",
+    "mik": "Lines 55-98 provide a separate example of azimuth spectral masking. No evidence of a Focsa release.",
+    "github_limit": "Search of public indexed repository README text, no authenticated code search. The other named repository sunhokr/space referenced a separate publication."
+  },
+  "query_limits": "IEEE mirror article content was searchable by equation tag. The direct response codes do not indicate whether a human can see every section, attachment or figure. Search checks cannot rule out private or unindexed material."
+}

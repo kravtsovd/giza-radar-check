@@ -1,0 +1,808 @@
+{
+  "plan": "https://github.com/kravtsovd/giza-radar-check/issues/35#issuecomment-7692765911",
+  "score_sha256": [
+    "6f85ab2c92da83f2a9237a472402b27f878282711147f296c338feb09adb1ae2",
+    "edf59f0eb163e0d3792ded289c5537413a9291b85516f427a0bf50a98478f49c"
+  ],
+  "orders": [
+    "blind",
+    "wall",
+    "north_blind",
+    "north_wall",
+    "south_blind",
+    "south_wall"
+  ],
+  "stability": {
+    "both": 4,
+    "neither": 13,
+    "first_only": 3,
+    "second_only": 3,
+    "equal_predictions": 1,
+    "median_absolute_change_m": 2.75,
+    "max_absolute_change_m": 41.5,
+    "within_1m": 9,
+    "more_than_3m": 10
+  },
+  "hindsight": {
+    "2_shaft": {
+      "fixed": {
+        "max_hits": 10,
+        "min_mae_m": 8.52608695652174,
+        "sum_error_cm": 19610,
+        "units": 23,
+        "same_choice_can_meet_both_on_units": 23
+      },
+      "allowances": {
+        "max_hits": 10,
+        "min_mae_m": 8.297826086956523,
+        "sum_error_cm": 19085,
+        "units": 23,
+        "same_choice_can_meet_both_on_units": 23
+      }
+    },
+    "2_building": {
+      "fixed": {
+        "max_hits": 10,
+        "min_mae_m": 8.710869565217392,
+        "sum_error_cm": 20035,
+        "units": 16,
+        "same_choice_can_meet_both_on_units": 16
+      },
+      "allowances": {
+        "max_hits": 10,
+        "min_mae_m": 8.482608695652173,
+        "sum_error_cm": 19510,
+        "units": 16,
+        "same_choice_can_meet_both_on_units": 16
+      }
+    },
+    "6_shaft": {
+      "fixed": {
+        "max_hits": 18,
+        "min_mae_m": 1.8195652173913044,
+        "sum_error_cm": 4185,
+        "units": 23,
+        "same_choice_can_meet_both_on_units": 23
+      },
+      "allowances": {
+        "max_hits": 18,
+        "min_mae_m": 1.6,
+        "sum_error_cm": 3680,
+        "units": 23,
+        "same_choice_can_meet_both_on_units": 23
+      }
+    },
+    "6_building": {
+      "fixed": {
+        "max_hits": 17,
+        "min_mae_m": 2.6369565217391306,
+        "sum_error_cm": 6065,
+        "units": 16,
+        "same_choice_can_meet_both_on_units": 15
+      },
+      "allowances": {
+        "max_hits": 17,
+        "min_mae_m": 2.4108695652173915,
+        "sum_error_cm": 5545,
+        "units": 16,
+        "same_choice_can_meet_both_on_units": 16
+      }
+    }
+  },
+  "records": [
+    {
+      "shaft": "S99",
+      "group": "C02F72E4F5A533707C048",
+      "survey_cm": 900,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        450,
+        150,
+        3225,
+        3425,
+        1775,
+        2250
+      ],
+      "absolute_error_cm": [
+        450,
+        750,
+        2325,
+        2525,
+        875,
+        1350
+      ],
+      "change_cm": 300,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "Mastaba X south",
+      "group": "CB091855FFA4953B6F991",
+      "survey_cm": 1440,
+      "vertical_allowance_cm": 40,
+      "estimates_cm": [
+        3600,
+        3925,
+        425,
+        1050,
+        2825,
+        1525
+      ],
+      "absolute_error_cm": [
+        2160,
+        2485,
+        1015,
+        390,
+        1385,
+        85
+      ],
+      "change_cm": 325,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "shaft": "S40",
+      "group": "C8039F0DF37028975CF8A",
+      "survey_cm": 380,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        375,
+        375,
+        325,
+        900,
+        750,
+        1450
+      ],
+      "absolute_error_cm": [
+        5,
+        5,
+        55,
+        520,
+        370,
+        1070
+      ],
+      "change_cm": 0,
+      "hits": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S50",
+      "group": "C4673F67888F611C7736F",
+      "survey_cm": 190,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        3600,
+        3525,
+        4250,
+        25,
+        2600,
+        900
+      ],
+      "absolute_error_cm": [
+        3410,
+        3335,
+        4060,
+        165,
+        2410,
+        710
+      ],
+      "change_cm": 75,
+      "hits": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S46",
+      "group": "C270717646FE7B116B124",
+      "survey_cm": 300,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        3675,
+        650,
+        4275,
+        700,
+        1775,
+        625
+      ],
+      "absolute_error_cm": [
+        3375,
+        350,
+        3975,
+        400,
+        1475,
+        325
+      ],
+      "change_cm": 3025,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S45",
+      "group": "CB1181334BE4CF337BCC1",
+      "survey_cm": 200,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        50,
+        2025,
+        3900,
+        1250,
+        200,
+        725
+      ],
+      "absolute_error_cm": [
+        150,
+        1825,
+        3700,
+        1050,
+        0,
+        525
+      ],
+      "change_cm": 1975,
+      "hits": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "shaft": "Mastaba IV S68",
+      "group": "C02F72E4F5A533707C048",
+      "survey_cm": 1110,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        3500,
+        3400,
+        325,
+        250,
+        2225,
+        1500
+      ],
+      "absolute_error_cm": [
+        2390,
+        2290,
+        785,
+        860,
+        1115,
+        390
+      ],
+      "change_cm": 100,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S39",
+      "group": "C8039F0DF37028975CF8A",
+      "survey_cm": 1140,
+      "vertical_allowance_cm": 30,
+      "estimates_cm": [
+        200,
+        350,
+        350,
+        950,
+        825,
+        50
+      ],
+      "absolute_error_cm": [
+        940,
+        790,
+        790,
+        190,
+        315,
+        1090
+      ],
+      "change_cm": 150,
+      "hits": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S110",
+      "group": "CF529CF58103332EFE078",
+      "survey_cm": 180,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        750,
+        675,
+        625,
+        800,
+        750,
+        775
+      ],
+      "absolute_error_cm": [
+        570,
+        495,
+        445,
+        620,
+        570,
+        595
+      ],
+      "change_cm": 75,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S42",
+      "group": "CC0D1B45B1A60A3881F4D",
+      "survey_cm": 325,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        275,
+        125,
+        4775,
+        4100,
+        875,
+        1925
+      ],
+      "absolute_error_cm": [
+        50,
+        200,
+        4450,
+        3775,
+        550,
+        1600
+      ],
+      "change_cm": 150,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S9",
+      "group": "C54DFE36EF4908E643551",
+      "survey_cm": 710,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        350,
+        625,
+        375,
+        25,
+        550,
+        500
+      ],
+      "absolute_error_cm": [
+        360,
+        85,
+        335,
+        685,
+        160,
+        210
+      ],
+      "change_cm": 275,
+      "hits": [
+        false,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "shaft": "S33",
+      "group": "C54DFE36EF4908E643551",
+      "survey_cm": 345,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        650,
+        600,
+        725,
+        475,
+        300,
+        900
+      ],
+      "absolute_error_cm": [
+        305,
+        255,
+        380,
+        130,
+        45,
+        555
+      ],
+      "change_cm": 50,
+      "hits": [
+        false,
+        true,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "shaft": "S69",
+      "group": "C9F8CF602B65BB27A3A10",
+      "survey_cm": 415,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        1225,
+        1175,
+        25,
+        250,
+        3100,
+        3075
+      ],
+      "absolute_error_cm": [
+        810,
+        760,
+        390,
+        165,
+        2685,
+        2660
+      ],
+      "change_cm": 50,
+      "hits": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "Mastaba VII S108",
+      "group": "C9A03DD028A0D312CF822",
+      "survey_cm": 800,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        375,
+        475,
+        325,
+        25,
+        1625,
+        625
+      ],
+      "absolute_error_cm": [
+        425,
+        325,
+        475,
+        775,
+        825,
+        175
+      ],
+      "change_cm": 100,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "shaft": "Mastaba VI S71",
+      "group": "C9A9668B1EFA338C5BBBC",
+      "survey_cm": 665,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        1750,
+        1650,
+        400,
+        375,
+        200,
+        25
+      ],
+      "absolute_error_cm": [
+        1085,
+        985,
+        265,
+        290,
+        465,
+        640
+      ],
+      "change_cm": 100,
+      "hits": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S129",
+      "group": "CF529CF58103332EFE078",
+      "survey_cm": 500,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        3625,
+        3950,
+        2025,
+        1800,
+        25,
+        1950
+      ],
+      "absolute_error_cm": [
+        3125,
+        3450,
+        1525,
+        1300,
+        475,
+        1450
+      ],
+      "change_cm": 325,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S126",
+      "group": "C0ED41BAE9280A36759B6",
+      "survey_cm": 220,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        25,
+        4175,
+        1775,
+        700,
+        4000,
+        25
+      ],
+      "absolute_error_cm": [
+        195,
+        3955,
+        1555,
+        480,
+        3780,
+        195
+      ],
+      "change_cm": 4150,
+      "hits": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "shaft": "S171",
+      "group": "CD1977C269040F1EABB9B",
+      "survey_cm": 360,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        425,
+        400,
+        675,
+        450,
+        25,
+        1650
+      ],
+      "absolute_error_cm": [
+        65,
+        40,
+        315,
+        90,
+        335,
+        1290
+      ],
+      "change_cm": 25,
+      "hits": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S176",
+      "group": "C4673F67888F611C7736F",
+      "survey_cm": 300,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        1100,
+        50,
+        4025,
+        25,
+        3225,
+        3550
+      ],
+      "absolute_error_cm": [
+        800,
+        250,
+        3725,
+        275,
+        2925,
+        3250
+      ],
+      "change_cm": 1050,
+      "hits": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S121",
+      "group": "C18F10E68224A5EE7BF38",
+      "survey_cm": 480,
+      "vertical_allowance_cm": 20,
+      "estimates_cm": [
+        725,
+        1800,
+        25,
+        25,
+        675,
+        675
+      ],
+      "absolute_error_cm": [
+        245,
+        1320,
+        455,
+        455,
+        195,
+        195
+      ],
+      "change_cm": 1075,
+      "hits": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "shaft": "S104",
+      "group": "CFD8A02E2BFE77EB3DDE0",
+      "survey_cm": 365,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        2925,
+        25,
+        3675,
+        450,
+        25,
+        1425
+      ],
+      "absolute_error_cm": [
+        2560,
+        340,
+        3310,
+        85,
+        340,
+        1060
+      ],
+      "change_cm": 2900,
+      "hits": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "shaft": "S105",
+      "group": "C18F10E68224A5EE7BF38",
+      "survey_cm": 450,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        3350,
+        4325,
+        575,
+        600,
+        525,
+        525
+      ],
+      "absolute_error_cm": [
+        2900,
+        3875,
+        125,
+        150,
+        75,
+        75
+      ],
+      "change_cm": 975,
+      "hits": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "shaft": "S106",
+      "group": "CF529CF58103332EFE078",
+      "survey_cm": 320,
+      "vertical_allowance_cm": 25,
+      "estimates_cm": [
+        25,
+        350,
+        25,
+        25,
+        25,
+        250
+      ],
+      "absolute_error_cm": [
+        295,
+        30,
+        295,
+        295,
+        295,
+        70
+      ],
+      "change_cm": 325,
+      "hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "limits": "No validation data left. The six-way exercise includes locations deliberately displaced from the target. It does not locate any shaft. Neither choice explores arbitrary coordinates."
+}

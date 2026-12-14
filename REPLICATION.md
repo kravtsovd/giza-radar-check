@@ -426,6 +426,100 @@ The [second check](data/evidence/osiris/levels_influence.json) swaps the percent
 For the 27 distant positions on 8 March the change in threshold explains every new hit.
 This is a statement about that test and its specific addition. The nearby windows overlap.
 
+## Recheck the later experiments
+
+Use the same environment for the numerical tables.
+
+```sh
+python tools/check_extensions.py
+python tools/check_deep.py
+```
+
+The [excavation comparison](https://github.com/kravtsovd/giza-radar-check/issues/25)
+uses the median from other buildings in the group being evaluated.
+The [south field pointer and wall tests](https://github.com/kravtsovd/giza-radar-check/issues/35)
+reuse the same 23 surveyed shafts. The extension and parent groups also overlap.
+Do not add up the rows or treat settings as independent tries.
+The [first answer files](data/evidence/holdout/A/key.json), [central group](data/evidence/holdout/B/key.json)
+and [south group](data/evidence/holdout/J/sealed/key.json) contain excavation depths.
+The hashes labeled key refer to those numeric answers.
+Two original hashes include local roster references.
+The [edition check](tools/check_public.py) separately checks the answer arrays and both hashes.
+The source-work prefix denotes archived input names. Some third-party sources are not distributed.
+
+The [turbine check](https://github.com/kravtsovd/giza-radar-check/issues/30)
+recounts 48 image points and the early and later sampling checks on nine files.
+Read the [first results](data/evidence/shaker/rotor_result.json)
+only alongside the [corrected results](data/evidence/shaker/adjusted/rotor_result.json).
+The [clock test](data/evidence/shaker/rotor_epoch.json) compares the orbit to transmit and receive positions.
+The [ten time pairs](tools/shaker/pair_times.json) give catalogue intervals.
+To read those twenty public records again, run `python tools/shaker/pair_times.py`.
+The check includes the full normalized metadata digest. An upstream catalogue edit may change that digest.
+
+The [muon comparison](https://github.com/kravtsovd/giza-radar-check/issues/37)
+starts with [transcribed counts](data/evidence/khafre/muons/directions.csv).
+It checks the second angular region and the example using denser stone.
+The added density pattern was chosen after examining the counts.
+A fit that uses it does not establish either that pattern or a cavity.
+The [image checks](https://github.com/kravtsovd/giza-radar-check/issues/8)
+use the saved fields and exact color tie rules.
+The [Khufu measurements](https://github.com/kravtsovd/giza-radar-check/issues/29)
+trace repeated figures and the heights inside the same model.
+
+### Repeat the independent timing controls
+
+The [source and order of readings](https://github.com/kravtsovd/giza-radar-check/issues/40)
+separate first tests from follow-ups. These are seismic measurements, independent of the Giza observations.
+Download the intact [GFZ record](https://doi.org/10.5880/GFZ.4.2.2020.010)
+by Krauss, Giese, Buske and Simon (2020). Set ARCHIVE to the path of its ZOVSP data ZIP.
+Each program expects the preceding files in the same working directory.
+
+```sh
+WORK=$(mktemp -d)
+P="$PWD/tools/plates"
+python "$P/cosc1.py" "$ARCHIVE" "$WORK"
+python "$P/cosc1.py" "$ARCHIVE" "$WORK" --check
+python "$P/cosc1_target.py" "$ARCHIVE" "$WORK"
+python "$P/cosc1_slopes.py" "$ARCHIVE" "$WORK"
+for x in first check target slopes
+do
+    cmp "$P/cosc1_$x.json" "$WORK/cosc1_$x.json"
+done
+```
+
+The reference platform used Python 3.12 with one numerical worker.
+The follow-up drivers pin the input files to their registered digests.
+Small floating-point differences on other platforms can stop an exact comparison.
+Compare the full time curves before interpreting a difference in an isolated sample.
+
+The [ZU network](https://doi.org/10.15778/RESIF.ZU2015) supplies the passive records.
+The reader needs pymseed 1.1.0. This optional route retrieves several GB from the public archive.
+All times are UTC. Use one request at a time. Do not fill a gap with zeros.
+
+```sh
+python -m pip install pymseed==1.1.0
+WORK=$(mktemp -d)
+P="$PWD/tools/plates"
+mkdir -p "$WORK/cache"
+python "$P/fp_download.py" "$WORK/data" 0 60 FP01
+for station in FP01 FP02 FP03 FP04
+do
+    python "$P/fp_download.py" "$WORK/$station" 60 90 "$station"
+done
+python "$P/fp01.py" --data "$WORK/data" --cache "$WORK/cache" --out "$WORK/fp01.json"
+for x in fp_transfer fp_lengths
+do
+    python "$P/$x.py" --data "$WORK" --cache "$WORK/cache" --out "$WORK/$x.json"
+done
+```
+
+Compare file hashes, available hours and integer counts first.
+Check floating-point scores to an absolute tolerance of 1e-12 for the same inputs.
+The 4 to 8 Hz follow-up was selected after seeing the first FP01 interval.
+Other stations and longer stacks test the limits of that choice.
+See the [reference survey](tools/plates/views/refebro196/source_ledger.md) for uncertain depth conversions.
+
+
 ## Limits and other tools
 
 - [The six-scene guide](tools/replay/README.md) gives the native product route. It uses the saved September track for a comparison.
@@ -442,11 +536,3 @@ This is a statement about that test and its specific addition. The nearby window
 - Run builders only on a separate copy. Several rewrite the registers. The library and dataset builders accept --check.
   The older audit script reads live pages. Its answer can change as those pages change.
 - The code list grants no new rights to third-party sources. The [credits](assets/CREDITS.md) cover the supplied public media.
-
-
-
-
-
-
-
-

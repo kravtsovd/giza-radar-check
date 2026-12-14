@@ -1,0 +1,462 @@
+{
+  "137": {
+    "features": {
+      "spur_distal_tip": {
+        "local_m": [
+          -79.72,
+          3.26,
+          -12.45
+        ],
+        "residual_px": [
+          0.65,
+          1.65,
+          0.64,
+          2.61,
+          1.04,
+          1.77
+        ],
+        "leave_one_view_out_px": [
+          1.05,
+          2.02,
+          0.82,
+          3.06,
+          1.32,
+          2.63
+        ]
+      },
+      "spur_visible_root": {
+        "local_m": [
+          -77.89,
+          17.62,
+          -17.72
+        ],
+        "residual_px": [
+          2.6,
+          2.03,
+          2.45,
+          1.47,
+          0.06,
+          1.76
+        ],
+        "leave_one_view_out_px": [
+          3.93,
+          2.92,
+          3.38,
+          1.84,
+          0.11,
+          2.27
+        ]
+      },
+      "small_dark_block_center": {
+        "local_m": [
+          -0.28,
+          7.45,
+          2.24
+        ],
+        "residual_px": [
+          1.89,
+          2.19,
+          0.86,
+          0.59,
+          0.67,
+          1.06
+        ],
+        "leave_one_view_out_px": [
+          2.38,
+          2.65,
+          1.14,
+          0.76,
+          0.83,
+          2.39
+        ]
+      }
+    },
+    "registration": {
+      "rotation": {
+        "model_translation_en_z_m": [
+          -5.2,
+          -4.36,
+          3.22
+        ],
+        "root_en_z_m": [
+          12.42,
+          73.53,
+          -14.5
+        ],
+        "spur_en_z_m": [
+          -1.94,
+          75.36,
+          -9.23
+        ],
+        "spur_relative_to_root_en_z_m": [
+          -14.36,
+          1.83,
+          5.27
+        ],
+        "spur_plan_error_to_lower_room_center_m": 3.12,
+        "spur_in_lower_room_plan": true,
+        "black_block_en_z_m": [
+          2.25,
+          -4.08,
+          5.46
+        ],
+        "black_block_plan_error_to_belzoni_center_m": 10.45,
+        "black_block_offset_from_passage_easting_m": -10.2,
+        "black_block_plan_error_with_base_origins_coincident_m": 4.14
+      },
+      "mirror": {
+        "model_translation_en_z_m": [
+          30.1,
+          -4.36,
+          3.22
+        ],
+        "root_en_z_m": [
+          12.48,
+          73.53,
+          -14.5
+        ],
+        "spur_en_z_m": [
+          26.84,
+          75.36,
+          -9.23
+        ],
+        "spur_relative_to_root_en_z_m": [
+          14.36,
+          1.83,
+          5.27
+        ],
+        "spur_plan_error_to_lower_room_center_m": 25.89,
+        "spur_in_lower_room_plan": false,
+        "black_block_en_z_m": [
+          22.65,
+          -4.08,
+          5.46
+        ],
+        "black_block_plan_error_to_belzoni_center_m": 16.4,
+        "black_block_offset_from_passage_easting_m": 10.2,
+        "black_block_plan_error_with_base_origins_coincident_m": 16.48
+      },
+      "mouth_to_block_plan_distance_m": 121.34,
+      "black_block_against_three_documented_chamber_plans": {
+        "Legon_chain_Petrie_easting": {
+          "chamber_center_e_n_m": [
+            8.54,
+            4.27
+          ],
+          "legon_mouth_to_chamber_plan_m": 112.63,
+          "base_center_preserved_block_error_m": 4.14,
+          "mouth_matched_block_error_m": 10.45,
+          "mouth_matched_block_error_lower_bound_over_any_yaw_m": 8.71
+        },
+        "Maragioglio_Rinaldi_plate_10_direct": {
+          "chamber_center_e_n_m": [
+            8.26,
+            1.33
+          ],
+          "legon_mouth_to_chamber_plan_m": 115.58,
+          "base_center_preserved_block_error_m": 1.33,
+          "mouth_matched_block_error_m": 8.08,
+          "mouth_matched_block_error_lower_bound_over_any_yaw_m": 5.76
+        },
+        "Becker_plan": {
+          "chamber_center_e_n_m": [
+            8.26,
+            5.44
+          ],
+          "legon_mouth_to_chamber_plan_m": 111.47,
+          "base_center_preserved_block_error_m": 5.22,
+          "mouth_matched_block_error_m": 11.25,
+          "mouth_matched_block_error_lower_bound_over_any_yaw_m": 9.87
+        }
+      }
+    },
+    "lines": {
+      "outer_thin_centerline": {
+        "anchor": [
+          -19.269,
+          18.906,
+          -47.335
+        ],
+        "direction_into_pyramid": [
+          0.93259,
+          -6e-05,
+          -0.36094
+        ],
+        "declination_deg": 21.2,
+        "pixel_rms": 0.72,
+        "leave_one_out_declinations_deg": [
+          25.1,
+          21.3,
+          14.5,
+          24.3,
+          21.7,
+          21.5
+        ]
+      },
+      "inner_beneath_white_rail": {
+        "anchor": [
+          -1.003,
+          13.252,
+          0.319
+        ],
+        "direction_into_pyramid": [
+          0.98612,
+          -0.04679,
+          0.15928
+        ],
+        "declination_deg": -9.2,
+        "pixel_rms": 2.41,
+        "leave_one_out_declinations_deg": [
+          16.4,
+          -18.3,
+          -9.1,
+          -9.7,
+          -17.7,
+          -21.0
+        ]
+      }
+    },
+    "spur_root_to_tip_click_perturbation_en_z_p10_p90": [
+      [
+        -16.59,
+        0.53,
+        -0.01
+      ],
+      [
+        -12.62,
+        3.11,
+        11.3
+      ]
+    ]
+  },
+  "143.5": {
+    "features": {
+      "spur_distal_tip": {
+        "local_m": [
+          -79.4,
+          3.16,
+          -11.65
+        ],
+        "residual_px": [
+          0.62,
+          1.55,
+          0.8,
+          2.76,
+          0.91,
+          1.76
+        ],
+        "leave_one_view_out_px": [
+          1.01,
+          1.91,
+          1.02,
+          3.23,
+          1.16,
+          2.58
+        ]
+      },
+      "spur_visible_root": {
+        "local_m": [
+          -77.51,
+          17.43,
+          -16.79
+        ],
+        "residual_px": [
+          2.61,
+          1.92,
+          2.52,
+          1.5,
+          0.14,
+          1.75
+        ],
+        "leave_one_view_out_px": [
+          3.98,
+          2.84,
+          3.46,
+          1.87,
+          0.18,
+          2.23
+        ]
+      },
+      "small_dark_block_center": {
+        "local_m": [
+          -0.33,
+          7.23,
+          3.75
+        ],
+        "residual_px": [
+          2.03,
+          2.13,
+          0.8,
+          0.53,
+          0.66,
+          1.13
+        ],
+        "leave_one_view_out_px": [
+          2.58,
+          2.58,
+          1.06,
+          0.68,
+          0.82,
+          2.51
+        ]
+      }
+    },
+    "registration": {
+      "rotation": {
+        "model_translation_en_z_m": [
+          -5.17,
+          -4.03,
+          2.24
+        ],
+        "root_en_z_m": [
+          12.26,
+          73.48,
+          -14.55
+        ],
+        "spur_en_z_m": [
+          -2.01,
+          75.37,
+          -9.41
+        ],
+        "spur_relative_to_root_en_z_m": [
+          -14.27,
+          1.89,
+          5.14
+        ],
+        "spur_plan_error_to_lower_room_center_m": 3.18,
+        "spur_in_lower_room_plan": true,
+        "black_block_en_z_m": [
+          2.06,
+          -3.7,
+          5.99
+        ],
+        "black_block_plan_error_to_belzoni_center_m": 10.27,
+        "black_block_offset_from_passage_easting_m": -10.39,
+        "black_block_plan_error_with_base_origins_coincident_m": 4.15
+      },
+      "mirror": {
+        "model_translation_en_z_m": [
+          30.07,
+          -4.03,
+          2.24
+        ],
+        "root_en_z_m": [
+          12.64,
+          73.48,
+          -14.55
+        ],
+        "spur_en_z_m": [
+          26.91,
+          75.37,
+          -9.41
+        ],
+        "spur_relative_to_root_en_z_m": [
+          14.27,
+          1.89,
+          5.14
+        ],
+        "spur_plan_error_to_lower_room_center_m": 25.96,
+        "spur_in_lower_room_plan": false,
+        "black_block_en_z_m": [
+          22.84,
+          -3.7,
+          5.99
+        ],
+        "black_block_plan_error_to_belzoni_center_m": 16.38,
+        "black_block_offset_from_passage_easting_m": 10.39,
+        "black_block_plan_error_with_base_origins_coincident_m": 16.25
+      },
+      "mouth_to_block_plan_distance_m": 120.98,
+      "black_block_against_three_documented_chamber_plans": {
+        "Legon_chain_Petrie_easting": {
+          "chamber_center_e_n_m": [
+            8.54,
+            4.27
+          ],
+          "legon_mouth_to_chamber_plan_m": 112.63,
+          "base_center_preserved_block_error_m": 4.15,
+          "mouth_matched_block_error_m": 10.27,
+          "mouth_matched_block_error_lower_bound_over_any_yaw_m": 8.35
+        },
+        "Maragioglio_Rinaldi_plate_10_direct": {
+          "chamber_center_e_n_m": [
+            8.26,
+            1.33
+          ],
+          "legon_mouth_to_chamber_plan_m": 115.58,
+          "base_center_preserved_block_error_m": 1.44,
+          "mouth_matched_block_error_m": 7.98,
+          "mouth_matched_block_error_lower_bound_over_any_yaw_m": 5.4
+        },
+        "Becker_plan": {
+          "chamber_center_e_n_m": [
+            8.26,
+            5.44
+          ],
+          "legon_mouth_to_chamber_plan_m": 111.47,
+          "base_center_preserved_block_error_m": 5.21,
+          "mouth_matched_block_error_m": 11.04,
+          "mouth_matched_block_error_lower_bound_over_any_yaw_m": 9.5
+        }
+      }
+    },
+    "lines": {
+      "outer_thin_centerline": {
+        "anchor": [
+          -18.224,
+          18.157,
+          -45.137
+        ],
+        "direction_into_pyramid": [
+          0.93372,
+          -0.00267,
+          -0.358
+        ],
+        "declination_deg": 21.0,
+        "pixel_rms": 0.74,
+        "leave_one_out_declinations_deg": [
+          24.6,
+          21.1,
+          14.3,
+          24.2,
+          21.5,
+          21.3
+        ]
+      },
+      "inner_beneath_white_rail": {
+        "anchor": [
+          -1.245,
+          13.069,
+          1.575
+        ],
+        "direction_into_pyramid": [
+          0.98629,
+          -0.04562,
+          0.15858
+        ],
+        "declination_deg": -9.1,
+        "pixel_rms": 2.42,
+        "leave_one_out_declinations_deg": [
+          16.6,
+          -18.5,
+          -9.1,
+          -9.8,
+          -17.8,
+          -20.1
+        ]
+      }
+    },
+    "spur_root_to_tip_click_perturbation_en_z_p10_p90": [
+      [
+        -16.47,
+        0.54,
+        -0.18
+      ],
+      [
+        -12.56,
+        3.18,
+        11.12
+      ]
+    ]
+  }
+}

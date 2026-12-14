@@ -1,0 +1,2646 @@
+[
+  {
+    "id": 2,
+    "sicd_url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/fea10fbd-a600-4134-97ea-a9ab3e82084a/2024-03-14-20-35-52_UMBRA-04/2024-03-14-20-35-52_UMBRA-04_SICD.nitf",
+    "sicd_xml_sha256": "bf9c5ab4720c6f527ced8a4d5dac0c78eec0e5f163481dcd05e6c4800aba1671",
+    "processor": "Umbra SAR Processor 5.0.14",
+    "sicd_collect_start": "2024-03-14T20:35:49.000000Z",
+    "grid_type": "RGAZIM",
+    "plane": "SLANT",
+    "algorithm": "PFA",
+    "side": "L",
+    "row_sgn": -1,
+    "col_sgn": -1,
+    "processing_s": [
+      1.2564257232157598,
+      6.898292117398901
+    ],
+    "theta_ref_s": 4.099117823020705,
+    "theta_ref_rad": -3.370602547070334e-09,
+    "centre_krg_cpm": 64.8002100553666,
+    "centre_kaz_cpm": 0.0,
+    "azimuth_m_per_pixel": 0.21775871677202963,
+    "slant_range_m": 714597.2014605725,
+    "dot_row_and_unit_sensor_to_scp": 1.0000000000000002,
+    "dot_col_and_unit_orbit": -0.9681039798639249,
+    "theta_dot_rads": 0.010425735577734534,
+    "minus_orbit_col_over_R": 0.010425735581735273,
+    "theta_dot_endpoints": [
+      0.010257307121984709,
+      0.010577117321367738
+    ],
+    "positive_dRdt_mm_s_per_positive_col_px_first_order": 2.270294800811967,
+    "all_101_kaz_samples_monotone": true,
+    "kaz_clock_endpoints_cpm": [
+      -1.9057455327516477,
+      1.905600520188581
+    ],
+    "kaz_support_cpm": [
+      -1.8368954682018892,
+      1.8368954682018892
+    ],
+    "time_at_low_and_high_kaz_centre_row_s": [
+      1.359891704106393,
+      6.798110364396762
+    ],
+    "orbit_theta_max_mismatch_radians": 9.274601919795344e-12,
+    "orbit_theta_endpoints_radians": [
+      -0.02940108334533785,
+      0.029398847456669954
+    ],
+    "zero_delta_k_centre": true,
+    "chronological_fft_bins": "ascending",
+    "cphd": {
+      "url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/fea10fbd-a600-4134-97ea-a9ab3e82084a/2024-03-14-20-35-52_UMBRA-04/2024-03-14-20-35-52_UMBRA-04_CPHD.cphd",
+      "reads": [
+        {
+          "span_bytes_half_open": [
+            0,
+            32768
+          ],
+          "checked_at": "2026-12-14T07:34:58.170029+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 0-32767/37137701440",
+          "sha256": "b454dd4732cff656db9d131dd8c48821dacd3566ddc6ad24ed8bbda8e8c80e92",
+          "etag": "60b286da4e3ad99c6f77de285d62e6a5-709"
+        },
+        {
+          "span_bytes_half_open": [
+            6450472,
+            6450848
+          ],
+          "checked_at": "2026-12-14T07:34:58.417283+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 6450472-6450847/37137701440",
+          "sha256": "eb78481b27543afaef1e7e98c4691151b0f66ba39923aa9386341aaf68bf99d9",
+          "etag": "60b286da4e3ad99c6f77de285d62e6a5-709"
+        },
+        {
+          "span_bytes_half_open": [
+            10580456,
+            10580832
+          ],
+          "checked_at": "2026-12-14T07:34:58.587022+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 10580456-10580831/37137701440",
+          "sha256": "a02ab24114c557bb4eddc6e8de3eb05456d45324bd172de80188efa59d768e15",
+          "etag": "60b286da4e3ad99c6f77de285d62e6a5-709"
+        },
+        {
+          "span_bytes_half_open": [
+            14710816,
+            14711192
+          ],
+          "checked_at": "2026-12-14T07:34:58.820162+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 14710816-14711191/37137701440",
+          "sha256": "091ad9f5bcbe18612737e8390724ed63f42fa4f634b20124e372c0dd1c84ea0a",
+          "etag": "60b286da4e3ad99c6f77de285d62e6a5-709"
+        }
+      ],
+      "total_bytes": 37137701440,
+      "etag": "60b286da4e3ad99c6f77de285d62e6a5-709",
+      "block_offsets_and_sizes": {
+        "XML_BLOCK_SIZE": 20347,
+        "XML_BLOCK_BYTE_OFFSET": 1024,
+        "SUPPORT_BLOCK_SIZE": 646560,
+        "SUPPORT_BLOCK_BYTE_OFFSET": 21376,
+        "PVP_BLOCK_SIZE": 16521440,
+        "PVP_BLOCK_BYTE_OFFSET": 667968,
+        "SIGNAL_BLOCK_SIZE": 37120512000,
+        "SIGNAL_BLOCK_BYTE_OFFSET": 17189440
+      },
+      "version_line": "CPHD/1.1.0",
+      "fx_band_hz": {
+        "FxMin": 9362812420.818954,
+        "FxMax": 10237151969.689877
+      },
+      "time_from_header": {
+        "CollectionStart": "2024-03-14T20:35:49.000000Z",
+        "TxTime1": "1.01365599999999993E-03",
+        "TxTime2": "6.89623641866666670E+00"
+      },
+      "signal_array_format": "CF8",
+      "num_channels": 1,
+      "channel": {
+        "Identifier": "Primary",
+        "NumVectors": 43940,
+        "NumSamples": 105600,
+        "SignalArrayByteOffset": 0,
+        "PVPArrayByteOffset": 0
+      },
+      "pvp_layout_8_byte_words": {
+        "TxTime": [
+          0,
+          1,
+          "F8"
+        ],
+        "TxPos": [
+          1,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "TxVel": [
+          4,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvTime": [
+          15,
+          1,
+          "F8"
+        ],
+        "RcvPos": [
+          16,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvVel": [
+          19,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "SRPPos": [
+          30,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "FX1": [
+          36,
+          1,
+          "F8"
+        ],
+        "FX2": [
+          37,
+          1,
+          "F8"
+        ],
+        "SC0": [
+          43,
+          1,
+          "F8"
+        ],
+        "SCSS": [
+          44,
+          1,
+          "F8"
+        ],
+        "SIGNAL": [
+          45,
+          1,
+          "I8"
+        ]
+      },
+      "channel_signal_stride_bytes": 844800,
+      "channel_freq": {
+        "FxC": 9799982195.254416,
+        "FxBW": 874339548.8709221
+      },
+      "channel_ref_vector_index": 22120,
+      "channel_fx_fixed": "true",
+      "sicd_scp_minus_cphd_srp_m": 0.0,
+      "source_sha256_xml": "5fa1ef3a23f4b0c51abe3ae9c6dcafad3d47625dd39dd3e5fe1669de17a7e7b4",
+      "global_sgn": -1,
+      "domain": "FX",
+      "epoch": "2024-03-14T20:35:49.000000Z",
+      "epoch_minus_sicd_s": 0.0,
+      "side": "L",
+      "vectors": 43940,
+      "vector_bytes": 376,
+      "rows": [
+        {
+          "zero_based_vector": 15379,
+          "TxPos": [
+            3883233.7030650517,
+            260096.8939413565,
+            5638567.803751222
+          ],
+          "RcvPos": [
+            3883205.1300186804,
+            260085.2705747082,
+            5638587.97731204
+          ],
+          "TxVel": [
+            -5965.881272955061,
+            -2426.895786612133,
+            4212.144301627885
+          ],
+          "RcvVel": [
+            -5965.905843114242,
+            -2426.8931520035803,
+            4212.110848578862
+          ],
+          "SRPPos": [
+            3579471.6796875,
+            -265089.84375,
+            5254756.8359375
+          ],
+          "SC0": 9360529070.254416,
+          "SCSS": 8322.975852272728,
+          "FX1": 9362812420.818954,
+          "FX2": 10237151969.689877,
+          "SIGNAL": 1,
+          "tx_s": 2.4297900933333336,
+          "rx_s": 2.4345794926233615,
+          "mean_time_sicd_s": 2.4321847929783473,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.01729878548158115,
+          "sicd_polar_poly_rad": -0.01729878558942769,
+          "pvp_minus_poly_rad": 1.0784654072559796e-10,
+          "pvp_kaz_at_krg_centre_cpm": -1.1210767617919832,
+          "pvp_dot_col_v_m_s": -7452.604841701057,
+          "pvp_poly_position_difference_m": 7.892049058764842e-05
+        },
+        {
+          "zero_based_vector": 26363,
+          "TxPos": [
+            3872939.3897843305,
+            255913.13051545896,
+            5645820.222135482
+          ],
+          "RcvPos": [
+            3872910.91091369,
+            255901.56713667145,
+            5645840.242030993
+          ],
+          "TxVel": [
+            -5974.715859226037,
+            -2425.9417551849474,
+            4200.093029177647
+          ],
+          "RcvVel": [
+            -5974.74025102067,
+            -2425.939102466532,
+            4200.059693102257
+          ],
+          "SRPPos": [
+            3579471.6796875,
+            -265089.84375,
+            5254756.8359375
+          ],
+          "SC0": 9360529070.254416,
+          "SCSS": 8322.975852272728,
+          "FX1": 9362812420.818954,
+          "FX2": 10237151969.689877,
+          "SIGNAL": 1,
+          "tx_s": 4.154043912000001,
+          "rx_s": 4.158810467126447,
+          "mean_time_sicd_s": 4.156427189563224,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.0005975821404427129,
+          "sicd_polar_poly_rad": 0.0005975820470656493,
+          "pvp_minus_poly_rad": 9.337706367677778e-11,
+          "pvp_kaz_at_krg_centre_cpm": 0.03872345283546214,
+          "pvp_dot_col_v_m_s": -7450.118380059739,
+          "pvp_poly_position_difference_m": 7.102452350204287e-05
+        },
+        {
+          "zero_based_vector": 37348,
+          "TxPos": [
+            3862679.4327671803,
+            251751.11133592765,
+            5653017.151936899
+          ],
+          "RcvPos": [
+            3862651.0396206174,
+            251739.60421919022,
+            5653037.02533196
+          ],
+          "TxVel": [
+            -5983.486011999441,
+            -2424.981295040751,
+            4188.084385892881
+          ],
+          "RcvVel": [
+            -5983.510234028814,
+            -2424.9786238163865,
+            4188.051156803212
+          ],
+          "SRPPos": [
+            3579471.6796875,
+            -265089.84375,
+            5254756.8359375
+          ],
+          "SC0": 9360529070.254416,
+          "SCSS": 8322.975852272728,
+          "FX1": 9362812420.818954,
+          "FX2": 10237151969.689877,
+          "SIGNAL": 1,
+          "tx_s": 5.870013250666667,
+          "rx_s": 5.874758492660378,
+          "mean_time_sicd_s": 5.872385871663523,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.01857509276129137,
+          "sicd_polar_poly_rad": 0.018575092674237723,
+          "pvp_minus_poly_rad": 8.705364901162582e-11,
+          "pvp_kaz_at_krg_centre_cpm": 1.2038083675483633,
+          "pvp_dot_col_v_m_s": -7447.616292187638,
+          "pvp_poly_position_difference_m": 6.31491401472574e-05
+        }
+      ],
+      "clock_matches": true,
+      "same_object_etag": true
+    },
+    "signed_range_change_mm_per_positive_phase_rad": -2.456086839161635,
+    "finite_differences": {
+      "delta_row_m_per_m_out": 1.0000000000000002,
+      "finite_difference_50ms_mm_s_per_col_px": 2.2702945531750487,
+      "finite_difference_5ms_mm_s_per_col_px": 2.2702947985842803,
+      "differentiated_nga_pfa_projection_mm_s_per_col_px": 2.270294800811928,
+      "orbit_dot_method_mm_s_per_col_px": 2.270294801683163,
+      "dot_theta_min_max_rad_s": [
+        0.010257307121984709,
+        0.010577117321367738
+      ],
+      "interior_extrema_s": [],
+      "positive_toward_mm_s_per_col_px": -2.270294800811928
+    },
+    "metadata_coefficients_ascending_and_vectors_xyz": {
+      "Grid/Row/UVectECF": [
+        -0.41113492736333546,
+        -0.7292726884830203,
+        -0.5469272504956145
+      ],
+      "Grid/Col/UVectECF": [
+        0.6955126807463738,
+        0.13688668676281915,
+        -0.7053539153560363
+      ],
+      "GeoData/SCP/ECF": [
+        3579471.6796875,
+        -265089.84375,
+        5254756.8359375
+      ],
+      "SCPCOA/ARPPos": [
+        3873267.5498807067,
+        256046.37887158274,
+        5645589.516843801
+      ],
+      "SCPCOA/ARPVel": [
+        -5974.434774799732,
+        -2425.9723169352883,
+        4200.477159854576
+      ],
+      "PFA/FPN": [
+        0.559916153666399,
+        -0.04146647856744182,
+        0.8275109860410564
+      ],
+      "PFA/IPN": [
+        0.5892624054043645,
+        -0.6703904689207966,
+        0.4509395045427013
+      ],
+      "PFA/PolarAngPoly": [
+        -0.04223942301227122,
+        0.010178564716925369,
+        3.182920304276465e-05,
+        -2.566219672231525e-07,
+        -3.0817367021107068e-09,
+        8.832383184650115e-12
+      ],
+      "PFA/SpatialFreqSFPoly": [
+        0.9999999999999829,
+        -1.1968815003743258e-11,
+        0.03759939223347659,
+        0.0017065866389895305,
+        -0.012317942051771903,
+        0.0010878642945480745
+      ],
+      "Position/ARPPoly/X": [
+        3897714.3807256417,
+        -5953.394197815215,
+        -2.5740906582756824,
+        0.0012367679257012868,
+        2.8337476897657225e-07,
+        -8.148506929624133e-11
+      ],
+      "Position/ARPPoly/Y": [
+        265995.35619215324,
+        -2428.2213466646713,
+        0.27050226777632214,
+        0.0006230579981213831,
+        -7.364323960711256e-08,
+        -4.532551733458754e-11
+      ],
+      "Position/ARPPoly/Z": [
+        5628312.57089936,
+        4229.100559288165,
+        -3.4860819543497175,
+        -0.0008684046652206683,
+        3.6019482627654846e-07,
+        6.149843039147087e-11
+      ],
+      "PFA/Krg1": 62.46196107320949,
+      "PFA/Krg2": 67.1384590375237,
+      "PFA/Kaz1": -1.8368954682018892,
+      "PFA/Kaz2": 1.8368954682018892,
+      "Grid/Row/SS": 0.17106818095607004,
+      "Timeline/CollectDuration": 6.901008920000001
+    }
+  },
+  {
+    "id": 3,
+    "sicd_url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/664ca27d-b2c2-486a-b190-0b14ec4c1597/2024-03-14-21-29-26_UMBRA-05/2024-03-14-21-29-26_UMBRA-05_SICD.nitf",
+    "sicd_xml_sha256": "84ec8ad7b256202f4326f32bbc3279014461a747b0510440d489cd5c07aa9f8f",
+    "processor": "Umbra SAR Processor 5.0.14",
+    "sicd_collect_start": "2024-03-14T21:29:23.000000Z",
+    "grid_type": "RGAZIM",
+    "plane": "SLANT",
+    "algorithm": "PFA",
+    "side": "R",
+    "row_sgn": -1,
+    "col_sgn": -1,
+    "processing_s": [
+      1.3493260776363931,
+      7.546438679016842
+    ],
+    "theta_ref_s": 4.468431213194011,
+    "theta_ref_rad": 4.848800708168177e-09,
+    "centre_krg_cpm": 64.81251495677711,
+    "centre_kaz_cpm": 0.0,
+    "azimuth_m_per_pixel": 0.2192898515049635,
+    "slant_range_m": 793499.6960281065,
+    "dot_row_and_unit_sensor_to_scp": 1.0000000000000002,
+    "dot_col_and_unit_orbit": 0.9747843891819484,
+    "theta_dot_rads": -0.00942269311274455,
+    "minus_orbit_col_over_R": -0.009422693118747664,
+    "theta_dot_endpoints": [
+      -0.009290719197647816,
+      -0.009540080995545156
+    ],
+    "positive_dRdt_mm_s_per_positive_col_px_first_order": -2.0663009734705944,
+    "all_101_kaz_samples_monotone": true,
+    "kaz_clock_endpoints_cpm": [
+      1.892272489517658,
+      -1.892232964582964
+    ],
+    "kaz_support_cpm": [
+      -1.824069820171073,
+      1.824069820171073
+    ],
+    "time_at_low_and_high_kaz_centre_row_s": [
+      7.436266460946786,
+      1.462466900323063
+    ],
+    "orbit_theta_max_mismatch_radians": 7.597381057600217e-12,
+    "orbit_theta_endpoints_radians": [
+      0.029187805777761693,
+      -0.02918719647737592
+    ],
+    "zero_delta_k_centre": true,
+    "chronological_fft_bins": "descending",
+    "cphd": {
+      "url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/664ca27d-b2c2-486a-b190-0b14ec4c1597/2024-03-14-21-29-26_UMBRA-05/2024-03-14-21-29-26_UMBRA-05_CPHD.cphd",
+      "reads": [
+        {
+          "span_bytes_half_open": [
+            0,
+            32768
+          ],
+          "checked_at": "2026-12-14T07:34:59.031102+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 0-32767/40539730944",
+          "sha256": "b87f0b5bd9104742ee29d8dce2983f4184a75aced6bf96082faba13ad0a03435",
+          "etag": "b120ef2c155e8843771be0a67f3bda6d-774"
+        },
+        {
+          "span_bytes_half_open": [
+            6928056,
+            6928432
+          ],
+          "checked_at": "2026-12-14T07:34:59.247040+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 6928056-6928431/40539730944",
+          "sha256": "2c93ce0b5a85c2d3597deb4afd90abf845279f101888f258f03f21c5c32c98c9",
+          "etag": "b120ef2c155e8843771be0a67f3bda6d-774"
+        },
+        {
+          "span_bytes_half_open": [
+            11399448,
+            11399824
+          ],
+          "checked_at": "2026-12-14T07:34:59.442057+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 11399448-11399823/40539730944",
+          "sha256": "016c8c4de5976c42694b6e6edc2a95c8049be83f7f641e33cc1afcdb013e323b",
+          "etag": "b120ef2c155e8843771be0a67f3bda6d-774"
+        },
+        {
+          "span_bytes_half_open": [
+            15870840,
+            15871216
+          ],
+          "checked_at": "2026-12-14T07:34:59.577119+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 15870840-15871215/40539730944",
+          "sha256": "7ef157ebb85e4468dc3dded2c03a0b4e00a91a7359eee67d0675f41fd8592ba0",
+          "etag": "b120ef2c155e8843771be0a67f3bda6d-774"
+        }
+      ],
+      "total_bytes": 40539730944,
+      "etag": "b120ef2c155e8843771be0a67f3bda6d-774",
+      "block_offsets_and_sizes": {
+        "XML_BLOCK_SIZE": 20355,
+        "XML_BLOCK_BYTE_OFFSET": 1024,
+        "SUPPORT_BLOCK_SIZE": 646560,
+        "SUPPORT_BLOCK_BYTE_OFFSET": 21440,
+        "PVP_BLOCK_SIZE": 17885944,
+        "PVP_BLOCK_BYTE_OFFSET": 668032,
+        "SIGNAL_BLOCK_SIZE": 40521176960,
+        "SIGNAL_BLOCK_BYTE_OFFSET": 18553984
+      },
+      "version_line": "CPHD/1.1.0",
+      "fx_band_hz": {
+        "FxMin": 9365087158.977985,
+        "FxMax": 10234890572.726727
+      },
+      "time_from_header": {
+        "CollectionStart": "2024-03-14T21:29:23.000000Z",
+        "TxTime1": "5.41557333333333394E-04",
+        "TxTime2": "7.54412297600000059E+00"
+      },
+      "signal_array_format": "CF8",
+      "num_channels": 1,
+      "channel": {
+        "Identifier": "Primary",
+        "NumVectors": 47569,
+        "NumSamples": 106480,
+        "SignalArrayByteOffset": 0,
+        "PVPArrayByteOffset": 0
+      },
+      "pvp_layout_8_byte_words": {
+        "TxTime": [
+          0,
+          1,
+          "F8"
+        ],
+        "TxPos": [
+          1,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "TxVel": [
+          4,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvTime": [
+          15,
+          1,
+          "F8"
+        ],
+        "RcvPos": [
+          16,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvVel": [
+          19,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "SRPPos": [
+          30,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "FX1": [
+          36,
+          1,
+          "F8"
+        ],
+        "FX2": [
+          37,
+          1,
+          "F8"
+        ],
+        "SC0": [
+          43,
+          1,
+          "F8"
+        ],
+        "SCSS": [
+          44,
+          1,
+          "F8"
+        ],
+        "SIGNAL": [
+          45,
+          1,
+          "I8"
+        ]
+      },
+      "channel_signal_stride_bytes": 851840,
+      "channel_freq": {
+        "FxC": 9799988865.852356,
+        "FxBW": 869803413.7487411
+      },
+      "channel_ref_vector_index": 23968,
+      "channel_fx_fixed": "true",
+      "sicd_scp_minus_cphd_srp_m": 0.0,
+      "source_sha256_xml": "62671cd346f21fc3ccd2c4a2fcd782d150a80d9d0f5639de25fe8ace2a829198",
+      "global_sgn": -1,
+      "domain": "FX",
+      "epoch": "2024-03-14T21:29:23.000000Z",
+      "epoch_minus_sicd_s": 0.0,
+      "side": "R",
+      "vectors": 47569,
+      "vector_bytes": 376,
+      "rows": [
+        {
+          "zero_based_vector": 16649,
+          "TxPos": [
+            4069299.1439343304,
+            -835202.7308657233,
+            5518920.846808733
+          ],
+          "RcvPos": [
+            4069266.189596967,
+            -835206.4938876763,
+            5518944.551266805
+          ],
+          "TxVel": [
+            -6200.194281331291,
+            -708.000400924566,
+            4459.902875733015
+          ],
+          "RcvVel": [
+            -6200.2207928688795,
+            -707.9902662368917,
+            4459.867410043759
+          ],
+          "SRPPos": [
+            3579471.6796875,
+            -265089.84375,
+            5254756.8359375
+          ],
+          "SC0": 9363480929.34442,
+          "SCSS": 8198.871835235472,
+          "FX1": 9365087158.977985,
+          "FX2": 10234890572.726727,
+          "SIGNAL": 1,
+          "tx_s": 2.655505536,
+          "rx_s": 2.6608205737896524,
+          "mean_time_sicd_s": 2.6581630548948265,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.016990300676176927,
+          "sicd_polar_poly_rad": 0.01699030077209438,
+          "pvp_minus_poly_rad": -9.591745453452205e-11,
+          "pvp_kaz_at_krg_centre_cpm": 1.101290088653963,
+          "pvp_dot_col_v_m_s": 7479.69614543838,
+          "pvp_poly_position_difference_m": 7.733254724182917e-05
+        },
+        {
+          "zero_based_vector": 28541,
+          "TxPos": [
+            4057594.152633389,
+            -836534.917306564,
+            5527322.18541506
+          ],
+          "RcvPos": [
+            4057561.2864196487,
+            -836538.6455343467,
+            5527345.724040858
+          ],
+          "TxVel": [
+            -6209.589999306532,
+            -704.4006136992699,
+            4447.305904092861
+          ],
+          "RcvVel": [
+            -6209.616322524429,
+            -704.3905057453749,
+            4447.270533367104
+          ],
+          "SRPPos": [
+            3579471.6796875,
+            -265089.84375,
+            5254756.8359375
+          ],
+          "SC0": 9363480929.34442,
+          "SCSS": 8198.871835235472,
+          "FX1": 9365087158.977985,
+          "FX2": 10234890572.726727,
+          "SIGNAL": 1,
+          "tx_s": 4.541918176,
+          "rx_s": 4.547210980208067,
+          "mean_time_sicd_s": 4.544564578104033,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.0007174931870832067,
+          "sicd_polar_poly_rad": -0.0007174931046811869,
+          "pvp_minus_poly_rad": -8.240201977791767e-11,
+          "pvp_kaz_at_krg_centre_cpm": -0.0465025458989985,
+          "pvp_dot_col_v_m_s": 7476.786029900488,
+          "pvp_poly_position_difference_m": 6.894872702731062e-05
+        },
+        {
+          "zero_based_vector": 40433,
+          "TxPos": [
+            4045919.5157668316,
+            -837854.8928325984,
+            5535665.476769375
+          ],
+          "RcvPos": [
+            4045886.7285125013,
+            -837858.5875937516,
+            5535688.857376139
+          ],
+          "TxVel": [
+            -6218.919788245866,
+            -700.8100351615271,
+            4434.7416433962435
+          ],
+          "RcvVel": [
+            -6218.945931913519,
+            -700.7999511470193,
+            4434.706357766382
+          ],
+          "SRPPos": [
+            3579471.6796875,
+            -265089.84375,
+            5254756.8359375
+          ],
+          "SC0": 9363480929.34442,
+          "SCSS": 8198.871835235472,
+          "FX1": 9365087158.977985,
+          "FX2": 10234890572.726727,
+          "SIGNAL": 1,
+          "tx_s": 6.420604,
+          "rx_s": 6.4258761672781555,
+          "mean_time_sicd_s": 6.423240083639078,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.018494805825016173,
+          "sicd_polar_poly_rad": -0.018494805749440638,
+          "pvp_minus_poly_rad": -7.557553541315265e-11,
+          "pvp_kaz_at_krg_centre_cpm": -1.1988315721874108,
+          "pvp_dot_col_v_m_s": 7473.854679008355,
+          "pvp_poly_position_difference_m": 6.0583334416672894e-05
+        }
+      ],
+      "clock_matches": true,
+      "same_object_etag": true
+    },
+    "signed_range_change_mm_per_positive_phase_rad": -2.4556205417739823,
+    "finite_differences": {
+      "delta_row_m_per_m_out": 1.0000000000000002,
+      "finite_difference_50ms_mm_s_per_col_px": -2.066300787875912,
+      "finite_difference_5ms_mm_s_per_col_px": -2.0663009718496324,
+      "differentiated_nga_pfa_projection_mm_s_per_col_px": -2.0663009734705637,
+      "orbit_dot_method_mm_s_per_col_px": -2.0663009747870165,
+      "dot_theta_min_max_rad_s": [
+        -0.009540080995545156,
+        -0.009290719197647816
+      ],
+      "interior_extrema_s": [],
+      "positive_toward_mm_s_per_col_px": 2.0663009734705637
+    },
+    "metadata_coefficients_ascending_and_vectors_xyz": {
+      "Grid/Row/UVectECF": [
+        -0.6031240883828604,
+        0.7200926578582,
+        -0.34308584656184393
+      ],
+      "Grid/Col/UVectECF": [
+        -0.6923860478675526,
+        -0.259073446194482,
+        0.6734111004395947
+      ],
+      "GeoData/SCP/ECF": [
+        3579471.6796875,
+        -265089.84375,
+        5254756.8359375
+      ],
+      "SCPCOA/ARPPos": [
+        4058050.463151802,
+        -836483.1478752716,
+        5526995.348303644
+      ],
+      "SCPCOA/ARPVel": [
+        -6209.224496914468,
+        -704.5409511993291,
+        4447.7969869873305
+      ],
+      "PFA/FPN": [
+        0.559916153666399,
+        -0.04146647856744182,
+        0.8275109860410564
+      ],
+      "PFA/IPN": [
+        0.3960339565374349,
+        0.6436983094397781,
+        0.6548355455331338
+      ],
+      "PFA/PolarAngPoly": [
+        0.041683208595801026,
+        -0.009229872428083678,
+        -2.294621623427114e-05,
+        1.9399140628054628e-07,
+        1.7916493522590775e-09,
+        -6.583369499704369e-12
+      ],
+      "PFA/SpatialFreqSFPoly": [
+        0.9999999999999853,
+        9.104636050024496e-12,
+        0.03210018915652269,
+        -0.0015433202760100993,
+        -0.0111056100714283,
+        -0.0009333258702276952
+      ],
+      "Position/ARPPoly/X": [
+        4085746.182935565,
+        -6186.921204363025,
+        -2.50429919377041,
+        0.0012886283672043307,
+        2.5725988023561217e-07,
+        -8.715896050778414e-11
+      ],
+      "Position/ARPPoly/Y": [
+        -833315.9137114306,
+        -713.0583423844324,
+        0.9513024082028998,
+        0.00026348578868113677,
+        -1.4268511471036304e-07,
+        -2.2012070525044544e-11
+      ],
+      "Position/ARPPoly/Z": [
+        5507054.039742183,
+        4477.603342470557,
+        -3.3292211303637207,
+        -0.0008961946517761474,
+        3.3891461165549715e-07,
+        5.0006308698274904e-11
+      ],
+      "PFA/Krg1": 62.47713649272603,
+      "PFA/Krg2": 67.14789342082818,
+      "PFA/Kaz1": -1.824069820171073,
+      "PFA/Kaz2": 1.824069820171073,
+      "Grid/Row/SS": 0.17127844850728755,
+      "Timeline/CollectDuration": 7.549423859999999
+    }
+  },
+  {
+    "id": 4,
+    "sicd_url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09_SICD.nitf",
+    "sicd_xml_sha256": "af7bb263accdc21995fd5ab214cc18d98c7ee738f087a2114148e917894cd996",
+    "processor": "Umbra SAR Processor 5.0.14",
+    "sicd_collect_start": "2025-02-24T10:53:10.000000Z",
+    "grid_type": "RGAZIM",
+    "plane": "SLANT",
+    "algorithm": "PFA",
+    "side": "L",
+    "row_sgn": -1,
+    "col_sgn": -1,
+    "processing_s": [
+      4.397776645177278,
+      21.156425685824296
+    ],
+    "theta_ref_s": 12.819005911646222,
+    "theta_ref_rad": -1.1817505862765643e-09,
+    "centre_krg_cpm": 64.96521327608497,
+    "centre_kaz_cpm": 0.0,
+    "azimuth_m_per_pixel": 0.07506404707361572,
+    "slant_range_m": 748901.1346800133,
+    "dot_row_and_unit_sensor_to_scp": 1.0000000000000002,
+    "dot_col_and_unit_orbit": -0.9983294415027537,
+    "theta_dot_rads": 0.010203029762160774,
+    "minus_orbit_col_over_R": 0.010203029808615455,
+    "theta_dot_endpoints": [
+      0.010027245820576737,
+      0.010229484853535632
+    ],
+    "positive_dRdt_mm_s_per_positive_col_px_first_order": 0.7658807063603387,
+    "all_101_kaz_samples_monotone": true,
+    "kaz_clock_endpoints_cpm": [
+      -5.553917863644849,
+      5.553816091668621
+    ],
+    "kaz_support_cpm": [
+      -5.328782760776512,
+      5.328782760776512
+    ],
+    "time_at_low_and_high_kaz_centre_row_s": [
+      4.740803635050043,
+      20.820196302215393
+    ],
+    "orbit_theta_max_mismatch_radians": 1.7380191175142556e-09,
+    "orbit_theta_endpoints_radians": [
+      -0.08528327623324211,
+      0.08528172415952166
+    ],
+    "zero_delta_k_centre": true,
+    "chronological_fft_bins": "ascending",
+    "cphd": {
+      "url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/f903c272-caa6-4581-bc35-7638565089f7/2025-02-24-11-00-25_UMBRA-09/2025-02-24-11-00-25_UMBRA-09_CPHD.cphd",
+      "reads": [
+        {
+          "span_bytes_half_open": [
+            0,
+            32768
+          ],
+          "checked_at": "2026-12-14T07:34:59.773134+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 0-32767/141803284352",
+          "sha256": "4bfb9ab9bb5d649a471ff130ec13fa5059eaf11b34248795beeb2c6f90761065",
+          "etag": "a4f07d89a50681be15778d2316fd390b-2705"
+        },
+        {
+          "span_bytes_half_open": [
+            21368336,
+            21368712
+          ],
+          "checked_at": "2026-12-14T07:35:00.010085+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 21368336-21368711/141803284352",
+          "sha256": "bf944482a27a720102788cfcb03fc0f3e6f7697c8c5a468487a475cb729734c2",
+          "etag": "a4f07d89a50681be15778d2316fd390b-2705"
+        },
+        {
+          "span_bytes_half_open": [
+            36154160,
+            36154536
+          ],
+          "checked_at": "2026-12-14T07:35:00.227010+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 36154160-36154535/141803284352",
+          "sha256": "341650d4a346dcac2a68151c5689f98e1c9ea437710d4dde057955dc9aa116e1",
+          "etag": "a4f07d89a50681be15778d2316fd390b-2705"
+        },
+        {
+          "span_bytes_half_open": [
+            50939984,
+            50940360
+          ],
+          "checked_at": "2026-12-14T07:35:00.384040+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 50939984-50940359/141803284352",
+          "sha256": "b0465c35cdad9f1183069018be968ea783612bb240c638743ed275f0038f3dfd",
+          "etag": "a4f07d89a50681be15778d2316fd390b-2705"
+        }
+      ],
+      "total_bytes": 141803284352,
+      "etag": "a4f07d89a50681be15778d2316fd390b-2705",
+      "block_offsets_and_sizes": {
+        "XML_BLOCK_SIZE": 20352,
+        "XML_BLOCK_BYTE_OFFSET": 1024,
+        "SUPPORT_BLOCK_SIZE": 646560,
+        "SUPPORT_BLOCK_BYTE_OFFSET": 21440,
+        "PVP_BLOCK_SIZE": 59143672,
+        "PVP_BLOCK_BYTE_OFFSET": 668032,
+        "SIGNAL_BLOCK_SIZE": 141743472640,
+        "SIGNAL_BLOCK_BYTE_OFFSET": 59811712
+      },
+      "version_line": "CPHD/1.1.0",
+      "fx_band_hz": {
+        "FxMin": 9343352843.541653,
+        "FxMax": 10256603628.862648
+      },
+      "time_from_header": {
+        "CollectionStart": "2025-02-24T10:53:10.000000Z",
+        "TxTime1": "2.05290399999999993E-03",
+        "TxTime2": "2.11541976026666667E+01"
+      },
+      "signal_array_format": "CF8",
+      "num_channels": 1,
+      "channel": {
+        "Identifier": "Primary",
+        "NumVectors": 157297,
+        "NumSamples": 112640,
+        "SignalArrayByteOffset": 0,
+        "PVPArrayByteOffset": 0
+      },
+      "pvp_layout_8_byte_words": {
+        "TxTime": [
+          0,
+          1,
+          "F8"
+        ],
+        "TxPos": [
+          1,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "TxVel": [
+          4,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvTime": [
+          15,
+          1,
+          "F8"
+        ],
+        "RcvPos": [
+          16,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvVel": [
+          19,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "SRPPos": [
+          30,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "FX1": [
+          36,
+          1,
+          "F8"
+        ],
+        "FX2": [
+          37,
+          1,
+          "F8"
+        ],
+        "SC0": [
+          43,
+          1,
+          "F8"
+        ],
+        "SCSS": [
+          44,
+          1,
+          "F8"
+        ],
+        "SIGNAL": [
+          45,
+          1,
+          "I8"
+        ]
+      },
+      "channel_signal_stride_bytes": 901120,
+      "channel_freq": {
+        "FxC": 9799978236.20215,
+        "FxBW": 913250785.3209953
+      },
+      "channel_ref_vector_index": 79295,
+      "channel_fx_fixed": "true",
+      "sicd_scp_minus_cphd_srp_m": 0.0,
+      "source_sha256_xml": "a65a913ffdd7267e0758d3c7fbf7ba38a20f1c707760c2c0df0aca8e4603946f",
+      "global_sgn": -1,
+      "domain": "FX",
+      "epoch": "2025-02-24T10:53:10.000000Z",
+      "epoch_minus_sicd_s": 0.0,
+      "side": "L",
+      "vectors": 157297,
+      "vector_bytes": 376,
+      "rows": [
+        {
+          "zero_based_vector": 55054,
+          "TxPos": [
+            4645152.462185787,
+            456453.16838330054,
+            5134758.740778515
+          ],
+          "RcvPos": [
+            4645180.8428269755,
+            456446.59789716016,
+            5134733.7070182655
+          ],
+          "TxVel": [
+            5655.276358628709,
+            -1309.2630131877013,
+            -4988.331217897636
+          ],
+          "RcvVel": [
+            5655.247780622901,
+            -1309.2698665000985,
+            -4988.361970024326
+          ],
+          "SRPPos": [
+            4349536.1328125,
+            856972.1069335938,
+            4570780.76171875
+          ],
+          "SC0": 9342835379.059294,
+          "SCSS": 8116.883116883117,
+          "FX1": 9343352843.541653,
+          "FX2": 10256603628.862648,
+          "SIGNAL": 1,
+          "tx_s": 7.522594706666667,
+          "rx_s": 7.527613155120248,
+          "mean_time_sicd_s": 7.525103930893458,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.053791465572351094,
+          "sicd_polar_poly_rad": -0.05379146578024578,
+          "pvp_minus_poly_rad": 2.0789468757609342e-10,
+          "pvp_kaz_at_krg_centre_cpm": -3.4979484810221977,
+          "pvp_dot_col_v_m_s": -7642.702158553488,
+          "pvp_poly_position_difference_m": 1.3597807335513016e-05
+        },
+        {
+          "zero_based_vector": 94378,
+          "TxPos": [
+            4674804.171769608,
+            449551.3783292666,
+            5108449.85955736
+          ],
+          "RcvPos": [
+            4674832.276819532,
+            449544.8012026888,
+            5108424.775990643
+          ],
+          "TxVel": [
+            5625.243744080598,
+            -1316.4093668633486,
+            -5020.463937784737
+          ],
+          "RcvVel": [
+            5625.21511120593,
+            -1316.4161271695536,
+            -5020.494397600595
+          ],
+          "SRPPos": [
+            4349536.1328125,
+            856972.1069335938,
+            4570780.76171875
+          ],
+          "SC0": 9342835379.059294,
+          "SCSS": 8116.883116883117,
+          "FX1": 9343352843.541653,
+          "FX2": 10256603628.862648,
+          "SIGNAL": 1,
+          "tx_s": 12.779732808,
+          "rx_s": 12.784729057537033,
+          "mean_time_sicd_s": 12.782230932768517,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.0003752096483557664,
+          "sicd_polar_poly_rad": -0.0003752091483261166,
+          "pvp_minus_poly_rad": -5.000296497931038e-10,
+          "pvp_kaz_at_krg_centre_cpm": -0.024375575972560275,
+          "pvp_dot_col_v_m_s": -7641.072913135207,
+          "pvp_poly_position_difference_m": 1.0379909710496488e-05
+        },
+        {
+          "zero_based_vector": 133702,
+          "TxPos": [
+            4704168.993470856,
+            442642.5887259888,
+            5082088.52244025
+          ],
+          "RcvPos": [
+            4704196.898082242,
+            442635.98822929885,
+            5082063.325089714
+          ],
+          "TxVel": [
+            5595.153341952538,
+            -1323.4587791264335,
+            -5052.292387217751
+          ],
+          "RcvVel": [
+            5595.1245811965355,
+            -1323.465464653894,
+            -5052.322636122989
+          ],
+          "SRPPos": [
+            4349536.1328125,
+            856972.1069335938,
+            4570780.76171875
+          ],
+          "SC0": 9342835379.059294,
+          "SCSS": 8116.883116883117,
+          "FX1": 9343352843.541653,
+          "FX2": 10256603628.862648,
+          "SIGNAL": 1,
+          "tx_s": 18.013904013333335,
+          "rx_s": 18.01889130883712,
+          "mean_time_sicd_s": 18.01639766108523,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.053143153580665625,
+          "sicd_polar_poly_rad": 0.0531431535106795,
+          "pvp_minus_poly_rad": 6.998612800401816e-11,
+          "pvp_kaz_at_krg_centre_cpm": 3.4557101186918993,
+          "pvp_dot_col_v_m_s": -7639.192629518627,
+          "pvp_poly_position_difference_m": 3.436994498141448e-05
+        }
+      ],
+      "clock_matches": true,
+      "same_object_etag": true
+    },
+    "signed_range_change_mm_per_positive_phase_rad": -2.4498486969561535,
+    "finite_differences": {
+      "delta_row_m_per_m_out": 1.0,
+      "finite_difference_50ms_mm_s_per_col_px": 0.7658806186562954,
+      "finite_difference_5ms_mm_s_per_col_px": 0.7658807093139051,
+      "differentiated_nga_pfa_projection_mm_s_per_col_px": 0.7658807063581459,
+      "orbit_dot_method_mm_s_per_col_px": 0.7658807098474147,
+      "dot_theta_min_max_rad_s": [
+        0.010027245820576737,
+        0.010237402331162278
+      ],
+      "interior_extrema_s": [
+        18.455344343582734
+      ],
+      "positive_toward_mm_s_per_col_px": -0.7658807063581459
+    },
+    "metadata_coefficients_ascending_and_vectors_xyz": {
+      "Grid/Row/UVectECF": [
+        -0.4346220631605961,
+        0.5440937535282464,
+        -0.7176807434964175
+      ],
+      "Grid/Col/UVectECF": [
+        -0.7613105165534799,
+        0.20377731894599913,
+        0.615533184863541
+      ],
+      "GeoData/SCP/ECF": [
+        4349536.1328125,
+        856972.1069335938,
+        4570780.76171875
+      ],
+      "SCPCOA/ARPPos": [
+        4675025.088120446,
+        449499.67779826594,
+        5108252.685629301
+      ],
+      "SCPCOA/ARPVel": [
+        5625.018670224688,
+        -1316.4625047473978,
+        -5020.703363652355
+      ],
+      "PFA/FPN": [
+        0.6807174478637952,
+        0.13411909861410562,
+        0.7201637477412628
+      ],
+      "PFA/IPN": [
+        0.4811548187424713,
+        0.813902200300948,
+        0.3256581777664661
+      ],
+      "PFA/PolarAngPoly": [
+        -0.12907121491665832,
+        0.009880555285746885,
+        1.864441977015605e-05,
+        -2.870206083613844e-07,
+        -2.012130283120497e-09,
+        2.1616031378132843e-11
+      ],
+      "PFA/SpatialFreqSFPoly": [
+        0.9999999999971371,
+        -3.8854446994619534e-13,
+        0.04130593625885194,
+        9.235204131252847e-05,
+        -0.012575928884791913,
+        0.00017282816647669306
+      ],
+      "Position/ARPPoly/X": [
+        4602449.475762986,
+        5697.9180133427835,
+        -2.821157152131598,
+        -0.0011621969231392813,
+        2.9093456388880947e-07,
+        7.377659281406369e-11
+      ],
+      "Position/ARPPoly/Y": [
+        466263.4147966535,
+        -1298.9227850304464,
+        -0.6917288068596983,
+        0.00039332155768993473,
+        1.1098405501152921e-07,
+        -3.167005724264181e-11
+      ],
+      "Position/ARPPoly/Z": [
+        5172110.129794644,
+        -4942.066755176938,
+        -3.0861174577854995,
+        0.0009791631967519534,
+        3.0898671207003e-07,
+        -5.70660855491581e-11
+      ],
+      "PFA/Krg1": 62.33214074746083,
+      "PFA/Krg2": 67.5982858047091,
+      "PFA/Kaz1": -5.328782760776512,
+      "PFA/Kaz2": 5.328782760776512,
+      "Grid/Row/SS": 0.15191377968194936,
+      "Timeline/CollectDuration": 21.15922436
+    }
+  },
+  {
+    "id": 5,
+    "sicd_url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/4f9d8f1c-9d00-45cb-ac86-ea7dd9ad33a9/2025-02-25-10-53-00_UMBRA-10/2025-02-25-10-53-00_UMBRA-10_SICD.nitf",
+    "sicd_xml_sha256": "7a244f388b68f243cc21c03ec28a45577d7a44630492af49fb268644d8772677",
+    "processor": "Umbra SAR Processor 5.0.20",
+    "sicd_collect_start": "2025-02-25T10:52:50.000000Z",
+    "grid_type": "RGAZIM",
+    "plane": "SLANT",
+    "algorithm": "PFA",
+    "side": "L",
+    "row_sgn": -1,
+    "col_sgn": -1,
+    "processing_s": [
+      4.3437886202438785,
+      21.02836239644487
+    ],
+    "theta_ref_s": 12.732699377683831,
+    "theta_ref_rad": -1.1929926491127674e-09,
+    "centre_krg_cpm": 64.9681037655071,
+    "centre_kaz_cpm": 0.0,
+    "azimuth_m_per_pixel": 0.0750113035942241,
+    "slant_range_m": 744716.5209775227,
+    "dot_row_and_unit_sensor_to_scp": 1.0,
+    "dot_col_and_unit_orbit": -0.9979175244884374,
+    "theta_dot_rads": 0.010257533824096634,
+    "minus_orbit_col_over_R": 0.010257533877217971,
+    "theta_dot_endpoints": [
+      0.010068753260037271,
+      0.010296021405187941
+    ],
+    "positive_dRdt_mm_s_per_positive_col_px_first_order": 0.7694309838073351,
+    "all_101_kaz_samples_monotone": true,
+    "kaz_clock_endpoints_cpm": [
+      -5.559115452083944,
+      5.559015763058384
+    ],
+    "kaz_support_cpm": [
+      -5.332403685983474,
+      5.332561132649529
+    ],
+    "time_at_low_and_high_kaz_centre_row_s": [
+      4.687765351999259,
+      20.692206962492204
+    ],
+    "orbit_theta_max_mismatch_radians": 1.9257263700334093e-09,
+    "orbit_theta_endpoints_radians": [
+      -0.08535892128935275,
+      0.08535740152256986
+    ],
+    "zero_delta_k_centre": true,
+    "chronological_fft_bins": "ascending",
+    "cphd": {
+      "url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/4f9d8f1c-9d00-45cb-ac86-ea7dd9ad33a9/2025-02-25-10-53-00_UMBRA-10/2025-02-25-10-53-00_UMBRA-10_CPHD.cphd",
+      "reads": [
+        {
+          "span_bytes_half_open": [
+            0,
+            32768
+          ],
+          "checked_at": "2026-12-14T07:35:00.583326+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 0-32767/142713014592",
+          "sha256": "d022ac4490a90103633b13432f1548973e2fbefc1e7491a3b7df20f25a86f003",
+          "etag": "0d8812b8b212dff522979abfa7814564-2723"
+        },
+        {
+          "span_bytes_half_open": [
+            19765448,
+            19765824
+          ],
+          "checked_at": "2026-12-14T07:35:00.804356+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 19765448-19765823/142713014592",
+          "sha256": "f28c1fc8d55aa0fc48241c3057c50630b63a3d373bf3de624682c645e37b60b3",
+          "etag": "0d8812b8b212dff522979abfa7814564-2723"
+        },
+        {
+          "span_bytes_half_open": [
+            33406728,
+            33407104
+          ],
+          "checked_at": "2026-12-14T07:35:00.945077+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 33406728-33407103/142713014592",
+          "sha256": "875611ec89a4305c3b85388cde442e4bcb2b7430f085cce329d5f90ab6fca9c9",
+          "etag": "0d8812b8b212dff522979abfa7814564-2723"
+        },
+        {
+          "span_bytes_half_open": [
+            47047632,
+            47048008
+          ],
+          "checked_at": "2026-12-14T07:35:01.124055+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 47047632-47048007/142713014592",
+          "sha256": "112cb6df21715dbad45103d7b19ccc736afc702adce7662ff8065a3d9e6d0030",
+          "etag": "0d8812b8b212dff522979abfa7814564-2723"
+        }
+      ],
+      "total_bytes": 142713014592,
+      "etag": "0d8812b8b212dff522979abfa7814564-2723",
+      "block_offsets_and_sizes": {
+        "XML_BLOCK_SIZE": 20355,
+        "XML_BLOCK_BYTE_OFFSET": 1024,
+        "SUPPORT_BLOCK_SIZE": 646560,
+        "SUPPORT_BLOCK_BYTE_OFFSET": 21440,
+        "PVP_BLOCK_SIZE": 54564744,
+        "PVP_BLOCK_BYTE_OFFSET": 668032,
+        "SIGNAL_BLOCK_SIZE": 142657781760,
+        "SIGNAL_BLOCK_BYTE_OFFSET": 55232832
+      },
+      "version_line": "CPHD/1.1.0",
+      "fx_band_hz": {
+        "FxMin": 9341593515.244312,
+        "FxMax": 10258408095.804043
+      },
+      "time_from_header": {
+        "CollectionStart": "2025-02-25T10:52:50.000000Z",
+        "TxTime1": "2.66094133333333316E-03",
+        "TxTime2": "2.10261710213333330E+01"
+      },
+      "signal_array_format": "CF8",
+      "num_channels": 1,
+      "channel": {
+        "Identifier": "Primary",
+        "NumVectors": 145119,
+        "NumSamples": 122880,
+        "SignalArrayByteOffset": 0,
+        "PVPArrayByteOffset": 0
+      },
+      "pvp_layout_8_byte_words": {
+        "TxTime": [
+          0,
+          1,
+          "F8"
+        ],
+        "TxPos": [
+          1,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "TxVel": [
+          4,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvTime": [
+          15,
+          1,
+          "F8"
+        ],
+        "RcvPos": [
+          16,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvVel": [
+          19,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "SRPPos": [
+          30,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "FX1": [
+          36,
+          1,
+          "F8"
+        ],
+        "FX2": [
+          37,
+          1,
+          "F8"
+        ],
+        "SC0": [
+          43,
+          1,
+          "F8"
+        ],
+        "SCSS": [
+          44,
+          1,
+          "F8"
+        ],
+        "SIGNAL": [
+          45,
+          1,
+          "I8"
+        ]
+      },
+      "channel_signal_stride_bytes": 983040,
+      "channel_freq": {
+        "FxC": 9800000805.524178,
+        "FxBW": 916814580.5597305
+      },
+      "channel_ref_vector_index": 73287,
+      "channel_fx_fixed": "true",
+      "sicd_scp_minus_cphd_srp_m": 0.0,
+      "source_sha256_xml": "d438b4b6c8d91888a0799bd50049b9cf879d000ae2cbb08849a74a541f4f049d",
+      "global_sgn": -1,
+      "domain": "FX",
+      "epoch": "2025-02-25T10:52:50.000000Z",
+      "epoch_minus_sicd_s": 0.0,
+      "side": "L",
+      "vectors": 145119,
+      "vector_bytes": 376,
+      "rows": [
+        {
+          "zero_based_vector": 50791,
+          "TxPos": [
+            4641500.274950808,
+            463063.19037128845,
+            5136120.318992817
+          ],
+          "RcvPos": [
+            4641528.531917561,
+            463056.6925592432,
+            5136095.4238870265
+          ],
+          "TxVel": [
+            5660.013426159025,
+            -1301.5379350688072,
+            -4986.587839966229
+          ],
+          "RcvVel": [
+            5659.985011928821,
+            -1301.5447965319147,
+            -4986.618453692796
+          ],
+          "SRPPos": [
+            4349536.1328125,
+            856972.1069335938,
+            4570780.76171875
+          ],
+          "SC0": 9340817132.05479,
+          "SCSS": 7473.692602040816,
+          "FX1": 9341593515.244312,
+          "FX2": 10258408095.804043,
+          "SIGNAL": 1,
+          "tx_s": 7.433863992,
+          "rx_s": 7.438856389641728,
+          "mean_time_sicd_s": 7.436360190820864,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.05408216763864328,
+          "sicd_polar_poly_rad": -0.05408216787693876,
+          "pvp_minus_poly_rad": 2.3829548057019423e-10,
+          "pvp_kaz_at_krg_centre_cpm": -3.5170455275326735,
+          "pvp_dot_col_v_m_s": -7640.824567108188,
+          "pvp_poly_position_difference_m": 1.6891807914562665e-05
+        },
+        {
+          "zero_based_vector": 87071,
+          "TxPos": [
+            4671105.795310085,
+            456218.426483093,
+            5109883.955166924
+          ],
+          "RcvPos": [
+            4671133.767649562,
+            456211.92426142737,
+            5109859.020375501
+          ],
+          "TxVel": [
+            5630.069283639275,
+            -1308.7132503865505,
+            -5018.665838134792
+          ],
+          "RcvVel": [
+            5630.040825909082,
+            -1308.720016904595,
+            -5018.696149647213
+          ],
+          "SRPPos": [
+            4349536.1328125,
+            856972.1069335938,
+            4570780.76171875
+          ],
+          "SC0": 9340817132.05479,
+          "SCSS": 7473.692602040816,
+          "FX1": 9341593515.244312,
+          "FX2": 10258408095.804043,
+          "SIGNAL": 1,
+          "tx_s": 12.67836716,
+          "rx_s": 12.683335555371794,
+          "mean_time_sicd_s": 12.680851357685897,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.0005318160785234475,
+          "sicd_polar_poly_rad": -0.000531815518829859,
+          "pvp_minus_poly_rad": -5.596935884590384e-10,
+          "pvp_kaz_at_krg_centre_cpm": -0.03455108543101853,
+          "pvp_dot_col_v_m_s": -7638.974524446467,
+          "pvp_poly_position_difference_m": 7.02392663114673e-06
+        },
+        {
+          "zero_based_vector": 123350,
+          "TxPos": [
+            4700416.854650496,
+            449368.37517894735,
+            5083603.274053717
+          ],
+          "RcvPos": [
+            4700444.61780122,
+            449361.8519355664,
+            5083578.235706335
+          ],
+          "TxVel": [
+            5600.076456969971,
+            -1315.789982825218,
+            -5050.431258856282
+          ],
+          "RcvVel": [
+            5600.047882862894,
+            -1315.7966728190663,
+            -5050.461349847077
+          ],
+          "SRPPos": [
+            4349536.1328125,
+            856972.1069335938,
+            4570780.76171875
+          ],
+          "SC0": 9340817132.05479,
+          "SCSS": 7473.692602040816,
+          "FX1": 9341593515.244312,
+          "FX2": 10258408095.804043,
+          "SIGNAL": 1,
+          "tx_s": 17.898420136000002,
+          "rx_s": 17.90337778644782,
+          "mean_time_sicd_s": 17.90089896122391,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.05314616945110466,
+          "sicd_polar_poly_rad": 0.05314616935557856,
+          "pvp_minus_poly_rad": 9.552610091834168e-11,
+          "pvp_kaz_at_krg_centre_cpm": 3.456060363005025,
+          "pvp_dot_col_v_m_s": -7636.876168254699,
+          "pvp_poly_position_difference_m": 3.0947420992880104e-05
+        }
+      ],
+      "clock_matches": true,
+      "same_object_etag": true
+    },
+    "signed_range_change_mm_per_positive_phase_rad": -2.449739700982222,
+    "finite_differences": {
+      "delta_row_m_per_m_out": 1.0,
+      "finite_difference_50ms_mm_s_per_col_px": 0.7694308953400064,
+      "finite_difference_5ms_mm_s_per_col_px": 0.7694309872352223,
+      "differentiated_nga_pfa_projection_mm_s_per_col_px": 0.7694309838050988,
+      "orbit_dot_method_mm_s_per_col_px": 0.769430987792036,
+      "dot_theta_min_max_rad_s": [
+        0.010068753260037271,
+        0.010300628159932015
+      ],
+      "interior_extrema_s": [
+        18.987648398186014
+      ],
+      "positive_toward_mm_s_per_col_px": -0.7694309838050988
+    },
+    "metadata_coefficients_ascending_and_vectors_xyz": {
+      "Grid/Row/UVectECF": [
+        -0.43221217752756064,
+        0.5382246488910247,
+        -0.7235377398056149
+      ],
+      "Grid/Col/UVectECF": [
+        -0.7649172229559281,
+        0.2061201248149869,
+        0.610259072994122
+      ],
+      "GeoData/SCP/ECF": [
+        4349536.1328125,
+        856972.1069335938,
+        4570780.76171875
+      ],
+      "SCPCOA/ARPPos": [
+        4671411.680993365,
+        456147.31917432125,
+        5109611.2708938215
+      ],
+      "SCPCOA/ARPVel": [
+        5629.758072968972,
+        -1308.787242890157,
+        -5018.997303675358
+      ],
+      "PFA/FPN": [
+        0.6807174478637952,
+        0.13411909861410562,
+        0.7201637477412628
+      ],
+      "PFA/IPN": [
+        0.47759216453191033,
+        0.8172078814306598,
+        0.322609675777614
+      ],
+      "PFA/PolarAngPoly": [
+        -0.12877780828404115,
+        0.009916750884103882,
+        1.944483450787481e-05,
+        -2.8745631027654627e-07,
+        -2.1159432579009263e-09,
+        2.2009651524852667e-11
+      ],
+      "PFA/SpatialFreqSFPoly": [
+        0.9999999999970935,
+        1.838142535153251e-12,
+        0.04134839059669155,
+        0.0001260843416539204,
+        -0.012574631013328287,
+        0.00019474995066980224
+      ],
+      "Position/ARPPoly/X": [
+        4599267.7180228615,
+        5702.131150849497,
+        -2.819883133288025,
+        -0.001163813293052994,
+        2.9092793067646384e-07,
+        7.371405129197787e-11
+      ],
+      "Position/ARPPoly/Y": [
+        472700.508423686,
+        -1291.2555934241066,
+        -0.6959696308661066,
+        0.0003918399871705358,
+        1.1152612107969495e-07,
+        -3.1625212045502424e-11
+      ],
+      "Position/ARPPoly/Z": [
+        5173020.09305475,
+        -4940.839408041028,
+        -3.087982649901504,
+        0.0009792294755591605,
+        3.0951170190080646e-07,
+        -5.750167431501072e-11
+      ],
+      "PFA/Krg1": 62.32040377242767,
+      "PFA/Krg2": 67.61580375858654,
+      "PFA/Kaz1": -5.332403685983474,
+      "PFA/Kaz2": 5.332561132649529,
+      "Grid/Row/SS": 0.1510745179006388,
+      "Timeline/CollectDuration": 21.031169706666667
+    }
+  },
+  {
+    "id": 8,
+    "sicd_url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/fa5eb7d1-e9a6-4147-9d23-f428c86ae1ce/2024-03-29-20-57-46_UMBRA-08/2024-03-29-20-57-46_UMBRA-08_SICD.nitf",
+    "sicd_xml_sha256": "4d9481772116704e2b83313c381dd19447f6e6553b74c28c823d8e6a8103b7bb",
+    "processor": "Umbra SAR Processor 5.0.14",
+    "sicd_collect_start": "2024-03-29T20:57:42.000000Z",
+    "grid_type": "RGAZIM",
+    "plane": "SLANT",
+    "algorithm": "PFA",
+    "side": "L",
+    "row_sgn": -1,
+    "col_sgn": -1,
+    "processing_s": [
+      1.6454744229902774,
+      9.881737698467884
+    ],
+    "theta_ref_s": 5.774850677355956,
+    "theta_ref_rad": -3.587623281786634e-09,
+    "centre_krg_cpm": 64.92278603997447,
+    "centre_kaz_cpm": 0.0,
+    "azimuth_m_per_pixel": 0.22527685447722928,
+    "slant_range_m": 1114009.2857426358,
+    "dot_row_and_unit_sensor_to_scp": 1.0,
+    "dot_col_and_unit_orbit": -0.9954739870565941,
+    "theta_dot_rads": 0.0068478705741226885,
+    "minus_orbit_col_over_R": 0.006847870572679893,
+    "theta_dot_endpoints": [
+      0.0068052268278741895,
+      0.006879689012296154
+    ],
+    "positive_dRdt_mm_s_per_positive_col_px_first_order": 1.5426667428055374,
+    "all_101_kaz_samples_monotone": true,
+    "kaz_clock_endpoints_cpm": [
+      -1.8308534406324921,
+      1.830816712741257
+    ],
+    "kaz_support_cpm": [
+      -1.775592973935241,
+      1.775592973935241
+    ],
+    "time_at_low_and_high_kaz_centre_row_s": [
+      1.770440965059665,
+      9.758185600357207
+    ],
+    "orbit_theta_max_mismatch_radians": 3.3436899082861515e-12,
+    "orbit_theta_endpoints_radians": [
+      -0.028193003481744663,
+      0.028192438221332477
+    ],
+    "zero_delta_k_centre": true,
+    "chronological_fft_bins": "ascending",
+    "cphd": {
+      "url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/fa5eb7d1-e9a6-4147-9d23-f428c86ae1ce/2024-03-29-20-57-46_UMBRA-08/2024-03-29-20-57-46_UMBRA-08_CPHD.cphd",
+      "reads": [
+        {
+          "span_bytes_half_open": [
+            0,
+            32768
+          ],
+          "checked_at": "2026-12-14T07:35:01.327187+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 0-32767/43022297088",
+          "sha256": "074e8d526af9278cddb2f7fa573b2284a4787cf61d6fd8a9c2ff94e28c7bb3dd",
+          "etag": "5aaaf785052c4c06c0df937bd18f22c5-821"
+        },
+        {
+          "span_bytes_half_open": [
+            8606520,
+            8606896
+          ],
+          "checked_at": "2026-12-14T07:35:01.541258+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 8606520-8606895/43022297088",
+          "sha256": "a59b403b7d3bfe8f3f62783299851d32c1becd82d94f24b385cae53cf9f32f22",
+          "etag": "5aaaf785052c4c06c0df937bd18f22c5-821"
+        },
+        {
+          "span_bytes_half_open": [
+            14276976,
+            14277352
+          ],
+          "checked_at": "2026-12-14T07:35:01.652103+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 14276976-14277351/43022297088",
+          "sha256": "0aca202c99a1afdf44e748bd629d6667ada33839cd7e63535ee66d3f4722126d",
+          "etag": "5aaaf785052c4c06c0df937bd18f22c5-821"
+        },
+        {
+          "span_bytes_half_open": [
+            19947432,
+            19947808
+          ],
+          "checked_at": "2026-12-14T07:35:01.782902+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 19947432-19947807/43022297088",
+          "sha256": "018c4798b292edde2d0f6181159115b05931a65acb9414c5cf8ada758ff57344",
+          "etag": "5aaaf785052c4c06c0df937bd18f22c5-821"
+        }
+      ],
+      "total_bytes": 43022297088,
+      "etag": "5aaaf785052c4c06c0df937bd18f22c5-821",
+      "block_offsets_and_sizes": {
+        "XML_BLOCK_SIZE": 20357,
+        "XML_BLOCK_BYTE_OFFSET": 1024,
+        "SUPPORT_BLOCK_SIZE": 646560,
+        "SUPPORT_BLOCK_BYTE_OFFSET": 21440,
+        "PVP_BLOCK_SIZE": 22681824,
+        "PVP_BLOCK_BYTE_OFFSET": 668032,
+        "SIGNAL_BLOCK_SIZE": 42998947200,
+        "SIGNAL_BLOCK_BYTE_OFFSET": 23349888
+      },
+      "version_line": "CPHD/1.1.0",
+      "fx_band_hz": {
+        "FxMin": 9438061808.003113,
+        "FxMax": 10161933652.823792
+      },
+      "time_from_header": {
+        "CollectionStart": "2024-03-29T20:57:42.000000Z",
+        "TxTime1": "1.27094133333333342E-03",
+        "TxTime2": "9.87835678133333239E+00"
+      },
+      "signal_array_format": "CF8",
+      "num_channels": 1,
+      "channel": {
+        "Identifier": "Primary",
+        "NumVectors": 60324,
+        "NumSamples": 89100,
+        "SignalArrayByteOffset": 0,
+        "PVPArrayByteOffset": 0
+      },
+      "pvp_layout_8_byte_words": {
+        "TxTime": [
+          0,
+          1,
+          "F8"
+        ],
+        "TxPos": [
+          1,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "TxVel": [
+          4,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvTime": [
+          15,
+          1,
+          "F8"
+        ],
+        "RcvPos": [
+          16,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvVel": [
+          19,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "SRPPos": [
+          30,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "FX1": [
+          36,
+          1,
+          "F8"
+        ],
+        "FX2": [
+          37,
+          1,
+          "F8"
+        ],
+        "SC0": [
+          43,
+          1,
+          "F8"
+        ],
+        "SCSS": [
+          44,
+          1,
+          "F8"
+        ],
+        "SIGNAL": [
+          45,
+          1,
+          "I8"
+        ]
+      },
+      "channel_signal_stride_bytes": 712800,
+      "channel_freq": {
+        "FxC": 9799997730.413452,
+        "FxBW": 723871844.8206787
+      },
+      "channel_ref_vector_index": 30251,
+      "channel_fx_fixed": "true",
+      "sicd_scp_minus_cphd_srp_m": 0.0,
+      "source_sha256_xml": "b799351376e0439b4f5895b01bd0b322d24cd31e80eeac8d613d4660c1cff291",
+      "global_sgn": -1,
+      "domain": "FX",
+      "epoch": "2024-03-29T20:57:42.000000Z",
+      "epoch_minus_sicd_s": 0.0,
+      "side": "L",
+      "vectors": 60324,
+      "vector_bytes": 376,
+      "rows": [
+        {
+          "zero_based_vector": 21113,
+          "TxPos": [
+            3617405.375084539,
+            677921.8250885116,
+            5849982.605850967
+          ],
+          "RcvPos": [
+            3617362.648391246,
+            677897.7556668674,
+            5850011.7478801
+          ],
+          "TxVel": [
+            -5739.7748384652095,
+            -3233.423521847342,
+            3914.890578035279
+          ],
+          "RcvVel": [
+            -5739.810601372739,
+            -3233.4233355876618,
+            3914.838042414005
+          ],
+          "SRPPos": [
+            3579460.693359375,
+            -265120.4528808594,
+            5254764.6484375
+          ],
+          "SC0": 9437448902.288452,
+          "SCSS": 8138.020833333333,
+          "FX1": 9438061808.003113,
+          "FX2": 10161933652.823792,
+          "SIGNAL": 1,
+          "tx_s": 3.46596228,
+          "rx_s": 3.473406223601751,
+          "mean_time_sicd_s": 3.4696842518008753,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.01576017157647852,
+          "sicd_polar_poly_rad": -0.01576017158496078,
+          "pvp_minus_poly_rad": 8.482260033249034e-12,
+          "pvp_kaz_at_krg_centre_cpm": -1.023278970318862,
+          "pvp_dot_col_v_m_s": -7629.4674220297475,
+          "pvp_poly_position_difference_m": 8.54961433108365e-06
+        },
+        {
+          "zero_based_vector": 36194,
+          "TxPos": [
+            3603217.846404536,
+            669937.8039601386,
+            5859627.895457962
+          ],
+          "RcvPos": [
+            3603175.105456798,
+            669913.7766437825,
+            5859656.85758423
+          ],
+          "TxVel": [
+            -5751.616848278486,
+            -3233.3478322720844,
+            3897.449635227818
+          ],
+          "RcvVel": [
+            -5751.652422846275,
+            -3233.3475623955796,
+            3897.397104237898
+          ],
+          "SRPPos": [
+            3579460.693359375,
+            -265120.4528808594,
+            5254764.6484375
+          ],
+          "SC0": 9437448902.288452,
+          "SCSS": 8138.020833333333,
+          "FX1": 9438061808.003113,
+          "FX2": 10161933652.823792,
+          "SIGNAL": 1,
+          "tx_s": 5.935205416,
+          "rx_s": 5.942636511757393,
+          "mean_time_sicd_s": 5.938920963878696,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.0011236498172257962,
+          "sicd_polar_poly_rad": 0.0011236498206413995,
+          "pvp_minus_poly_rad": -3.415603303663639e-12,
+          "pvp_kaz_at_krg_centre_cpm": 0.07295050736977661,
+          "pvp_dot_col_v_m_s": -7628.5271512420695,
+          "pvp_poly_position_difference_m": 2.7182778942109217e-06
+        },
+        {
+          "zero_based_vector": 51275,
+          "TxPos": [
+            3589020.288013475,
+            661964.7523229789,
+            5869217.185762736
+          ],
+          "RcvPos": [
+            3588977.522135944,
+            661940.7609148683,
+            5869245.976078325
+          ],
+          "TxVel": [
+            -5763.400880629715,
+            -3233.244417397257,
+            3880.0037034917377
+          ],
+          "RcvVel": [
+            -5763.43627662287,
+            -3233.2440642612883,
+            3879.9511639140237
+          ],
+          "SRPPos": [
+            3579460.693359375,
+            -265120.4528808594,
+            5254764.6484375
+          ],
+          "SC0": 9437448902.288452,
+          "SCSS": 8138.020833333333,
+          "FX1": 9438061808.003113,
+          "FX2": 10161933652.823792,
+          "SIGNAL": 1,
+          "tx_s": 8.401124285333333,
+          "rx_s": 8.408544512920056,
+          "mean_time_sicd_s": 8.404834399126695,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.01803916617414363,
+          "sicd_polar_poly_rad": 0.01803916618651448,
+          "pvp_minus_poly_rad": -1.2370850871468164e-11,
+          "pvp_kaz_at_krg_centre_cpm": 1.1712799779509742,
+          "pvp_dot_col_v_m_s": -7627.53096019882,
+          "pvp_poly_position_difference_m": 1.3999565804280641e-05
+        }
+      ],
+      "clock_matches": true,
+      "same_object_etag": true
+    },
+    "signed_range_change_mm_per_positive_phase_rad": -2.4514496804542545,
+    "finite_differences": {
+      "delta_row_m_per_m_out": 1.0,
+      "finite_difference_50ms_mm_s_per_col_px": 1.5426666600058847,
+      "finite_difference_5ms_mm_s_per_col_px": 1.5426667420480482,
+      "differentiated_nga_pfa_projection_mm_s_per_col_px": 1.542666742805511,
+      "orbit_dot_method_mm_s_per_col_px": 1.5426667424805092,
+      "dot_theta_min_max_rad_s": [
+        0.0068052268278741895,
+        0.006879689012296154
+      ],
+      "interior_extrema_s": [],
+      "positive_toward_mm_s_per_col_px": -1.542666742805511
+    },
+    "metadata_coefficients_ascending_and_vectors_xyz": {
+      "Grid/Row/UVectECF": [
+        -0.02215366405259478,
+        -0.8398284920515338,
+        -0.542399593572388
+      ],
+      "Grid/Col/UVectECF": [
+        0.751739716440424,
+        0.3436712498738892,
+        -0.5628298772597183
+      ],
+      "GeoData/SCP/ECF": [
+        3579460.693359375,
+        -265120.4528808594,
+        5254764.6484375
+      ],
+      "SCPCOA/ARPPos": [
+        3604140.083832494,
+        670456.2870697032,
+        5859002.830010107
+      ],
+      "SCPCOA/ARPVel": [
+        -5750.849095902528,
+        -3233.353594351568,
+        3898.5831322812646
+      ],
+      "PFA/FPN": [
+        0.5599142933297211,
+        -0.04147125607425639,
+        0.8275120053779901
+      ],
+      "PFA/IPN": [
+        0.6590877133546913,
+        -0.4202120606890832,
+        0.6237188550591675
+      ],
+      "PFA/PolarAngPoly": [
+        -0.03937469464209802,
+        0.00678534510904945,
+        6.28643468172508e-06,
+        -9.867812541091668e-08,
+        -2.905733120682007e-10,
+        2.7483682745186836e-12
+      ],
+      "PFA/SpatialFreqSFPoly": [
+        0.9999999999999828,
+        -4.213486156384011e-12,
+        0.03427332795105445,
+        0.0014718549769252936,
+        -0.012919593039081937,
+        0.0007772100230296393
+      ],
+      "Position/ARPPoly/X": [
+        3637270.313460014,
+        -5723.081889605706,
+        -2.4140861179387048,
+        0.0011450578917593685,
+        2.663066990259611e-07,
+        -6.948051194220545e-11
+      ],
+      "Position/ARPPoly/Y": [
+        689128.8674899616,
+        -3233.4826969681726,
+        0.00456931560562501,
+        0.0007632443596443768,
+        -4.3269029057158294e-08,
+        -5.221030903573325e-11
+      ],
+      "Position/ARPPoly/Z": [
+        5836371.384992066,
+        3939.323255923492,
+        -3.5205704514362632,
+        -0.0007882009839104884,
+        3.5401572577430076e-07,
+        4.566018206890664e-11
+      ],
+      "PFA/Krg1": 62.96397094821547,
+      "PFA/Krg2": 66.88160113173345,
+      "PFA/Kaz1": -1.775592973935241,
+      "PFA/Kaz2": 1.775592973935241,
+      "Grid/Row/SS": 0.20420508381973151,
+      "Timeline/CollectDuration": 9.885813286666666
+    }
+  },
+  {
+    "id": 9,
+    "sicd_url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/151bd074-b562-43d4-a486-815e98d2abb8/2024-03-29-21-29-43_UMBRA-04/2024-03-29-21-29-43_UMBRA-04_SICD.nitf",
+    "sicd_xml_sha256": "e1243a37662ab32a4f44cf16b02c37a4f69e31a8dd3313480cf2bcf5ef20d73b",
+    "processor": "Umbra SAR Processor 5.0.14",
+    "sicd_collect_start": "2024-03-29T21:29:39.000000Z",
+    "grid_type": "RGAZIM",
+    "plane": "SLANT",
+    "algorithm": "PFA",
+    "side": "R",
+    "row_sgn": -1,
+    "col_sgn": -1,
+    "processing_s": [
+      1.7954225901657546,
+      8.412100959751315
+    ],
+    "theta_ref_s": 5.15889688978979,
+    "theta_ref_rad": 3.298895039083316e-09,
+    "centre_krg_cpm": 64.64692805052563,
+    "centre_kaz_cpm": 0.0,
+    "azimuth_m_per_pixel": 0.18855069444288855,
+    "slant_range_m": 669644.5502886353,
+    "dot_row_and_unit_sensor_to_scp": 1.0000000000000002,
+    "dot_col_and_unit_orbit": 0.8971601540952976,
+    "theta_dot_rads": -0.010314531476770228,
+    "minus_orbit_col_over_R": -0.010314531489213592,
+    "theta_dot_endpoints": [
+      -0.009963329607287656,
+      -0.010648523387387034
+    ],
+    "positive_dRdt_mm_s_per_positive_col_px_first_order": -1.9448120727980591,
+    "all_101_kaz_samples_monotone": true,
+    "kaz_clock_endpoints_cpm": [
+      2.205523302800522,
+      -2.205349439231713
+    ],
+    "kaz_support_cpm": [
+      -2.121418049428479,
+      2.121418049428479
+    ],
+    "time_at_low_and_high_kaz_centre_row_s": [
+      8.290243185244133,
+      1.9257652313771698
+    ],
+    "orbit_theta_max_mismatch_radians": 1.203343674704982e-11,
+    "orbit_theta_endpoints_radians": [
+      0.03410321685474633,
+      -0.034100530571489936
+    ],
+    "zero_delta_k_centre": true,
+    "chronological_fft_bins": "descending",
+    "cphd": {
+      "url": "https://umbra-open-data-catalog.s3.amazonaws.com/sar-data/task-data/151bd074-b562-43d4-a486-815e98d2abb8/2024-03-29-21-29-43_UMBRA-04/2024-03-29-21-29-43_UMBRA-04_CPHD.cphd",
+      "reads": [
+        {
+          "span_bytes_half_open": [
+            0,
+            32768
+          ],
+          "checked_at": "2026-12-14T07:35:02.033234+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 0-32767/49736353056",
+          "sha256": "96b9368bbaec9ae3b88cf84f7a37c177c11c794ac7f59cdb43ff4ff2774b7d66",
+          "etag": "ead484d2e654e8a247132345e398b0b5-949"
+        },
+        {
+          "span_bytes_half_open": [
+            6689296,
+            6689672
+          ],
+          "checked_at": "2026-12-14T07:35:02.199072+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 6689296-6689671/49736353056",
+          "sha256": "cca0e9e52fac386354d0e7e40119998d50dba1ea3678c29d836878e746a3d644",
+          "etag": "ead484d2e654e8a247132345e398b0b5-949"
+        },
+        {
+          "span_bytes_half_open": [
+            10989984,
+            10990360
+          ],
+          "checked_at": "2026-12-14T07:35:02.322065+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 10989984-10990359/49736353056",
+          "sha256": "c1ac622fa244231edd714d452eea376b87cd97d007078d3e987e57a92ff2ff82",
+          "etag": "ead484d2e654e8a247132345e398b0b5-949"
+        },
+        {
+          "span_bytes_half_open": [
+            15291048,
+            15291424
+          ],
+          "checked_at": "2026-12-14T07:35:02.462348+00:00",
+          "http_status": 206,
+          "Content-Range": "bytes 15291048-15291423/49736353056",
+          "sha256": "b11e21c35e8056561c155c84522c8afa9fcdc8c0afbdf8c6e1499460239c8d3a",
+          "etag": "ead484d2e654e8a247132345e398b0b5-949"
+        }
+      ],
+      "total_bytes": 49736353056,
+      "etag": "ead484d2e654e8a247132345e398b0b5-949",
+      "block_offsets_and_sizes": {
+        "XML_BLOCK_SIZE": 20365,
+        "XML_BLOCK_BYTE_OFFSET": 1024,
+        "SUPPORT_BLOCK_SIZE": 646560,
+        "SUPPORT_BLOCK_BYTE_OFFSET": 21440,
+        "PVP_BLOCK_SIZE": 17203880,
+        "PVP_BLOCK_BYTE_OFFSET": 668032,
+        "SIGNAL_BLOCK_SIZE": 49718481120,
+        "SIGNAL_BLOCK_BYTE_OFFSET": 17871936
+      },
+      "version_line": "CPHD/1.1.0",
+      "fx_band_hz": {
+        "FxMin": 9321207903.907635,
+        "FxMax": 10278719440.684654
+      },
+      "time_from_header": {
+        "CollectionStart": "2024-03-29T21:29:39.000000Z",
+        "TxTime1": "2.66985333333333340E-03",
+        "TxTime2": "8.41026262133333269E+00"
+      },
+      "signal_array_format": "CF8",
+      "num_channels": 1,
+      "channel": {
+        "Identifier": "Primary",
+        "NumVectors": 45755,
+        "NumSamples": 135828,
+        "SignalArrayByteOffset": 0,
+        "PVPArrayByteOffset": 0
+      },
+      "pvp_layout_8_byte_words": {
+        "TxTime": [
+          0,
+          1,
+          "F8"
+        ],
+        "TxPos": [
+          1,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "TxVel": [
+          4,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvTime": [
+          15,
+          1,
+          "F8"
+        ],
+        "RcvPos": [
+          16,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "RcvVel": [
+          19,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "SRPPos": [
+          30,
+          3,
+          "X=F8;Y=F8;Z=F8;"
+        ],
+        "FX1": [
+          36,
+          1,
+          "F8"
+        ],
+        "FX2": [
+          37,
+          1,
+          "F8"
+        ],
+        "SC0": [
+          43,
+          1,
+          "F8"
+        ],
+        "SCSS": [
+          44,
+          1,
+          "F8"
+        ],
+        "SIGNAL": [
+          45,
+          1,
+          "I8"
+        ]
+      },
+      "channel_signal_stride_bytes": 1086624,
+      "channel_freq": {
+        "FxC": 9799963672.296144,
+        "FxBW": 957511536.7770195
+      },
+      "channel_ref_vector_index": 23177,
+      "channel_fx_fixed": "true",
+      "sicd_scp_minus_cphd_srp_m": 0.0,
+      "source_sha256_xml": "792d325bfa78cd7cced6879376e3b4298f56b5edae0f93ccb1cd0825fc57f537",
+      "global_sgn": -1,
+      "domain": "FX",
+      "epoch": "2024-03-29T21:29:39.000000Z",
+      "epoch_minus_sicd_s": 0.0,
+      "side": "R",
+      "vectors": 45755,
+      "vector_bytes": 376,
+      "rows": [
+        {
+          "zero_based_vector": 16014,
+          "TxPos": [
+            4147791.5812041066,
+            -596819.3445716213,
+            5414592.574296814
+          ],
+          "RcvPos": [
+            4147763.9558017943,
+            -596824.1294496296,
+            5414613.156176901
+          ],
+          "TxVel": [
+            -6115.051035407313,
+            -1059.1676236799292,
+            4555.9485492967715
+          ],
+          "RcvVel": [
+            -6115.074835012438,
+            -1059.1602708751604,
+            4555.918176290059
+          ],
+          "SRPPos": [
+            3579460.693359375,
+            -265120.4528808594,
+            5254764.6484375
+          ],
+          "SC0": 9320852561.185034,
+          "SCSS": 7054.673721340388,
+          "FX1": 9321207903.907635,
+          "FX2": 10278719440.684654,
+          "SIGNAL": 1,
+          "tx_s": 2.9878888346666663,
+          "rx_s": 2.9924064336848644,
+          "mean_time_sicd_s": 2.9901476341757656,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.022124941211671342,
+          "sicd_polar_poly_rad": 0.022124941422932205,
+          "pvp_minus_poly_rad": -2.1126086297007518e-10,
+          "pvp_kaz_at_krg_centre_cpm": 1.4305429133799412,
+          "pvp_dot_col_v_m_s": 6914.431650618763,
+          "pvp_poly_position_difference_m": 0.0001607608480485717
+        },
+        {
+          "zero_based_vector": 27452,
+          "TxPos": [
+            4134916.9108309844,
+            -599043.7026624788,
+            5424161.1420470355
+          ],
+          "RcvPos": [
+            4134889.5338995713,
+            -599048.4206196149,
+            5424181.438713858
+          ],
+          "TxVel": [
+            -6126.115488123831,
+            -1055.7394121664322,
+            4541.793719650749
+          ],
+          "RcvVel": [
+            -6126.138957740175,
+            -1055.7321192120867,
+            4541.763621304626
+          ],
+          "SRPPos": [
+            3579460.693359375,
+            -265120.4528808594,
+            5254764.6484375
+          ],
+          "SC0": 9320852561.185034,
+          "SCSS": 7054.673721340388,
+          "FX1": 9321207903.907635,
+          "FX2": 10278719440.684654,
+          "SIGNAL": 1,
+          "tx_s": 5.091391682666667,
+          "rx_s": 5.095860563317876,
+          "mean_time_sicd_s": 5.093626122992271,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": 0.0006730195530789615,
+          "sicd_polar_poly_rad": 0.0006730197522698544,
+          "pvp_minus_poly_rad": -1.991908929466213e-10,
+          "pvp_kaz_at_krg_centre_cpm": 0.04350865319365137,
+          "pvp_dot_col_v_m_s": 6907.291978045772,
+          "pvp_poly_position_difference_m": 0.0001514656433070903
+        },
+        {
+          "zero_based_vector": 38891,
+          "TxPos": [
+            4122157.162958874,
+            -601237.1496705707,
+            5433597.979943449
+          ],
+          "RcvPos": [
+            4122130.02158879,
+            -601241.8036773019,
+            5433618.004154388
+          ],
+          "TxVel": [
+            -6137.027529968912,
+            -1052.338899165176,
+            4527.765922135692
+          ],
+          "RcvVel": [
+            -6137.050684349808,
+            -1052.3316628427874,
+            4527.736084206712
+          ],
+          "SRPPos": [
+            3579460.693359375,
+            -265120.4528808594,
+            5254764.6484375
+          ],
+          "SC0": 9320852561.185034,
+          "SCSS": 7054.673721340388,
+          "FX1": 9321207903.907635,
+          "FX2": 10278719440.684654,
+          "SIGNAL": 1,
+          "tx_s": 7.172382173333333,
+          "rx_s": 7.176804724601084,
+          "mean_time_sicd_s": 7.174593448967208,
+          "inside_proc": true,
+          "pvp_projected_angle_radians": -0.021000845348786525,
+          "sicd_polar_poly_rad": -0.021000845152963174,
+          "pvp_minus_poly_rad": -1.9582335059054046e-10,
+          "pvp_kaz_at_krg_centre_cpm": -1.357839762648029,
+          "pvp_dot_col_v_m_s": 6900.189719483126,
+          "pvp_poly_position_difference_m": 0.0001422453368011255
+        }
+      ],
+      "clock_matches": true,
+      "same_object_etag": true
+    },
+    "signed_range_change_mm_per_positive_phase_rad": -2.4619103782859684,
+    "finite_differences": {
+      "delta_row_m_per_m_out": 1.0,
+      "finite_difference_50ms_mm_s_per_col_px": -1.944811957692272,
+      "finite_difference_5ms_mm_s_per_col_px": -1.9448120719802657,
+      "differentiated_nga_pfa_projection_mm_s_per_col_px": -1.9448120727979077,
+      "orbit_dot_method_mm_s_per_col_px": -1.9448120751442644,
+      "dot_theta_min_max_rad_s": [
+        -0.010648523387387034,
+        -0.009963329607287656
+      ],
+      "interior_extrema_s": [],
+      "positive_toward_mm_s_per_col_px": 1.9448120727979077
+    },
+    "metadata_coefficients_ascending_and_vectors_xyz": {
+      "Grid/Row/UVectECF": [
+        -0.8288616096701867,
+        0.4987638810517578,
+        -0.2534226173275291
+      ],
+      "Grid/Col/UVectECF": [
+        -0.47890591209149547,
+        -0.3983932079108584,
+        0.7822608128075369
+      ],
+      "GeoData/SCP/ECF": [
+        3579460.693359375,
+        -265120.4528808594,
+        5254764.6484375
+      ],
+      "SCPCOA/ARPPos": [
+        4134503.3542775847,
+        -599114.9668269276,
+        5424467.721320791
+      ],
+      "SCPCOA/ARPVel": [
+        -6126.469994463652,
+        -1055.6292432122432,
+        4541.339053678012
+      ],
+      "PFA/FPN": [
+        0.5599142933297211,
+        -0.04147125607425639,
+        0.8275120053779901
+      ],
+      "PFA/IPN": [
+        0.2892015895163095,
+        0.769751546181418,
+        0.5690738069640496
+      ],
+      "PFA/PolarAngPoly": [
+        0.05182225882148063,
+        -0.009774610115382169,
+        -5.261022811948361e-05,
+        1.2048894147436269e-08,
+        3.361646817197929e-09,
+        2.5946289839098135e-11
+      ],
+      "PFA/SpatialFreqSFPoly": [
+        0.9999999999999222,
+        1.7113033001852583e-11,
+        0.033217353460565535,
+        -0.002731621334137847,
+        -0.01236169724257624,
+        -0.0024444421043164346
+      ],
+      "Position/ARPPoly/X": [
+        4166039.1234700563,
+        -6099.275436734078,
+        -2.645736286100784,
+        0.0012956207103811722,
+        2.8169243907360016e-07,
+        -6.068725028509701e-11
+      ],
+      "Position/ARPPoly/Y": [
+        -593647.4135239566,
+        -1064.0214106897201,
+        0.8106912811753808,
+        0.000346847766211825,
+        -1.3065693362662542e-07,
+        -3.333332294438765e-11
+      ],
+      "Position/ARPPoly/Z": [
+        5400949.920612308,
+        4576.011687140945,
+        -3.3531883329742453,
+        -0.0009433081931449468,
+        3.477008591414875e-07,
+        9.012957250280216e-11
+      ],
+      "PFA/Krg1": 62.184405612415915,
+      "PFA/Krg2": 67.10945048863533,
+      "PFA/Kaz1": -2.121418049428479,
+      "PFA/Kaz2": 2.121418049428479,
+      "Grid/Row/SS": 0.1624350681275619,
+      "Timeline/CollectDuration": 8.414702853333333
+    }
+  }
+]

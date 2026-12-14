@@ -1,0 +1,101 @@
+{
+  "plan": "https://github.com/kravtsovd/giza-radar-check/issues/37#issuecomment-7698425335",
+  "result_sha256": "15a59fd7d7f38a9f100030d3f92363b1114c5cb9b3df7fc3257e7f9677c2fccf",
+  "verification": "Independent slab geometry, erf blur, weighted least squares, measured spectrum and secant supports. No support-line helper imports. Fractions apply to the same fixed angular and cell grid, without probabilistic interpretation.",
+  "intervals": 256,
+  "scores": {
+    "casing_base": {
+      "north": {
+        "binary": {
+          "min_change_into_background": -0.22849923074357942,
+          "max_change_into_background": 0.04339264541857078,
+          "raw_initial": 507.02263517785155,
+          "raw_with_signal": 7436.163055393206,
+          "fitted_baseline": 506.38979013598083,
+          "fitted_with_signal": 1137.6603249493876,
+          "predicted_extra": 47412.17687843816,
+          "min_total": 0.8495720363047047,
+          "component_sizes": [
+            348,
+            2
+          ],
+          "exact_missing_cells": 350.0,
+          "fraction_exterior": 1.0
+        },
+        "alternate_lower": 588.2190801109753,
+        "binary_delta": 631.2705348134068,
+        "lower_at_others_uses_same_witness": true,
+        "largest_fraction_not_ruled_out_by_this_line": 0.5430749719633696,
+        "primary_lower": 604.8249709511022
+      },
+      "quad": {
+        "binary": {
+          "min_change_into_background": -0.2308233297450127,
+          "max_change_into_background": 0.06719642642270114,
+          "raw_initial": 507.02263517785155,
+          "raw_with_signal": 8725.254687397208,
+          "fitted_baseline": 489.75953007423715,
+          "fitted_with_signal": 607.6737893513713,
+          "predicted_extra": 52988.16719170537,
+          "min_total": 0.9227084310520426,
+          "component_sizes": [
+            350
+          ],
+          "exact_missing_cells": 350.0,
+          "fraction_exterior": 1.0
+        },
+        "alternate_lower": 87.76865457224619,
+        "binary_delta": 117.91425927713425,
+        "lower_at_others_uses_same_witness": true,
+        "largest_fraction_not_ruled_out_by_this_line": 0.6485462950751801,
+        "primary_lower": 94.9008084233875
+      }
+    },
+    "lower_mouth_tip": {
+      "north": {
+        "binary": {
+          "min_change_into_background": -0.0816372434243626,
+          "max_change_into_background": 0.03412726500717226,
+          "raw_initial": 507.02263517785155,
+          "raw_with_signal": 1891.0834366225363,
+          "fitted_baseline": 506.38979013598083,
+          "fitted_with_signal": 1245.0345161262412,
+          "predicted_extra": 11566.23524275913,
+          "min_total": 0.9228597962362778,
+          "component_sizes": [
+            350
+          ],
+          "exact_missing_cells": 350.0,
+          "fraction_exterior": 1.0
+        },
+        "alternate_lower": 720.3575303715152,
+        "binary_delta": 738.6447259902604,
+        "lower_at_others_uses_same_witness": true,
+        "largest_fraction_not_ruled_out_by_this_line": 0.4911380285117423,
+        "primary_lower": 733.0897761774806
+      },
+      "quad": {
+        "binary": {
+          "min_change_into_background": -0.16860882268806085,
+          "max_change_into_background": 0.033446421365443624,
+          "raw_initial": 507.02263517785155,
+          "raw_with_signal": 1970.8523412271923,
+          "fitted_baseline": 489.75953007423715,
+          "fitted_with_signal": 844.7855586234717,
+          "predicted_extra": 11757.55045030868,
+          "min_total": 0.9130563756500425,
+          "component_sizes": [
+            350
+          ],
+          "exact_missing_cells": 350.0,
+          "fraction_exterior": 1.0
+        },
+        "alternate_lower": 344.92411370716457,
+        "binary_delta": 355.0260285492346,
+        "lower_at_others_uses_same_witness": true,
+        "largest_fraction_not_ruled_out_by_this_line": 0.5018467500403867,
+        "primary_lower": 350.87212638541257
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "subject": "ScanPyramids Big Void in Khufu's pyramid and the claim of five recorded muons",
+  "checked_utc": "2026-12-14",
+  "claim": {
+    "source": "https://www.youtube.com/watch?v=x8QMW2i-iSA&t=5334s",
+    "locator": "5334–5344 seconds, original-language Italian auto-captions",
+    "description": "Malanga says only five muons passed through there to the detector, mentions a 70 m path, and suggests five small adjoining spaces. The wording was checked against the Italian captions."
+  },
+  "conclusion": "The published observation contains hundreds of excess events above background in the two CEA telescopes alone. Individual bins in the target direction contain more than a thousand selected tracks. Five is the statistical significance in units of sigma for one telescope, a different quantity. Three detector technologies recover the same feature above the known Grand Gallery in Khufu's pyramid.",
+  "cea": {
+    "sources": [
+      "https://arxiv.org/pdf/1711.01576#page=5",
+      "https://arxiv.org/pdf/1711.01576#page=6",
+      "https://arxiv.org/pdf/1711.01576#page=7",
+      "https://arxiv.org/pdf/1711.01576#page=13"
+    ],
+    "locator": "Nature Fig. 4b/e and Methods, Extended Data Fig. 6. The lower panels 4c/f are a known-structure control.",
+    "apparatus": "Two independent 50 cm by 50 cm gaseous Micromegas telescopes outside the north face. Axes point slightly east of the north-south line. The reported data were collected from 4 May to 3 July 2017.",
+    "stations": [
+      {
+        "name": "G1 Alhazen",
+        "distance_from_north_chevrons_m": 17,
+        "all_triggers_million": 15.0,
+        "all_track_candidates_million": 10.6,
+        "all_good_tracks_million": 6.9,
+        "big_void_panel": "4b",
+        "fitted_excess": 141.3,
+        "reported_excess_uncertainty": 28.3,
+        "reported_statistical_significance_sigma": 5.0,
+        "representative_angle_bin": {
+          "tan_theta_approx": 0.223,
+          "observed_tracks_approx": 1121,
+          "background_fit_tracks_approx": 981,
+          "background_plus_signal_fit_tracks_approx": 1105
+        }
+      },
+      {
+        "name": "G2 Brahic",
+        "distance_from_north_chevrons_m": 23,
+        "all_triggers_million": 14.5,
+        "all_track_candidates_million": 10.4,
+        "all_good_tracks_million": 6.0,
+        "big_void_panel": "4e",
+        "fitted_excess": 167.1,
+        "reported_excess_uncertainty": 44.6,
+        "reported_statistical_significance_sigma": 3.7,
+        "representative_angle_bin": {
+          "tan_theta_approx": 0.150,
+          "observed_tracks_approx": 1789,
+          "background_fit_tracks_approx": 1622,
+          "background_plus_signal_fit_tracks_approx": 1776
+        }
+      }
+    ],
+    "combined_big_void": {
+      "fitted_excess": 308.4,
+      "reported_excess_uncertainty": 52.8,
+      "reported_statistical_significance_sigma": 5.8,
+      "cubic_background_cross_check": "303.5 ± 52.1 events, 5.8 sigma"
+    },
+    "combined_known_grand_gallery_positive_control": {
+      "panels": ["4c", "4f"],
+      "g1_fitted_excess_and_uncertainty": [141.8, 24.7],
+      "g2_fitted_excess_and_uncertainty": [163.0, 26.5],
+      "fitted_excess": 304.8,
+      "reported_excess_uncertainty": 36.2,
+      "reported_statistical_significance_sigma": 8.4
+    },
+    "background": "Second-order polynomial fit to the angular distribution with a Gaussian for the peak. CRY/Geant4 simulations supported the empirical background shape. The fits were made directly to data. The reported Alhazen single-bin excess in the Big Void feature gave 4.2 sigma, while the full peak gave 5.0. The slices in Extended Data Fig. 6 overlap and reuse tracks.",
+    "arithmetic_and_digitization": "Run check_fig4.py on the provided author PDF. The sum is 141.3 + 167.1 = 308.4. The quadrature sum of the errors is 52.82. The ratios of 308.4 to 52.82 and 303.5 to 52.1 are 5.84 and 5.83. The plotted-bin counts are approximate vector readouts from two individual angular bins. The fitted excesses are integrals of Gaussian peaks over angular distributions."
+  },
+  "nagoya": {
+    "sources": [
+      "https://arxiv.org/pdf/1711.01576#page=2",
+      "https://arxiv.org/pdf/1711.01576#page=3",
+      "https://arxiv.org/pdf/1711.01576#page=6",
+      "https://arxiv.org/pdf/1711.01576#page=9",
+      "https://pos.sissa.it/444/006/pdf#page=7"
+    ],
+    "locator": "Nature Fig. 2, Methods and Extended Data Fig. 2; Nagoya-authored conference paper.",
+    "apparatus": "Nuclear emulsion films underneath the target. NE1 in the niche east of the Queen's Chamber, NE2 near its southwest corner. Effective area is 0.45 square metres for each analyzed sample.",
+    "stations": [
+      {"name": "NE1", "selected_tracks_million_all_angles": 4.4, "days": 98, "big_void_statistical_significance_sigma": 13.7},
+      {"name": "NE2", "selected_tracks_million_all_angles": 6.2, "days": 140, "big_void_statistical_significance_sigma": 12.7}
+    ],
+    "background": "Geant4 prediction including the known Grand Gallery and King's Chamber. Normalization excluded both known features and the anomaly itself. Fig. 2e/f plots measured versus expected angular flux with one-sigma errors for 0.4 ≤ tan(theta_y) < 0.7. Extended Data Fig. 2 shows neighboring slices. Separate fitted centers of four slices from each station yielded four triangulated positions."
+  },
+  "kek": {
+    "sources": [
+      "https://arxiv.org/pdf/1711.01576#page=4",
+      "https://arxiv.org/pdf/1711.01576#page=6",
+      "https://arxiv.org/pdf/1711.01576#page=11"
+    ],
+    "locator": "Nature Fig. 3, Methods and Extended Data Fig. 4.",
+    "apparatus": "Scintillator hodoscope in the Queen's Chamber. H1 was near the southeast corner. H2 was 2.9 m west of H1. H1 projected the Big Void partly over the Grand Gallery. Moving improved separation.",
+    "stations": [
+      {"name": "H1", "events_million_all_angles": 4.8, "fitted_excess_height_percent": [5.2, 8.9], "reported_significance": "Above 10 sigma except the outermost slice, which is above 5 sigma."},
+      {"name": "H2", "events_million_all_angles": 12.9, "fitted_excess_height_percent": [8.9, 11.0], "reported_significance": "Above 10 sigma except the outermost slice, which is above 7 sigma."}
+    ],
+    "background": "Normalized simulation included known rooms and corridors. The paper describes a roughly 3% systematic from the cross-shaped detector artifact, likely caused by gaps between neighboring scintillators."
+  },
+  "geometry_and_limits": {
+    "sources": [
+      "https://www.nature.com/articles/nature24647",
+      "https://arxiv.org/pdf/1711.01576#page=2",
+      "https://arxiv.org/pdf/1711.01576#page=3",
+      "https://arxiv.org/pdf/1711.01576#page=6"
+    ],
+    "location": "A feature at least 30 m long above the Grand Gallery, around 40–50 m from the Nagoya emulsion positions. The modeled rock path lengths in Nagoya's view range from 65 to 115 m.",
+    "counts": "A detector measures a track and direction. It cannot identify which individual track traveled through a particular unseen cavity along that line. The public paper gives fitted excesses, angular plots and station-wide counts. Its data availability section offers the supporting data upon reasonable request.",
+    "structure": "The 2017 paper allows a single space or several adjacent spaces and an inclined or horizontal geometry. It does not resolve how many interior subdivisions there are.",
+    "possible_meanings_of_five": [
+      "Exactly 5.0 sigma for Alhazen's Big Void excess is the closest published number. The combined CEA significance is 5.8 sigma.",
+      "The KEK H1 outer slice exceeds 5 sigma. Other H1 slices exceed 10 sigma.",
+      "At least five of eight coordinate readouts had to fire for a CEA trigger. This is a rule for one trigger, independent of how many events were recorded.",
+      "Nagoya's triangulation used four matched angular slices. None of these uses of five is a physical count of voids or crossing muons."
+    ]
+  },
+  "primary_material_published_separately": [
+    {
+      "source": "https://www.cea.fr/drf/english/Pages/News/Scientific-results/2017/ScanPyramids-collaboration-discovery-of-an-internal-structure-within-the-Pyramid-of-Cheops.aspx",
+      "role": "The French detector group's 2017 public release reports the Big Void detection and the three detector technologies."
+    },
+    {
+      "source": "https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2019.09.003.pdf#page=7",
+      "role": "The CEA detector developers' 2019 paper, p. 527 Fig. 9. It shows the original two measurement signatures and modeled directions. The upper spot is the Big Void and the lower spot is the known Grand Gallery. This is another publication of the CEA observation."
+    },
+    {
+      "source": "https://pos.sissa.it/444/006/pdf#page=7",
+      "role": "The Nagoya detector group's conference paper, section 3.2.2, reproduces two film observations and simulation plots. This is a separate instrument and dataset from CEA."
+    }
+  ],
+  "method_note": "Rounded PDF figure digitization was used to illustrate measured counts and expected background in specific angular bins. The article's printed fitted excess and uncertainties are the primary quantitative results."
+}

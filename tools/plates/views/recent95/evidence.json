@@ -1,0 +1,284 @@
+{
+  "as_of_utc": "2026-12-14T04:11:24Z",
+  "interval_start_utc": "2026-12-08T00:00:00Z",
+  "source_library": {
+    "path": "delivery/preview/data/library.json",
+    "as_of": "2026-12-13",
+    "records": 1801,
+    "prior_checks": [
+      "fresh13/findings.md",
+      "fresh87/evidence.json",
+      "italian_dec/notes.txt",
+      "canini24/site.txt"
+    ]
+  },
+  "finding": "Verified new reporting of active acoustic field acquisition at Khufu with no inversion results reported. The sampled public sources yielded no new attributable Khafre SAR acquisition identifiers, calibrated depths, or runnable reconstruction package.",
+  "rows": [
+    {
+      "id": "recent-scanpyramids-khufu-active-acoustics",
+      "date": "2026-12-09 to 2026-12-12",
+      "classification": "new public field record and direct investigator's remarks",
+      "urls": [
+        "https://www.ardsounds.de/episode/urn%3Aard%3Aepisode%3A53f071ce4cd7f177/",
+        "https://www.br.de/nachrichten/wissen/cheops-pyramide-auf-der-suche-nach-dem-raetselhaften-big-void,VdKvh2P",
+        "https://www.dgzfp.de/interview-forschung-pyramiden-gizeh/",
+        "https://mota.gov.eg/ar/الأخبار-2-1-1/مشروع-scanpyramids-يواصل-أبحاثه-العلمية-بهرم-خوفو-باستخدام-تقنيات-صوتية-متطورة-لدراسة-الفراغ-الكبير-أعلى-البهو-العظيم/"
+      ],
+      "locator": "BR24, Akustische Bildgebung soll Big Void sichtbar machen and Forschen unter extremen Bedingungen. ARD Sounds public 26-minute episode. DGZfP next steps with Christian Grosse and Mohamed Elkarmoty.",
+      "observations": [
+        "An elevated generator drives acoustic waves at multiple stations. Receivers outside and inside Khufu record reflected arrivals. The team worked at night. BR's reporter published original campaign photographs.",
+        "Grosse says first results will take at least a year. The text gives no station coordinates, frequencies, waveforms or new Big Void dimensions.",
+        "Egypt's Ministry confirms façade work at Khufu. The Arabic reports on 13 December repeat the 22 November campaign announcement."
+      ],
+      "scope": "Active source, close-range receivers and Khufu interior. No Khafre surveillance or validation of orbital SAR.",
+      "library_ids": [],
+      "native_video_ids": [],
+      "capture_date_precision": "Original eyewitness report published in December. The campaign was announced in November, and the exact night of the photographed scenes was not stated."
+    },
+    {
+      "id": "canini-version-resolution-audit",
+      "date": "2026-12-12",
+      "classification": "specific numerical source already linked, section recovered and arithmetic independently checked",
+      "urls": [
+        "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html#immagini",
+        "https://arxiv.org/html/2208.00811v1",
+        "https://www.mdpi.com/2072-4292/14/20/5231"
+      ],
+      "locator": "Preprint p. 11, journal p. 16 after eq. 24, and Canini's section on the two versions. Figure file comparison in figure_reuse.json.",
+      "values": {
+        "seismic_wave_speed_m_s": 6000,
+        "slant_range_m": 650000,
+        "frequency_hz_prose": 12500,
+        "frequency_hz_used_in_journal_equation": 25000,
+        "aperture_m_prose": 42000,
+        "aperture_m_used_in_journal_equation": 84000,
+        "preprint_resolution_m_stated": 3.71,
+        "journal_resolution_m_stated": 0.92,
+        "resolution_from_prose_m": 3.714285714,
+        "resolution_from_journal_equation_m": 0.928571429
+      },
+      "scope": "Authors' model resolution. The mismatch is directly visible and neither theoretical estimate measures achieved depth resolution.",
+      "library_ids": [
+        "canini",
+        "canini-report"
+      ],
+      "prior_local": [
+        "canini24/site.txt",
+        "fresh87/evidence.json"
+      ],
+      "observations": [
+        "The preprint gives 12,500 Hz, 42,000 m and 3.71 m in a single calculation.",
+        "The journal prints the same prose assumptions but inserts 25,000 Hz and 84,000 m in the arithmetic. Both versions say this value was used for all section 5 experiments.",
+        "Three publisher raster pairs show visually corresponding coloured panels. Their overall native sizes and pixel hashes differ, so the public HTML files are not byte-identical. Canini reported pixel identity for selected PDF imagery. That PDF-specific claim was not independently re-extracted in this check."
+      ],
+      "visual_source_pair_sheet": "published_figures_pairs.jpg",
+      "verification_calculation": "figure_reuse.json"
+    },
+    {
+      "id": "armando-mei-dec13-public-teasers",
+      "date": "2026-12-13",
+      "classification": "new release, no technical measurement",
+      "urls": [
+        "https://youtu.be/fPqu-CpJiQw",
+        "https://youtu.be/c1sMFsEGgWg",
+        "https://youtu.be/Re0W0NMCRIY"
+      ],
+      "native_video_ids": [
+        "fPqu-CpJiQw",
+        "c1sMFsEGgWg",
+        "Re0W0NMCRIY"
+      ],
+      "native_publish_times_utc": {
+        "fPqu-CpJiQw": "2026-12-13T19:00:32Z",
+        "c1sMFsEGgWg": "2026-12-13T11:00:02Z"
+      },
+      "locator": "Publisher descriptions, native player metadata, four public thumbnail samples each.",
+      "observations": [
+        "A short describes possible erosion and marine fossils on a limestone block at the Khafre mortuary temple.",
+        "The other short promotes a program about early Giza. The live show is scheduled for 15 December at 20:00 UTC, separate from Mei's ticketed 10 December Amenti event."
+      ],
+      "scope": "Both are promotional. No coordinates, rock analysis, scale or raw SAR data were present in the screened metadata and sampled frames.",
+      "library_ids": [
+        "video-Re0W0NMCRIY"
+      ]
+    },
+    {
+      "id": "arf-pyramid-of-records-page-update",
+      "date": "2026-12-09",
+      "publication_time_utc": "2026-05-30T06:29:15Z",
+      "modified_time_utc": "2026-12-09T04:04:34Z",
+      "classification": "older primary-source page with December edit timestamp",
+      "urls": [
+        "https://archaeologicalrescue.org/giza/pyramidofrecords/",
+        "https://youtu.be/Z-C5fE9fpcQ",
+        "https://zenodo.org/records/1203621",
+        "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/lehner_aeragrams/lehner_aeragram7_1_2004.pdf"
+      ],
+      "native_video_ids": [
+        "Z-C5fE9fpcQ"
+      ],
+      "locator": "The public WordPress pages response, archived figure captions, Supporting Evidence, and Glen Dash Survey. Lehner's thesis p. 263 as quoted in the page.",
+      "scope": "Conjectural archive diagrams and comparisons to older geophysical anomalies. The first indicated shaft was not reproduced on the following year's resistivity survey, per Lehner. There was later an acoustic blind spot. December text changes could not be isolated.",
+      "library_ids": [
+        "video-Z-C5fE9fpcQ",
+        "text-validation"
+      ]
+    },
+    {
+      "id": "holberg-debate-and-grassi-x",
+      "date": "2026-12-10 to 2026-12-11",
+      "recording_date": "2026-12-05",
+      "classification": "already indexed debate, independently checked original and public reactions",
+      "urls": [
+        "https://holbergprize.org/events-and-productions/holbergdebatten-2026-the-mysteries-of-our-ancient-past/",
+        "https://youtu.be/a48zIgyWILg",
+        "https://x.com/GrassiTrevor/status/2131094861172412557",
+        "https://x.com/GrassiTrevor/status/2131511104706674888"
+      ],
+      "native_video_ids": [
+        "a48zIgyWILg",
+        "Ub7SSR0KalI"
+      ],
+      "scope": "Sphinx geology and dating discussion. The sampled Grassi reactions give no new quantitative SAR data.",
+      "library_ids": [
+        "video-a48zIgyWILg",
+        "video-Ub7SSR0KalI"
+      ]
+    },
+    {
+      "id": "mei-primary-field-exhibits",
+      "date": "2026-11-19 to 2026-12-06",
+      "classification": "earlier original posts absent by exact URL from library",
+      "urls": [
+        "https://armandomei.blogspot.com/2026/12/the-shafts-of-giza-beyond-their-visible.html",
+        "https://armandomei.blogspot.com/2026/11/khafres-southern-complex-what-stonework.html",
+        "https://armandomei.blogspot.com/2026/11/beyond-pyramids-of-giza-opening-in-rock.html"
+      ],
+      "locator": "Native Blogger feed gives publication dates and figure URLs. See mei_field_exhibits.json. Khafre post, sections 1-3 and author's reported photo date 29 November 2025.",
+      "figures_indexed": {
+        "giza_shafts": 5,
+        "khafre_complex": 6,
+        "south_of_menkaure": 9
+      },
+      "scope": "Documented visible architecture and rock surfaces. One reported gap a little over 1 km south of Menkaure. No georeferenced survey, measured depth, match to the SAR model or proof of continuity.",
+      "library_ids": []
+    },
+    {
+      "id": "maier-contact-ultrasound",
+      "date": "2026-06-18",
+      "classification": "older institutional geometry reference, absent by DOI from library",
+      "urls": [
+        "https://doi.org/10.1038/s41598-026-54151-6",
+        "https://www.nature.com/articles/s41598-026-54151-6.pdf#page=24",
+        "https://www.mae.ed.tum.de/zfp/forschungsprojekte/scanpyramids-project/"
+      ],
+      "locator": "Abstract and methods, Fig. 16 and publication date. June 18 was online publication. Some university records display the December journal issue date.",
+      "peak_transducer_frequency_khz": 44.9,
+      "scope": "Khufu King's Chamber, lowest two granite block rows of four walls, measured during a 2022 survey. Contact ultrasound, independent geometry reference only."
+    },
+    {
+      "id": "dating-checks-and-replays",
+      "classification": "public timestamps distinguish original and repost",
+      "urls": [
+        "https://numero6.org/tg-giornaliero/tg6-come-sara-il-2027-nuovi-inganni-e-illusioni/",
+        "https://numero6.org/intervista/i-segreti-degli-dei-sotto-le-piramidi-di-giza-intervista-esclusiva-ad-armando-mei/",
+        "https://open.spotify.com/episode/7FvMzDarEf507t71pd8Dmh",
+        "https://youtu.be/4E0q4deWshY",
+        "https://youtu.be/KgB7j9YVF74",
+        "https://www.spreaker.com/episode/spiral-shafts-radar-critics-giza-s-deep-chambers-with-filippo-biondi-armando-mel-part-1-of-3-classics-rotation--76633323",
+        "https://www.akhbaralyawm.com/news/432437",
+        "https://ekhbary24.com/article/91210"
+      ],
+      "native_video_ids": [
+        "4E0q4deWshY",
+        "KgB7j9YVF74",
+        "Y1OWlNvNveE",
+        "Lf4HofWtrPc"
+      ],
+      "observations": [
+        "Numero6 reminder on 10 December points to a 20 September interview. Public media was inaccessible in the landing page probe.",
+        "The Spotify candidate in italian_dec matches the July 15 Symposium interview. The November Nikkiana audio replay identifies a 25 June 2025 original already in the library.",
+        "Akhbar Al Yawm article publication is 24 March 2025. Recent site context is not the publication date.",
+        "The 13 December Egyptian report repeats the earlier Ministry announcement on active acoustics at Khufu."
+      ],
+      "library_ids": [
+        "video-4E0q4deWshY",
+        "video-KgB7j9YVF74"
+      ]
+    },
+    {
+      "id": "older-trevor-grassi-interview-alias",
+      "date": "2025-03-27",
+      "classification": "older first-person interview absent by exact video ID, no new technical claim verified",
+      "urls": [
+        "https://youtu.be/Gt7MeqFoJPA",
+        "https://www.spreaker.com/episode/what-s-hiding-beneath-the-pyramids-the-khafre-project-controversy-with-trevor-grassi--71042321",
+        "https://opusmagnum.org/khafreproject/"
+      ],
+      "native_video_ids": [
+        "Gt7MeqFoJPA"
+      ],
+      "locator": "Opus Magnum source links, YouTube player metadata, publisher audio title and 62 minute runtime.",
+      "scope": "Contemporaneous Grassi interview about the March 2025 controversy. Useful as an archival link. No independently attributable numerical addition was established."
+    }
+  ],
+  "coverage": {
+    "languages": [
+      "English",
+      "Italian",
+      "Arabic",
+      "German",
+      "French for documentary schedule"
+    ],
+    "flickr_public_exact_tag_feeds_checked": [
+      "khafre,radar",
+      "giza,tomography",
+      "khafre,biondi",
+      "khafreproject"
+    ],
+    "flickr_items_returned": 0,
+    "comments_sample_active": {
+      "SjJTRVgr9Mw": 47,
+      "Qf5FGp-FaQI": 31,
+      "chLORnlqB5Y": 44
+    },
+    "direct_pub_coverage_details": [
+      "surfaces.json",
+      "supplements.json",
+      "extended_feeds.json",
+      "native_x_excerpt.json",
+      "native_posts.json",
+      "social_podcast.json"
+    ],
+    "excluded_or_incomplete": [
+      "Account and payment-gated media",
+      "Unavailable full replies and comments",
+      "Closed groups and private accounts",
+      "Unindexed videos",
+      "No full German episode transcription",
+      "Partial 14 December UTC"
+    ],
+    "official_youtube_channel_notes": {
+      "Canini": "Native ID UCJA-WRjHbZCUXI1GFv_rMDg returned five recent unrelated clips.",
+      "Seyfzadeh": "Verified from his paper-review video. Native ID UCOqmILmrZV3KYWrvg9pUs3w has a newest sampled upload on 5 April 2026.",
+      "Grassi": "Native upload feed ends 30 November. Public X HTML shows posts from 10-11 December.",
+      "Biondi": "Native public X page exposes five September posts. The latest history available from that surface is incomplete. A similarly named old YouTube profile was excluded because affiliation was not established."
+    },
+    "prior_technical_comments_from_secondary_attribution": {
+      "locator": "Canini site #pozzo-fine and #banco-k1700",
+      "dates": [
+        "2026-11-30",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "reported_by_canini": [
+        "rectangular masks and seven displacement gates",
+        "a 149-position Osiris line over GCF5-GCF6",
+        "centred K=1700, W=1300, b/a=0.3, up to P=10",
+        "850 Hz for the growing-offset test series only"
+      ],
+      "limit": "The figures do not identify 850 Hz as the width of the distinct 4 December window. No newer attributable reply with settings was recovered directly."
+    }
+  }
+}

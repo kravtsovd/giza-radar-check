@@ -1,0 +1,276 @@
+{
+  "test": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679534833",
+  "independent_inputs": "CPHD geometry. No return samples. The 648 m response uses the formula exactly.",
+  "site_en_h_shallow_deep": [
+    0,
+    82.05416552081186,
+    32.43169366429413,
+    10.576119627853032,
+    648
+  ],
+  "assumption": "Nonzero pure responses with free sine and cosine coefficients on both channels. A noise mixture is outside this calculation.",
+  "diagnostics": {
+    "100000": {
+      "20240916": {
+        "K": 241,
+        "W": 143,
+        "limit_local_m": 332.43169366429413,
+        "shallow_for_true_m": 43.007813292320186,
+        "match": {
+          "min_full": 0.9967666828307751,
+          "max_full": 0.997106514346085,
+          "min_window": 0.9967205038905314,
+          "max_window": 0.9996213619983488,
+          "circular_min_adjusted": 0.9968258199874859,
+          "circular_max_adjusted": 0.9996133831745827,
+          "circular_min_ratio": 0.9967141414075715,
+          "n_windows": 99,
+          "min_hand": -1.0,
+          "max_hand": -1.0
+        },
+        "any_phase_r2_upper": 0.9996159721169668,
+        "best_same_rotation_circular_energy": 3.868593177890805e-06,
+        "best_reversed_circular_energy": 0.9996188091846511,
+        "best_det_nonnegative_adjusted": 0.4934146194387663,
+        "det_nonnegative_window_count": 0
+      },
+      "20241004": {
+        "K": 248,
+        "W": 147,
+        "limit_local_m": 315.74214641314927,
+        "shallow_for_true_m": 43.00781329197414,
+        "match": {
+          "min_full": 0.9977347444905903,
+          "max_full": 0.9979294230541297,
+          "min_window": 0.9976208800296974,
+          "max_window": 0.9997431963338457,
+          "circular_min_adjusted": 0.9976946750721527,
+          "circular_max_adjusted": 0.9997260566900612,
+          "circular_min_ratio": 0.9977723061069258,
+          "n_windows": 102,
+          "min_hand": 1.0,
+          "max_hand": 1.0
+        },
+        "any_phase_r2_upper": 0.9997396419430856,
+        "best_same_rotation_circular_energy": 0.9997299482272073,
+        "best_reversed_circular_energy": 7.03577838029619e-05,
+        "best_det_nonnegative_adjusted": 0.9997260566900608,
+        "det_nonnegative_window_count": 102
+      }
+    },
+    "216384": {
+      "20240916": {
+        "K": 240,
+        "W": 142,
+        "limit_local_m": 332.43169366429413,
+        "shallow_for_true_m": 67.34229000205073,
+        "match": {
+          "min_full": 0.0007993791794552508,
+          "max_full": 0.0008951135858176034,
+          "min_window": 0.002619761494402142,
+          "max_window": 0.0065951212764439665,
+          "circular_min_adjusted": -0.012146820120230384,
+          "circular_max_adjusted": -0.009202942490571298,
+          "circular_min_ratio": 0.7609351966922057,
+          "n_windows": 99,
+          "min_hand": -1.0,
+          "max_hand": -1.0
+        },
+        "any_phase_r2_upper": -0.007647242576222624,
+        "best_same_rotation_circular_energy": 0.0001142036823001707,
+        "best_reversed_circular_energy": 0.005062871171009951,
+        "best_det_nonnegative_adjusted": -0.01107574486381524,
+        "det_nonnegative_window_count": 0
+      },
+      "20241004": {
+        "K": 248,
+        "W": 147,
+        "limit_local_m": 328.55431144225395,
+        "shallow_for_true_m": 15.333683457156013,
+        "match": {
+          "min_full": 0.0004677046811206644,
+          "max_full": 0.0009575305909672735,
+          "min_window": 1.6786179667276076e-07,
+          "max_window": 0.0022290581264946593,
+          "circular_min_adjusted": -0.01583983804672351,
+          "circular_max_adjusted": -0.013208182589179662,
+          "circular_min_ratio": 0.015411401194716366,
+          "n_windows": 102,
+          "min_hand": -1.0,
+          "max_hand": 1.0
+        },
+        "any_phase_r2_upper": -0.011580920307714848,
+        "best_same_rotation_circular_energy": 0.0018127036136795364,
+        "best_reversed_circular_energy": 0.0004447864196969751,
+        "best_det_nonnegative_adjusted": -0.013208182589179884,
+        "det_nonnegative_window_count": 60
+      }
+    }
+  },
+  "late_grid": {
+    "n": 632,
+    "positive_all": 0,
+    "strongest_common_upper": -0.008646667206626546,
+    "best_local_m": 44.6,
+    "upper_at_best": [
+      -0.007523370021135678,
+      -0.008646667206626546
+    ]
+  },
+  "late_continuous": {
+    "z_from_surface_m": [
+      0.1,
+      328.55431144225395
+    ],
+    "upper_requested": -0.008,
+    "cleared": true,
+    "upper_verified": -0.00800004936952492,
+    "unresolved_cells": 0,
+    "subdivisions": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        32,
+        0
+      ],
+      [
+        64,
+        0
+      ],
+      [
+        128,
+        0
+      ],
+      [
+        256,
+        0
+      ],
+      [
+        512,
+        0
+      ],
+      [
+        1024,
+        0
+      ],
+      [
+        2048,
+        1496
+      ],
+      [
+        1104,
+        907
+      ],
+      [
+        394,
+        298
+      ],
+      [
+        192,
+        144
+      ],
+      [
+        96,
+        93
+      ],
+      [
+        6,
+        6
+      ]
+    ]
+  },
+  "all_four_continuous": {
+    "z_from_surface_m": [
+      0.1,
+      315.74214641314927
+    ],
+    "upper_requested": -0.008,
+    "cleared": true,
+    "upper_verified": -0.00800012032893549,
+    "unresolved_cells": 0,
+    "subdivisions": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        32,
+        0
+      ],
+      [
+        64,
+        0
+      ],
+      [
+        128,
+        0
+      ],
+      [
+        256,
+        0
+      ],
+      [
+        512,
+        0
+      ],
+      [
+        1024,
+        0
+      ],
+      [
+        2048,
+        1687
+      ],
+      [
+        722,
+        566
+      ],
+      [
+        312,
+        230
+      ],
+      [
+        164,
+        126
+      ],
+      [
+        76,
+        76
+      ]
+    ]
+  }
+}

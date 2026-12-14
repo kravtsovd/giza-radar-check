@@ -1,0 +1,2433 @@
+{
+  "yaw_definition": "Rz(yaw) applied to model [x,y,z] with optional y sign reversal before rotation. Yaw is CCW from true east.",
+  "survey_enu": {
+    "mouth": [
+      12.3243,
+      116.9687,
+      0.0
+    ],
+    "crossing": [
+      12.3346,
+      107.6387,
+      -3.7059
+    ],
+    "black_block": [
+      8.2635,
+      1.3341,
+      3.29
+    ]
+  },
+  "reconstructed_sill_route_crossing_u_m": -3.7066,
+  "modeling_presets": {
+    "meaning": "Geometry sensitivity, without using interior detection observations to choose inputs.",
+    "surveyed_casing_yaw_deg": -89.9367,
+    "nominal_statements_enu_m": {
+      "casing_base": [
+        0,
+        0,
+        0
+      ],
+      "lower_mouth_tip_average": [
+        -5.2,
+        -4.1,
+        2.7
+      ],
+      "north_face_crossing_plan_average": [
+        -4.6,
+        0.1,
+        0.0
+      ],
+      "north_face_crossing_full_average": [
+        -4.6,
+        0.1,
+        4.5
+      ],
+      "dark_block_secondary_average": [
+        0.9,
+        1.0,
+        0.3
+      ]
+    },
+    "horizontal_translation_radius_for_fixed_casing_yaw_m": 8,
+    "vertical_stress_interval_m": [
+      -1,
+      9
+    ],
+    "rough_route_yaw_about_north_crossing_offsets_deg": [
+      -4,
+      -2,
+      0,
+      2,
+      4
+    ],
+    "wide_route_yaw_stress_offsets_deg": [
+      -8,
+      8
+    ],
+    "warnings": "The route yaw sweep keeps the north crossing fixed, so angle and translation co-vary. Its cases past the fixed-casing translation radius are deliberate departures from the casing survey. Reflection changes handedness, not merely yaw."
+  },
+  "results_by_assumed_rise_m": {
+    "137": {
+      "line_fit_model_crossing_xyz_m": [
+        -107.5,
+        17.224,
+        -9.199
+      ],
+      "line_fit_model_inward_direction": [
+        1.0,
+        -0.071305,
+        -0.187328
+      ],
+      "line_pixel_rms": 1.237,
+      "line_slope_down_inward_deg": 10.584,
+      "central_zed_model_xyz_roof_m": [
+        -0.57,
+        16.67,
+        43.7
+      ],
+      "central_zed_model_u_floor_m": 4.95,
+      "mirror_projection_reproduction_max_error_px": 1.6077746776921858e-13,
+      "registration_rows": [
+        {
+          "case": "casing_base",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "horizontal_translation_m": 0.0,
+          "translation_azimuth_deg_from_north": null,
+          "central_zed_roof_e_n_u_m": [
+            16.669,
+            0.588,
+            43.7
+          ],
+          "central_zed_radius_from_pyramid_center_m": 16.68,
+          "central_zed_azimuth_deg_from_north": 87.98,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              4.77,
+              -0.12,
+              -5.49
+            ],
+            "mouth": [
+              5.19,
+              4.24,
+              -3.22
+            ],
+            "black_block": [
+              -0.81,
+              -1.05,
+              -1.05
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            3.172,
+            79.724,
+            -12.45
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.362,
+            1.814,
+            5.27
+          ]
+        },
+        {
+          "case": "lower_mouth_tip",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -5.192,
+            -4.241,
+            3.22
+          ],
+          "horizontal_translation_m": 6.704,
+          "translation_azimuth_deg_from_north": 230.76,
+          "central_zed_roof_e_n_u_m": [
+            11.478,
+            -3.652,
+            46.92
+          ],
+          "central_zed_radius_from_pyramid_center_m": 12.045,
+          "central_zed_azimuth_deg_from_north": 107.65,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -0.42,
+              -4.36,
+              -2.27
+            ],
+            "mouth": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "black_block": [
+              -6.01,
+              -5.29,
+              2.17
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -2.02,
+            75.483,
+            -9.23
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.362,
+            1.814,
+            5.27
+          ]
+        },
+        {
+          "case": "lower_mouth_tip_with_tip_to_fork_yaw",
+          "model_yaw_deg": -90.9067,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -7.241,
+            -3.927,
+            3.22
+          ],
+          "horizontal_translation_m": 8.237,
+          "translation_azimuth_deg_from_north": 241.53,
+          "central_zed_roof_e_n_u_m": [
+            9.436,
+            -3.621,
+            46.92
+          ],
+          "central_zed_radius_from_pyramid_center_m": 10.107,
+          "central_zed_azimuth_deg_from_north": 110.99,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -0.65,
+              -4.35,
+              -2.27
+            ],
+            "mouth": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "black_block": [
+              -8.05,
+              -5.1,
+              2.17
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -2.72,
+            75.732,
+            -9.23
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.329,
+            2.057,
+            5.27
+          ]
+        },
+        {
+          "case": "north_face_crossing_full",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -4.771,
+            0.12,
+            5.493
+          ],
+          "horizontal_translation_m": 4.772,
+          "translation_azimuth_deg_from_north": 271.44,
+          "central_zed_roof_e_n_u_m": [
+            11.899,
+            0.708,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 11.92,
+          "central_zed_azimuth_deg_from_north": 86.59,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.42,
+              4.36,
+              2.27
+            ],
+            "black_block": [
+              -5.58,
+              -0.93,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -1.599,
+            79.843,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.362,
+            1.814,
+            5.27
+          ]
+        },
+        {
+          "case": "north_face_crossing_plan_with_u0",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -4.771,
+            0.12,
+            0.0
+          ],
+          "horizontal_translation_m": 4.772,
+          "translation_azimuth_deg_from_north": 271.44,
+          "central_zed_roof_e_n_u_m": [
+            11.899,
+            0.708,
+            43.7
+          ],
+          "central_zed_radius_from_pyramid_center_m": 11.92,
+          "central_zed_azimuth_deg_from_north": 86.59,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              -5.49
+            ],
+            "mouth": [
+              0.42,
+              4.36,
+              -3.22
+            ],
+            "black_block": [
+              -5.58,
+              -0.93,
+              -1.05
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -1.599,
+            79.843,
+            -12.45
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.362,
+            1.814,
+            5.27
+          ]
+        },
+        {
+          "case": "north_face_crossing_route_yaw",
+          "model_yaw_deg": -85.8581,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            2.92,
+            -0.825,
+            5.493
+          ],
+          "horizontal_translation_m": 3.034,
+          "translation_azimuth_deg_from_north": 105.77,
+          "central_zed_roof_e_n_u_m": [
+            19.505,
+            0.948,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 19.528,
+          "central_zed_azimuth_deg_from_north": 87.22,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              -0.55,
+              4.35,
+              2.27
+            ],
+            "black_block": [
+              2.07,
+              -1.34,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            0.413,
+            78.923,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.455,
+            0.788,
+            5.27
+          ]
+        },
+        {
+          "case": "central_dark_block_as_belzoni_roof",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            0.814,
+            1.046,
+            1.05
+          ],
+          "horizontal_translation_m": 1.325,
+          "translation_azimuth_deg_from_north": 37.89,
+          "central_zed_roof_e_n_u_m": [
+            17.483,
+            1.634,
+            44.75
+          ],
+          "central_zed_radius_from_pyramid_center_m": 17.559,
+          "central_zed_azimuth_deg_from_north": 84.66,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              5.58,
+              0.93,
+              -4.44
+            ],
+            "mouth": [
+              6.01,
+              5.29,
+              -2.17
+            ],
+            "black_block": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            3.986,
+            80.769,
+            -11.4
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.362,
+            1.814,
+            5.27
+          ]
+        },
+        {
+          "case": "reflected_casing_base",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": true,
+          "translation_e_n_u_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "horizontal_translation_m": 0.0,
+          "translation_azimuth_deg_from_north": null,
+          "central_zed_roof_e_n_u_m": [
+            -16.671,
+            0.552,
+            43.7
+          ],
+          "central_zed_radius_from_pyramid_center_m": 16.68,
+          "central_zed_azimuth_deg_from_north": 271.9,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -29.68,
+              -0.16,
+              -5.49
+            ],
+            "mouth": [
+              -30.11,
+              4.2,
+              -3.22
+            ],
+            "black_block": [
+              -15.71,
+              -1.06,
+              -1.05
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -3.348,
+            79.716,
+            -12.45
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            14.358,
+            1.846,
+            5.27
+          ]
+        },
+        {
+          "case": "reflected_mouth_tip",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": true,
+          "translation_e_n_u_m": [
+            30.108,
+            -4.202,
+            3.22
+          ],
+          "horizontal_translation_m": 30.4,
+          "translation_azimuth_deg_from_north": 97.94,
+          "central_zed_roof_e_n_u_m": [
+            13.438,
+            -3.65,
+            46.92
+          ],
+          "central_zed_radius_from_pyramid_center_m": 13.925,
+          "central_zed_azimuth_deg_from_north": 105.2,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.43,
+              -4.36,
+              -2.27
+            ],
+            "mouth": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "black_block": [
+              14.39,
+              -5.26,
+              2.17
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            26.76,
+            75.515,
+            -9.23
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            14.358,
+            1.846,
+            5.27
+          ]
+        },
+        {
+          "case": "reflected_north_face_crossing_route_yaw",
+          "model_yaw_deg": -94.0153,
+          "pre_reflect_model_y": true,
+          "translation_e_n_u_m": [
+            21.989,
+            -0.804,
+            5.493
+          ],
+          "horizontal_translation_m": 22.004,
+          "translation_azimuth_deg_from_north": 92.09,
+          "central_zed_roof_e_n_u_m": [
+            5.4,
+            0.932,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 5.48,
+          "central_zed_azimuth_deg_from_north": 80.2,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.54,
+              4.36,
+              2.27
+            ],
+            "black_block": [
+              6.31,
+              -1.34,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            24.319,
+            78.949,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            14.453,
+            0.82,
+            5.27
+          ]
+        }
+      ],
+      "pairwise_registration_differences": [
+        {
+          "from": "casing_base",
+          "to": "lower_mouth_tip",
+          "delta_translation_enu_m": [
+            -5.192,
+            -4.241,
+            3.22
+          ],
+          "translation_horizontal_m": 6.704,
+          "translation_azimuth_deg_from_north": 230.76,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            -5.191,
+            -4.24,
+            3.22
+          ],
+          "central_zed_horizontal_displacement_m": 6.703
+        },
+        {
+          "from": "casing_base",
+          "to": "north_face_crossing_full",
+          "delta_translation_enu_m": [
+            -4.771,
+            0.12,
+            5.493
+          ],
+          "translation_horizontal_m": 4.773,
+          "translation_azimuth_deg_from_north": 271.44,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            -4.77,
+            0.12,
+            5.493
+          ],
+          "central_zed_horizontal_displacement_m": 4.772
+        },
+        {
+          "from": "lower_mouth_tip",
+          "to": "north_face_crossing_full",
+          "delta_translation_enu_m": [
+            0.421,
+            4.361,
+            2.273
+          ],
+          "translation_horizontal_m": 4.381,
+          "translation_azimuth_deg_from_north": 5.51,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            0.421,
+            4.36,
+            2.273
+          ],
+          "central_zed_horizontal_displacement_m": 4.38
+        },
+        {
+          "from": "north_face_crossing_full",
+          "to": "north_face_crossing_route_yaw",
+          "delta_translation_enu_m": [
+            7.691,
+            -0.945,
+            0.0
+          ],
+          "translation_horizontal_m": 7.749,
+          "translation_azimuth_deg_from_north": 97.0,
+          "delta_yaw_deg": 4.079,
+          "delta_central_zed_roof_enu_m": [
+            7.606,
+            0.24,
+            0.0
+          ],
+          "central_zed_horizontal_displacement_m": 7.61
+        },
+        {
+          "from": "casing_base",
+          "to": "central_dark_block_as_belzoni_roof",
+          "delta_translation_enu_m": [
+            0.814,
+            1.046,
+            1.05
+          ],
+          "translation_horizontal_m": 1.325,
+          "translation_azimuth_deg_from_north": 37.89,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            0.814,
+            1.046,
+            1.05
+          ],
+          "central_zed_horizontal_displacement_m": 1.325
+        }
+      ],
+      "alternative_camera_projections": [
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            17.224,
+            -9.199
+          ],
+          "yaw_route_deg": -85.858,
+          "slope_down_inward_deg": 10.584,
+          "crossing_shift_enu_m": [
+            -4.771,
+            0.12,
+            5.493
+          ],
+          "stripe_pixel_rms": 1.237,
+          "wireframe_pixel_rms": 1.584
+        },
+        {
+          "principal_shift_px": [
+            -8,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            17.082,
+            -8.81
+          ],
+          "yaw_route_deg": -84.857,
+          "slope_down_inward_deg": 8.77,
+          "crossing_shift_enu_m": [
+            -4.628,
+            0.12,
+            5.104
+          ],
+          "stripe_pixel_rms": 1.216,
+          "wireframe_pixel_rms": 1.586
+        },
+        {
+          "principal_shift_px": [
+            8,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            17.216,
+            -9.399
+          ],
+          "yaw_route_deg": -87.186,
+          "slope_down_inward_deg": 13.296,
+          "crossing_shift_enu_m": [
+            -4.762,
+            0.12,
+            5.693
+          ],
+          "stripe_pixel_rms": 1.282,
+          "wireframe_pixel_rms": 1.663
+        },
+        {
+          "principal_shift_px": [
+            0,
+            -8
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            17.219,
+            -10.133
+          ],
+          "yaw_route_deg": -85.686,
+          "slope_down_inward_deg": 9.525,
+          "crossing_shift_enu_m": [
+            -4.765,
+            0.12,
+            6.427
+          ],
+          "stripe_pixel_rms": 1.257,
+          "wireframe_pixel_rms": 1.717
+        },
+        {
+          "principal_shift_px": [
+            0,
+            8
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            17.194,
+            -8.252
+          ],
+          "yaw_route_deg": -86.064,
+          "slope_down_inward_deg": 11.529,
+          "crossing_shift_enu_m": [
+            -4.741,
+            0.12,
+            4.546
+          ],
+          "stripe_pixel_rms": 1.228,
+          "wireframe_pixel_rms": 1.496
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 480,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.411,
+            -7.754
+          ],
+          "yaw_route_deg": -87.928,
+          "slope_down_inward_deg": 17.218,
+          "crossing_shift_enu_m": [
+            -3.957,
+            0.121,
+            4.048
+          ],
+          "stripe_pixel_rms": 1.239,
+          "wireframe_pixel_rms": 3.346
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 530,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            15.875,
+            -6.25
+          ],
+          "yaw_route_deg": -88.197,
+          "slope_down_inward_deg": 17.866,
+          "crossing_shift_enu_m": [
+            -3.422,
+            0.121,
+            2.544
+          ],
+          "stripe_pixel_rms": 1.082,
+          "wireframe_pixel_rms": 2.71
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 580,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            15.469,
+            -5.017
+          ],
+          "yaw_route_deg": -88.356,
+          "slope_down_inward_deg": 17.857,
+          "crossing_shift_enu_m": [
+            -3.015,
+            0.122,
+            1.311
+          ],
+          "stripe_pixel_rms": 0.976,
+          "wireframe_pixel_rms": 2.62
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 437.25,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            17.004,
+            -9.242
+          ],
+          "yaw_route_deg": -87.591,
+          "slope_down_inward_deg": 15.978,
+          "crossing_shift_enu_m": [
+            -4.55,
+            0.12,
+            5.536
+          ],
+          "stripe_pixel_rms": 1.422,
+          "wireframe_pixel_rms": 4.366
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "planes",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.953,
+            -8.192
+          ],
+          "yaw_route_deg": -88.652,
+          "slope_down_inward_deg": 15.187,
+          "crossing_shift_enu_m": [
+            -4.5,
+            0.12,
+            4.486
+          ],
+          "stripe_pixel_rms": 1.255,
+          "wireframe_pixel_rms": 1.584
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "survey_slope_and_heading",
+          "crossing_model_xyz_m": [
+            -107.5,
+            17.181,
+            -9.107
+          ],
+          "yaw_route_deg": -89.937,
+          "slope_down_inward_deg": 21.667,
+          "crossing_shift_enu_m": [
+            -4.727,
+            0.12,
+            5.401
+          ],
+          "stripe_pixel_rms": 1.265,
+          "wireframe_pixel_rms": 1.584
+        }
+      ],
+      "jitter_p10_p90_36_solutions": {
+        "model_crossing_y": [
+          16.071,
+          18.252
+        ],
+        "model_crossing_z": [
+          -12.098,
+          -4.814
+        ],
+        "route_yaw_deg": [
+          -96.434,
+          -79.736
+        ],
+        "shift_e": [
+          -5.799,
+          -3.617
+        ],
+        "shift_n": [
+          0.119,
+          0.121
+        ],
+        "shift_u": [
+          1.108,
+          8.392
+        ],
+        "zed_e": [
+          10.87,
+          13.052
+        ],
+        "zed_n": [
+          0.707,
+          0.709
+        ],
+        "zed_radius": [
+          10.893,
+          13.072
+        ]
+      },
+      "orientation_sweep_keeping_survey_crossing_fixed": [
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -97.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -19.568,
+            3.547,
+            5.493
+          ],
+          "horizontal_translation_m": 19.887,
+          "translation_azimuth_deg_from_north": 280.27,
+          "central_zed_roof_e_n_u_m": [
+            -2.979,
+            1.809,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 3.486,
+          "central_zed_azimuth_deg_from_north": 301.27,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              2.32,
+              4.17,
+              2.27
+            ],
+            "black_block": [
+              -20.41,
+              1.46,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -5.332,
+            82.053,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -13.97,
+            3.795,
+            5.27
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -93.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -12.229,
+            1.575,
+            5.493
+          ],
+          "horizontal_translation_m": 12.33,
+          "translation_azimuth_deg_from_north": 277.34,
+          "central_zed_roof_e_n_u_m": [
+            4.441,
+            0.999,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 4.552,
+          "central_zed_azimuth_deg_from_north": 77.32,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              1.37,
+              4.3,
+              2.27
+            ],
+            "black_block": [
+              -13.04,
+              0.01,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -3.504,
+            80.883,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.2,
+            2.812,
+            5.27
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -91.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -8.513,
+            0.782,
+            5.493
+          ],
+          "horizontal_translation_m": 8.549,
+          "translation_azimuth_deg_from_north": 275.25,
+          "central_zed_roof_e_n_u_m": [
+            8.167,
+            0.789,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 8.205,
+          "central_zed_azimuth_deg_from_north": 84.49,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.9,
+              4.34,
+              2.27
+            ],
+            "black_block": [
+              -9.32,
+              -0.52,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -2.56,
+            80.346,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.29,
+            2.314,
+            5.27
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -4.771,
+            0.12,
+            5.493
+          ],
+          "horizontal_translation_m": 4.772,
+          "translation_azimuth_deg_from_north": 271.44,
+          "central_zed_roof_e_n_u_m": [
+            11.899,
+            0.708,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 11.92,
+          "central_zed_azimuth_deg_from_north": 86.59,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.42,
+              4.36,
+              2.27
+            ],
+            "black_block": [
+              -5.58,
+              -0.93,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -1.599,
+            79.843,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.362,
+            1.814,
+            5.27
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -87.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -1.008,
+            -0.412,
+            5.493
+          ],
+          "horizontal_translation_m": 1.089,
+          "translation_azimuth_deg_from_north": 247.78,
+          "central_zed_roof_e_n_u_m": [
+            15.631,
+            0.758,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 15.649,
+          "central_zed_azimuth_deg_from_north": 87.22,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              -0.06,
+              4.37,
+              2.27
+            ],
+            "black_block": [
+              -1.84,
+              -1.2,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -0.62,
+            79.374,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.417,
+            1.312,
+            5.27
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -85.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            2.771,
+            -0.812,
+            5.493
+          ],
+          "horizontal_translation_m": 2.887,
+          "translation_azimuth_deg_from_north": 106.32,
+          "central_zed_roof_e_n_u_m": [
+            19.359,
+            0.938,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 19.381,
+          "central_zed_azimuth_deg_from_north": 87.23,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              -0.54,
+              4.36,
+              2.27
+            ],
+            "black_block": [
+              1.92,
+              -1.34,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            0.374,
+            78.939,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.454,
+            0.808,
+            5.27
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -81.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            10.359,
+            -1.215,
+            5.493
+          ],
+          "horizontal_translation_m": 10.43,
+          "translation_azimuth_deg_from_north": 96.69,
+          "central_zed_roof_e_n_u_m": [
+            26.785,
+            1.688,
+            49.193
+          ],
+          "central_zed_radius_from_pyramid_center_m": 26.838,
+          "central_zed_azimuth_deg_from_north": 86.39,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              -1.49,
+              4.28,
+              2.27
+            ],
+            "black_block": [
+              9.43,
+              -1.23,
+              4.44
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            2.405,
+            78.175,
+            -6.957
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.475,
+            -0.202,
+            5.27
+          ]
+        }
+      ]
+    },
+    "143.5": {
+      "line_fit_model_crossing_xyz_m": [
+        -107.5,
+        16.862,
+        -7.283
+      ],
+      "line_fit_model_inward_direction": [
+        1.0,
+        -0.061193,
+        -0.232827
+      ],
+      "line_pixel_rms": 1.207,
+      "line_slope_down_inward_deg": 13.083,
+      "central_zed_model_xyz_roof_m": [
+        -0.59,
+        16.64,
+        45.92
+      ],
+      "central_zed_model_u_floor_m": 7.04,
+      "mirror_projection_reproduction_max_error_px": 2.2737367544323206e-13,
+      "registration_rows": [
+        {
+          "case": "casing_base",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "horizontal_translation_m": 0.0,
+          "translation_azimuth_deg_from_north": null,
+          "central_zed_roof_e_n_u_m": [
+            16.639,
+            0.608,
+            45.92
+          ],
+          "central_zed_radius_from_pyramid_center_m": 16.65,
+          "central_zed_azimuth_deg_from_north": 87.91,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              4.41,
+              -0.12,
+              -3.58
+            ],
+            "mouth": [
+              5.16,
+              3.91,
+              -2.24
+            ],
+            "black_block": [
+              -1.03,
+              -1.0,
+              0.46
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            3.072,
+            79.403,
+            -11.65
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.272,
+            1.874,
+            5.14
+          ]
+        },
+        {
+          "case": "lower_mouth_tip",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -5.162,
+            -3.911,
+            2.24
+          ],
+          "horizontal_translation_m": 6.476,
+          "translation_azimuth_deg_from_north": 232.85,
+          "central_zed_roof_e_n_u_m": [
+            11.477,
+            -3.302,
+            48.16
+          ],
+          "central_zed_radius_from_pyramid_center_m": 11.943,
+          "central_zed_azimuth_deg_from_north": 106.05,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -0.75,
+              -4.03,
+              -1.34
+            ],
+            "mouth": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "black_block": [
+              -6.2,
+              -4.91,
+              2.7
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -2.09,
+            75.493,
+            -9.41
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.272,
+            1.874,
+            5.14
+          ]
+        },
+        {
+          "case": "lower_mouth_tip_with_tip_to_fork_yaw",
+          "model_yaw_deg": -90.7267,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -6.827,
+            -3.658,
+            2.24
+          ],
+          "horizontal_translation_m": 7.745,
+          "translation_azimuth_deg_from_north": 241.82,
+          "central_zed_roof_e_n_u_m": [
+            9.819,
+            -3.279,
+            48.16
+          ],
+          "central_zed_radius_from_pyramid_center_m": 10.352,
+          "central_zed_azimuth_deg_from_north": 108.47,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -0.94,
+              -4.02,
+              -1.34
+            ],
+            "mouth": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "black_block": [
+              -7.86,
+              -4.75,
+              2.7
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -2.66,
+            75.695,
+            -9.41
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.245,
+            2.071,
+            5.14
+          ]
+        },
+        {
+          "case": "north_face_crossing_full",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -4.409,
+            0.12,
+            3.577
+          ],
+          "horizontal_translation_m": 4.41,
+          "translation_azimuth_deg_from_north": 271.56,
+          "central_zed_roof_e_n_u_m": [
+            12.231,
+            0.729,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 12.252,
+          "central_zed_azimuth_deg_from_north": 86.59,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.75,
+              4.03,
+              1.34
+            ],
+            "black_block": [
+              -5.44,
+              -0.88,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -1.336,
+            79.524,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.272,
+            1.874,
+            5.14
+          ]
+        },
+        {
+          "case": "north_face_crossing_plan_with_u0",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -4.409,
+            0.12,
+            0.0
+          ],
+          "horizontal_translation_m": 4.41,
+          "translation_azimuth_deg_from_north": 271.56,
+          "central_zed_roof_e_n_u_m": [
+            12.231,
+            0.729,
+            45.92
+          ],
+          "central_zed_radius_from_pyramid_center_m": 12.252,
+          "central_zed_azimuth_deg_from_north": 86.59,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              -3.58
+            ],
+            "mouth": [
+              0.75,
+              4.03,
+              -2.24
+            ],
+            "black_block": [
+              -5.44,
+              -0.88,
+              0.46
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -1.336,
+            79.524,
+            -11.65
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.272,
+            1.874,
+            5.14
+          ]
+        },
+        {
+          "case": "north_face_crossing_route_yaw",
+          "model_yaw_deg": -86.4349,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            2.19,
+            -0.702,
+            3.577
+          ],
+          "horizontal_translation_m": 2.3,
+          "translation_azimuth_deg_from_north": 107.77,
+          "central_zed_roof_e_n_u_m": [
+            18.761,
+            0.922,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 18.784,
+          "central_zed_azimuth_deg_from_north": 87.19,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              -0.06,
+              4.05,
+              1.34
+            ],
+            "black_block": [
+              1.12,
+              -1.26,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            0.406,
+            78.741,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.36,
+            0.999,
+            5.14
+          ]
+        },
+        {
+          "case": "central_dark_block_as_belzoni_roof",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            1.034,
+            0.996,
+            -0.46
+          ],
+          "horizontal_translation_m": 1.436,
+          "translation_azimuth_deg_from_north": 46.07,
+          "central_zed_roof_e_n_u_m": [
+            17.673,
+            1.605,
+            45.46
+          ],
+          "central_zed_radius_from_pyramid_center_m": 17.746,
+          "central_zed_azimuth_deg_from_north": 84.81,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              5.44,
+              0.88,
+              -4.04
+            ],
+            "mouth": [
+              6.2,
+              4.91,
+              -2.7
+            ],
+            "black_block": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            4.106,
+            80.4,
+            -12.11
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.272,
+            1.874,
+            5.14
+          ]
+        },
+        {
+          "case": "reflected_casing_base",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": true,
+          "translation_e_n_u_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "horizontal_translation_m": 0.0,
+          "translation_azimuth_deg_from_north": null,
+          "central_zed_roof_e_n_u_m": [
+            -16.641,
+            0.572,
+            45.92
+          ],
+          "central_zed_radius_from_pyramid_center_m": 16.65,
+          "central_zed_azimuth_deg_from_north": 271.97,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -29.32,
+              -0.16,
+              -3.58
+            ],
+            "mouth": [
+              -30.08,
+              3.87,
+              -2.24
+            ],
+            "black_block": [
+              -15.49,
+              -1.01,
+              0.46
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -3.248,
+            79.396,
+            -11.65
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            14.268,
+            1.906,
+            5.14
+          ]
+        },
+        {
+          "case": "reflected_mouth_tip",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": true,
+          "translation_e_n_u_m": [
+            30.078,
+            -3.872,
+            2.24
+          ],
+          "horizontal_translation_m": 30.326,
+          "translation_azimuth_deg_from_north": 97.34,
+          "central_zed_roof_e_n_u_m": [
+            13.437,
+            -3.3,
+            48.16
+          ],
+          "central_zed_radius_from_pyramid_center_m": 13.837,
+          "central_zed_azimuth_deg_from_north": 103.8,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.76,
+              -4.03,
+              -1.34
+            ],
+            "mouth": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "black_block": [
+              14.58,
+              -4.88,
+              2.7
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            26.83,
+            75.525,
+            -9.41
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            14.268,
+            1.906,
+            5.14
+          ]
+        },
+        {
+          "case": "reflected_north_face_crossing_route_yaw",
+          "model_yaw_deg": -93.4384,
+          "pre_reflect_model_y": true,
+          "translation_e_n_u_m": [
+            22.719,
+            -0.679,
+            3.577
+          ],
+          "horizontal_translation_m": 22.729,
+          "translation_azimuth_deg_from_north": 91.71,
+          "central_zed_roof_e_n_u_m": [
+            6.144,
+            0.908,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 6.211,
+          "central_zed_azimuth_deg_from_north": 81.6,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.05,
+              4.05,
+              1.34
+            ],
+            "black_block": [
+              7.26,
+              -1.25,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            24.327,
+            78.767,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            14.358,
+            1.031,
+            5.14
+          ]
+        }
+      ],
+      "pairwise_registration_differences": [
+        {
+          "from": "casing_base",
+          "to": "lower_mouth_tip",
+          "delta_translation_enu_m": [
+            -5.162,
+            -3.911,
+            2.24
+          ],
+          "translation_horizontal_m": 6.476,
+          "translation_azimuth_deg_from_north": 232.85,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            -5.162,
+            -3.91,
+            2.24
+          ],
+          "central_zed_horizontal_displacement_m": 6.476
+        },
+        {
+          "from": "casing_base",
+          "to": "north_face_crossing_full",
+          "delta_translation_enu_m": [
+            -4.409,
+            0.12,
+            3.577
+          ],
+          "translation_horizontal_m": 4.411,
+          "translation_azimuth_deg_from_north": 271.56,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            -4.408,
+            0.121,
+            3.577
+          ],
+          "central_zed_horizontal_displacement_m": 4.41
+        },
+        {
+          "from": "lower_mouth_tip",
+          "to": "north_face_crossing_full",
+          "delta_translation_enu_m": [
+            0.753,
+            4.031,
+            1.337
+          ],
+          "translation_horizontal_m": 4.101,
+          "translation_azimuth_deg_from_north": 10.58,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            0.754,
+            4.031,
+            1.337
+          ],
+          "central_zed_horizontal_displacement_m": 4.101
+        },
+        {
+          "from": "north_face_crossing_full",
+          "to": "north_face_crossing_route_yaw",
+          "delta_translation_enu_m": [
+            6.599,
+            -0.822,
+            0.0
+          ],
+          "translation_horizontal_m": 6.65,
+          "translation_azimuth_deg_from_north": 97.1,
+          "delta_yaw_deg": 3.502,
+          "delta_central_zed_roof_enu_m": [
+            6.53,
+            0.193,
+            0.0
+          ],
+          "central_zed_horizontal_displacement_m": 6.533
+        },
+        {
+          "from": "casing_base",
+          "to": "central_dark_block_as_belzoni_roof",
+          "delta_translation_enu_m": [
+            1.034,
+            0.996,
+            -0.46
+          ],
+          "translation_horizontal_m": 1.436,
+          "translation_azimuth_deg_from_north": 46.07,
+          "delta_yaw_deg": 0.0,
+          "delta_central_zed_roof_enu_m": [
+            1.034,
+            0.997,
+            -0.46
+          ],
+          "central_zed_horizontal_displacement_m": 1.436
+        }
+      ],
+      "alternative_camera_projections": [
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.862,
+            -7.283
+          ],
+          "yaw_route_deg": -86.435,
+          "slope_down_inward_deg": 13.083,
+          "crossing_shift_enu_m": [
+            -4.409,
+            0.12,
+            3.577
+          ],
+          "stripe_pixel_rms": 1.207,
+          "wireframe_pixel_rms": 1.485
+        },
+        {
+          "principal_shift_px": [
+            -8,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.768,
+            -7.005
+          ],
+          "yaw_route_deg": -85.508,
+          "slope_down_inward_deg": 11.21,
+          "crossing_shift_enu_m": [
+            -4.314,
+            0.12,
+            3.3
+          ],
+          "stripe_pixel_rms": 1.193,
+          "wireframe_pixel_rms": 1.481
+        },
+        {
+          "principal_shift_px": [
+            8,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.819,
+            -7.368
+          ],
+          "yaw_route_deg": -87.648,
+          "slope_down_inward_deg": 15.778,
+          "crossing_shift_enu_m": [
+            -4.365,
+            0.12,
+            3.663
+          ],
+          "stripe_pixel_rms": 1.241,
+          "wireframe_pixel_rms": 1.55
+        },
+        {
+          "principal_shift_px": [
+            0,
+            -8
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.853,
+            -8.083
+          ],
+          "yaw_route_deg": -86.245,
+          "slope_down_inward_deg": 12.182,
+          "crossing_shift_enu_m": [
+            -4.4,
+            0.12,
+            4.377
+          ],
+          "stripe_pixel_rms": 1.228,
+          "wireframe_pixel_rms": 1.433
+        },
+        {
+          "principal_shift_px": [
+            0,
+            8
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.847,
+            -6.477
+          ],
+          "yaw_route_deg": -86.654,
+          "slope_down_inward_deg": 13.933,
+          "crossing_shift_enu_m": [
+            -4.394,
+            0.12,
+            2.772
+          ],
+          "stripe_pixel_rms": 1.198,
+          "wireframe_pixel_rms": 1.582
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 480,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.67,
+            -7.314
+          ],
+          "yaw_route_deg": -87.989,
+          "slope_down_inward_deg": 17.69,
+          "crossing_shift_enu_m": [
+            -4.216,
+            0.12,
+            3.609
+          ],
+          "stripe_pixel_rms": 1.41,
+          "wireframe_pixel_rms": 3.389
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 530,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.125,
+            -5.782
+          ],
+          "yaw_route_deg": -88.313,
+          "slope_down_inward_deg": 18.777,
+          "crossing_shift_enu_m": [
+            -3.672,
+            0.121,
+            2.076
+          ],
+          "stripe_pixel_rms": 1.229,
+          "wireframe_pixel_rms": 2.5
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 580,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            15.707,
+            -4.491
+          ],
+          "yaw_route_deg": -88.533,
+          "slope_down_inward_deg": 19.214,
+          "crossing_shift_enu_m": [
+            -3.254,
+            0.121,
+            0.785
+          ],
+          "stripe_pixel_rms": 1.096,
+          "wireframe_pixel_rms": 2.129
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": 489.76,
+          "stripe_fit": "screen",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.552,
+            -6.998
+          ],
+          "yaw_route_deg": -88.061,
+          "slope_down_inward_deg": 17.96,
+          "crossing_shift_enu_m": [
+            -4.098,
+            0.12,
+            3.292
+          ],
+          "stripe_pixel_rms": 1.37,
+          "wireframe_pixel_rms": 3.176
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "planes",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.648,
+            -6.383
+          ],
+          "yaw_route_deg": -88.564,
+          "slope_down_inward_deg": 15.152,
+          "crossing_shift_enu_m": [
+            -4.195,
+            0.12,
+            2.677
+          ],
+          "stripe_pixel_rms": 1.222,
+          "wireframe_pixel_rms": 1.485
+        },
+        {
+          "principal_shift_px": [
+            0,
+            0
+          ],
+          "shared_focal_px": null,
+          "stripe_fit": "survey_slope_and_heading",
+          "crossing_model_xyz_m": [
+            -107.5,
+            16.799,
+            -7.088
+          ],
+          "yaw_route_deg": -89.937,
+          "slope_down_inward_deg": 21.667,
+          "crossing_shift_enu_m": [
+            -4.345,
+            0.12,
+            3.382
+          ],
+          "stripe_pixel_rms": 1.226,
+          "wireframe_pixel_rms": 1.485
+        }
+      ],
+      "jitter_p10_p90_36_solutions": {
+        "model_crossing_y": [
+          15.741,
+          17.853
+        ],
+        "model_crossing_z": [
+          -9.956,
+          -2.894
+        ],
+        "route_yaw_deg": [
+          -97.149,
+          -80.047
+        ],
+        "shift_e": [
+          -5.399,
+          -3.287
+        ],
+        "shift_n": [
+          0.119,
+          0.121
+        ],
+        "shift_u": [
+          -0.812,
+          6.25
+        ],
+        "zed_e": [
+          11.24,
+          13.352
+        ],
+        "zed_n": [
+          0.727,
+          0.73
+        ],
+        "zed_radius": [
+          11.263,
+          13.372
+        ]
+      },
+      "orientation_sweep_keeping_survey_crossing_fixed": [
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -97.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -19.209,
+            3.497,
+            3.577
+          ],
+          "horizontal_translation_m": 19.525,
+          "translation_azimuth_deg_from_north": 280.32,
+          "central_zed_roof_e_n_u_m": [
+            -2.647,
+            1.783,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 3.192,
+          "central_zed_azimuth_deg_from_north": 303.97,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              -0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              2.61,
+              3.8,
+              1.34
+            ],
+            "black_block": [
+              -20.27,
+              1.49,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -5.116,
+            81.7,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -13.872,
+            3.842,
+            5.14
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -93.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -11.868,
+            1.55,
+            3.577
+          ],
+          "horizontal_translation_m": 11.969,
+          "translation_azimuth_deg_from_north": 277.44,
+          "central_zed_roof_e_n_u_m": [
+            4.773,
+            0.996,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 4.876,
+          "central_zed_azimuth_deg_from_north": 78.21,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              1.68,
+              3.95,
+              1.34
+            ],
+            "black_block": [
+              -12.9,
+              0.05,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -3.264,
+            80.546,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.107,
+            2.865,
+            5.14
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -91.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -8.151,
+            0.77,
+            3.577
+          ],
+          "horizontal_translation_m": 8.187,
+          "translation_azimuth_deg_from_north": 275.4,
+          "central_zed_roof_e_n_u_m": [
+            8.5,
+            0.797,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 8.537,
+          "central_zed_azimuth_deg_from_north": 84.64,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              1.22,
+              4.0,
+              1.34
+            ],
+            "black_block": [
+              -9.18,
+              -0.48,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -2.309,
+            80.018,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.198,
+            2.371,
+            5.14
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -89.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -4.409,
+            0.12,
+            3.577
+          ],
+          "horizontal_translation_m": 4.41,
+          "translation_azimuth_deg_from_north": 271.56,
+          "central_zed_roof_e_n_u_m": [
+            12.231,
+            0.729,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 12.252,
+          "central_zed_azimuth_deg_from_north": 86.59,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.75,
+              4.03,
+              1.34
+            ],
+            "black_block": [
+              -5.44,
+              -0.88,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -1.336,
+            79.524,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.272,
+            1.874,
+            5.14
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -87.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            -0.646,
+            -0.399,
+            3.577
+          ],
+          "horizontal_translation_m": 0.759,
+          "translation_azimuth_deg_from_north": 238.32,
+          "central_zed_roof_e_n_u_m": [
+            15.962,
+            0.79,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 15.981,
+          "central_zed_azimuth_deg_from_north": 87.17,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              0.29,
+              4.05,
+              1.34
+            ],
+            "black_block": [
+              -1.7,
+              -1.14,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            -0.347,
+            79.064,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.329,
+            1.375,
+            5.14
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -85.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            3.132,
+            -0.786,
+            3.577
+          ],
+          "horizontal_translation_m": 3.229,
+          "translation_azimuth_deg_from_north": 104.08,
+          "central_zed_roof_e_n_u_m": [
+            19.689,
+            0.982,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 19.713,
+          "central_zed_azimuth_deg_from_north": 87.15,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              -0.18,
+              4.05,
+              1.34
+            ],
+            "black_block": [
+              2.06,
+              -1.28,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            0.658,
+            78.638,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.368,
+            0.874,
+            5.14
+          ]
+        },
+        {
+          "case": "yaw_about_north_crossing",
+          "model_yaw_deg": -81.9367,
+          "pre_reflect_model_y": false,
+          "translation_e_n_u_m": [
+            10.718,
+            -1.164,
+            3.577
+          ],
+          "horizontal_translation_m": 10.781,
+          "translation_azimuth_deg_from_north": 96.2,
+          "central_zed_roof_e_n_u_m": [
+            27.111,
+            1.755,
+            49.497
+          ],
+          "central_zed_radius_from_pyramid_center_m": 27.168,
+          "central_zed_azimuth_deg_from_north": 86.3,
+          "landmark_residuals_model_minus_survey_e_n_u_m": {
+            "crossing": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mouth": [
+              -1.11,
+              4.0,
+              1.34
+            ],
+            "black_block": [
+              9.57,
+              -1.16,
+              4.04
+            ]
+          },
+          "compared_spur_tip_e_n_u_m": [
+            2.71,
+            77.895,
+            -8.073
+          ],
+          "spur_root_to_tip_e_n_u_m": [
+            -14.394,
+            -0.13,
+            5.14
+          ]
+        }
+      ]
+    }
+  }
+}

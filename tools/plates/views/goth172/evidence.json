@@ -1,0 +1,214 @@
+{
+  "verified_at_utc": "2026-12-14",
+  "conclusion": "Two original published display PNGs recovered; both recur in the presentation footage. No reviewed display gives a calibrated metric depth or view orientation for the depicted radar features.",
+  "HarmonicSAR": {
+    "author_case": "https://www.harmonicsar.com/San_Gottardo.html",
+    "earliest_checked_html_capture": "https://web.archive.org/web/20231211020422id_/https://www.harmonicsar.com/San_Gottardo.html",
+    "CDX_query": "https://web.archive.org/cdx/search/cdx?url=harmonicsar.com%2FHarmonicSAR%2FSan_Gottardo%2F*&matchType=domain&output=json&filter=statuscode%3A200",
+    "image_snapshots": {
+      "first": "2025-03-29",
+      "downloaded": "2025-10-04"
+    },
+    "http_status_live_author_page": 200,
+    "http_status_live_linked_images": [
+      404,
+      404
+    ],
+    "http_status_archived_image_payloads": [
+      200,
+      200
+    ],
+    "archived_images": [
+      {
+        "path_relative_to_giza_working_folder": "goth172/archive-g1.png",
+        "bytes": 2570495,
+        "sha256": "a1763f33d56f3955a587d1016298940cb62f14c0bdc4e8e68e7f7674517c2783",
+        "source": "https://web.archive.org/web/20251004064309id_/https://www.harmonicsar.com/HarmonicSAR/San_Gottardo/San_Gottardo_1.png",
+        "dimensions_px": [
+          2619,
+          1086
+        ],
+        "software_metadata": "gnome-screenshot",
+        "CDX_sha1_base32": "6JVQRJNRTRUXGWEMKC53LZYSUH47WH3I"
+      },
+      {
+        "path_relative_to_giza_working_folder": "goth172/archive-g2.png",
+        "bytes": 1662350,
+        "sha256": "55a60dfae085382f2da8e4b3d631bee3a1312497bdb43bbc5f889b677622c476",
+        "source": "https://web.archive.org/web/20251004064200id_/https://www.harmonicsar.com/HarmonicSAR/San_Gottardo/San_Gottardo_2.png",
+        "dimensions_px": [
+          2620,
+          1089
+        ],
+        "software_metadata": "gnome-screenshot",
+        "CDX_sha1_base32": "JRN2GBZGGCWHJVSMS5VEXBHLCLVEBEUX"
+      }
+    ],
+    "byte_identical_panorama_mirror": {
+      "source": "https://github.com/Enoch72/SVD/blob/f84efbdba95ab7d7dbc6469d7eb52d69ac52b972/images/San_Gottardo.png",
+      "path_relative_to_giza_working_folder": "goth172/mirror-g.png",
+      "bytes": 2570495,
+      "sha256": "a1763f33d56f3955a587d1016298940cb62f14c0bdc4e8e68e7f7674517c2783"
+    },
+    "annotation_fields_in_images": {
+      "metric_axes": false,
+      "orientation_or_heading": false,
+      "measurement_point": false,
+      "depth_readout": false
+    }
+  },
+  "raster_matches": {
+    "method": "Gaussian-smoothed grayscale comparison with independent x and y scale and translation fitted by Powell minimization. A 13 px grid inset by 20 px is sampled in source coordinates; the target is bilinear sampled. Match identities were chosen visually before optimization.",
+    "wrong_raster_controls_full_frame_pearson": [
+      0.240512,
+      0.235405,
+      0.240512
+    ],
+    "frames": [
+      {
+        "path_relative_to_giza_working_folder": "detail/JUdocRQ7NyQ/003054.jpg",
+        "bytes": 430180,
+        "sha256": "1ef01365172de944fa12f2aa0a26d479d2ee80a314654f6d90532b4c1dfa7ca6",
+        "video": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=3054s",
+        "panels_match": "archive-g1.png",
+        "initial_crop_pearson_r": 0.996261,
+        "fitted_grayscale_pearson_r": 0.999722,
+        "fitted_bounds_xywh_px": [
+          251.836,
+          223.865,
+          1415.929,
+          586.722
+        ],
+        "samples": 16119
+      },
+      {
+        "path_relative_to_giza_working_folder": "detail/JUdocRQ7NyQ/003063.jpg",
+        "bytes": 417208,
+        "sha256": "b13e7e2dc46089fbc7a4f5f1bb8ccb5023fea23683a052856d592781ba577d7d",
+        "video": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=3063s",
+        "panels_match": "archive-g2.png",
+        "initial_crop_pearson_r": 0.969588,
+        "fitted_grayscale_pearson_r": 0.999233,
+        "fitted_bounds_xywh_px": [
+          239.89,
+          221.28,
+          1439.858,
+          599.189
+        ],
+        "samples": 16119
+      },
+      {
+        "path_relative_to_giza_working_folder": "detail/oXF4Y6q8bX0/003488.jpg",
+        "bytes": 243047,
+        "sha256": "f871247f991caced59ff5b5edf48edad0f54a4a5e612b15b3a9b8c884308a795",
+        "video": "https://www.youtube.com/watch?v=oXF4Y6q8bX0&t=3488s",
+        "panels_match": "archive-g1.png",
+        "initial_crop_pearson_r": 0.990914,
+        "fitted_grayscale_pearson_r": 0.99185,
+        "fitted_bounds_xywh_px": [
+          -0.233,
+          94.732,
+          1280.013,
+          529.957
+        ],
+        "samples": 16119
+      }
+    ]
+  },
+  "other_presentation_evidence": {
+    "Rome_caption": "Profondità massima 2450m (maximum depth 2,450 m); no metric raster axes, datum, or measurement point.",
+    "Spoleto_reference_profile": {
+      "source": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=3050s",
+      "registration_tie_to_radar_raster_visible": false
+    },
+    "Malta": {
+      "public_video_mirror": "https://old.bitchute.com/video/qTLbRqFIWNQ/",
+      "primary_video": "https://www.youtube.com/watch?v=qTLbRqFIWNQ&t=1795s",
+      "public_video_probe": {
+        "status": 200,
+        "media_type": "video/mp4",
+        "duration_seconds": 5448.176067,
+        "dimensions_px": [
+          640,
+          360
+        ],
+        "size_bytes": 336615505,
+        "codecs": [
+          "h264",
+          "aac"
+        ]
+      },
+      "frames": [
+        {
+          "approx_time_s": 1795,
+          "observation": "Separate engineering reference profile, rather than a radar image.",
+          "frame": {
+            "path_relative_to_giza_working_folder": "goth172/malta-1795.jpg",
+            "bytes": 42820,
+            "sha256": "e3b99ae8636ef656249a491eb9760b571a3a24b9ec526236bcf4401253e1d5dc"
+          }
+        },
+        {
+          "approx_time_s": 1802,
+          "observation": "Same panorama, seen on stage in projection.",
+          "frame": {
+            "path_relative_to_giza_working_folder": "goth172/malta-1802.jpg",
+            "bytes": 38371,
+            "sha256": "98acce9e79a3539d8800df1bdcd48df04197c6f01799b73c25c59c468436f688"
+          }
+        },
+        {
+          "approx_time_s": 1811,
+          "observation": "Yellow ellipse and arrows over displayed detail of the panorama. No calibration or depth readout visible.",
+          "frame": {
+            "path_relative_to_giza_working_folder": "goth172/malta-1811.jpg",
+            "bytes": 26234,
+            "sha256": "1e21abec6bac21aab38c371dba2a3f6ed06847c6525df9c6bb08fb1349a2b928"
+          }
+        },
+        {
+          "approx_time_s": 1817,
+          "observation": "Same color detail image, seen on stage in projection.",
+          "frame": {
+            "path_relative_to_giza_working_folder": "goth172/malta-seq-14.jpg",
+            "bytes": 20059,
+            "sha256": "97a40e950478c1cc27b8c3a8bff4a87c96192d47aacedc017fea866763b54b85"
+          }
+        }
+      ],
+      "audio": {
+        "public_source": "https://old.bitchute.com/video/qTLbRqFIWNQ/",
+        "window_seconds": [
+          1795,
+          1823
+        ],
+        "reading": "Biondi says they detected pieces of the known railway tunnel and refers to features on screen. No numerical depth is heard in this excerpt.",
+        "sha256_of_extracted_wav": "76a00661a930c2a17835d3b6ae71cbbdbad5140e2d156704e8558f349bf9a9a3",
+        "transcription": "Whisper English, treated as an aid to review"
+      }
+    },
+    "public_followup_rough_2_km_estimate": "https://uap.ab7.ai/corpus/NvQXmtcwHA8/"
+  },
+  "other_surfaces": {
+    "LinkedIn_author": {
+      "url": "https://it.linkedin.com/in/filippo-biondi-ph-d-52254b40",
+      "scope": "public indexed posts and author's public profile",
+      "outcome": "Two positive Carlin control posts and no standalone Gotthard media return."
+    },
+    "third_party_redesign": {
+      "portfolio": "https://tinystudio.ro/en/portofoliu/harmonicsar",
+      "route": "https://filippo-biondi.lovable.app/gotthard",
+      "public_code": "https://filippo-biondi.lovable.app/assets/Gotthard-rzLY1CuI.js",
+      "outcome": "Image coming soon placeholders, decorative hero, general project overburden text detached from the claimed radar figures.",
+      "hero": {
+        "path_relative_to_giza_working_folder": "goth172/redesign-hero.webp",
+        "bytes": 240940,
+        "sha256": "01ac728d022337e83ac7ab4946d14321632ecd5acccd43f1e4a2ccca1155fdc5"
+      }
+    },
+    "Agarthex": {
+      "url": "https://www.agarthex.io/about",
+      "outcome": "Mentions Gotthard demonstration without a Gotthard depth readout. Its 1.4 km depth refers to Gran Sasso."
+    }
+  }
+}

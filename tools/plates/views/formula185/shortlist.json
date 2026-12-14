@@ -1,0 +1,648 @@
+{
+  "scope": {
+    "as_of_utc": "2026-12-14",
+    "readings_screened": 1620,
+    "representative_listening_intervals": 192,
+    "method": "Keyword screen of cached transcript blocks. Exact useful cues were checked against nearby turns, earlier research notes, alternate uploads and selected low-resolution static previews. Text is a lead unless independently checked.",
+    "language_limits": "The search patterns covered English, Italian, Spanish, French, German and Russian. The cache also contains other languages and many tracks without an original-language tag. This was not a full listen of each recording.",
+    "request_fields_without_a_new_verified_value": [
+      "metric z of a registered target",
+      "scene-specific pulse repetition frequency",
+      "scene-specific acquisition baseline",
+      "depth spectral bin spacing or map",
+      "independently measured control depth residual",
+      "new unambiguous subaperture count for a named scene"
+    ]
+  },
+  "passages": [
+    {
+      "id": "spotlight_window",
+      "priority": "high",
+      "status": "caption lead with visual speaker check",
+      "speaker": "Filippo Biondi",
+      "source": {
+        "video_id": "kIZw3wasi8M",
+        "start_s": 1824,
+        "end_s": 1907,
+        "url": "https://www.youtube.com/watch?v=kIZw3wasi8M&t=1824s",
+        "title": "Giza Pyramid Scans Explained | Dr. Filippo Biondi & Dr. Armando Mei – Ancient Technology Podcast",
+        "channel": "Károly Póka",
+        "upload_date": "20251020",
+        "caption_track": "en-orig",
+        "caption_origin": "archive",
+        "caption_digest": "0ddb35491c796fee8acf739386ed406a2a334391aabffda0805f0cdeb043b024"
+      },
+      "finding_to_check": "He gives 12 to 15 s for Spotlight integration, divides by four, then describes about 3 s of acoustic delay and says this could reach more than 5 km.",
+      "quantities": {
+        "spotlight_integration_s": [
+          12,
+          15
+        ],
+        "stated_divisor": 4,
+        "implied_delay_s": [
+          3,
+          3.75
+        ],
+        "claimed_depth_lower_bound_km": 5,
+        "cosmic_summit_spotlight_integration_s": [
+          10,
+          15
+        ],
+        "cosmic_summit_listening_s": [
+          5,
+          7
+        ],
+        "cosmic_summit_limit_km": [
+          4,
+          5
+        ],
+        "conditional_two_way_speed_for_5km_at_quarter_window_km_per_s": [
+          2.667,
+          3.333
+        ],
+        "conditional_two_way_speed_for_cosmic_summit_bounds_km_per_s": [
+          1.143,
+          2
+        ]
+      },
+      "cross_checks": "The key cues start at 1881.6, 1887.68, 1892.0 and 1904.8 s. The preview shows the guest speaking. It has no numerical slide. Cosmic Summit gives 5 to 7 s of acoustic listening time from a 10 to 15 s acquisition and a 4 to 5 km limit.",
+      "why_it_matters": "The quarter rule gives 3.00 to 3.75 s, which does not overlap 5 to 7 s. The terms may refer to different processing quantities. The speakers do not link either rule to a named scene or specify whether delay is one-way or round-trip.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "Existing late October podcast review starts its delay-model discussion at 1935 s. The June Cosmic Summit timing is already in representative listening.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "KgB7j9YVF74",
+          "start_s": 1448,
+          "end_s": 1535,
+          "url": "https://www.youtube.com/watch?v=KgB7j9YVF74&t=1448s",
+          "title": "DR FILIPPO BIONDI & ARMANDO MEL, of THE KHAPRE PROJECT- Live Press Conference at the Cosmic Summit!",
+          "channel": "Nikkiana Jones",
+          "upload_date": "20250625",
+          "caption_track": "en-orig",
+          "caption_origin": "player",
+          "caption_digest": "f7704c048f67e3c8f688fd6830775deb1237c3ba67bda2c1a30217808d091ca9"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 1820,
+          "preview_seconds": 1822.931,
+          "sheet": 7,
+          "tile": 8
+        },
+        {
+          "requested_seconds": 1845,
+          "preview_seconds": 1842.854,
+          "sheet": 7,
+          "tile": 10
+        },
+        {
+          "requested_seconds": 1875,
+          "preview_seconds": 1872.738,
+          "sheet": 7,
+          "tile": 13
+        },
+        {
+          "requested_seconds": 1895,
+          "preview_seconds": 1892.661,
+          "sheet": 7,
+          "tile": 15
+        },
+        {
+          "requested_seconds": 1955,
+          "preview_seconds": 1952.429,
+          "sheet": 7,
+          "tile": 21
+        },
+        {
+          "requested_seconds": 2005,
+          "preview_seconds": 2002.236,
+          "sheet": 8,
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "id": "italian_spotlight_example",
+      "priority": "high",
+      "status": "caption lead with visual speaker check",
+      "speaker": "Filippo Biondi",
+      "source": {
+        "video_id": "9V5y8-mlGos",
+        "start_s": 4680,
+        "end_s": 4774,
+        "url": "https://www.youtube.com/watch?v=9V5y8-mlGos&t=4680s",
+        "title": "INTERVISTA A FILIPPO BIONDI. #expedition_nicoleciccolo",
+        "channel": "@EXPEDITIONNicoleCiccolo",
+        "upload_date": "20260114",
+        "caption_track": "it-orig",
+        "caption_origin": "player",
+        "caption_digest": "89dad3a1ee8ef34c437711cdfa17bb8ae392983e04ef58719309ed176d1e304c"
+      },
+      "finding_to_check": "In response to a speed question, the captions suggest around 2 km/s, with the per-second text truncated. He appears to correct Spotlight integration from 5 to 10 s and says the calculation can exceed 5 km.",
+      "quantities": {
+        "candidate_speed_km_per_s": 2,
+        "candidate_corrected_spotlight_integration_s": 10,
+        "claimed_depth_lower_bound_km": 5
+      },
+      "cross_checks": "A four-tile preview shows the interview and chat overlay. It contains no equation. Compare the separate October quarter rule and June listening-window estimate.",
+      "why_it_matters": "The speed example is the closest numerical input in this search. Confirm the spoken unit and distinguish full integration from effective acoustic delay. The passage names no velocity profile or measured lag.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "Representative listening on this video covers the prior 4380-4445 s photon-to-phonon exchange.",
+      "alternate_uploads_or_related_recordings": [],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 4685,
+          "preview_seconds": 4683.704,
+          "sheet": 18,
+          "tile": 20
+        },
+        {
+          "requested_seconds": 4705,
+          "preview_seconds": 4703.635,
+          "sheet": 18,
+          "tile": 22
+        },
+        {
+          "requested_seconds": 4735,
+          "preview_seconds": 4733.531,
+          "sheet": 19,
+          "tile": 0
+        },
+        {
+          "requested_seconds": 4755,
+          "preview_seconds": 4753.462,
+          "sheet": 19,
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "id": "sphinx_geology_model",
+      "priority": "high",
+      "status": "matched caption tracks and static preview",
+      "speaker": "Filippo Biondi with Billy Carson",
+      "source": {
+        "video_id": "sJQxMYPUAyU",
+        "start_s": 1342,
+        "end_s": 1430,
+        "url": "https://www.youtube.com/watch?v=sJQxMYPUAyU&t=1342s",
+        "title": "Secrets Beneath Giza and the Lost Sphinx - Filipo Biondi - Billy Carson",
+        "channel": "4biddenknowledge Podcast Network ",
+        "upload_date": "20260328",
+        "caption_track": "en-orig",
+        "caption_origin": "player",
+        "caption_digest": "b2e0fc9ce0b25eb2cfc5dd41d7a49d0229bac2b6778564583751576ee607af83"
+      },
+      "finding_to_check": "Biondi calls for a specific geology model to estimate exact Sphinx depth. He describes his current conversion as approximate and based on constant density. Carson supplies the about-one-mile prompt.",
+      "quantities": {
+        "host_distance_prompt_miles": 1
+      },
+      "cross_checks": "The earlier network upload and later official-channel upload both run 2,987 s. Normalized word sequences from 1342 to 1429 s have a 0.962 similarity ratio. The sampled official upload shows multiple panels and no legible velocity model.",
+      "why_it_matters": "It makes the geology assumption explicit and keeps the host’s distance suggestion separate from an independent meter reading.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "No matching window found in the representative listening list or note search by either video ID.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "FosVZnPqqa8",
+          "start_s": 1342,
+          "end_s": 1430,
+          "url": "https://www.youtube.com/watch?v=FosVZnPqqa8&t=1342s",
+          "title": "Secrets Beneath Giza and the Lost Sphinx - Fillipo Biondi - Billy Carson",
+          "channel": "Billy Carson Official",
+          "upload_date": "20260329",
+          "caption_track": "en-orig",
+          "caption_origin": "player",
+          "caption_digest": "3eb2d279ead10efd20c8513696a1e0e21918a6fa7de01d11765cefa71f8e70cd"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 1350,
+          "preview_seconds": 1354.107,
+          "sheet": 5,
+          "tile": 11
+        },
+        {
+          "requested_seconds": 1370,
+          "preview_seconds": 1374.02,
+          "sheet": 5,
+          "tile": 13
+        },
+        {
+          "requested_seconds": 1400,
+          "preview_seconds": 1403.89,
+          "sheet": 5,
+          "tile": 16
+        },
+        {
+          "requested_seconds": 1420,
+          "preview_seconds": 1423.803,
+          "sheet": 5,
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "id": "osiris_possible_bottom",
+      "priority": "high",
+      "status": "matched caption tracks and static preview",
+      "speaker": "Filippo Biondi in the Gaia panel",
+      "source": {
+        "video_id": "uEbZ-Yt4fpQ",
+        "start_s": 2880,
+        "end_s": 3011,
+        "url": "https://www.youtube.com/watch?v=uEbZ-Yt4fpQ&t=2880s",
+        "title": "Hidden Chambers Under Giza: Radar Finds & Myths",
+        "channel": "Gaia",
+        "upload_date": "20250509",
+        "caption_track": "ui",
+        "caption_origin": "displayed transcript",
+        "caption_digest": "ea32ba3680b183680149d5cf7342da6aa17cc356f59ad9853fa9ae621e43d830"
+      },
+      "finding_to_check": "The discussion asks how far Osiris might continue. Biondi says a possible sarcophagus at the bottom of his scan could be 200 m down and describes converting a measured delay using material-dependent propagation.",
+      "quantities": {
+        "proposed_image_target_depth_m": 200
+      },
+      "cross_checks": "The May 9 Gaia upload predates the May 15 mirror. Normalized sequences in the two question-and-answer windows compare at 0.911. The sampled mirror shows an overhead Giza map through the estimate.",
+      "why_it_matters": "The passage supplies a proposed image target, with no horizon tie or measured error for the excavated Osiris levels. The target has to be paired to independent coordinates before it can test depth accuracy.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "No matching window found in the representative listening list or note search by either video ID.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "oBfenaiMRA8",
+          "start_s": 2881,
+          "end_s": 3009,
+          "url": "https://www.youtube.com/watch?v=oBfenaiMRA8&t=2881s",
+          "title": "Revelations Beneath Khafre's Pyramid FULL UPDATE | Gaia Panel | Ancient Civilizations",
+          "channel": "MegalithomaniaUK",
+          "upload_date": "20250515",
+          "caption_track": "en-orig",
+          "caption_origin": "player",
+          "caption_digest": "af1666f1e4a4818ff69e01a4f4d960e43bbcc84373d5a3c7e3fa3fec2dd3fb47"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 2870,
+          "preview_seconds": 2870.163,
+          "sheet": 11,
+          "tile": 13
+        },
+        {
+          "requested_seconds": 2900,
+          "preview_seconds": 2900.061,
+          "sheet": 11,
+          "tile": 16
+        },
+        {
+          "requested_seconds": 2920,
+          "preview_seconds": 2919.992,
+          "sheet": 11,
+          "tile": 18
+        },
+        {
+          "requested_seconds": 2960,
+          "preview_seconds": 2959.856,
+          "sheet": 11,
+          "tile": 22
+        },
+        {
+          "requested_seconds": 2990,
+          "preview_seconds": 2989.753,
+          "sheet": 12,
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "id": "shaft_field_measurements",
+      "priority": "medium",
+      "status": "caption lead with separate firsthand recap",
+      "speaker": "Filippo Biondi",
+      "source": {
+        "video_id": "88GaF7rw-VA",
+        "start_s": 1010,
+        "end_s": 1077,
+        "url": "https://www.youtube.com/watch?v=88GaF7rw-VA&t=1010s",
+        "title": "LIVE DAL CAIRO con il Khafre Project. #expedition_nicoleciccolo",
+        "channel": "@EXPEDITIONNicoleCiccolo",
+        "upload_date": "20251016",
+        "caption_track": "it-orig",
+        "caption_origin": "player",
+        "caption_digest": "29e1c9e9e796cd0456e7d1d7f94882d2437441b407a18cee4c466032ace8db3c"
+      },
+      "finding_to_check": "He describes distances from shaft openings to debris. A laser ran up to its 50 m range limit on one shaft. A stone and stopwatch gave estimated distances of 33 to 34 m on other shafts.",
+      "quantities": {
+        "laser_range_limit_m": 50,
+        "other_reported_shaft_depths_to_debris_m": [
+          33,
+          34
+        ]
+      },
+      "cross_checks": "The later January interview says the team estimated distances to the start of the fill at 30 to 50 m. It supplies no shaft identifiers. Preview samples from the October broadcast show the panel.",
+      "why_it_matters": "A reading at the laser limit cannot fix the bottom. Stopwatch measurements also need the raw times, sound-travel correction and surveyed shaft identifiers to compare against SAR picks.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "No matching window found in the representative listening list or note search by the October video ID.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "9V5y8-mlGos",
+          "start_s": 1080,
+          "end_s": 1097,
+          "url": "https://www.youtube.com/watch?v=9V5y8-mlGos&t=1080s",
+          "title": "INTERVISTA A FILIPPO BIONDI. #expedition_nicoleciccolo",
+          "channel": "@EXPEDITIONNicoleCiccolo",
+          "upload_date": "20260114",
+          "caption_track": "it-orig",
+          "caption_origin": "player",
+          "caption_digest": "89dad3a1ee8ef34c437711cdfa17bb8ae392983e04ef58719309ed176d1e304c"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 1025,
+          "preview_seconds": 1027.567,
+          "sheet": 4,
+          "tile": 3
+        },
+        {
+          "requested_seconds": 1050,
+          "preview_seconds": 1047.52,
+          "sheet": 4,
+          "tile": 5
+        },
+        {
+          "requested_seconds": 1065,
+          "preview_seconds": 1067.472,
+          "sheet": 4,
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "id": "capella_three_bands",
+      "priority": "medium",
+      "status": "matched caption passages and radar-image preview",
+      "speaker": "Filippo Biondi",
+      "source": {
+        "video_id": "6PrqAi9Yf7M",
+        "start_s": 3362,
+        "end_s": 3425,
+        "url": "https://www.youtube.com/watch?v=6PrqAi9Yf7M&t=3362s",
+        "title": "LA PIANA DI GIZA. Conferenza: Firenze 27/06. A.Mei, F. Biondi, C.Malanga. #expedition_nicoleciccolo",
+        "channel": "@EXPEDITIONNicoleCiccolo",
+        "upload_date": "20250714",
+        "caption_track": "it-orig",
+        "caption_origin": "player",
+        "caption_digest": "7e3e5c8a145d1c7e041c2610cf4653f11bbc4f81b5411c4ccdb250b472906921"
+      },
+      "finding_to_check": "He identifies a three-pyramid image as Capella and says it combines three Doppler bands into RGB.",
+      "quantities": {
+        "displayed_doppler_bands": 3
+      },
+      "cross_checks": "A later edit of the Florence event preserves the same description. At 3455, 3485 and 3505 s the preview shows the projected color aerial image and its close view.",
+      "why_it_matters": "It identifies one shown product and the number of display channels. The passage gives no band edges, bins, PRF or scene identification.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "No matching window found in the representative listening list or note search by these IDs.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "5mQuVpdAM60",
+          "start_s": 3454,
+          "end_s": 3515,
+          "url": "https://www.youtube.com/watch?v=5mQuVpdAM60&t=3454s",
+          "title": "\"La piana di Giza e la porta verso Amenti\" Corrado Malanga, Filippo Biondi e Armando Mei 27/06/2025",
+          "channel": "The world of semira kool",
+          "upload_date": "20261126",
+          "caption_track": "it-orig",
+          "caption_origin": "player",
+          "caption_digest": "f87799f4ad3a4a4a48acb65fece389aab032e460671467fbf346ddee9c409894"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 3455,
+          "preview_seconds": 3455.042,
+          "sheet": 13,
+          "tile": 21
+        },
+        {
+          "requested_seconds": 3485,
+          "preview_seconds": 3484.999,
+          "sheet": 13,
+          "tile": 24
+        },
+        {
+          "requested_seconds": 3505,
+          "preview_seconds": 3504.97,
+          "sheet": 14,
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "id": "rgb_vibration_orientations",
+      "priority": "medium",
+      "status": "caption lead with static tomogram preview",
+      "speaker": "Filippo Biondi",
+      "source": {
+        "video_id": "ZTB7_SFHsGg",
+        "start_s": 2286,
+        "end_s": 2352,
+        "url": "https://www.youtube.com/watch?v=ZTB7_SFHsGg&t=2286s",
+        "title": "Dr Filippo Biondi, Armando Mei & Trevor Grassi | Khafre Project Interview | Megalithomania",
+        "channel": "MegalithomaniaUK",
+        "upload_date": "20260125",
+        "caption_track": "en-orig",
+        "caption_origin": "archive",
+        "caption_digest": "53f6ce70b1e5732b29a2f0618aae8bfa249ac5bc4c55b5b37f95b56763f683cb"
+      },
+      "finding_to_check": "Biondi describes three tomograms associated with horizontal, 90-degree and oblique vibrations. He says they were combined as an RGB display and uses the Pauli analogy.",
+      "quantities": {
+        "stated_display_orientations": 3,
+        "one_described_orientation_degrees": 90
+      },
+      "cross_checks": "The local preview shows Biondi pointing to an on-screen display and later shows three colored sections. A prior discussion with Seyfzadeh describes a proposed three-orientation extension.",
+      "why_it_matters": "Shows why three color channels alone do not specify whether a figure encodes Doppler bands or proposed motion orientations. The orientation basis and geometry are needed to check the tomogram.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "Previous notes cite this interview for interior claims, separate from these timings. The Seyfzadeh discussion is covered by representative listening.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "SjJTRVgr9Mw",
+          "start_s": 3625,
+          "end_s": 3747,
+          "url": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=3625s",
+          "title": "THE BIONDI VALIDATION: Manu Seyfzadeh's independent verification of scan method and results at Giza",
+          "channel": "Trevor Grassi",
+          "upload_date": "20261111",
+          "caption_track": "en-orig",
+          "caption_origin": "archive",
+          "caption_digest": "be18e3aa4a264a95877f3f0ad16110c5b1e03a4585e492fc1325fe476b8e19b4"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 2285,
+          "preview_seconds": 2283.061,
+          "sheet": 9,
+          "tile": 4
+        },
+        {
+          "requested_seconds": 2305,
+          "preview_seconds": 2303.0,
+          "sheet": 9,
+          "tile": 6
+        },
+        {
+          "requested_seconds": 2335,
+          "preview_seconds": 2332.909,
+          "sheet": 9,
+          "tile": 9
+        },
+        {
+          "requested_seconds": 2425,
+          "preview_seconds": 2422.636,
+          "sheet": 9,
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "id": "carlin_different_acquisitions",
+      "priority": "medium",
+      "status": "matched event caption passages and static preview",
+      "speaker": "Filippo Biondi",
+      "source": {
+        "video_id": "6PrqAi9Yf7M",
+        "start_s": 4334,
+        "end_s": 4367,
+        "url": "https://www.youtube.com/watch?v=6PrqAi9Yf7M&t=4334s",
+        "title": "LA PIANA DI GIZA. Conferenza: Firenze 27/06. A.Mei, F. Biondi, C.Malanga. #expedition_nicoleciccolo",
+        "channel": "@EXPEDITIONNicoleCiccolo",
+        "upload_date": "20250714",
+        "caption_track": "it-orig",
+        "caption_origin": "player",
+        "caption_digest": "7e3e5c8a145d1c7e041c2610cf4653f11bbc4f81b5411c4ccdb250b472906921"
+      },
+      "finding_to_check": "He points to two radar images acquired with different geometries. One derived view is described as noisier and the other as showing the railroad better.",
+      "quantities": {
+        "reported_acquisition_geometries": 2
+      },
+      "cross_checks": "Another Florence edit repeats the same geometry and noise comparison. Its preview shows a rail or terrain slide, with no legible angles or depth axes. The public Carlin plate identifies a named location but does not anchor a bore.",
+      "why_it_matters": "A candidate control needs both acquisition geometries and a predeclared scoring rule. The comparison supplies no bore ID, predicted center, measured center or error.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "Existing Carlin history checks other uploads, public author images and independent terrain. This Florence passage adds a within-talk acquisition comparison.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "5mQuVpdAM60",
+          "start_s": 4422,
+          "end_s": 4453,
+          "url": "https://www.youtube.com/watch?v=5mQuVpdAM60&t=4422s",
+          "title": "\"La piana di Giza e la porta verso Amenti\" Corrado Malanga, Filippo Biondi e Armando Mei 27/06/2025",
+          "channel": "The world of semira kool",
+          "upload_date": "20261126",
+          "caption_track": "it-orig",
+          "caption_origin": "player",
+          "caption_digest": "f87799f4ad3a4a4a48acb65fece389aab032e460671467fbf346ddee9c409894"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 4420,
+          "preview_seconds": 4423.652,
+          "sheet": 17,
+          "tile": 18
+        },
+        {
+          "requested_seconds": 4440,
+          "preview_seconds": 4443.623,
+          "sheet": 17,
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "id": "cairo_delay_density",
+      "priority": "corroboration",
+      "status": "displayed transcript and visual speaker check",
+      "speaker": "Filippo Biondi",
+      "source": {
+        "video_id": "w0iwJKcc188",
+        "start_s": 551,
+        "end_s": 693,
+        "url": "https://www.youtube.com/watch?v=w0iwJKcc188&t=551s",
+        "title": "In diretta dal Cairo con Filippo Biondi, Armando Mei e Victor Nunzi",
+        "channel": "TVCITY Oltre la storia",
+        "upload_date": "20250503",
+        "caption_track": "ui",
+        "caption_origin": "displayed transcript",
+        "caption_digest": "7063f38b49cc13c3920a25e7b45d7893af1d6ff15ae4c46437eb999ad28fb4b5"
+      },
+      "finding_to_check": "Asked for a measurement standard, he refers to about 10 s of observation and a delay inferred by counting pixels. He invokes an average material density and proposes coring to determine it.",
+      "quantities": {
+        "speaker_reported_observation_time_s": 10
+      },
+      "cross_checks": "The displayed caption at 673 s literally says to multiply delay by density. That cannot produce metres. The video samples show the labeled speaker, with no written equation. The next exchange about Gran Sasso was already studied.",
+      "why_it_matters": "Separates a timing-based ruler from a physical calibration. A measured propagation speed, time per depth pixel and one-way or two-way convention are required to test it.",
+      "representative_listening_overlaps": [],
+      "earlier_review_disposition": "The nearby Gran Sasso control claim is covered in prior notes. Parent review is handling the audio window.",
+      "alternate_uploads_or_related_recordings": [
+        {
+          "video_id": "w0iwJKcc188",
+          "start_s": 699,
+          "end_s": 792,
+          "url": "https://www.youtube.com/watch?v=w0iwJKcc188&t=699s",
+          "title": "In diretta dal Cairo con Filippo Biondi, Armando Mei e Victor Nunzi",
+          "channel": "TVCITY Oltre la storia",
+          "upload_date": "20250503",
+          "caption_track": "ui",
+          "caption_origin": "displayed transcript",
+          "caption_digest": "7063f38b49cc13c3920a25e7b45d7893af1d6ff15ae4c46437eb999ad28fb4b5"
+        }
+      ],
+      "inspected_static_previews": [
+        {
+          "requested_seconds": 560,
+          "preview_seconds": 556.5,
+          "sheet": 2,
+          "tile": 6
+        },
+        {
+          "requested_seconds": 580,
+          "preview_seconds": 576.375,
+          "sheet": 2,
+          "tile": 8
+        },
+        {
+          "requested_seconds": 610,
+          "preview_seconds": 606.188,
+          "sheet": 2,
+          "tile": 11
+        },
+        {
+          "requested_seconds": 655,
+          "preview_seconds": 655.875,
+          "sheet": 2,
+          "tile": 16
+        },
+        {
+          "requested_seconds": 675,
+          "preview_seconds": 675.75,
+          "sheet": 2,
+          "tile": 18
+        },
+        {
+          "requested_seconds": 715,
+          "preview_seconds": 715.5,
+          "sheet": 2,
+          "tile": 22
+        },
+        {
+          "requested_seconds": 745,
+          "preview_seconds": 745.312,
+          "sheet": 3,
+          "tile": 0
+        }
+      ]
+    }
+  ]
+}

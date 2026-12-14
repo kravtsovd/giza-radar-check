@@ -1,0 +1,58 @@
+{
+  "inputs": {
+    "march": "kviews/x8QMW2i-iSA-4920.png",
+    "october": "khafre_multiview/JUdocRQ7NyQ_3790.000.png"
+  },
+  "convention": "PNG pixels from the top left. The October source PNG is rendered at 1920 by 1080 and the March source at 1280 by 720.",
+  "model_pairs": [
+    ["apex white ball", [408.5,236.5], [1260.5,45.5]],
+    ["11 circle centre", [312.0,272.5], [1159.5,84.0]],
+    ["10 circle centre", [411.5,265.0], [1263.5,75.5]],
+    ["right 9 circle centre", [478.5,284.5], [1334.0,96.5]],
+    ["6 circle centre", [278.3,357.0], [1125.5,173.5]],
+    ["5 circle centre", [529.5,386.5], [1387.5,205.5]],
+    ["12 circle centre", [435.5,367.0], [1288.5,183.5]],
+    ["22 circle centre left yellow box", [352.5,627.5], [1202.5,461.5]],
+    ["21 circle centre right yellow box", [482.5,619.5], [1338.5,453.5]]
+  ],
+  "pixel_pick_accuracy_approx": "1 pixel centre for prominent objects, 2 to 3 pixels where line tips or tick alignment are fuzzy.",
+  "early_model_contours": {
+    "left_box_top_xy": [[286,554], [403,553]],
+    "left_box_bottom_xy": [[292,674], [401,664]],
+    "right_box_top_xy": [[407,553], [525,553]],
+    "right_box_bottom_xy": [[433,661], [526,654]],
+    "blue_plane_intersection_y_near_centre": 498
+  },
+  "october_panels": {
+    "b": {
+      "axis_label": "Height (m)",
+      "tick_number_y": [[0,19.5], [-650,161.5], [-1200,297.5]],
+      "x_axis_title": "Range-azimuth (pixel)",
+      "x_label_number_x": [[200,740],[400,759],[600,776],[800,795],[1000,814],[1200,833],[1400,850],[1600,869],[1800,886]],
+      "tag_tip_xy": {"22": [802,294], "21": [831,296]},
+      "lower_box_y_ranges": [269,312],
+      "note": "Red leader lines point to different lateral patches inside the same white lower rectangle. The left line for 22 ends just above the -1200 printed row, and the right line for 21 is close to that row. The red lines have no obvious arrowhead."
+    },
+    "c": {
+      "plane": "Horizontal polarization",
+      "vertical_axis": "Height (pixel)",
+      "vertical_tick_number_y": [[500,405],[1000,455],[1500,504],[2000,553],[2500,603],[3000,652]],
+      "tag_tip_xy": {"22": [365,639], "21": [388,636]},
+      "box_bounds_xy": [[346,620],[423,660]]
+    },
+    "d": {
+      "plane": "Vertical polarization",
+      "vertical_axis": "Numbered pixels, shared with the c and e panels",
+      "vertical_tick_number_y": [[500,405],[1000,454],[1500,504],[2000,554],[2500,602],[3000,652]],
+      "tag_tip_xy": {"22": [582,643], "21": [608,639]},
+      "box_bounds_xy": [[564,620],[635,661]]
+    },
+    "e": {
+      "plane": "Oblique polarization",
+      "vertical_axis": "Numbered pixels, shared with the c and d panels",
+      "vertical_tick_number_y": [[500,403],[1000,453],[1500,503],[2000,553],[2500,602],[3000,652]],
+      "tag_tip_xy": {"22": [802,636], "21": [839,644]},
+      "box_bounds_xy": [[787,622],[856,661]]
+    }
+  }
+}

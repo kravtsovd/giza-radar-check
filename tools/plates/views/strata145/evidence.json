@@ -1,0 +1,1069 @@
+{
+  "as_of_utc": "2026-12-14",
+  "question": "Can an independent measured velocity versus depth curve calibrate 0-1200 m under Khafre?",
+  "result": "The checked publications do not establish such a curve. At Khafre, a 19.8 m passage-parallel path measures two wave speeds. An exterior test supplies a second shear speed. Nearby P-wave lines constrain shallow structure. A regional model treats the first 2400 m as one layer. Deeper well logs sampled a different interval and area.",
+  "acceptance": "A calibration needs a colocated surveyed depth datum, measured velocity with depth for the relevant wave mode, and a validated relation between the observable and that mode. Spatial transfer needs an independently tested error bound. No conversion from radar, vibration frequency or phase to depth is assumed.",
+  "units": {
+    "Vp": "compressional speed in m/s unless indicated",
+    "Vs": "shear speed in m/s unless indicated",
+    "density": "bulk density in g/cm^3",
+    "position": "latitude north and longitude east in decimal degrees, or UTM easting and northing in metres as indicated",
+    "offset": "horizontal grid distance from the reference point, independent of elevation"
+  },
+  "reference": {
+    "source": "https://echos.beniculturali.unipd.it/places/168",
+    "locator": "University of Padua Echos, Pyramid of Khafre, geographic coordinates",
+    "access": "Public indexed place record",
+    "lat_lon": [
+      29.976111,
+      31.130833
+    ],
+    "utm36n_m": [
+      319663.87,
+      3317608.31
+    ],
+    "assumption": "Treat geographic positions as WGS84 for comparison. A place marker is approximate. The plotted pyramid center estimated independently from Fig. 4 is approximately 19 m away. Neither is a surveyed subsurface target.",
+    "figure4_center_utm36n_m": [
+      319647.5,
+      3317617.5
+    ],
+    "calculation": "Project latitude and longitude to WGS84 UTM zone 36N (EPSG:32636). Use Euclidean grid distance. For a straight line AB use the distance to A + t(B - A), t = clamp(dot(P - A,B - A)/dot(B - A,B - A),0,1). Digits allow recalculation and do not express location accuracy."
+  },
+  "local_acoustics": {
+    "source": "Ain Shams University and SRI International, 1977 field experiments, Applications of Modern Sensing Techniques to Egyptology",
+    "url": "https://www.ldolphin.org/egypt/egypt2/index.html#ivd4",
+    "access": "Public field report and figures read directly",
+    "locator": "Section IV.D.4, Measurements at Giza. Fig. 91 and the paragraphs accompanying Figs. 103-104.",
+    "geometry": "At Khafre itself. The chamber path is under the footprint. The outside test is specified relative to the southeast corner. Neither has surveyed geographic endpoints in this account.",
+    "figures": [
+      {
+        "figure": 91,
+        "url": "https://www.ldolphin.org/egypt/egypt2/fig091.jpg",
+        "sha256": "0a33aec78899d45e6e22e3e7ca49c85b0d891bf5fe70e0e3a12a143cb69e077c"
+      },
+      {
+        "figure": 103,
+        "url": "https://www.ldolphin.org/egypt/egypt2/fig103.jpg",
+        "sha256": "0e7ad67551de127a9785951ff3cc589b432fbccd00f7eed868da812188bbb364"
+      },
+      {
+        "figure": 104,
+        "url": "https://www.ldolphin.org/egypt/egypt2/fig104.jpg",
+        "sha256": "99712fde8725804ba8738a56c8f01da59ead0e339b2b4479e72c479d6e8cedf9"
+      }
+    ],
+    "chamber": {
+      "method": "One-way acoustic arrivals through intact rock nearly parallel to the horizontal passage. A separate two-way check on the same path reportedly agreed within 6%. This is not a bound on other paths.",
+      "path_length_m": 19.8,
+      "figure_arrival_times_ms": [
+        6.6,
+        9.8
+      ],
+      "reported_Vp_m_s": 3000,
+      "reported_Vs_m_s": 2020,
+      "recomputed_m_s": [
+        3000,
+        2020.41
+      ],
+      "vertical_depth_m": null
+    },
+    "southeast_base": {
+      "center_west_of_SE_corner_m": 23,
+      "reported_line_offsets_south_of_base_m": [
+        6,
+        11,
+        15
+      ],
+      "measured_Vs_m_s": 1750,
+      "assumed_Vp_m_s": 3000,
+      "vertical_depth_m": null,
+      "method_limit": "The report identifies a local transverse velocity measurement without giving its ray endpoints or arrival times. The 4000 Hz echo survey included foundation blocks. Fig. 103 locates sounder stations. Fig. 104 plots echoes rather than independent interval velocities. The longitudinal speed here was assumed."
+    },
+    "comparison": {
+      "reported_Vs_gap_m_s": 270,
+      "relative_change_pct_of_lower": 15.43,
+      "minimax_relative_misfit_pct_if_exact": 7.16,
+      "limit": "At face value the two reported shear speeds differ by 270 m/s. Their path lengths, materials and errors are not matched. This comparison cannot isolate geological variation or constrain Vs at depth."
+    },
+    "mode_transfer_test": {
+      "assumption": "Conditional check of the regional transfer-function model's Poisson ratio 0.25. For an isotropic elastic medium this implies Vp/Vs = sqrt(3). No claim that the experiment assumed this ratio.",
+      "sources": [
+        "https://www.sas.rochester.edu/ees/urseismo/download/2582/#page=48",
+        "https://escweb.wr.usgs.gov/share/mooney/SriL.II2.pdf#page=2"
+      ],
+      "locator": "Introduction to Seismology, 2nd ed., chapter 2, Poisson solid discussion. USGS-hosted seismic wave primer, equations 1 and 2. Gharib et al., section 2.1 for the model assumption.",
+      "measured_chamber_ratio": 1.48515,
+      "implied_shear_speed_from_3000_m_s": 1732.05,
+      "difference_from_chamber_shear_pct": -14.25,
+      "limit": "A standard conversion misses the reported same-path shear speed by 14.25%. It cannot substitute for a direct local shear observation. This is not a test of regional velocities at depth or a universal uncertainty."
+    }
+  },
+  "plateau": {
+    "source": "Sharafeldin et al. (2019)",
+    "doi": "https://doi.org/10.5194/gi-8-29-2019",
+    "pdf": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019.pdf",
+    "pdf_sha256": "9d87446ffccb0488b31ec05c7d26c0fce3859d3acb2278cae52a2856a7c94ae4",
+    "access": "Public journal article, PDF, XLSX and original web PNGs read directly.",
+    "map": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f04-web.png",
+    "survey_table": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-t02.xlsx",
+    "survey_table_sha256": "fca8c648bc18aa51e9bfbb4942fc2cb49088a7137e373bac7b4daa1b4166949f",
+    "locators": "pp. 31-35, sections 2.2 and 3.2, Fig. 4, Table 2, Fig. 7 on p. 37 and Fig. 10 on p. 40",
+    "measurement": "2016 shallow P-wave refraction. A 10 kg hammer strikes a metal plate. First arrivals were picked on a 5 m geophone grid. The methods describe 24 channels and five shots per spread. Table 2 lists both four and five shots and nominal lengths of 55 or 120 m.",
+    "interpretation": "SeisImager time-term initialization followed by ray travel-time tomography. Reported speeds are inversion results. Vs and density were not measured by this method.",
+    "regional_layer_summary": [
+      {
+        "order": 1,
+        "Vp_m_s": [
+          500,
+          1000
+        ],
+        "thickness_m": [
+          3,
+          6
+        ],
+        "interpretation": "dry sand and gravel"
+      },
+      {
+        "order": 2,
+        "Vp_m_s": [
+          1200,
+          2500
+        ],
+        "thickness_m": "8 to more than 30",
+        "interpretation": "sandy or marly limestone"
+      },
+      {
+        "order": 3,
+        "Vp_m_s": [
+          2800,
+          3800
+        ],
+        "thickness_m": null,
+        "interpretation": "denser limestone or dolomite"
+      }
+    ],
+    "depth_limit": "Thicknesses vary laterally. The lower layer has no demonstrated base. Figures 7 and 10 plot about 55 m beneath local ground. Plot fill does not establish ray coverage. Table 2 supplies no ray-density or depth-of-resolution column. A depth sentence in the electrical-method section is insufficient to assign seismic penetration.",
+    "nearest_line": "SSR18",
+    "line_count": 26,
+    "survey_offsets": {
+      "source": "Table 2 endpoints, interpreted with Fig. 4 grid. Nominal lengths and endpoint distances can differ. The closest segment is not the closest shot or a surveyed footprint.",
+      "columns": [
+        "line",
+        "start_UTM36N_m",
+        "end_UTM36N_m",
+        "listed_length_m",
+        "endpoint_span_m",
+        "offset_marker_m",
+        "offset_map_center_m"
+      ],
+      "rows": [
+        [
+          "SSR18",
+          [
+            319847,
+            3316990
+          ],
+          [
+            319826,
+            3317103
+          ],
+          120,
+          114.9,
+          530.7,
+          544.6
+        ],
+        [
+          "SSR16",
+          [
+            320169,
+            3317128
+          ],
+          [
+            320106,
+            3317229
+          ],
+          120,
+          119,
+          582.5,
+          601
+        ],
+        [
+          "SSR26",
+          [
+            319068,
+            3317570
+          ],
+          [
+            319042,
+            3317459
+          ],
+          120,
+          114,
+          597.1,
+          581.4
+        ],
+        [
+          "SSR17",
+          [
+            320035,
+            3317033
+          ],
+          [
+            319921,
+            3317029
+          ],
+          120,
+          114.1,
+          633.8,
+          648.9
+        ],
+        [
+          "SSR19",
+          [
+            319729,
+            3316976
+          ],
+          [
+            319813,
+            3316979
+          ],
+          120,
+          84.1,
+          635.7,
+          646.7
+        ],
+        [
+          "SSR15",
+          [
+            320284,
+            3317316
+          ],
+          [
+            320230,
+            3317212
+          ],
+          120,
+          117.2,
+          685.1,
+          703.8
+        ],
+        [
+          "SSR20",
+          [
+            319573,
+            3316917
+          ],
+          [
+            319579,
+            3316809
+          ],
+          120,
+          108.2,
+          697.3,
+          704.5
+        ],
+        [
+          "SSR8",
+          [
+            320394,
+            3317358
+          ],
+          [
+            320352,
+            3317364
+          ],
+          55,
+          42.4,
+          730.2,
+          748.7
+        ],
+        [
+          "SSR14",
+          [
+            320370,
+            3317381
+          ],
+          [
+            320488,
+            3317363
+          ],
+          120,
+          119.4,
+          741.8,
+          760.2
+        ],
+        [
+          "SSR21",
+          [
+            319453,
+            3316880
+          ],
+          [
+            319344,
+            3316905
+          ],
+          120,
+          111.8,
+          758.2,
+          762.7
+        ],
+        [
+          "SSR13",
+          [
+            320441,
+            3317414
+          ],
+          [
+            320432,
+            3317527
+          ],
+          120,
+          113.4,
+          772.4,
+          789.7
+        ],
+        [
+          "SSR22",
+          [
+            319243,
+            3316951
+          ],
+          [
+            319137,
+            3316995
+          ],
+          120,
+          114.8,
+          780.5,
+          779.6
+        ],
+        [
+          "SSR4",
+          [
+            320455,
+            3317716
+          ],
+          [
+            320448,
+            3317650
+          ],
+          55,
+          66.4,
+          785.2,
+          801.2
+        ],
+        [
+          "SSR7",
+          [
+            320462,
+            3317336
+          ],
+          [
+            320422,
+            3317348
+          ],
+          55,
+          41.8,
+          801.6,
+          820
+        ],
+        [
+          "SSR3",
+          [
+            320463,
+            3317802
+          ],
+          [
+            320459,
+            3317734
+          ],
+          55,
+          68.1,
+          805,
+          819.8
+        ],
+        [
+          "SSR23",
+          [
+            319091,
+            3317025
+          ],
+          [
+            318994,
+            3317087
+          ],
+          120,
+          115.1,
+          817.6,
+          812.9
+        ],
+        [
+          "SSR24",
+          [
+            318932,
+            3317126
+          ],
+          [
+            318840,
+            3317194
+          ],
+          120,
+          114.4,
+          876.5,
+          868.1
+        ],
+        [
+          "SSR6",
+          [
+            320542,
+            3317251
+          ],
+          [
+            320511,
+            3317283
+          ],
+          55,
+          44.6,
+          907.4,
+          926
+        ],
+        [
+          "SSR2",
+          [
+            319344,
+            3318544
+          ],
+          [
+            319280,
+            3318480
+          ],
+          55,
+          90.5,
+          952.5,
+          937.5
+        ],
+        [
+          "SSR5",
+          [
+            320581,
+            3317211
+          ],
+          [
+            320547,
+            3317246
+          ],
+          55,
+          48.8,
+          954.6,
+          973.2
+        ],
+        [
+          "SSR25",
+          [
+            318719,
+            3317371
+          ],
+          [
+            318611,
+            3317334
+          ],
+          120,
+          114.2,
+          974.2,
+          960.7
+        ],
+        [
+          "SSR1",
+          [
+            319403,
+            3318602
+          ],
+          [
+            319348,
+            3318549
+          ],
+          55,
+          76.4,
+          992.3,
+          978.5
+        ],
+        [
+          "SSR12",
+          [
+            320625,
+            3316845
+          ],
+          [
+            320594,
+            3316843
+          ],
+          55,
+          31.1,
+          1204.5,
+          1223
+        ],
+        [
+          "SSR11",
+          [
+            320667,
+            3316846
+          ],
+          [
+            320634,
+            3316843
+          ],
+          55,
+          33.1,
+          1235.7,
+          1254.2
+        ],
+        [
+          "SSR10",
+          [
+            320713,
+            3316845
+          ],
+          [
+            320679,
+            3316847
+          ],
+          55,
+          34.1,
+          1268.9,
+          1287.5
+        ],
+        [
+          "SSR9",
+          [
+            320753,
+            3316848
+          ],
+          [
+            320716,
+            3316844
+          ],
+          55,
+          37.2,
+          1300.4,
+          1319.1
+        ]
+      ]
+    },
+    "figure_check": {
+      "method": "Original web PNGs at native size. Pixel (0,0) is upper left. Take the most common 8-bit RGB triplet in a 5 by 5 pixel square centered at each sample. Match to the color bar with the same rule. Take both enclosing printed labels. These broad brackets enclose two swatches. They are not confidence intervals. Repeat with y moved up and down 9 pixels.",
+      "depth_rule": "A manual local ground pick plus 180 image pixels is approximately 20 m below the model surface. Use the vertical ticks for scale. A shift of 9 pixels tests about 1 m of pick variation.",
+      "position_limit": "The plots show east on the left and west on the right. The table endpoints increase in easting. SSR19 endpoint separation is 84.1 m for a nominal 120 m line. Use local axis labels only. No geographic coordinates are assigned to individual pixels. The displayed horizontal axes run from -20 m to 140 m. Table 2 gives 120 m as the nominal spread length.",
+      "picks": [
+        {
+          "line": "SSR14",
+          "source": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f07-web.png",
+          "sha256": "08ac86124b5e940014aba828b9f3cfdd5357d1fdc7cf5eb8c9a3b53a50995d17",
+          "figure": 7,
+          "size_px": [
+            2067,
+            2681
+          ],
+          "fit_RMSE_ms": 4.449,
+          "vertical_ticks_y_px_elevation_m": [
+            [
+              988,
+              25
+            ],
+            [
+              1614,
+              -45
+            ]
+          ],
+          "points": [
+            {
+              "nominal_x_m": 0,
+              "ground_y_px": 1029,
+              "xy_px": [
+                467,
+                1209
+              ],
+              "modal_RGB": [
+                0,
+                50,
+                199
+              ],
+              "count": 25,
+              "bar_xy_px": [
+                1838,
+                1151
+              ],
+              "Vp_bracket_m_s": [
+                2838,
+                3154
+              ]
+            },
+            {
+              "nominal_x_m": 100,
+              "ground_y_px": 1024,
+              "xy_px": [
+                1368,
+                1204
+              ],
+              "modal_RGB": [
+                69,
+                255,
+                0
+              ],
+              "count": 23,
+              "bar_xy_px": [
+                1838,
+                1301
+              ],
+              "Vp_bracket_m_s": [
+                1888,
+                2205
+              ]
+            }
+          ],
+          "minimum_gap_m_s": 633,
+          "minimum_ratio": 1.28707,
+          "best_case_max_relative_misfit_pct": 12.552,
+          "modal_RGB_unchanged_plus_minus_9px": true
+        },
+        {
+          "line": "SSR19",
+          "source": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f10-web.png",
+          "sha256": "5de2eceaee4595185fdff03268a2bcf935a26ccd6e691862a80f63ca87d00a00",
+          "figure": 10,
+          "size_px": [
+            2067,
+            2486
+          ],
+          "fit_RMSE_ms": 2.016,
+          "vertical_ticks_y_px_elevation_m": [
+            [
+              815,
+              56
+            ],
+            [
+              1534,
+              -24
+            ]
+          ],
+          "points": [
+            {
+              "nominal_x_m": 0,
+              "ground_y_px": 865,
+              "xy_px": [
+                470,
+                1045
+              ],
+              "modal_RGB": [
+                0,
+                51,
+                204
+              ],
+              "count": 22,
+              "bar_xy_px": [
+                1843,
+                1018
+              ],
+              "Vp_bracket_m_s": [
+                2837,
+                3153
+              ]
+            },
+            {
+              "nominal_x_m": 100,
+              "ground_y_px": 929,
+              "xy_px": [
+                1370,
+                1109
+              ],
+              "modal_RGB": [
+                69,
+                255,
+                0
+              ],
+              "count": 23,
+              "bar_xy_px": [
+                1843,
+                1186
+              ],
+              "Vp_bracket_m_s": [
+                1886,
+                2203
+              ]
+            }
+          ],
+          "minimum_gap_m_s": 634,
+          "minimum_ratio": 1.28779,
+          "best_case_max_relative_misfit_pct": 12.579,
+          "modal_RGB_unchanged_plus_minus_9px": true
+        }
+      ],
+      "interpretation": "If these model brackets are taken at face value, no single local speed can fit both picks on either line to within 12.5% relative to each pick. For fast lower limit a and slow upper limit b, the smallest possible maximum of |c/v - 1| is (a - b)/(a + b). The errors balance at c = 2ab/(a + b). This describes the plotted models only. Timing residuals cannot be treated as depth errors. It is not a bound on the true rock, a vertical average, or any deep prediction."
+    },
+    "nearest_line_scope": "Within the 26 lines listed in the 2019 campaign. The separate 1977 acoustic tests are closer."
+  },
+  "deep_models": {
+    "source": "Gharib et al. (2020), Egyptian Geophysical Society Journal 18, pp. 83-96",
+    "doi": "https://doi.org/10.21608/jegs.2020.385817",
+    "pdf": "https://journals.ekb.eg/article_385817_3f173916a2692af80f9b7d982133ea97.pdf",
+    "access": "Public indexed PDF text and Crossref metadata. Numeric table read. Direct PDF retrieval was unavailable in the command-line reader.",
+    "locator": "pp. 83-86, Table 1 on pp. 87-89, definitions of VP1 and D1 on p. 94",
+    "method": "Crustal structure estimated from seismic station records using transfer and receiver functions. Transfer modeling assumes horizontal, homogeneous, isotropic layers and a Poisson ratio of 0.25. VP1 is the modeled cover speed. D1 is the cover thickness. This is not a borehole survey.",
+    "station_check": {
+      "source": "https://www.nriag.sci.eg/wp-content/uploads/2023/03/Bulletin-2020-final.pdf#page=15",
+      "locator": "NRIAG Egyptian Earthquakes Bulletin 2020, Table 1, printed p. 6, PDF p. 15. Use the velocity network rather than the strong motion network.",
+      "access": "Public indexed PDF station table",
+      "role": "Independent check of geographic station codes. The bulletin does not validate the inverted velocities."
+    },
+    "rows": [
+      {
+        "station": "Helwan HLW",
+        "table_row": 8,
+        "paper_lat_lon": [
+          29.85,
+          31.34
+        ],
+        "paper_distance_km": 24.56,
+        "VP1_km_s": 4.45,
+        "D1_km": 2.4,
+        "bulletin_lat_lon": [
+          29.8585,
+          31.3432
+        ],
+        "bulletin_distance_km": 24.3
+      },
+      {
+        "station": "Helwan HLW, conflicting row",
+        "table_row": 15,
+        "paper_lat_lon": [
+          29.58,
+          31.34
+        ],
+        "paper_distance_km": 48.34,
+        "VP1_km_s": 3.8,
+        "D1_km": 3,
+        "warning": "Same station code, inconsistent latitude and model. Listed thicknesses total 38 km while the Moho column gives 33.5 km. Do not merge with row 8 or count as an independent station."
+      },
+      {
+        "station": "Fayoum FYM",
+        "table_row": 28,
+        "paper_lat_lon": [
+          29.69,
+          31.04
+        ],
+        "paper_distance_km": 32.91,
+        "VP1_km_s": 3.6,
+        "D1_km": 2.41,
+        "bulletin_lat_lon": [
+          29.6923,
+          31.043
+        ],
+        "bulletin_distance_km": 32.59
+      },
+      {
+        "station": "Kottamia KOT",
+        "table_row": 9,
+        "paper_lat_lon": [
+          29.92,
+          31.82
+        ],
+        "paper_distance_km": 66.81,
+        "VP1_km_s": 3.95,
+        "D1_km": 4,
+        "bulletin_lat_lon": [
+          29.9276,
+          31.8292
+        ],
+        "bulletin_distance_km": 67.62
+      }
+    ],
+    "limit": "The nearest geographically consistent row assigns one value to the entire upper 2400 m. Neither variability within that layer nor local Vs or density is measured. A range across regional stations is not a bound on the Khafre column.",
+    "Vs_check": {
+      "source": "Badawy et al. (2018)",
+      "doi": "https://doi.org/10.1007/s10950-018-9729-x",
+      "access": "Full text mirror",
+      "url": "https://www.academia.edu/127877147/Crustal_structure_of_northern_Egypt_from_joint_inversion_of_receiver_functions_and_surface_wave_dispersion_velocities",
+      "locator": "pp. 697-719, KOT discussion of Fig. 10 and Table 3",
+      "method": "Joint interpretation of receiver functions and surface wave dispersion.",
+      "result": "The discussion describes about 1850 m/s at 1-3.5 km under KOT. Table 3 gives an averaged model with 2885 m/s at the surface and 3575 m/s at 2 km. These summaries cannot be treated as a single local interval log. No interpolation or Vp to Vs conversion used."
+    }
+  },
+  "wells": {
+    "source": "Afify, Egyptian Geophysical Society Journal, pp. 185-196. Printed issue 2004. Crossref publication year 2024.",
+    "doi": "https://doi.org/10.21608/jegs.2024.374772",
+    "pdf": "https://journals.ekb.eg/article_374772_ca9f933ecb538462a53baa9f38501445.pdf",
+    "access": "Indexed journal PDF text in English and Arabic. Figure axes and captions readable. Direct PDF and raster rendering failed. No numeric log files or exact well coordinates recovered.",
+    "locators": "pp. 185, 187 and 189-191, Figs. 4, 6, 8, 10",
+    "method": "Borehole sonic and well seismic measurements of compressional velocity, plus density logging in the Upper Cretaceous Abu Roash and Bahariya formations, north of Lake Qarun.",
+    "area_limits_lat_lon": [
+      [
+        29.5,
+        30.3333333333
+      ],
+      [
+        29.8333333333,
+        31
+      ]
+    ],
+    "map_distance_km": [
+      20.25,
+      93.49
+    ],
+    "distance_limit": "Approximate horizontal distances to the northeast and southwest corners of the study rectangle. No well-specific offset inferred.",
+    "axis_warning": "The following values describe labeled depth axes only. Neither total depth nor a logged start or end point is inferred. Depth datum is unverified. Convert international feet to metres with 0.3048.",
+    "plots": [
+      {
+        "well": "Qarun G-1X",
+        "page": 189,
+        "fig": 4,
+        "depth_ticks_ft": [
+          5000,
+          9500
+        ],
+        "depth_ticks_m": [
+          1524,
+          2895.6
+        ]
+      },
+      {
+        "well": "East Qarun-1X",
+        "page": 190,
+        "fig": 6,
+        "depth_ticks_ft": [
+          6000,
+          10000
+        ],
+        "depth_ticks_m": [
+          1828.8,
+          3048
+        ]
+      },
+      {
+        "well": "N.B.Q.-2X",
+        "page": 191,
+        "fig": 8,
+        "depth_ticks_ft": [
+          8000,
+          11500
+        ],
+        "depth_ticks_m": [
+          2438.4,
+          3505.2
+        ]
+      },
+      {
+        "well": "Gindi Deep-1X",
+        "page": 191,
+        "fig": 10,
+        "depth_ticks_ft": [
+          7500,
+          10500
+        ],
+        "depth_ticks_m": [
+          2286,
+          3200.4
+        ]
+      }
+    ],
+    "density": {
+      "locator": "p. 187, Qarun G-1X, Abu Roash D member",
+      "reported_high_g_cm3": 2.7,
+      "depth_m": null
+    },
+    "velocity_warning": "Plot axes label ft/s. The prose on p. 187 uses microseconds per foot, which is slowness. No sampled Vp assigned from axis ticks or inverted units. The shallowest recovered tick is already 1524 m. These figures do not furnish a 0-1200 m calibration for Giza."
+  },
+  "shallow_regional_comparators": [
+    {
+      "source": "Hamed (2026), 6th October City",
+      "doi": "https://doi.org/10.33899/injes.v26i4.60961",
+      "pdf": "https://earth.uomosul.edu.iq/index.php/earth/article/download/60961/60078",
+      "access": "Public PDF and indexed journal text",
+      "locator": "Fig. 1 on p. 245, methods pp. 245-246, layer summary p. 253",
+      "map_ticks_lat_lon": [
+        [
+          29.8916666667,
+          30.9333333333
+        ],
+        [
+          29.9083333333,
+          30.95
+        ]
+      ],
+      "map_center_lat_lon": [
+        29.9,
+        30.9416666667
+      ],
+      "map_center_distance_km": 20.12,
+      "map_tick_distances_km": [
+        19.01,
+        21.24
+      ],
+      "method": "P-wave refraction with 40 Hz vertical sensors at 2 m spacing. The methods discuss multichannel surface wave dispersion inversion. The abstract refers to equations for deriving properties. Treat Vs as reported model results and density as calculated.",
+      "layers": [
+        {
+          "order": 1,
+          "material": "sandy gravel",
+          "approx_thickness_m": 7,
+          "Vp_m_s": [
+            685,
+            835
+          ],
+          "Vs_m_s": [
+            356,
+            440
+          ]
+        },
+        {
+          "order": 2,
+          "material": "gravelly sand",
+          "approx_thickness_m": 11,
+          "Vp_m_s": [
+            680,
+            1030
+          ],
+          "Vs_m_s": [
+            360,
+            536
+          ]
+        },
+        {
+          "order": 3,
+          "material": "clayey limestone",
+          "approx_top_m": 18,
+          "Vp_m_s": [
+            1340,
+            1525
+          ],
+          "Vs_m_s": [
+            690,
+            790
+          ],
+          "base_m": null
+        }
+      ],
+      "limit": "The map ticks give only a vicinity. A shallow engineering survey lacks a deep local tie."
+    },
+    {
+      "source": "Abudeif et al. (2019), 15th May City",
+      "doi": "https://doi.org/10.1016/j.jafrearsci.2019.103579",
+      "url": "https://www.academia.edu/105280637/Single_and_multi_channel_passive_source_methods_for_calculating_the_shallow_S_wave_velocity_structure_and_site_effect_parameters_at_15th_May_City_Egypt",
+      "access": "Full text mirror",
+      "locator": "Abstract p. 1, Table 2 on p. 10, Fig. 8 for nearby lithology",
+      "method": "Passive microtremor arrays. Rayleigh-wave dispersion from spatial autocorrelation inverted for shallow shear speed.",
+      "arrays": [
+        {
+          "id": 1,
+          "lat_lon": [
+            29.8332,
+            31.3698
+          ],
+          "distance_km": 27.99,
+          "reported_depths_m": [
+            7,
+            13,
+            36
+          ],
+          "Vs_m_s": [
+            142,
+            636,
+            1047
+          ]
+        },
+        {
+          "id": 2,
+          "lat_lon": [
+            29.8206,
+            31.3853
+          ],
+          "distance_km": 30.02,
+          "reported_depths_m": [
+            2,
+            6,
+            16
+          ],
+          "Vs_m_s": [
+            253,
+            614,
+            942
+          ]
+        },
+        {
+          "id": 3,
+          "lat_lon": [
+            29.8444,
+            31.3597
+          ],
+          "distance_km": 26.49,
+          "reported_depths_m": [
+            2,
+            6,
+            20
+          ],
+          "Vs_m_s": [
+            242,
+            608,
+            1027
+          ]
+        }
+      ],
+      "limit": "Preserve the paper's depth and speed sequences without assigning interval boundaries. The separate empirical resonance estimates and the nearby lithology borehole are not downhole velocity measurements."
+    }
+  ],
+  "screened": [
+    {
+      "url": "https://doi.org/10.1093/gji/ggx176",
+      "access": "Published text, section 6.2, Fig. 13 and Table 1",
+      "finding": "Adly et al. (2017), east Cairo. Site 1 bedrock estimates around 180-210 m. Table 1 is a synthetic test. Its speeds and density are not field data."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-025-23052-5",
+      "access": "Public article, discussion following Fig. 13",
+      "finding": "Regional ambient noise tomography. The 5 s shortest period mainly samples depths of several kilometres. Uppermost kilometre poorly constrained."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.enggeo.2024.107626",
+      "access": "Published abstract and bibliographic metadata only",
+      "finding": "Thabet and Omar (2024) model network stations with earthquake spectra. Site-specific curves were not verified and no station velocities were extracted."
+    },
+    {
+      "url": "https://www.iosrjournals.org/iosr-jagg/papers/vol3-issue5/Version-1/G03515160.pdf",
+      "access": "Public article, Beni Suef",
+      "finding": "Vertical seismic profiling is mentioned. Reflection time sections do not supply a shallow interval-velocity table for the plateau."
+    }
+  ],
+  "search_scope": {
+    "languages": [
+      "English",
+      "Arabic"
+    ],
+    "targets": [
+      "Giza plateau and Khafre",
+      "Grand Egyptian Museum",
+      "Cairo and Mokattam",
+      "6th October",
+      "Helwan and 15th May",
+      "Abu Rawash",
+      "Dahshur",
+      "Fayoum and Qarun",
+      "El Gindi basin",
+      "Beni Suef"
+    ],
+    "terms": [
+      "downhole or crosshole seismic velocity",
+      "checkshot",
+      "vertical seismic profile",
+      "sonic log",
+      "time-depth function",
+      "seismic refraction",
+      "microtremor arrays",
+      "receiver functions",
+      "سرعة الموجات الزلزالية",
+      "السجل الصوتي",
+      "هضبة الأهرامات",
+      "المقطم",
+      "الجيزة",
+      "الفيوم",
+      "بحيرة قارون"
+    ],
+    "limit": "Public-source search, not a census of proprietary petroleum logs, restricted archaeological archives or unpublished boreholes."
+  }
+}

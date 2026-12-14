@@ -1,0 +1,2417 @@
+{
+  "checked_utc": "2026-12-14",
+  "purpose": "Archive search for primary Giza presentations, with particular attention to November and December 2026.",
+  "baseline": {
+    "initial_youtube_id_count": 1679,
+    "sorted_unique_ids_with_final_LF_sha256": "af08449025ddaf690c4dd70d5da7300a96e8b6ac141f4b3115023a5e8a003ea7",
+    "expanded_search_pool_size": 1997,
+    "scope": "The initial ID list was frozen before any new entries were incorporated. An expanded search pool included earlier query results. Earlier notes were checked separately for selected identifiers."
+  },
+  "methods": {
+    "youtube": "YouTube Data API v3 search.list, videos.list, and public watch-page player metadata. First search page only, type=video, maxResults=50. Dates are UTC. Upload and live start may differ. A player OK status with streams is a metadata check, not full playback. Automatic captions can be announced despite an API caption field of false.",
+    "storyboards": "Public preview sheets only. Grid rows list cell width and height, number of cells, columns, rows and interval in milliseconds. The sheet index starts at zero. A nonzero interval gives the nominal time of cell j as (sheet * columns * rows + j) * interval / 1000. Overview sheets with interval 0 provide no precise time. Ranges mark sampled cells or labeled chapters, not exact edit boundaries. No audio or video file was collected.",
+    "itunes": "Apple iTunes Search API with media=podcast, entity=podcastEpisode and limit=50. Matching names, shows, titles, times or illustrations help detect repeats. They cannot establish identical audio.",
+    "web": "Queries are listed for repeatability. Search results change. Selected source URLs identify the checked pages. No claim of exhaustive coverage."
+  },
+  "youtube_sample_totals": {
+    "queries": 19,
+    "unique_ids": 448,
+    "in_initial": 199,
+    "in_expanded_pool": 211
+  },
+  "youtube_records": [
+    {
+      "id": "UlNtCrDEAFs",
+      "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs",
+      "kind": "technical presentation",
+      "who": "Corrado Malanga, Armando Mei, Filippo Biondi",
+      "note": "New to the starting inventory. Distinct live discussion from March 28. Shared graphics cannot count as independent scans.",
+      "channel": "TVCITY Oltre la storia",
+      "channel_id": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "title": "Gli amici del mistero con Corrado Malanga, Filippo Biondi e Armando Mei",
+      "published_utc": "2025-03-25T22:07:27Z",
+      "start_utc": "2025-03-25T20:30:46Z",
+      "scheduled_utc": "2025-03-25T20:30:32Z",
+      "api_duration": "PT1H27M25S",
+      "player_duration_s": 5245,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        5,
+        15,
+        19
+      ],
+      "samples_s": [
+        {
+          "start": 3150,
+          "end": 3180,
+          "meaning": "The three guests appear with name labels.",
+          "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=3150s"
+        },
+        {
+          "start": 3190,
+          "end": 3190,
+          "meaning": "Pyramid cutaway and diagram.",
+          "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=3190s"
+        },
+        {
+          "start": 3200,
+          "end": 3230,
+          "meaning": "A slide claims eight vertical shafts in two rows beneath the centre of the pyramid along a north-south direction. The text states the interpretation. The image has no readable length scale.",
+          "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=3200s"
+        },
+        {
+          "start": 3240,
+          "end": 3350,
+          "meaning": "Three narrow colour panels and one wider section. The call returns by 3360.",
+          "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=3240s"
+        },
+        {
+          "start": 3910,
+          "end": 3920,
+          "meaning": "Model with spiral-wrapped shafts and numbered labels.",
+          "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=3910s"
+        },
+        {
+          "start": 3940,
+          "end": 3950,
+          "meaning": "Different schematic with the shaft array beside a pyramid cutaway.",
+          "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=3940s"
+        },
+        {
+          "start": 4650,
+          "end": 4650,
+          "meaning": "The first shaft model recurs.",
+          "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=4650s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=1 tile=0": "6cfabdd987b1bb5d19b63ed876813257d548b363d2dc07f4276716d4b3bc1581",
+        "level=1 tile=1": "d45fd1c3afec8d39637f7acc62ec916ebf3fd6d4ee9c9728e6538074e9527b05",
+        "level=1 tile=2": "1e182d9b858c405c6cae0ce875de37d12657af1f95160ee1d55c4bd6555a8d49",
+        "level=1 tile=3": "ef04354c6af37184c1f4ed6cece3519f2b1b67f839a7baa9d781701f04ced7ae",
+        "level=1 tile=4": "b5232153b089f43f2bb7fa3bde4123df7ec2df2bdbbdf8b2b5224b09b07d3b1f",
+        "level=1 tile=5": "227d809d0202567d054996ea3ce1365a92bd995ec5fe4a51884a186a18bac2ba",
+        "level=3 tile=35": "2bda2cd48d3295e654fa292741cb90eeb53842ba12d65c64d7232f2b16a2d643",
+        "level=3 tile=36": "202513c8be5c88586dbf3793f8bbf41fff60e353cb0408b24936ea0fbd35054f",
+        "level=3 tile=43": "d9e268c9aa74ae3c43c668e872dba8c4654b91ac532184f135b9bf326ca67f15",
+        "level=3 tile=51": "2f05db30c7bb828c9b84ce1be1d5373cf796f8effabf31778499126cd98bb2ff",
+        "level=3 tile=37": "a596ab308646df968597bd3d8e2d80ffe81a99d8210b4f299cb320c483d52b10"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          526,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          526,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          526,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "e9LmNa3F0U8",
+      "url": "https://www.youtube.com/watch?v=e9LmNa3F0U8",
+      "kind": "comparison only",
+      "who": "Corrado Malanga, Armando Mei, Filippo Biondi",
+      "note": "Already indexed. The studio layout and discussion differ. The matching graphics are a visual comparison, without a pixel equality claim.",
+      "channel": "TVCITY Oltre la storia",
+      "channel_id": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "title": "OLTRE LA STORIA con Corrado Malanga, Filippo Biondi e Armando Mei",
+      "published_utc": "2025-03-28T20:00:27Z",
+      "start_utc": "2025-03-28T18:44:00Z",
+      "scheduled_utc": "2025-03-28T18:45:00Z",
+      "api_duration": "PT1H8M12S",
+      "player_duration_s": 4092,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "en-US",
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": true,
+      "prior_search_pool": true,
+      "query_numbers": [
+        5,
+        15,
+        19
+      ],
+      "samples_s": [
+        {
+          "start": 3100,
+          "end": 3120,
+          "meaning": "Three narrow panels and one wider section as on March 25 at 3240 s.",
+          "url": "https://www.youtube.com/watch?v=e9LmNa3F0U8&t=3100s"
+        },
+        {
+          "start": 3630,
+          "end": 3660,
+          "meaning": "Shaft array beside pyramid cutaway as on March 25 at 3940 s.",
+          "url": "https://www.youtube.com/watch?v=e9LmNa3F0U8&t=3630s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=1 tile=0": "e900f1b36ae727d01b1acecc77ac9964e57580704581097e04a8851e2da99dfc",
+        "level=1 tile=3": "f28aa981c3beb7fe26db2564b51d8a308e6ca07d0ace12fba433c7fba4fd1196",
+        "level=3 tile=34": "2168e0993e69d8284257a8ab19a1176bb119add05fecd35421078da5339c45df",
+        "level=3 tile=40": "d135251872cd3a1c8643142eb9f2981fd5b74e382168d7f9a5aed0f753235f85"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          411,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          411,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          411,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "mKJ6jplGJgw",
+      "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw",
+      "kind": "technical presentation",
+      "who": "Corrado Malanga",
+      "note": "The publisher names Filippo Biondi as a research collaborator. His appearance as a speaker is unconfirmed. The illustrated target is Khufu.",
+      "channel": "TVCITY Oltre la storia",
+      "channel_id": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "title": "Segreti e misteri sotto le piramidi - Corrado Malanga - Oltre la storia",
+      "published_utc": "2022-11-10T19:47:24Z",
+      "start_utc": "2022-11-10T18:30:15Z",
+      "scheduled_utc": "2022-11-10T18:30:00Z",
+      "api_duration": "PT1H12M33S",
+      "player_duration_s": 4353,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "en-US",
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        15
+      ],
+      "samples_s": [
+        {
+          "start": 460,
+          "end": 470,
+          "meaning": "Radar geometry and moving target schematic.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=460s"
+        },
+        {
+          "start": 750,
+          "end": 750,
+          "meaning": "Rows of colour plots with figure captions. Numerical text is too small here.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=750s"
+        },
+        {
+          "start": 820,
+          "end": 840,
+          "meaning": "A first view inside Khufu according to the slide.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=820s"
+        },
+        {
+          "start": 860,
+          "end": 900,
+          "meaning": "Slide describes a downward view from the southeast, below ground. This is a stated viewpoint, not a satellite track measurement.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=860s"
+        },
+        {
+          "start": 920,
+          "end": 940,
+          "meaning": "An annotated blue section beside a 3D model.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=920s"
+        },
+        {
+          "start": 960,
+          "end": 990,
+          "meaning": "Upper west ramp claim beside a stair-like model.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=960s"
+        },
+        {
+          "start": 1010,
+          "end": 1050,
+          "meaning": "Southwest ramps claim, a model beside a blue section.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=1010s"
+        },
+        {
+          "start": 1060,
+          "end": 1120,
+          "meaning": "Numbered model from several angles.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=1060s"
+        },
+        {
+          "start": 1220,
+          "end": 1230,
+          "meaning": "Vertical tomography label beside an arrow on a colour panel.",
+          "url": "https://www.youtube.com/watch?v=mKJ6jplGJgw&t=1220s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=0 tile=0": "0b0257856bb6ea166a6d8fc4b0c99824d8d0d0fc3c8d2a204805a80104d8e782",
+        "level=1 tile=0": "913268064536fc6c76bef4842ffe39d7dbcfe00b6a25df41f8cc1c88048466f2",
+        "level=1 tile=1": "0af6df2ce63451779efb313401adaa1e0ba272731755c47ff43b5940b5c524f9",
+        "level=1 tile=2": "a46e69369a8ed154efe9c54cd4e2aa7d205546e136c8960c92294eb144b4d1c9",
+        "level=3 tile=5": "682f8e8c25fadf61f4f4866ade271dd47f9b6db748ed90b386b1d3dff85d2ed0",
+        "level=3 tile=8": "88e12e7f453402f630a451908d1202d9aed664c45d6cc06e13e90f076c1eac23",
+        "level=3 tile=9": "9e99f8f9a1bac4d4ddfeaf9480bacd7153d93c0154541c2c0fe7c13efe66caad",
+        "level=3 tile=10": "e85b50382666e087f4fc5df4512e99240ac6ae737dc55e2ccf5beb911be0c9c4",
+        "level=3 tile=11": "ac945e8e8e7b2edad7961874c7bd86caa41038fd30a8d2c8a4e4f3fae4495ce0",
+        "level=3 tile=12": "085785e3e4d60764cbd23821ee51dfc2bb1972060da0e6e2e306e8f153a12768",
+        "level=3 tile=13": "b93aefebcb15dcc723a4f98f34a3b8c145a69a896c0047ca996fed91c5b445d9"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          437,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          437,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          437,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "w0iwJKcc188",
+      "url": "https://www.youtube.com/watch?v=w0iwJKcc188",
+      "kind": "primary interview",
+      "who": "Filippo Biondi, Armando Mei and Victor Nunzi per the publisher",
+      "note": "Cairo broadcast. The named screen labels confirm Biondi and Mei. No projected plots stood out in the 10-second sample.",
+      "channel": "TVCITY Oltre la storia",
+      "channel_id": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "title": "In diretta dal Cairo con Filippo Biondi, Armando Mei e Victor Nunzi",
+      "published_utc": "2025-05-03T21:50:06Z",
+      "start_utc": "2025-05-03T21:05:07Z",
+      "scheduled_utc": "2025-05-03T21:02:08Z",
+      "api_duration": "PT39M45S",
+      "player_duration_s": 2385,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        8
+      ],
+      "samples_s": [
+        {
+          "start": 360,
+          "end": 440,
+          "meaning": "Biondi on screen.",
+          "url": "https://www.youtube.com/watch?v=w0iwJKcc188&t=360s"
+        },
+        {
+          "start": 1350,
+          "end": 1430,
+          "meaning": "Mei on screen.",
+          "url": "https://www.youtube.com/watch?v=w0iwJKcc188&t=1350s"
+        },
+        {
+          "start": 1890,
+          "end": 1890,
+          "meaning": "Mei feed with two guests.",
+          "url": "https://www.youtube.com/watch?v=w0iwJKcc188&t=1890s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=1 tile=0": "320b07c487d114b5dc56d1ef39d10ed4a0daeb69ac56504c839da68159306de0",
+        "level=1 tile=1": "a5fd55cb7222022d1032fdf1c1ee263c72eb72d6d724dbc1e5e90f99ac2a7f73",
+        "level=1 tile=2": "d67b52052bb2d636f3c7fcafd6d8ed006c5015c85d4277ac2a66a7a94196dd40",
+        "level=3 tile=4": "2f410b680683b15798188ace13cf2d7185fd9bb6100a4156c9286e36c32e01ec",
+        "level=3 tile=15": "f1d52c70f13e46241840d4b2b2936c91099f07d2f50afd6f7fc16fd9d339985a",
+        "level=3 tile=21": "145c49a6bf38b9d014a2eba3f89f5b2147eb6a469b2d5a330a8ad36c21174baf"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          240,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          240,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          240,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "GkkCv2mEtas",
+      "url": "https://www.youtube.com/watch?v=GkkCv2mEtas",
+      "kind": "primary interview",
+      "who": "Corrado Malanga",
+      "note": "PIT / Sottosopra. The audio edition appears to cover the same interview. The overview shows the studio and a remote guest.",
+      "channel": "PIT",
+      "channel_id": "UCk4GMBgnRCoW8z-WoL0W02Q",
+      "title": "Scoperta shock sulle piramidi! Corrado Malanga svela tutto, Adam Kadmon chiude il cerchio Ep 6",
+      "published_utc": "2025-04-05T11:01:22Z",
+      "api_duration": "PT1H15M24S",
+      "player_duration_s": 4524,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        11
+      ],
+      "samples_s": [
+        {
+          "start": 760,
+          "end": 990,
+          "meaning": "Malanga on the remote screen.",
+          "url": "https://www.youtube.com/watch?v=GkkCv2mEtas&t=760s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=0 tile=0": "233aea1c2f3af83cbdd5007194585a11e7dcd0d331ce621af26756dcb90b16d5",
+        "level=2 tile=3": "04b2eb14a258e03ca371866abfb0bdd022e428312edbe2ba90193324e03d2739"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          454,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          454,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          454,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "fJd6r58qfx8",
+      "url": "https://www.youtube.com/watch?v=fJd6r58qfx8",
+      "kind": "primary interview",
+      "who": "Corrado Malanga and Salvatore Esposito per the publisher",
+      "note": "PIT / Sottosopra. The corresponding Apple episode has the same date and the same duration as the native player.",
+      "channel": "PIT",
+      "channel_id": "UCk4GMBgnRCoW8z-WoL0W02Q",
+      "title": "Piramidi,Alieni e Sumeri con Corrado Malanga e Salvatore Esposito! Speciale Halloween Sottosopra",
+      "published_utc": "2025-10-25T12:30:27Z",
+      "api_duration": "PT1H25M17S",
+      "player_duration_s": 5116,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        11
+      ],
+      "samples_s": [
+        {
+          "start": 1250,
+          "end": 1250,
+          "meaning": "Two remote guests on the studio monitor.",
+          "url": "https://www.youtube.com/watch?v=fJd6r58qfx8&t=1250s"
+        },
+        {
+          "start": 1490,
+          "end": 1490,
+          "meaning": "The same split screen.",
+          "url": "https://www.youtube.com/watch?v=fJd6r58qfx8&t=1490s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=0 tile=0": "ffefa5f170b3f68c6452d5f4f9a0a5df3750f9052bfa470b6ae480aaef932a03",
+        "level=2 tile=5": "1d89956bcf46b1099bfeea8f2773f096de9b53661c30077c2e6187af88d5cc97"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          513,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          513,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          513,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "jhAqUDCbC68",
+      "url": "https://www.youtube.com/watch?v=jhAqUDCbC68",
+      "kind": "conference questions",
+      "who": "Corrado Malanga",
+      "note": "Publisher calls this the second part of the Cheope conference. The matching first part is 21I0oAjEIdk. The 100-image overview shows an audience and a presenter.",
+      "channel": "TVCITY Oltre la storia",
+      "channel_id": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "title": "Domande dal pubblico Conferenza Corrado Malanga - Cheope dove finisce la storia e comincia la verità",
+      "published_utc": "2023-07-13T19:00:09Z",
+      "start_utc": "2023-07-13T19:00:09Z",
+      "scheduled_utc": "2023-07-13T19:00:00Z",
+      "api_duration": "PT54M37S",
+      "player_duration_s": 3276,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        15,
+        17,
+        18
+      ],
+      "samples_s": [],
+      "preview_sheet_sha256": {
+        "level=0 tile=0": "fc5af7d2b457a15f6a766ead4e1bd9f0d4d9b7e3269cb6df78c60876f52b9ffd"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          329,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          329,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          329,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "S7oSVBiZUhs",
+      "url": "https://www.youtube.com/watch?v=S7oSVBiZUhs",
+      "kind": "primary interview",
+      "who": "Corrado Malanga and Armando Mei",
+      "note": "The 100-image overview shows a remote conversation about pyramids. No technical exhibit identified in that sample.",
+      "channel": "EsploratoreDigitale",
+      "channel_id": "UCAgpOvzzG4jbo9NlmoywM1g",
+      "title": "Esplorando Piramidi - Con Corrado Malanga e Armando Mei",
+      "published_utc": "2024-09-18T20:47:24Z",
+      "start_utc": "2024-09-18T19:00:54Z",
+      "scheduled_utc": "2024-09-18T19:00:00Z",
+      "api_duration": "PT1H23M18S",
+      "player_duration_s": 4998,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "en-US",
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        17
+      ],
+      "samples_s": [],
+      "preview_sheet_sha256": {
+        "level=0 tile=0": "06392fc68fced80bf946fcb461ead9049387fe0e0e8318bbe80d3c7f5166d89e"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          501,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          501,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          501,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "rH54D8zKx70",
+      "url": "https://www.youtube.com/watch?v=rH54D8zKx70",
+      "kind": "conference original",
+      "who": "Corrado Malanga",
+      "note": "The publisher dates the Pompei event to September 20, 2025. It concerns stone technology. The later upload has closely matching previews.",
+      "channel": "TVCITY Oltre la storia",
+      "channel_id": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "title": "Malanga Pompei 2025 - L'età della Pietra",
+      "published_utc": "2025-09-29T13:23:22Z",
+      "start_utc": "2025-09-29T13:23:22Z",
+      "scheduled_utc": "2025-09-29T13:23:00Z",
+      "api_duration": "PT2H26S",
+      "player_duration_s": 7225,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        5,
+        8
+      ],
+      "samples_s": [
+        {
+          "start": 4520,
+          "end": 4520,
+          "meaning": "Colour model views before a heading on stone treatment.",
+          "url": "https://www.youtube.com/watch?v=rH54D8zKx70&t=4520s"
+        },
+        {
+          "start": 4980,
+          "end": 4980,
+          "meaning": "Speculative light and phonon slide. No SAR processing equation identified here.",
+          "url": "https://www.youtube.com/watch?v=rH54D8zKx70&t=4980s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=1 tile=0": "b8e2843a1a0fe41d5fbfa22fba2244c580fa2009d7bac7b679402469c9c96316",
+        "level=1 tile=1": "54288978d5076e6a36f25157ae3b0d950423a305973149ae0a6922e06699a332",
+        "level=1 tile=2": "96a9e015d929f82d4b40e2df39d3ad6658d74d6e46832b0abe44c5de04d4f91e",
+        "level=1 tile=3": "b1f00bacf1e563b2c3260461eba742f82bd381d37b49922a0862e790f9362f29",
+        "level=1 tile=4": "8f9100083df813b345ebe84fb9778b26ab889e35534eac18749961b97b03708d",
+        "level=1 tile=5": "94b7f2350c059b83c06dd4795400f2c2490c5d628068bdbfc65c314de6a6606f",
+        "level=1 tile=6": "842f4b3142165c60edeab34003b65cf3c3fcfd43af41042ac5ca14ecc452460b",
+        "level=1 tile=7": "99665710dfa341c6c127a503b3c0bfddcd292003cd29f55a5e2ea886ccc6b7a0",
+        "level=3 tile=50": "163e34a0154217638a1377ed5d05ada3b41e045080c32eb79166ccc18783455d",
+        "level=3 tile=55": "c4de420ff70e6c64008a6d52677eb5f06648901437f9ba635a95528f7aa8ed8e",
+        "level=3 tile=62": "f49a1301dc225c0d939208a89774fd43b0bf9b6a66a41add90b23624b76349a1",
+        "level=3 tile=66": "9e0236309748158e78f10f536bdc3867e070cbc18dfbe666dab0b029c8740a08"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          724,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          724,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          724,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "xppvtmE3pVo",
+      "url": "https://www.youtube.com/watch?v=xppvtmE3pVo",
+      "kind": "conference replay",
+      "who": "Corrado Malanga",
+      "note": "The publisher explicitly identifies a Pompei 2025 replay. Compare rH54D8zKx70.",
+      "channel": "TVCITY Oltre la storia",
+      "channel_id": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "title": "Conferenza Corrado Malanga Pompei 2025 - La preistoria che non ti aspetti",
+      "published_utc": "2026-11-19T20:15:10Z",
+      "start_utc": "2026-11-19T20:15:10Z",
+      "scheduled_utc": "2026-11-19T20:15:00Z",
+      "api_duration": "PT2H26S",
+      "player_duration_s": 7225,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        3,
+        5,
+        8
+      ],
+      "samples_s": []
+    },
+    {
+      "id": "cJ9TaBeqcZs",
+      "url": "https://www.youtube.com/watch?v=cJ9TaBeqcZs",
+      "kind": "previously flagged interview",
+      "who": "Armando Mei and Veronica Antili",
+      "note": "Listed in earlier research outside the main inventory. The time anchors come from publisher chapters, without audio verification.",
+      "channel": "Something is Up | Italia",
+      "channel_id": "UCmQ2MoU6xgTK5wTXi7qG66A",
+      "title": "Armando Mei e Veronica Antili: Cosa C’è Davvero Sotto Giza? | Thoth, Simboli e Antiche Civiltà",
+      "published_utc": "2026-05-10T09:40:23Z",
+      "api_duration": "PT1H29M9S",
+      "player_duration_s": 5349,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        19
+      ],
+      "samples_s": [
+        {
+          "start": 1930,
+          "end": 1930,
+          "meaning": "Publisher chapter on tomography and shafts.",
+          "url": "https://www.youtube.com/watch?v=cJ9TaBeqcZs&t=1930s"
+        },
+        {
+          "start": 2920,
+          "end": 2920,
+          "meaning": "Publisher chapter on the second Sphinx.",
+          "url": "https://www.youtube.com/watch?v=cJ9TaBeqcZs&t=2920s"
+        },
+        {
+          "start": 3990,
+          "end": 3990,
+          "meaning": "Publisher chapter on natural cavities.",
+          "url": "https://www.youtube.com/watch?v=cJ9TaBeqcZs&t=3990s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=0 tile=0": "b7d8a9a206de38f30d4355ba977759dc3b5bf0a6e28e88f74542f94f2ca9b0fe"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          80,
+          45,
+          536,
+          10,
+          10,
+          10000
+        ],
+        [
+          160,
+          90,
+          536,
+          5,
+          5,
+          10000
+        ],
+        [
+          320,
+          180,
+          536,
+          3,
+          3,
+          10000
+        ]
+      ]
+    },
+    {
+      "id": "cpmXyc-2UqM",
+      "url": "https://www.youtube.com/watch?v=cpmXyc-2UqM",
+      "kind": "comparison only",
+      "who": "Trevor Grassi",
+      "note": "Known interview from Dave's Multiverse Podcast. The anchors are publisher chapter marks.",
+      "channel": "Dave's Multiverse Podcast",
+      "channel_id": "UC__RHfqmSskfAAj2oWYAlJA",
+      "title": "Chambers Beneath the Pyramids? Trevor Grassi on the Biondi Scans",
+      "published_utc": "2026-12-01T18:15:27Z",
+      "api_duration": "PT1H38M19S",
+      "player_duration_s": 5899,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "ar",
+        "bn",
+        "ko",
+        "iw",
+        "fr",
+        "ja",
+        "hi",
+        "id",
+        "en",
+        "it",
+        "ml",
+        "nl",
+        "pl",
+        "pt",
+        "pa",
+        "ru",
+        "es",
+        "ta",
+        "de",
+        "te",
+        "uk"
+      ],
+      "api_caption": "false",
+      "initial_inventory": true,
+      "prior_search_pool": true,
+      "query_numbers": [
+        7,
+        9,
+        10
+      ],
+      "samples_s": [
+        {
+          "start": 4226,
+          "end": 4226,
+          "meaning": "Grand Gallery control.",
+          "url": "https://www.youtube.com/watch?v=cpmXyc-2UqM&t=4226s"
+        },
+        {
+          "start": 4783,
+          "end": 4783,
+          "meaning": "Proposed Western Cemetery voids.",
+          "url": "https://www.youtube.com/watch?v=cpmXyc-2UqM&t=4783s"
+        }
+      ]
+    },
+    {
+      "id": "wNVvHiTeT00",
+      "url": "https://www.youtube.com/watch?v=wNVvHiTeT00",
+      "kind": "short, probably excerpted",
+      "who": "Trevor Grassi per the publisher",
+      "note": "Grand Gallery topic. Same publisher and opening description as cpmXyc-2UqM. The two have matching subject matter. No audio alignment performed.",
+      "channel": "Dave's Multiverse Podcast",
+      "channel_id": "UC__RHfqmSskfAAj2oWYAlJA",
+      "title": "Biondi SAR Scans: The Grand Gallery Test - It Appears, Then Vanishes",
+      "published_utc": "2026-12-13T23:00:01Z",
+      "api_duration": "PT1M",
+      "player_duration_s": 60,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "ar",
+        "bn",
+        "ko",
+        "iw",
+        "fr",
+        "ja",
+        "hi",
+        "id",
+        "en",
+        "it",
+        "ml",
+        "nl",
+        "pl",
+        "pt",
+        "pa",
+        "ru",
+        "es",
+        "ta",
+        "de",
+        "te",
+        "uk"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        9,
+        10
+      ],
+      "samples_s": [
+        {
+          "start": 0,
+          "end": 24,
+          "meaning": "Animated diagrams, captions and portrait.",
+          "url": "https://www.youtube.com/watch?v=wNVvHiTeT00&t=0s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=2 tile=0": "db28092f21f201fac1b1cf06b49809a7313ce539788a15ec5c40c926090cea9c"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          25,
+          45,
+          61,
+          10,
+          10,
+          1000
+        ],
+        [
+          50,
+          90,
+          61,
+          5,
+          5,
+          1000
+        ],
+        [
+          101,
+          180,
+          61,
+          3,
+          3,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "zhpa8LK2Trw",
+      "url": "https://www.youtube.com/watch?v=zhpa8LK2Trw",
+      "kind": "short, probably excerpted",
+      "who": "Trevor Grassi per the publisher",
+      "note": "Western Cemetery claim. Compare the chapter at 4783 seconds in cpmXyc-2UqM. No audio alignment performed.",
+      "channel": "Dave's Multiverse Podcast",
+      "channel_id": "UC__RHfqmSskfAAj2oWYAlJA",
+      "title": "Two Huge Voids 50 m Under Giza, Found in One Night? Trevor Grassi",
+      "published_utc": "2026-12-13T18:51:25Z",
+      "api_duration": "PT55S",
+      "player_duration_s": 54,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "ar",
+        "bn",
+        "ko",
+        "iw",
+        "fr",
+        "ja",
+        "hi",
+        "id",
+        "en",
+        "it",
+        "ml",
+        "nl",
+        "pl",
+        "pt",
+        "pa",
+        "ru",
+        "es",
+        "ta",
+        "de",
+        "te",
+        "uk"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        9
+      ],
+      "samples_s": [
+        {
+          "start": 0,
+          "end": 24,
+          "meaning": "Stylized plan and depth illustration, captions and portrait.",
+          "url": "https://www.youtube.com/watch?v=zhpa8LK2Trw&t=0s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=2 tile=0": "427ae6942de7c041e086bafb5072b2a355f20ac9d9fde19e8e7f2fe036d85f22"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          25,
+          45,
+          56,
+          10,
+          10,
+          1000
+        ],
+        [
+          50,
+          90,
+          56,
+          5,
+          5,
+          1000
+        ],
+        [
+          101,
+          180,
+          56,
+          3,
+          3,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "DNKk8YgP5Tw",
+      "url": "https://www.youtube.com/watch?v=DNKk8YgP5Tw",
+      "kind": "previously flagged short",
+      "who": "Trevor Grassi per the publisher",
+      "note": "Valley of the Kings. Same description as the December clips.",
+      "channel": "Dave's Multiverse Podcast",
+      "channel_id": "UC__RHfqmSskfAAj2oWYAlJA",
+      "title": "Where to Use Biondi Scan's Next: The Valley of the Kings",
+      "published_utc": "2026-12-12T22:45:16Z",
+      "api_duration": "PT1M3S",
+      "player_duration_s": 63,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "ar",
+        "bn",
+        "ko",
+        "iw",
+        "fr",
+        "ja",
+        "hi",
+        "id",
+        "en",
+        "it",
+        "ml",
+        "nl",
+        "pl",
+        "pt",
+        "pa",
+        "ru",
+        "es",
+        "ta",
+        "de",
+        "te",
+        "uk"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        9,
+        10
+      ],
+      "samples_s": []
+    },
+    {
+      "id": "q-XHXVKQsP4",
+      "url": "https://www.youtube.com/watch?v=q-XHXVKQsP4",
+      "kind": "unconfirmed promotion",
+      "who": "No direct speaker verified",
+      "note": "Portrait version of the same announcement as mxByyP2iKks. No broadcaster confirmation established.",
+      "channel": "Nel cuore c'è spazio",
+      "channel_id": "UCjQ81cQTdX82v8H3HS0mFNg",
+      "title": "Corrado Malanga, Filippo Biondi e Armando Mei su Focus! Sabato 26 dicembre. IMPERDIBILE!",
+      "published_utc": "2026-12-13T18:45:05Z",
+      "api_duration": "PT37S",
+      "player_duration_s": 36,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        1,
+        12
+      ],
+      "samples_s": [
+        {
+          "start": 0,
+          "end": 24,
+          "meaning": "Names on stylized silhouettes.",
+          "url": "https://www.youtube.com/watch?v=q-XHXVKQsP4&t=0s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=2 tile=0": "24e24b3fc30a94a75129d253867aa3c7367161f09375e6f3266d74b4c5e01e22"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          25,
+          45,
+          38,
+          10,
+          10,
+          1000
+        ],
+        [
+          50,
+          90,
+          38,
+          5,
+          5,
+          1000
+        ],
+        [
+          101,
+          180,
+          38,
+          3,
+          3,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "mxByyP2iKks",
+      "url": "https://www.youtube.com/watch?v=mxByyP2iKks",
+      "kind": "unconfirmed promotion",
+      "who": "No direct speaker verified",
+      "note": "Landscape version announcing a December 26 Focus program. No broadcaster confirmation established.",
+      "channel": "Nel cuore c'è spazio",
+      "channel_id": "UCjQ81cQTdX82v8H3HS0mFNg",
+      "title": "Corrado Malanga, Filippo Biondi e Armando Mei su Focus! Sabato 26 dicembre. IMPERDIBILE!",
+      "published_utc": "2026-12-13T18:45:06Z",
+      "api_duration": "PT37S",
+      "player_duration_s": 36,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        1,
+        12
+      ],
+      "samples_s": [
+        {
+          "start": 0,
+          "end": 24,
+          "meaning": "Names on stylized silhouettes.",
+          "url": "https://www.youtube.com/watch?v=mxByyP2iKks&t=0s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=2 tile=0": "492c4a898d6dee88c1f51a565c9046b0d78aa27e3ab4a87c00c7a2ece590dbb5"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          71,
+          45,
+          38,
+          10,
+          10,
+          1000
+        ],
+        [
+          143,
+          90,
+          38,
+          5,
+          5,
+          1000
+        ],
+        [
+          286,
+          180,
+          38,
+          3,
+          3,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "EL8T0QSqIog",
+      "url": "https://www.youtube.com/watch?v=EL8T0QSqIog",
+      "kind": "adjacent subject",
+      "who": "Pietro Canini channel",
+      "note": "A short about cutouts along Khufu's Grand Gallery. No SAR derivation identified in this sample.",
+      "channel": "Pietro Canini",
+      "channel_id": "UCJA-WRjHbZCUXI1GFv_rMDg",
+      "title": "I 28 fori della Grande Galleria. Dentro non è mai stato trovato niente",
+      "published_utc": "2026-12-02T16:03:11Z",
+      "api_duration": "PT21S",
+      "player_duration_s": 20,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        14
+      ],
+      "samples_s": [
+        {
+          "start": 0,
+          "end": 19,
+          "meaning": "Gallery imagery and text.",
+          "url": "https://www.youtube.com/watch?v=EL8T0QSqIog&t=0s"
+        }
+      ],
+      "preview_sheet_sha256": {
+        "level=2 tile=0": "6efa7dd2bcb489a832d1388d9a340346ab42663f1bf5bb1ea9c6319fa66282ae"
+      },
+      "player_grid": [
+        [
+          48,
+          27,
+          100,
+          10,
+          10,
+          0
+        ],
+        [
+          25,
+          45,
+          21,
+          10,
+          10,
+          1000
+        ],
+        [
+          50,
+          90,
+          21,
+          5,
+          5,
+          1000
+        ],
+        [
+          101,
+          180,
+          21,
+          3,
+          3,
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "c1sMFsEGgWg",
+      "url": "https://www.youtube.com/watch?v=c1sMFsEGgWg",
+      "kind": "previously flagged teaser",
+      "who": "Armando Mei per publisher",
+      "note": "Promo for the December 15 event.",
+      "channel": "Centro Studi Akhenaton",
+      "channel_id": "UC8yWlm1NqkYjBS9haQqKXvw",
+      "title": "Giza prima dei faraoni? Armando Mei e lo Zep Tepi #shorts",
+      "published_utc": "2026-12-13T11:00:02Z",
+      "api_duration": "PT26S",
+      "player_duration_s": 26,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "en",
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        1,
+        12
+      ],
+      "samples_s": []
+    },
+    {
+      "id": "fPqu-CpJiQw",
+      "url": "https://www.youtube.com/watch?v=fPqu-CpJiQw",
+      "kind": "previously flagged teaser",
+      "who": "Armando Mei per publisher",
+      "note": "Promo about a block at the Khafre mortuary temple.",
+      "channel": "Centro Studi Akhenaton",
+      "channel_id": "UC8yWlm1NqkYjBS9haQqKXvw",
+      "title": "Fossili marini sui blocchi di Giza? | Armando Mei #shorts",
+      "published_utc": "2026-12-13T19:00:32Z",
+      "api_duration": "PT28S",
+      "player_duration_s": 27,
+      "privacy": "public",
+      "player": "OK",
+      "streams_declared": true,
+      "player_captions": [
+        "en",
+        "it"
+      ],
+      "api_caption": "false",
+      "initial_inventory": false,
+      "prior_search_pool": false,
+      "query_numbers": [
+        1,
+        12
+      ],
+      "samples_s": []
+    },
+    {
+      "id": "Re0W0NMCRIY",
+      "url": "https://www.youtube.com/watch?v=Re0W0NMCRIY",
+      "kind": "scheduled event",
+      "who": "Armando Mei per publisher",
+      "note": "Upcoming stream, scheduled for December 15 at 20:00 UTC. Creation predates broadcast.",
+      "channel": "Centro Studi Akhenaton",
+      "channel_id": "UC8yWlm1NqkYjBS9haQqKXvw",
+      "title": "Giza prima dei faraoni? ZEP TEPI, il Tempo degli Dei con Armando Mei | Diretta",
+      "published_utc": "2026-12-10T22:44:37Z",
+      "scheduled_utc": "2026-12-15T20:00:00Z",
+      "api_duration": "P0D",
+      "player_duration_s": 0,
+      "privacy": "public",
+      "player": "LIVE_STREAM_OFFLINE",
+      "streams_declared": false,
+      "player_captions": [],
+      "api_caption": "false",
+      "initial_inventory": true,
+      "prior_search_pool": true,
+      "query_numbers": [
+        12
+      ],
+      "samples_s": []
+    }
+  ],
+  "pompei_preview_comparison": {
+    "original": "rH54D8zKx70",
+    "repeat": "xppvtmE3pVo",
+    "metric": "Mean absolute difference of decoded RGB values per whole sheet, 0-255, matched by level 1 and sheet number. The sheets include any padding.",
+    "mean_absolute_difference_by_sheet": [
+      2.334,
+      2.067,
+      1.951,
+      1.94,
+      2.195,
+      1.988,
+      1.937,
+      2.759
+    ],
+    "conclusion": "Strong visual match and explicit publisher replay designation. Audio equality not tested."
+  },
+  "podcast_playback": {
+    "page": "https://www.spreaker.com/episode/seyfzadeh-schoch-grassi-new-discoveries-under-the-giza-pyramids--65218455",
+    "size": 388096,
+    "title": "Seyfzadeh, Schoch, Grassi: New Discoveries under the Giza Pyramids",
+    "play_response": 206,
+    "play_type": "audio/mpeg",
+    "bytes_seen": 128,
+    "mp3_indicator": true,
+    "source_listing": "https://opusmagnum.org/khafreproject/",
+    "participants": "Manu Seyfzadeh, Robert Schoch and Trevor Grassi",
+    "host": "Cliff Dunning",
+    "publisher_displayed_seconds": 11445,
+    "apple_episode_id": 1000701369112,
+    "scope": "A public byte-range request verified an MP3 response. No interview claims or speech timings were inferred."
+  },
+  "apple_selected": [
+    {
+      "id": 1000702308977,
+      "show": "Sottosopra",
+      "url": "https://podcasts.apple.com/us/podcast/scoperta-shock-sulle-piramidi-corrado-malanga-svela/id1799350913?i=1000702308977",
+      "date_utc": "2025-04-05T11:00:00Z",
+      "seconds": 4523,
+      "related_to": "GkkCv2mEtas"
+    },
+    {
+      "id": 1000733453377,
+      "show": "Sottosopra",
+      "url": "https://podcasts.apple.com/it/podcast/piramidi-alieni-e-sumeri-con-corrado-malanga-e-salvatore/id1799350913?i=1000733453377",
+      "date_utc": "2025-10-25T12:42:40Z",
+      "seconds": 5116,
+      "related_to": "fJd6r58qfx8"
+    },
+    {
+      "id": 1000701369112,
+      "show": "Earth Ancients",
+      "url": "https://podcasts.apple.com/us/podcast/seyfzadeh-schoch-grassi-new-discoveries-under-the/id843060147?i=1000701369112",
+      "date_utc": "2025-03-29T17:10:20Z",
+      "seconds": 11446,
+      "related_to": "Spreaker 65218455"
+    },
+    {
+      "id": 1000796389346,
+      "show": "Nikkiana Jones, Exploring the Fringe",
+      "url": "https://podcasts.apple.com/us/podcast/spiral-shafts-radar-critics-gizas-deep-chambers-with/id1507606228?i=1000796389346",
+      "date_utc": "2026-10-14T22:05:02Z",
+      "seconds": 1032,
+      "related_to": "Replay part 1"
+    },
+    {
+      "id": 1000804449539,
+      "show": "Nikkiana Jones, Exploring the Fringe",
+      "url": "https://podcasts.apple.com/us/podcast/spiral-shafts-radar-critics-gizas-deep-chambers-with/id1507606228?i=1000804449539",
+      "date_utc": "2026-11-27T20:35:02Z",
+      "seconds": 1032,
+      "related_to": "Replay part 1"
+    },
+    {
+      "id": 1000796416434,
+      "show": "Nikkiana Jones, Exploring the Fringe",
+      "url": "https://podcasts.apple.com/us/podcast/shaft-entrances-depth-limits-a-36-000-year-date/id1507606228?i=1000796416434",
+      "date_utc": "2026-10-15T02:05:02Z",
+      "seconds": 1056,
+      "related_to": "Replay part 2"
+    },
+    {
+      "id": 1000804455877,
+      "show": "Nikkiana Jones, Exploring the Fringe",
+      "url": "https://podcasts.apple.com/us/podcast/shaft-entrances-depth-limits-a-36-000-year-date/id1507606228?i=1000804455877",
+      "date_utc": "2026-11-27T21:35:02Z",
+      "seconds": 1056,
+      "related_to": "Replay part 2"
+    },
+    {
+      "id": 1000796441893,
+      "show": "Nikkiana Jones, Exploring the Fringe",
+      "url": "https://podcasts.apple.com/us/podcast/noise-computing-costs-independent-replication-with/id1507606228?i=1000796441893",
+      "date_utc": "2026-10-15T06:05:01Z",
+      "seconds": 955,
+      "related_to": "Replay part 3"
+    },
+    {
+      "id": 1000804461425,
+      "show": "Nikkiana Jones, Exploring the Fringe",
+      "url": "https://podcasts.apple.com/us/podcast/noise-computing-costs-independent-replication-with/id1507606228?i=1000804461425",
+      "date_utc": "2026-11-27T22:35:02Z",
+      "seconds": 955,
+      "related_to": "Replay part 3"
+    }
+  ],
+  "apple_queries": [
+    {
+      "term": "Filippo Biondi",
+      "country": "us",
+      "returned": 43
+    },
+    {
+      "term": "Manu Seyfzadeh",
+      "country": "us",
+      "returned": 12
+    },
+    {
+      "term": "Trevor Grassi",
+      "country": "us",
+      "returned": 49
+    },
+    {
+      "term": "Armando Mei",
+      "country": "us",
+      "returned": 45
+    },
+    {
+      "term": "Corrado Malanga",
+      "country": "it",
+      "returned": 42
+    },
+    {
+      "term": "Armando Mei",
+      "country": "it",
+      "returned": 45
+    },
+    {
+      "term": "Pietro Canini",
+      "country": "it",
+      "returned": 39
+    },
+    {
+      "term": "Alessandro Lotti",
+      "country": "it",
+      "returned": 37
+    },
+    {
+      "term": "Filippo Biondi",
+      "country": "it",
+      "returned": 43
+    }
+  ],
+  "search_pages": [
+    {
+      "number": 1,
+      "q": "\"Filippo Biondi\"|\"Corrado Malanga\"|\"Manu Seyfzadeh\"|\"Armando Mei\"|\"Pietro Canini\"|\"Khafre Project\"",
+      "since": "2026-12-11T00:00:00Z",
+      "order": "date",
+      "videoDuration": null,
+      "ids": [
+        "cv0AHp848h4",
+        "fPqu-CpJiQw",
+        "q-XHXVKQsP4",
+        "mxByyP2iKks",
+        "1N-WE713ga8",
+        "atpfL5emQNw",
+        "c1sMFsEGgWg",
+        "ui4xvSUoibQ",
+        "_9AO47zuguU",
+        "HFGDKlo5RUs",
+        "kgGYbSBeLWM",
+        "BiEY7WOlHKM",
+        "a0Q_l058GpY",
+        "aJKt6YnHnDU",
+        "yS0fIGpNi0c",
+        "IBofqa5e_f8"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 2,
+      "q": "\"Filippo Biondi\"|\"Manu Seyfzadeh\"|\"Pietro Canini\"|\"Armando Mei\"|\"ArchaeoSAR\"|\"Biondi Method\"",
+      "since": "2026-11-01T00:00:00Z",
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "PH2-d3Bi8wg",
+        "5mQuVpdAM60",
+        "0YkS0BCvozQ",
+        "HAWTFemtfdE",
+        "SjJTRVgr9Mw",
+        "HdE0iwuXV9c",
+        "Av5KUNNq8qQ",
+        "GNfHQy_Si3o"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 3,
+      "q": "\"Corrado Malanga\" \"Giza\"|\"piramidi\"|\"Biondi\"|\"Sfinge\"|\"tomografia\"|\"Chefren\"|\"Cheope\"",
+      "since": "2026-11-01T00:00:00Z",
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "o1lKY-KZegY",
+        "tHpDgC00bgs",
+        "iDRT0m6GMZ4",
+        "Ye0wYNLf7E0",
+        "IeE0JtvGY1U",
+        "BwQbooOy4xk",
+        "8SIyKH09cyY",
+        "VK8AN_b71PY",
+        "dRxaUaaqYJc",
+        "YVr8nkbian8",
+        "YQ-AM8TArVw",
+        "9uiI4KYrHNg",
+        "5mQuVpdAM60",
+        "Ou5UxT7iyyw",
+        "9S-gXQt8Hsg",
+        "FTfvVnZZmA8",
+        "OGEVujwWD8k",
+        "xppvtmE3pVo",
+        "PqTJWjhgnI4",
+        "HxbDVaT2__c",
+        "GTfgqGklnJQ",
+        "sIK8XhNhteI",
+        "HdE0iwuXV9c",
+        "L7Lr5t5wAdI",
+        "2L9pUyEqnJM",
+        "ZKcmsWzkjD4"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 4,
+      "q": "\"Lotti\" \"Biondi\" radar|\"HarmonicSAR\"|\"vibrometry\"|\"tomografia Doppler\"|\"S.A.R.\"",
+      "since": null,
+      "order": "relevance",
+      "videoDuration": null,
+      "ids": [],
+      "next_page_available": false
+    },
+    {
+      "number": 5,
+      "q": "\"Corrado Malanga\" \"Pompei\"|\"preistoria che non ti aspetti\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "xppvtmE3pVo",
+        "85VTLeMxttQ",
+        "_eozOtR-hXE",
+        "QFfyhWqJivk",
+        "rR7mw0r0MoQ",
+        "-ucJogo21JI",
+        "rH54D8zKx70",
+        "enU5xM51uxM",
+        "qEoccpBInrA",
+        "e9LmNa3F0U8",
+        "bCyOv8S0_vo",
+        "UlNtCrDEAFs",
+        "T1JD8rhd32I"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 6,
+      "q": "\"Alessandro Lotti\" \"SAR\"|\"vibrations\"|\"Carmine Clemente\"|\"radar\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": null,
+      "ids": [],
+      "next_page_available": false
+    },
+    {
+      "number": 7,
+      "q": "\"Filippo Biondi\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "-a6QyPOTp5c",
+        "cpmXyc-2UqM",
+        "K3iR9V7Oyy4",
+        "POyEHAMEVwc",
+        "PH2-d3Bi8wg",
+        "YQ-AM8TArVw",
+        "_lMxjF0kSRc",
+        "ZZixb5QHQSY",
+        "SjJTRVgr9Mw",
+        "GTfgqGklnJQ",
+        "pjDXlX_VqkA",
+        "HdE0iwuXV9c",
+        "GNfHQy_Si3o",
+        "OlTggTqzwwI",
+        "ry6h65hjWY4",
+        "m4ZRAXe8UmM",
+        "6nCMU6UupQQ",
+        "aYrJCYTcC3g",
+        "zjJA6fRCQQU",
+        "DuZ3T1avi8g",
+        "jVRWyY_qb0s",
+        "dCjzZSVhJVU",
+        "8P8yn7SAcW4",
+        "BSXdnsyCqxw",
+        "Cy1X-jwXrik",
+        "JoFHBxDNqHk",
+        "ybJr_n1DksA",
+        "7eE-jiXXpL8",
+        "2mbd2AKkN54",
+        "PHz2Q26M-m0",
+        "lEdLmKykHDE",
+        "H4r7F1oTpkw",
+        "6OmeQ7mpwy0",
+        "MpCG40ZLRks",
+        "TocsWpcklFw",
+        "OSfiq0riyRk",
+        "58ccJkPxwgs",
+        "7RvVbpZJerM",
+        "rwsK54JEqQk",
+        "urw1rxbiQ8M",
+        "lGTTN_1F7Uw",
+        "zdVIJSsxu5w",
+        "9Bh8exztUNY",
+        "oIliyX5m2Ro",
+        "0UgxUobhQvY",
+        "tPA8UoR8lM8",
+        "LBSH78V3IiM",
+        "KYFGs8k-IVo",
+        "Mz9Gf3NHyzE",
+        "4E0q4deWshY"
+      ],
+      "next_page_available": true
+    },
+    {
+      "number": 8,
+      "q": "Biondi|\"Malanga\"|\"Armando Mei\"|\"Giza\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "omWIJ76csR0",
+        "YVr8nkbian8",
+        "xppvtmE3pVo",
+        "07fLCL0uR1I",
+        "eIqW5opgEa0",
+        "QR6LX117ut4",
+        "6nCMU6UupQQ",
+        "33zWurljnYE",
+        "31CAYracd9w",
+        "XDRiVElvVGQ",
+        "QvkpSPAl1YU",
+        "xXtLN3vqKRk",
+        "Lp8SQBmzpGY",
+        "PE1xYh2w4lw",
+        "bzBiHZj0TAU",
+        "jvEqYBKwUgo",
+        "E01oe9gykbY",
+        "cAD1MSdXIjw",
+        "7lU94DwBlLE",
+        "i70ykMvsxFg",
+        "GLvz7zjUWlE",
+        "JYD0w6Q2sqc",
+        "jRtPavMrCC4",
+        "1EYulVdGnr4",
+        "dMXevr3hOfA",
+        "Ez0QPzUCKMg",
+        "c3Npt9lTMjM",
+        "oVW0KJFXblc",
+        "7Yix2N_6gVo",
+        "KAkJ6L-uOIM",
+        "3FVluKqom8Q",
+        "ev11WoScLFg",
+        "r1fca-IAzNg",
+        "DIntb-vB60M",
+        "H6LX1IRb8zo",
+        "0zQiAy0sByA",
+        "OyywfVINrSA",
+        "rH54D8zKx70",
+        "eL4dndDBqwE",
+        "v9pBlaIPrkA",
+        "enU5xM51uxM",
+        "BglSapP-qWY",
+        "Cj0laUUEHSw",
+        "eIKHX-mSw7s",
+        "w0iwJKcc188",
+        "EvN3woW-jEw",
+        "HKIfQHKynxA",
+        "wuSiFsiKFt0",
+        "10ekhfwdpqI",
+        "XNygclPBURA"
+      ],
+      "next_page_available": true,
+      "channelId": "UCifEuV9Xj_0N19Zok0ZQDPg"
+    },
+    {
+      "number": 9,
+      "q": "\"Seyfzadeh\"|\"Pietro Canini\"|\"Trevor Grassi\"",
+      "since": "2026-11-01T00:00:00Z",
+      "order": "date",
+      "videoDuration": null,
+      "ids": [
+        "wNVvHiTeT00",
+        "zhpa8LK2Trw",
+        "DNKk8YgP5Tw",
+        "Vz4IpkvZLOA",
+        "Kwl2QbfmdLQ",
+        "tvmwu2PScVI",
+        "_XilaziFRIU",
+        "5kJv2xYpfdU",
+        "LvS2N_5BnpA",
+        "oL_rmtzJEqA",
+        "_XmhGQ3Iftg",
+        "_KCpMqg7duU",
+        "rJxLLOF-rvI",
+        "WVdeSCIkZ2k",
+        "HKdKtKl5dQM",
+        "QZmEE_QbllU",
+        "cpmXyc-2UqM",
+        "POyEHAMEVwc",
+        "PH2-d3Bi8wg",
+        "0YkS0BCvozQ",
+        "HAWTFemtfdE",
+        "chLORnlqB5Y",
+        "SjJTRVgr9Mw",
+        "RI9Jmyd8A88"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 10,
+      "q": "Biondi \"SAR\"|\"Giza\"|\"Khafre\"|\"pyramids\"|\"piramidi\"|\"Chefren\"",
+      "since": "2026-11-01T00:00:00Z",
+      "order": "date",
+      "videoDuration": null,
+      "ids": [
+        "wNVvHiTeT00",
+        "DNKk8YgP5Tw",
+        "-a6QyPOTp5c",
+        "Cd1vhPegWAU",
+        "Vz4IpkvZLOA",
+        "fd1nWh4zEcI",
+        "B552MWvvIJk",
+        "BD5-gEwLLUc",
+        "7Rx-UNX5FSs",
+        "emQq0JUYioU",
+        "r0wm6bszH1I",
+        "_sPnK-My5TY",
+        "x6ogP-7zAFs",
+        "3payinKQxW8",
+        "tvmwu2PScVI",
+        "LvS2N_5BnpA",
+        "_KCpMqg7duU",
+        "99bMDtcM2HA",
+        "HKdKtKl5dQM",
+        "cpmXyc-2UqM",
+        "FiasOJmXNok",
+        "ZM1zI6nGIb0",
+        "RcTsFVdv6v4",
+        "KGYEO_a2xgA",
+        "K3iR9V7Oyy4",
+        "-z5Wc5nU5VA",
+        "PH2-d3Bi8wg",
+        "y5_q35Ptg-c",
+        "Ieb-wvvJcaE",
+        "5mQuVpdAM60",
+        "0YkS0BCvozQ",
+        "HAWTFemtfdE",
+        "biwsRQKQhjw",
+        "Z9ukYIPHREI",
+        "FMIXHkZDWBg",
+        "38haxqKyK4U",
+        "NLqj8dyDHdw",
+        "UChUaeL_eDI",
+        "YNE5kvc8aVs",
+        "le5hGOEPMKw",
+        "tVP_rKV9l7w",
+        "Pac7cX4xLaw",
+        "jDj6yBCQhNU",
+        "ZZixb5QHQSY",
+        "NbDwBFz_DJg",
+        "3lN0nrMhZo4",
+        "3bp_MDxgKXc",
+        "chLORnlqB5Y",
+        "D-wYPNNsoyg",
+        "Ub3X0KHJFNM"
+      ],
+      "next_page_available": true
+    },
+    {
+      "number": 11,
+      "q": "\"Corrado Malanga\" \"Sottosopra\"|\"Adam Kadmon\"|\"Salvatore Esposito\"|\"Pianeta B12\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "eqUicmwvnsE",
+        "OfRZQk1NIPM",
+        "ye-Fa5_UIjE",
+        "6nCMU6UupQQ",
+        "zjJA6fRCQQU",
+        "85VTLeMxttQ",
+        "TPp1Uydq9fY",
+        "fJd6r58qfx8",
+        "J2ZT2hchFts",
+        "GkkCv2mEtas",
+        "_Tt0Kh93Onk",
+        "1bQPNtwbIZc"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 12,
+      "q": "\"Filippo Biondi\"|\"Armando Mei\"",
+      "since": "2026-11-01T00:00:00Z",
+      "order": "date",
+      "videoDuration": null,
+      "ids": [
+        "fPqu-CpJiQw",
+        "q-XHXVKQsP4",
+        "mxByyP2iKks",
+        "c1sMFsEGgWg",
+        "Re0W0NMCRIY",
+        "7Rx-UNX5FSs",
+        "ZM1zI6nGIb0",
+        "PH2-d3Bi8wg",
+        "5mQuVpdAM60",
+        "biwsRQKQhjw",
+        "UChUaeL_eDI",
+        "le5hGOEPMKw",
+        "tVP_rKV9l7w",
+        "_KyuLgw1z3Q",
+        "2UzRe6xZJqo",
+        "SjJTRVgr9Mw",
+        "kyLJlf-Vtoc",
+        "2VtAp920CqY",
+        "oCTsJS2opCE",
+        "RI9Jmyd8A88",
+        "HdE0iwuXV9c",
+        "MvhqTRyr_nM",
+        "Av5KUNNq8qQ",
+        "ukijRXsBZ00",
+        "GNfHQy_Si3o",
+        "vcwjdS7bKCY"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 13,
+      "q": "\"Alessandro Lotti\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": null,
+      "ids": [
+        "RzRSfq2cU4s",
+        "eG7HQ5bwgQU",
+        "w2oeUkEHdv0"
+      ],
+      "next_page_available": false
+    },
+    {
+      "number": 14,
+      "q": "\"Pietro Canini\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": null,
+      "ids": [
+        "A2U6OynvdAA",
+        "cIujfo5t1bk",
+        "KvjlSXu9xX8",
+        "dqoOq5gdrZ8",
+        "gujuvYdV5VI",
+        "EL8T0QSqIog",
+        "_LJJYheNEp0",
+        "UY41QLpsV2o",
+        "ZQIJ2aOwVxg",
+        "mMZXcXCCq1g",
+        "bZXoEXChKgQ",
+        "eW8BodPGZhQ",
+        "WFd6Nn_wGvc",
+        "vc9XsM0otD0",
+        "VbcVER5LqPY",
+        "NLJbFJqKve8",
+        "QA48Tsi7Ll0",
+        "8xqYWQ2dODw",
+        "jNIBuARq-iA",
+        "SYzDI-wIAKE",
+        "RbI5PTT1W8g",
+        "BOYSsaWUhHE",
+        "CcSz7x6GRtU",
+        "TFf7jLoEbHQ",
+        "7kxZpIj4oB0",
+        "E33LC_7G8Jk",
+        "M57ctqBJjZc",
+        "jeJ302rDt08",
+        "cicnZQCluxI",
+        "9CCwxH7YJ-o",
+        "62bk8uelZdI",
+        "1MOQfLNaN5s",
+        "-W2YBIN6QQw",
+        "_nbgmfXjzB8",
+        "CWlRISJny2Q",
+        "bb73z1e4dsI",
+        "9-L8ZzQbASM",
+        "Iju4EDlxjL8",
+        "FcHkfF710qk",
+        "CoH4mIgx6BE",
+        "_tPJj6SgNXg",
+        "x5r9243edQU",
+        "d_981PCW0Jo",
+        "51_MKh9MRrI",
+        "vi-2HB70bJo",
+        "cJQZT2lsffs",
+        "hrJ0Vn6z6Vw",
+        "Rnnz9Q65_4U",
+        "cmWajQ8TnJQ",
+        "1InOpVKU3nk"
+      ],
+      "next_page_available": true
+    },
+    {
+      "number": 15,
+      "q": "\"Biondi\"|\"Mei\"|\"Malanga\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "CpS1bZSS9hA",
+        "e9LmNa3F0U8",
+        "UlNtCrDEAFs",
+        "sRhgRpllQnI",
+        "7Pe-XqBtR1A",
+        "yvp2_IIUP-k",
+        "d5kqUEefddI",
+        "NLBXQUS6IWI",
+        "80S-22FFhAg",
+        "leeEArNXB3g",
+        "zzNSpBItPig",
+        "p-Jtw1bpI2Q",
+        "a6iYuVn-P9k",
+        "jZRpUw3f_c4",
+        "MLJr_zgAHCw",
+        "T1JD8rhd32I",
+        "C1CIG6ext3o",
+        "SkE6kV-B-r4",
+        "-6In45WnYwk",
+        "NzQ1A2Ob8vk",
+        "Cy6NgXQVnQ4",
+        "0jEYyZDrqxw",
+        "hA7JgK8tU4M",
+        "EYXFgl00HeM",
+        "jhAqUDCbC68",
+        "21I0oAjEIdk",
+        "P3Hk24viBE0",
+        "9hGdzHY7hH8",
+        "cH2AJnYg5hg",
+        "cMPP-A7oMOU",
+        "2FjsCSnnpk8",
+        "9W9mBMquHTE",
+        "lWc8lZMB0Wc",
+        "c6Kb9WFMe3k",
+        "riA_5zK_Wpo",
+        "dqR3cyfhhTI",
+        "BkOuLzjbc-4",
+        "6w2c74AikkM",
+        "lNR8dTBoRqQ",
+        "mKJ6jplGJgw",
+        "pagfoSOiChI",
+        "xohvapQRBtg",
+        "Xy6CReEc5V8",
+        "pZ4jEdsLm2M",
+        "JaHGxPkZ6Aw",
+        "Wl3V6XQ9EXM",
+        "BdOIF7RmdiM",
+        "LzYCKDOBpbo",
+        "St81zeHMBQM",
+        "gPZ5dWhN3OY"
+      ],
+      "next_page_available": true,
+      "channelId": "UCifEuV9Xj_0N19Zok0ZQDPg",
+      "before": "2025-04-06T00:00:00Z"
+    },
+    {
+      "number": 16,
+      "q": "\"Filippo Biondi\" radar|tomography|tomografia|satelliti|piramidi|Giza",
+      "since": null,
+      "order": "date",
+      "videoDuration": null,
+      "ids": [
+        "TxFUZBCPVA4",
+        "FS6NuwaW_lA",
+        "Zzz5ZdWgzSs",
+        "oXF4Y6q8bX0",
+        "iYaH7cHli-c",
+        "td_G0NNlvWk",
+        "NajYAvJl4dA",
+        "K5I3UOJUh8k",
+        "E--2nfa1D5A",
+        "6WmroxYPQWo"
+      ],
+      "next_page_available": false,
+      "before": "2025-03-15T00:00:00Z"
+    },
+    {
+      "number": 17,
+      "q": "\"Malanga\" \"Biondi\"|\"tomografia\"|\"radar\"|\"Cheope\"",
+      "since": null,
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "EsYp2LRFTEs",
+        "1QxRUNQ6mVU",
+        "jdCIdwY2ec4",
+        "xK8ohH4FazE",
+        "jyuSJN9UvNE",
+        "_EFDi_jVlBk",
+        "TxFUZBCPVA4",
+        "xeEFkqJ_jMw",
+        "2x2OqO-ZbfY",
+        "JJwO08jg3ZA",
+        "BIXemtJdJww",
+        "Rbe1qoHuPsg",
+        "BwGXOtDhg7o",
+        "FO8BTLfglw8",
+        "07uTChDxEwE",
+        "tr9P6DGyQZU",
+        "FS6NuwaW_lA",
+        "Zzz5ZdWgzSs",
+        "S7oSVBiZUhs",
+        "GlnL117DPKA",
+        "CzmglRL95bs",
+        "m6VZb6KDWOQ",
+        "aPHWKVMlkMI",
+        "zND-e19AkD0",
+        "s_qtMfaFcMw",
+        "ZSZFkkaI-C8",
+        "YBEz7kwHwxI",
+        "w23cPXBcet0",
+        "x11T1R-5lxE",
+        "jWnLrdR5YR0",
+        "5xw9NTmJwnI",
+        "nFxN9ea52qk",
+        "6gwMggf-L6k",
+        "uqw6KGna5GY",
+        "pk1amJpPKXw",
+        "hCseWofk_Uo",
+        "B3bbGv00A6c",
+        "_3LgzWzXiIw",
+        "oXF4Y6q8bX0",
+        "639ZdU-rLOc",
+        "N3BMQ-eBJRY",
+        "EYXFgl00HeM",
+        "iYaH7cHli-c",
+        "34p9YPX5-mQ",
+        "JLzO3CpbF1g",
+        "Q9N_HM7rDPE",
+        "nkhqRqxZIPI",
+        "rZdL79qMxZQ",
+        "jhAqUDCbC68",
+        "21I0oAjEIdk"
+      ],
+      "next_page_available": true,
+      "before": "2025-03-15T00:00:00Z"
+    },
+    {
+      "number": 18,
+      "q": "\"Corrado Malanga\" \"Cheope\"|\"Giza\"|\"SAR\"|\"Biondi\"|\"tomografia\"",
+      "since": "2022-08-01T00:00:00Z",
+      "order": "date",
+      "videoDuration": "long",
+      "ids": [
+        "ATB3JTJsmIc",
+        "6gwMggf-L6k",
+        "uqw6KGna5GY",
+        "N_fehtJztiU",
+        "CttRGFbYfm0",
+        "hA7JgK8tU4M",
+        "P0khrknnRDU",
+        "RCFGlvH6r88",
+        "WxxZ0Fer8LY",
+        "hgyt0qhyZk8",
+        "CWCwkiSzr0c",
+        "tZrBuz97bhM",
+        "pk1amJpPKXw",
+        "hCseWofk_Uo",
+        "QJigjSpzmhc",
+        "B3bbGv00A6c",
+        "_3LgzWzXiIw",
+        "pmdgj8oTXe8",
+        "oXF4Y6q8bX0",
+        "_fnk5iwCRsg",
+        "639ZdU-rLOc",
+        "N3BMQ-eBJRY",
+        "EYXFgl00HeM",
+        "VbQudm4XhY0",
+        "iYaH7cHli-c",
+        "34p9YPX5-mQ",
+        "vKRQVx8JRtA",
+        "wPKVkmRZQ1k",
+        "WzeC5yNIccg",
+        "XJEuITj214U",
+        "nkhqRqxZIPI",
+        "rZdL79qMxZQ",
+        "jhAqUDCbC68",
+        "OVGodo59PM0",
+        "HyuQzv84NTw",
+        "Ef8V2U9x848",
+        "21I0oAjEIdk",
+        "td_G0NNlvWk",
+        "QRfawTnE9ZY",
+        "jv_p9-pnfHQ",
+        "mjuR6bc_xPk",
+        "RzW0cjVroiI",
+        "ohuCliTtNiA",
+        "ZfcVfnYPMBo",
+        "LyZqhC1E3VU",
+        "r4IUvbVFY1g",
+        "AhfoVzl-EYM",
+        "cjpCytzJJCQ",
+        "LsGvgjX6Ygg",
+        "z3YRXF_IUxw"
+      ],
+      "next_page_available": true,
+      "before": "2024-05-01T00:00:00Z"
+    },
+    {
+      "number": 19,
+      "q": "\"Filippo Biondi\" \"Armando Mei\"",
+      "since": "2025-03-15T00:00:00Z",
+      "order": "relevance",
+      "videoDuration": "long",
+      "ids": [
+        "kIZw3wasi8M",
+        "ZTB7_SFHsGg",
+        "2YkD6CFZIE8",
+        "e9LmNa3F0U8",
+        "bM8vzUUZdVM",
+        "Lz1ySixcj3A",
+        "6BBWf19RMAk",
+        "fszqQaODIcs",
+        "0zQiAy0sByA",
+        "UrC0mrWFVo4",
+        "OK3bjfxLM9s",
+        "4E0q4deWshY",
+        "4ZZhQ8nby2M",
+        "-nACO8_mAlQ",
+        "uKrYcOD0nD4",
+        "dTSj72C1LD8",
+        "PYN7gRYrI-w",
+        "6mr5cQNnO3w",
+        "b513P5g7XmQ",
+        "D1FTqyu58iA",
+        "pA1LCh2ptpY",
+        "zrmG2jBckgk",
+        "OZ4JiCkBa2Q",
+        "_RnwYDOmNZ8",
+        "t40R1Pq7f3g",
+        "3yoYuu-RijA",
+        "qop3jd9qL9E",
+        "xDpdJFlLpRE",
+        "9qK8h8YoTZo",
+        "3i4zAFAxLI8",
+        "erpkdSGiw2c",
+        "8mcB37nkCSg",
+        "zJvGiNYF4Xs",
+        "NUO1nyZHY2w",
+        "FosVZnPqqa8",
+        "ENPkuHhzVQo",
+        "uEbZ-Yt4fpQ",
+        "rDUuk5RWxIw",
+        "h4-LIVLrfgo",
+        "UlNtCrDEAFs",
+        "qTLbRqFIWNQ",
+        "tBXwumUdr9g",
+        "MPTlFeOA4VU",
+        "VnQmiOH5o5g",
+        "6qLEcPmTbO8",
+        "oIliyX5m2Ro",
+        "BQMfGuKgTwU",
+        "5SMxPpLRlgY",
+        "cJ9TaBeqcZs",
+        "GAHNTg39Uic"
+      ],
+      "next_page_available": true,
+      "before": "2026-11-01T00:00:00Z"
+    }
+  ],
+  "web_queries": [
+    "\"Filippo Biondi\" Giza \"dicembre 2026\" radar intervista diretta conferenza after:2026-11-10",
+    "\"Corrado Malanga\" dicembre 2026 piramidi radar seconda sfinge nuove immagini novembre intervista after:2026-11-15",
+    "\"Armando Mei\" \"dicembre 2026\" Giza conferenza dicembre diretta video after:2026-11-05",
+    "\"Biondi\" \"Seyfzadeh\" \"December\" radar scans podcast \"2026\" after:2026-11-28",
+    "\"Lotti\" \"Biondi\" SPOT Glasgow radar satellite conference video microvibrations",
+    "\"Pompei\" \"Malanga\" \"La preistoria che non ti aspetti\" 2025 Giza youtube",
+    "\"Filippo Biondi\" site:rumble.com interview Giza \"2026\"",
+    "\"Filippo Biondi\" \"dicembre 2026\" intervista diretta piramide",
+    "\"Manu Seyfzadeh\" podcast Giza November December 2026 interview",
+    "\"Armando Mei\" \"novembre 2026\" podcast interview Giza -YouTube",
+    "site:developer.apple.com itunes search podcastEpisode entity \"Search API\"",
+    "\"Biondi\" \"Seyfzadeh\" \"podcast\" \"December\" 2026 ARF Giza -YouTube",
+    "\"Biondi\" \"SAR\" \"Pietro Canini\" Giza video interviste \"2026\" -youtube",
+    "\"Malanga\" \"piramidi\" \"dicembre 2026\" intervista video podcast site:spreaker.com OR site:rumble.com OR site:byoblu.com OR site:border-nights.com",
+    "\"Sottosopra\" \"Corrado Malanga\" \"Piramidi\" aprile 2025 audio Radio105 episodio intervista",
+    "\"Seyfzadeh\" \"Schoch\" \"Grassi\" \"March 29\" 2025 Earth Ancients video show Giza archive",
+    "\"Earth Ancients\" \"Seyfzadeh\" \"Schoch\" \"Grassi\" podcast direct contact soundcloud spreaker clip youtube 2025 March",
+    "\"Seyfzadeh\" \"Grassi\" \"Schoch\" \"New Discoveries\" time transcript Giza podcast full listen \"Khafre\" Earth Ancients 2025 site:metacast.app OR site:listennotes.com OR site:podscripts.co OR site:podcastaddict.com",
+    "site:mediasetinfinity.mediaset.it \"Piramidi di Giza\" \"che cosa c’è sotto\" \"Focus\"",
+    "site:focus.it \"Biondi\" \"Malanga\" \"dicembre\" piramidi che cosa c'è sotto",
+    "\"Piramidi di Giza: che cosa c'è sotto\" \"26 dicembre\" focus mediaset"
+  ]
+}

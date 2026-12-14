@@ -1,0 +1,1375 @@
+{
+  "checked_utc": "2026-12-14T04:54:50+00:00",
+  "target_lon_lat": [
+    31.134358,
+    29.979175
+  ],
+  "window_edges_utc": {
+    "pilot_2025": [
+      "2025-10-26T21:00:00Z",
+      "2025-11-18T22:00:00Z"
+    ],
+    "campaign_month_2026": [
+      "2026-10-31T22:00:00Z",
+      "2026-11-30T22:00:00Z"
+    ]
+  },
+  "result": {
+    "pilot_2025": {
+      "Products": {
+        "query": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=ContentDate%2FStart+ge+2025-10-26T21%3A00%3A00Z+and+ContentDate%2FStart+lt+2025-11-18T22%3A00%3A00Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%2831.134358+29.979175%29%27%29+and+Collection%2FName+eq+%27SENTINEL-1%27+and+contains%28Name%2C%27_IW_SLC__1S%27%29&%24top=100&%24orderby=ContentDate%2FStart+asc",
+        "rows": [
+          {
+            "Id": "fe2abd38-1acc-403b-9518-d297afc55f77",
+            "Name": "S1C_IW_SLC__1SDV_20251029T155544_20251029T155612_004779_0096F2_110E.SAFE",
+            "ContentDate": {
+              "Start": "2025-10-29T15:55:44.410000Z",
+              "End": "2025-10-29T15:56:12.337000Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.035229,
+                    30.525192
+                  ],
+                  [
+                    30.410892,
+                    28.841648
+                  ],
+                  [
+                    33.030109,
+                    29.259094
+                  ],
+                  [
+                    32.701096,
+                    30.939959
+                  ],
+                  [
+                    30.035229,
+                    30.525192
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-10-29T18:55:44.410000+03:00"
+          },
+          {
+            "Id": "e41e6da2-76f6-4b2d-9dae-6807e7a4eb36",
+            "Name": "S1A_IW_SLC__1SDV_20251104T155655_20251104T155722_061730_07B6EE_211C.SAFE",
+            "ContentDate": {
+              "Start": "2025-11-04T15:56:55.672903Z",
+              "End": "2025-11-04T15:57:22.637690Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.301266,
+                    29.3405
+                  ],
+                  [
+                    32.934479,
+                    29.757113
+                  ],
+                  [
+                    32.616413,
+                    31.379927
+                  ],
+                  [
+                    29.937077,
+                    30.965843
+                  ],
+                  [
+                    30.301266,
+                    29.3405
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-04T17:56:55.672903+02:00"
+          },
+          {
+            "Id": "ed752d97-a074-4c8b-84fa-095f6b879513",
+            "Name": "S1C_IW_SLC__1SDV_20251110T155544_20251110T155612_004954_009CCA_E559.SAFE",
+            "ContentDate": {
+              "Start": "2025-11-10T15:55:44.087000Z",
+              "End": "2025-11-10T15:56:12.013000Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.03533,
+                    30.525213
+                  ],
+                  [
+                    30.410976,
+                    28.841669
+                  ],
+                  [
+                    33.030193,
+                    29.259083
+                  ],
+                  [
+                    32.701206,
+                    30.939947
+                  ],
+                  [
+                    30.03533,
+                    30.525213
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-10T17:55:44.087000+02:00"
+          },
+          {
+            "Id": "68520db5-aa3b-405e-beef-75969d421f15",
+            "Name": "S1A_IW_SLC__1SDV_20251116T155654_20251116T155721_061905_07BDB6_68F6.SAFE",
+            "ContentDate": {
+              "Start": "2025-11-16T15:56:54.966005Z",
+              "End": "2025-11-16T15:57:21.939015Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.300728,
+                    29.340515
+                  ],
+                  [
+                    32.934132,
+                    29.757175
+                  ],
+                  [
+                    32.615955,
+                    31.380474
+                  ],
+                  [
+                    29.936403,
+                    30.966343
+                  ],
+                  [
+                    30.300728,
+                    29.340515
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-16T17:56:54.966005+02:00"
+          }
+        ]
+      },
+      "Bursts": {
+        "query": "https://catalogue.dataspace.copernicus.eu/odata/v1/Bursts?%24filter=ContentDate%2FStart+ge+2025-10-26T21%3A00%3A00Z+and+ContentDate%2FStart+lt+2025-11-18T22%3A00%3A00Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%2831.134358+29.979175%29%27%29+and+ParentProductType+eq+%27IW_SLC__1S%27&%24top=100&%24orderby=ContentDate%2FStart+asc",
+        "rows": [
+          {
+            "Id": "b89dc9ce-3b78-4b67-a7cf-ed346ae06179",
+            "Name": "S1A-SLC-20251029T155559-122606-IW2-VH-038642",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20251029T155544_20251029T155612_004779_0096F2_110E.SAFE",
+            "ParentProductId": "fe2abd38-1acc-403b-9518-d297afc55f77",
+            "ContentDate": {
+              "Start": "2025-10-29T15:55:59.223647Z",
+              "End": "2025-10-29T15:56:00.265237Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-10-29T15:55:58.201469Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 10262973,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-10-29T18:55:59.223647+03:00"
+          },
+          {
+            "Id": "ee618a71-545a-4488-816a-11313b9f0f59",
+            "Name": "S1A-SLC-20251029T155559-122606-IW2-VV-038642",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20251029T155544_20251029T155612_004779_0096F2_110E.SAFE",
+            "ParentProductId": "fe2abd38-1acc-403b-9518-d297afc55f77",
+            "ContentDate": {
+              "Start": "2025-10-29T15:55:59.223647Z",
+              "End": "2025-10-29T15:56:00.265237Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-10-29T15:55:58.201469Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 10262973,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-10-29T18:55:59.223647+03:00"
+          },
+          {
+            "Id": "1df3bcbe-6588-41fc-807c-28967f488825",
+            "Name": "S1A-SLC-20251104T155702-122606-IW2-VH-505582",
+            "ParentProductName": "S1A_IW_SLC__1SDV_20251104T155655_20251104T155722_061730_07B6EE_211C.SAFE",
+            "ParentProductId": "e41e6da2-76f6-4b2d-9dae-6807e7a4eb36",
+            "ContentDate": {
+              "Start": "2025-11-04T15:57:02.213176Z",
+              "End": "2025-11-04T15:57:03.254766Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-11-04T15:57:01.192071Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 132589613,
+            "PlatformSerialIdentifier": "A",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-04T17:57:02.213176+02:00"
+          },
+          {
+            "Id": "6e3dd84a-9248-49f2-b084-20ea49bf514b",
+            "Name": "S1A-SLC-20251104T155702-122606-IW2-VV-505582",
+            "ParentProductName": "S1A_IW_SLC__1SDV_20251104T155655_20251104T155722_061730_07B6EE_211C.SAFE",
+            "ParentProductId": "e41e6da2-76f6-4b2d-9dae-6807e7a4eb36",
+            "ContentDate": {
+              "Start": "2025-11-04T15:57:02.213176Z",
+              "End": "2025-11-04T15:57:03.254766Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-11-04T15:57:01.192071Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 132589613,
+            "PlatformSerialIdentifier": "A",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-04T17:57:02.213176+02:00"
+          },
+          {
+            "Id": "62639137-5032-4d27-8aab-8a8372f1468a",
+            "Name": "S1A-SLC-20251110T155558-122606-IW2-VH-040138",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20251110T155544_20251110T155612_004954_009CCA_E559.SAFE",
+            "ParentProductId": "ed752d97-a074-4c8b-84fa-095f6b879513",
+            "ContentDate": {
+              "Start": "2025-11-10T15:55:58.899993Z",
+              "End": "2025-11-10T15:55:59.941583Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-11-10T15:55:57.877816Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 10638861,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-10T17:55:58.899993+02:00"
+          },
+          {
+            "Id": "8ca1fe71-f6d2-4479-9a96-93d0cfaf7f2f",
+            "Name": "S1A-SLC-20251110T155558-122606-IW2-VV-040138",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20251110T155544_20251110T155612_004954_009CCA_E559.SAFE",
+            "ParentProductId": "ed752d97-a074-4c8b-84fa-095f6b879513",
+            "ContentDate": {
+              "Start": "2025-11-10T15:55:58.899993Z",
+              "End": "2025-11-10T15:55:59.941583Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-11-10T15:55:57.877816Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 10638861,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-10T17:55:58.899993+02:00"
+          },
+          {
+            "Id": "89721677-1303-4a3c-9308-a5df02bc19bc",
+            "Name": "S1A-SLC-20251116T155701-122606-IW2-VH-507318",
+            "ParentProductName": "S1A_IW_SLC__1SDV_20251116T155654_20251116T155721_061905_07BDB6_68F6.SAFE",
+            "ParentProductId": "68520db5-aa3b-405e-beef-75969d421f15",
+            "ContentDate": {
+              "Start": "2025-11-16T15:57:01.504222Z",
+              "End": "2025-11-16T15:57:02.545812Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-11-16T15:57:00.487229Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 132965501,
+            "PlatformSerialIdentifier": "A",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-16T17:57:01.504222+02:00"
+          },
+          {
+            "Id": "d7362047-1a31-4c06-a2c2-a02d38810617",
+            "Name": "S1A-SLC-20251116T155701-122606-IW2-VV-507318",
+            "ParentProductName": "S1A_IW_SLC__1SDV_20251116T155654_20251116T155721_061905_07BDB6_68F6.SAFE",
+            "ParentProductId": "68520db5-aa3b-405e-beef-75969d421f15",
+            "ContentDate": {
+              "Start": "2025-11-16T15:57:01.504222Z",
+              "End": "2025-11-16T15:57:02.545812Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2025-11-16T15:57:00.487229Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 132965501,
+            "PlatformSerialIdentifier": "A",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2025-11-16T17:57:01.504222+02:00"
+          }
+        ]
+      }
+    },
+    "campaign_month_2026": {
+      "Products": {
+        "query": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=ContentDate%2FStart+ge+2026-10-31T22%3A00%3A00Z+and+ContentDate%2FStart+lt+2026-11-30T22%3A00%3A00Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%2831.134358+29.979175%29%27%29+and+Collection%2FName+eq+%27SENTINEL-1%27+and+contains%28Name%2C%27_IW_SLC__1S%27%29&%24top=100&%24orderby=ContentDate%2FStart+asc",
+        "rows": [
+          {
+            "Id": "39b37cd2-ca13-42fd-ab67-2a0005e525fc",
+            "Name": "S1D_IW_SLC__1SDV_20261106T155559_20261106T155626_005349_00A30A_A126.SAFE",
+            "ContentDate": {
+              "Start": "2026-11-06T15:55:59.505847Z",
+              "End": "2026-11-06T15:56:26.464468Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.055504,
+                    30.467714
+                  ],
+                  [
+                    30.417902,
+                    28.842522
+                  ],
+                  [
+                    33.031189,
+                    29.258902
+                  ],
+                  [
+                    32.713661,
+                    30.881504
+                  ],
+                  [
+                    30.055504,
+                    30.467714
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-06T17:55:59.505847+02:00"
+          },
+          {
+            "Id": "e3eedd58-c39e-41f9-a66d-f234cd96fd94",
+            "Name": "S1C_IW_SLC__1SDV_20261112T155546_20261112T155614_010306_01494F_7853.SAFE",
+            "ContentDate": {
+              "Start": "2026-11-12T15:55:46.086443Z",
+              "End": "2026-11-12T15:56:14.013231Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.035891,
+                    30.525356
+                  ],
+                  [
+                    30.411533,
+                    28.841812
+                  ],
+                  [
+                    33.030762,
+                    29.259218
+                  ],
+                  [
+                    32.701778,
+                    30.940084
+                  ],
+                  [
+                    30.035891,
+                    30.525356
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-12T17:55:46.086443+02:00"
+          },
+          {
+            "Id": "b7de257f-5f4a-4a4d-990b-4bb72a12be3d",
+            "Name": "S1D_IW_SLC__1SDV_20261118T155559_20261118T155625_005524_00A914_EADD.SAFE",
+            "ContentDate": {
+              "Start": "2026-11-18T15:55:59.002007Z",
+              "End": "2026-11-18T15:56:25.960627Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.05451,
+                    30.467537
+                  ],
+                  [
+                    30.416964,
+                    28.842352
+                  ],
+                  [
+                    33.030262,
+                    29.258797
+                  ],
+                  [
+                    32.712681,
+                    30.881393
+                  ],
+                  [
+                    30.05451,
+                    30.467537
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-18T17:55:59.002007+02:00"
+          },
+          {
+            "Id": "e2781bd1-5a63-4ad0-84be-2a390d51a19f",
+            "Name": "S1C_IW_SLC__1SDV_20261124T155545_20261124T155613_010481_014F2A_0718.SAFE",
+            "ContentDate": {
+              "Start": "2026-11-24T15:55:45.878937Z",
+              "End": "2026-11-24T15:56:13.805725Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.03611,
+                    30.525459
+                  ],
+                  [
+                    30.411718,
+                    28.841913
+                  ],
+                  [
+                    33.030991,
+                    29.259281
+                  ],
+                  [
+                    32.702045,
+                    30.940147
+                  ],
+                  [
+                    30.03611,
+                    30.525459
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-24T17:55:45.878937+02:00"
+          },
+          {
+            "Id": "60e55be8-0679-45eb-a8f5-af88015ae3db",
+            "Name": "S1D_IW_SLC__1SDV_20261130T155558_20261130T155625_005699_00AF2E_E485.SAFE",
+            "ContentDate": {
+              "Start": "2026-11-30T15:55:58.461265Z",
+              "End": "2026-11-30T15:56:25.421941Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    30.054365,
+                    30.467752
+                  ],
+                  [
+                    30.416838,
+                    28.842447
+                  ],
+                  [
+                    33.030174,
+                    29.258883
+                  ],
+                  [
+                    32.712578,
+                    30.881599
+                  ],
+                  [
+                    30.054365,
+                    30.467752
+                  ]
+                ]
+              ]
+            },
+            "Online": true,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-30T17:55:58.461265+02:00"
+          }
+        ]
+      },
+      "Bursts": {
+        "query": "https://catalogue.dataspace.copernicus.eu/odata/v1/Bursts?%24filter=ContentDate%2FStart+ge+2026-10-31T22%3A00%3A00Z+and+ContentDate%2FStart+lt+2026-11-30T22%3A00%3A00Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOINT%2831.134358+29.979175%29%27%29+and+ParentProductType+eq+%27IW_SLC__1S%27&%24top=100&%24orderby=ContentDate%2FStart+asc",
+        "rows": [
+          {
+            "Id": "04bd06a1-292c-4c81-b0f7-676afc2c51ea",
+            "Name": "S1A-SLC-20261106T155614-122606-IW2-VH-041738",
+            "ParentProductName": "S1D_IW_SLC__1SDV_20261106T155559_20261106T155626_005349_00A30A_A126.SAFE",
+            "ParentProductId": "39b37cd2-ca13-42fd-ab67-2a0005e525fc",
+            "ContentDate": {
+              "Start": "2026-11-06T15:56:14.322207Z",
+              "End": "2026-11-06T15:56:15.363797Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-06T15:56:13.296574Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 11487292,
+            "PlatformSerialIdentifier": "D",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-06T17:56:14.322207+02:00"
+          },
+          {
+            "Id": "e81d7fa3-280a-45fb-8fe1-f773ab493a09",
+            "Name": "S1A-SLC-20261106T155614-122606-IW2-VV-041738",
+            "ParentProductName": "S1D_IW_SLC__1SDV_20261106T155559_20261106T155626_005349_00A30A_A126.SAFE",
+            "ParentProductId": "39b37cd2-ca13-42fd-ab67-2a0005e525fc",
+            "ContentDate": {
+              "Start": "2026-11-06T15:56:14.322207Z",
+              "End": "2026-11-06T15:56:15.363797Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-06T15:56:13.296574Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 11487292,
+            "PlatformSerialIdentifier": "D",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-06T17:56:14.322207+02:00"
+          },
+          {
+            "Id": "404996db-7fa2-4eff-b6dc-67c720141540",
+            "Name": "S1A-SLC-20261112T155600-122606-IW2-VV-084303",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20261112T155546_20261112T155614_010306_01494F_7853.SAFE",
+            "ParentProductId": "e3eedd58-c39e-41f9-a66d-f234cd96fd94",
+            "ContentDate": {
+              "Start": "2026-11-12T15:56:00.897292Z",
+              "End": "2026-11-12T15:56:01.938882Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-12T15:55:59.877170Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 22134571,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-12T17:56:00.897292+02:00"
+          },
+          {
+            "Id": "8e7c7041-45ed-4107-a2a1-96fe8275f4f8",
+            "Name": "S1A-SLC-20261112T155600-122606-IW2-VH-084303",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20261112T155546_20261112T155614_010306_01494F_7853.SAFE",
+            "ParentProductId": "e3eedd58-c39e-41f9-a66d-f234cd96fd94",
+            "ContentDate": {
+              "Start": "2026-11-12T15:56:00.897292Z",
+              "End": "2026-11-12T15:56:01.938882Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-12T15:55:59.877170Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 22134571,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-12T17:56:00.897292+02:00"
+          },
+          {
+            "Id": "06252a22-79db-4444-ad1f-c5a5580fd70b",
+            "Name": "S1A-SLC-20261118T155613-122606-IW2-VH-043284",
+            "ParentProductName": "S1D_IW_SLC__1SDV_20261118T155559_20261118T155625_005524_00A914_EADD.SAFE",
+            "ParentProductId": "b7de257f-5f4a-4a4d-990b-4bb72a12be3d",
+            "ContentDate": {
+              "Start": "2026-11-18T15:56:13.820407Z",
+              "End": "2026-11-18T15:56:14.861997Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-18T15:56:12.792734Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 11863180,
+            "PlatformSerialIdentifier": "D",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-18T17:56:13.820407+02:00"
+          },
+          {
+            "Id": "c1a2d3bb-fffe-4298-9796-9d0815e9e511",
+            "Name": "S1A-SLC-20261118T155613-122606-IW2-VV-043284",
+            "ParentProductName": "S1D_IW_SLC__1SDV_20261118T155559_20261118T155625_005524_00A914_EADD.SAFE",
+            "ParentProductId": "b7de257f-5f4a-4a4d-990b-4bb72a12be3d",
+            "ContentDate": {
+              "Start": "2026-11-18T15:56:13.820407Z",
+              "End": "2026-11-18T15:56:14.861997Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-18T15:56:12.792734Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 11863180,
+            "PlatformSerialIdentifier": "D",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-18T17:56:13.820407+02:00"
+          },
+          {
+            "Id": "39f19bff-604c-4696-9922-f2abead472aa",
+            "Name": "S1A-SLC-20261124T155600-122606-IW2-VH-085802",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20261124T155545_20261124T155613_010481_014F2A_0718.SAFE",
+            "ParentProductId": "e2781bd1-5a63-4ad0-84be-2a390d51a19f",
+            "ContentDate": {
+              "Start": "2026-11-24T15:56:00.687743Z",
+              "End": "2026-11-24T15:56:01.729333Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-24T15:55:59.671720Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 22510458,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-24T17:56:00.687743+02:00"
+          },
+          {
+            "Id": "dcab9bcd-817e-4ba1-b3e3-8feee2ef432d",
+            "Name": "S1A-SLC-20261124T155600-122606-IW2-VV-085802",
+            "ParentProductName": "S1C_IW_SLC__1SDV_20261124T155545_20261124T155613_010481_014F2A_0718.SAFE",
+            "ParentProductId": "e2781bd1-5a63-4ad0-84be-2a390d51a19f",
+            "ContentDate": {
+              "Start": "2026-11-24T15:56:00.687743Z",
+              "End": "2026-11-24T15:56:01.729333Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-24T15:55:59.671720Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 22510458,
+            "PlatformSerialIdentifier": "C",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-24T17:56:00.687743+02:00"
+          },
+          {
+            "Id": "290630e1-444f-4514-9ca8-5b60d183eace",
+            "Name": "S1A-SLC-20261130T155613-122606-IW2-VV-044846",
+            "ParentProductName": "S1D_IW_SLC__1SDV_20261130T155558_20261130T155625_005699_00AF2E_E485.SAFE",
+            "ParentProductId": "60e55be8-0679-45eb-a8f5-af88015ae3db",
+            "ContentDate": {
+              "Start": "2026-11-30T15:56:13.277621Z",
+              "End": "2026-11-30T15:56:14.319211Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-30T15:56:12.251991Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 12239067,
+            "PlatformSerialIdentifier": "D",
+            "PolarisationChannels": "VV",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-30T17:56:13.277621+02:00"
+          },
+          {
+            "Id": "5796b0ec-59e0-4998-8cc1-fc906e1cdc83",
+            "Name": "S1A-SLC-20261130T155613-122606-IW2-VH-044846",
+            "ParentProductName": "S1D_IW_SLC__1SDV_20261130T155558_20261130T155625_005699_00AF2E_E485.SAFE",
+            "ParentProductId": "60e55be8-0679-45eb-a8f5-af88015ae3db",
+            "ContentDate": {
+              "Start": "2026-11-30T15:56:13.277621Z",
+              "End": "2026-11-30T15:56:14.319211Z"
+            },
+            "GeoFootprint": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    31.085643,
+                    29.810006
+                  ],
+                  [
+                    31.561205,
+                    29.883599
+                  ],
+                  [
+                    32.010596,
+                    29.951353
+                  ],
+                  [
+                    31.971207,
+                    30.143825
+                  ],
+                  [
+                    31.521786,
+                    30.071938
+                  ],
+                  [
+                    31.046179,
+                    29.994206
+                  ],
+                  [
+                    31.085643,
+                    29.810006
+                  ]
+                ]
+              ]
+            },
+            "SwathIdentifier": "IW2",
+            "AzimuthTime": "2026-11-30T15:56:12.251991Z",
+            "BurstId": 122606,
+            "AbsoluteBurstId": 12239067,
+            "PlatformSerialIdentifier": "D",
+            "PolarisationChannels": "VH",
+            "OrbitDirection": "ASCENDING",
+            "RelativeOrbitNumber": 58,
+            "polygon_covers_point": true,
+            "start_cairo": "2026-11-30T17:56:13.277621+02:00"
+          }
+        ]
+      }
+    }
+  }
+}

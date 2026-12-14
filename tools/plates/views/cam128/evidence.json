@@ -1,0 +1,938 @@
+{
+  "checked_at_utc": "2026-12-14T07:27:44.776217+00:00",
+  "scope": "Public bibliographic records and selected published images. No sign-in, contact, redistribution or full video download.",
+  "title": "Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau",
+  "author": "Pasquale Camelia",
+  "paper": {
+    "url": "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau",
+    "view": "Publicly indexed continuous HTML text with captions and equations. An anonymous HTTP request returned 403. No image of the equation page, image of Figs 1-4 or original PDF was obtained. No claim of verbatim PDF transcription. The Academia text has not been matched to a specific Zenodo version.",
+    "concept_doi": "https://doi.org/10.5281/zenodo.18157411",
+    "concept_api": "https://api.datacite.org/dois/10.5281/zenodo.18157411",
+    "version_ids_in_creation_order": [
+      18157412,
+      18192407,
+      18196992
+    ],
+    "explicitly_labeled_v3": 18196992,
+    "code_claim_by_version_position": [
+      false,
+      true,
+      true
+    ],
+    "package_material_confirmed_by_file_listing": false,
+    "first_party_inputs_verified": false,
+    "correction": "The present concept link points at the second tombstone. The third deposit is v3, verified separately in DataCite registration and the Zenodo tombstone."
+  },
+  "data": [
+    {
+      "locator": "Sections 4.1-4.3, Figs 1-4, Tables 1-2",
+      "input": "Public, already rendered Khafre Project products. No original phase histories, acquisition metadata or focusing settings provided. Polarimetric alias POL-GIZA-ROI1-HH/VV/OBL. Nominal depth reference KP25-GIZA-pdf-fig4-POL-tomo-ROI1-v01.",
+      "span_assumed_m": 1200,
+      "pitch_nominal_m": {
+        "SAR-Chefren-8C-4a": 60.2,
+        "SAR-Chefren-8C-4b": 52.3,
+        "SAR-Chefren-1C-4c": 66.9,
+        "KP25-GIZA-HH": 46.2,
+        "KP25-GIZA-OBL": 66.8,
+        "KP25-GIZA-VV": 85.9
+      },
+      "different_renderings_of_one_product": [
+        "SAR-Chefren-8C-4a",
+        "SAR-Chefren-8C-4b"
+      ],
+      "nominal_pitch_abs_diff_m": 7.9,
+      "independence": "Cannot count 4a and 4b as independent acquisitions. The cause of the different reported pitch is undetermined."
+    },
+    {
+      "locator": "Tables 5-6",
+      "centres_px_4a": [
+        -441,
+        -338,
+        -218,
+        -95,
+        133,
+        232,
+        304,
+        463
+      ],
+      "centres_px_4b": [
+        -237,
+        -159,
+        -115,
+        -53,
+        41,
+        87,
+        144,
+        256
+      ],
+      "spans_px": [
+        904,
+        493
+      ],
+      "inference": "A common recentering does not change the end-to-end span. A larger original, scaling or another image could account for the discrepancy with the 642-pixel image in the March PDF."
+    },
+    {
+      "locator": "Sections 5.2, 6.1 and Appendices A.3, B.3",
+      "condition": "Pitch is defined independently of lateral sampling n. The text describes a longitudinal FFT and the appendix also describes a 2D implementation. Check which ran before interpreting invariance to n."
+    },
+    {
+      "locator": "Sections 5.4, 6.3, Table 4 and Appendix B.6",
+      "condition": "The score rewards internal coherence and near-antiphase. The paper optimizes the split. Repeat selection on every matched null or evaluate the fixed split on independent data."
+    },
+    {
+      "locator": "Sections 6.4.2-6.4.4, Fig. 5 and Appendices B.8-B.9",
+      "condition": "The main text describes aggregation over 6-16 without clustering. B.8 keeps 6-10, centered on eight, and clusters. B.9 fixes eight for phase extraction. Resolve stages before testing discovery of eight."
+    },
+    {
+      "locator": "Sections 8.2-8.3, 8.8, 9.8. Equations 26, 28, 29, 34",
+      "facsimile_checked": false,
+      "angular_factor_interpreted": "exp(i*l*theta)",
+      "phase_ratio_l2_at_pi": 1,
+      "eq29_ratio_text": -1,
+      "phase_ratio_l2_at_pi_over_2": -1,
+      "notes": "In the continuous text the nearby marker 29 precedes Eq. 27. Use section and equation numbers as locators. Section 9.8 repeats the preference for l=2 in words. This sign check concerns that modal argument only."
+    }
+  ],
+  "potential_file_locators": {
+    "normalization": "Only phase_group_vs_n.csv and manifest.json keep explicit separators in indexed text. Other names are search spellings with underscores inferred from spacing. No file URLs or hashes verified.",
+    "Appendix A": [
+      "manifest.json",
+      "tomo_run_all.py",
+      "tomo_pitch_fft.py",
+      "tomo_pillar_phase.py",
+      "tomo_pillar_phase_coherence.py"
+    ],
+    "Appendix B.7 and B.11": [
+      "phase_group_vs_n.csv",
+      "make_phase_group_test.py",
+      "welch_pillar_centroids.py",
+      "tomo_pillar_phase_welch.py"
+    ],
+    "Sections 6.5.1 and 6.5.3": [
+      "pillar_phase_final_summary_4a.csv",
+      "pillar_phase_final_summary_4b.csv",
+      "pillar_phase_summary_welch_4a.csv",
+      "pillar_phase_summary_welch_4b.csv"
+    ],
+    "Section 9.1": [
+      "summary_all.csv",
+      "depth_profiles.csv",
+      "fit_strozzatura_from_gamma.csv"
+    ]
+  },
+  "candidate_polarimetric_media": [
+    {
+      "url": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=3670s",
+      "event_url": "https://www.spoletolistica.com/giza-la-punta-delliceberg/",
+      "event_date": "2025-07-27",
+      "observed": "Top row shows SAR magnitude and polarimetric composite. The latter has 0, -650 and -1200 m ticks. H, V and oblique panels below use pixel units. H includes two annotated ellipses. Figure 1 caption is compatible, but identity is unverified.",
+      "inspection": "Previously extracted video frame visually checked. Official video metadata and event page checked separately. Hash is for the decoded PNG only.",
+      "size_px": [
+        1920,
+        1080
+      ],
+      "frame_png_sha256": "14a0baa9ec42f3f1bd6aecb595a15f6bac5d5a7403475f7d1c09de4b67063d4b"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=3790s",
+      "observed": "Annotated companion slide adds a third row and a 3D model. No file identity with the paper established.",
+      "inspection": "Previously extracted video frame visually checked. Hash is for the decoded PNG only.",
+      "size_px": [
+        1920,
+        1080
+      ],
+      "frame_png_sha256": "53ba0ac386e953c4bdc3344aff281894fc2293a5584643b9e06349659015f6ad"
+    }
+  ],
+  "public_searches": {
+    "queries": [
+      "\"KP25-GIZA-pdf-fig4-POL-tomo-ROI1-v01\"",
+      "\"KP25\" \"GIZA\" \"ROI1\" OR \"SAR-Chefren\" -site:academia.edu",
+      "\"tomo_pillar_phase\" OR \"tomo_run_all.py\" OR \"phase_group_vs_n.csv\"",
+      "\"pillar_phase_final_summary\" OR \"pillar_phase_summary_welch\" OR \"tomo_pitch_fft.py\"",
+      "\"Boundary-induced phase locking\" \"Camelia\"",
+      "\"zenodo.18196992\" \"Giza\" OR \"Camelia\""
+    ],
+    "meaning": "No separate corresponding public code, trace, data, crop or page facsimile found through the checked routes. Repository search covers indexed names, descriptions and READMEs only. Archives with errors remain inconclusive."
+  },
+  "checks": {
+    "history": {
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.18157411/activities",
+      "checked_at": "2026-12-14T07:18:42.544000+00:00",
+      "metadata_events": [
+        {
+          "number": 1,
+          "action": "create",
+          "at": "2026-01-05T20:33:45.845Z",
+          "url": "https://api.datacite.org/activities/aa65c70c-a562-4466-ac9a-7f376577c14e",
+          "new_related_identifiers": [
+            [
+              "HasVersion",
+              "10.5281/zenodo.18157412"
+            ]
+          ],
+          "new_version_info": null,
+          "new_url": "https://zenodo.org/doi/10.5281/zenodo.18157411",
+          "new_dates": [
+            {
+              "date": "2026-01-05",
+              "dateType": "Issued"
+            }
+          ],
+          "new_sizes": null,
+          "new_formats": null,
+          "new_content_url": null,
+          "new_titles": [
+            {
+              "title": "Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau"
+            }
+          ],
+          "new_aasm_state": "findable"
+        },
+        {
+          "number": 2,
+          "action": "update",
+          "at": "2026-01-09T01:37:37.045Z",
+          "url": "https://api.datacite.org/activities/0d1d35ea-46c5-4942-9ca7-83ba9d956b0b",
+          "new_related_identifiers": [
+            [
+              "HasVersion",
+              "10.5281/zenodo.18157412"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18192407"
+            ]
+          ],
+          "new_dates": [
+            {
+              "date": "2026-01-09",
+              "dateType": "Issued"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "action": "update",
+          "at": "2026-01-09T11:21:35.403Z",
+          "url": "https://api.datacite.org/activities/d1fcaf3e-d93d-4b4e-b51f-c842d4fd416a",
+          "new_related_identifiers": [
+            [
+              "HasVersion",
+              "10.5281/zenodo.18196992"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18192407"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18157412"
+            ]
+          ],
+          "new_version_info": "v3"
+        },
+        {
+          "number": 4,
+          "action": "update",
+          "at": "2026-03-24T00:17:08Z",
+          "url": "https://api.datacite.org/activities/42be507a-3428-4aa5-9692-13635c38cde7",
+          "new_related_identifiers": [
+            [
+              "HasVersion",
+              "10.5281/zenodo.18192407"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18196992"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18157412"
+            ]
+          ]
+        },
+        {
+          "number": 5,
+          "action": "update",
+          "at": "2026-03-24T23:30:50Z",
+          "url": "https://api.datacite.org/activities/fde7d582-2803-4350-91d3-44ffe69ce805",
+          "new_related_identifiers": [
+            [
+              "Continues",
+              "10.5281/zenodo.18114856"
+            ],
+            [
+              "IsReferencedBy",
+              "10.5281/zenodo.19208560"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18192407"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18157412"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18196992"
+            ]
+          ]
+        },
+        {
+          "number": 6,
+          "action": "update",
+          "at": "2026-03-24T23:34:56Z",
+          "url": "https://api.datacite.org/activities/e8c86850-c7b2-42dc-999c-13e421d0ed1e",
+          "new_related_identifiers": [
+            [
+              "Continues",
+              "10.5281/zenodo.18114856"
+            ],
+            [
+              "IsReferencedBy",
+              "10.5281/zenodo.19208560"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18192407"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18196992"
+            ],
+            [
+              "HasVersion",
+              "10.5281/zenodo.18157412"
+            ]
+          ]
+        },
+        {
+          "number": 7,
+          "action": "update",
+          "at": "2026-05-03T14:56:25Z",
+          "url": "https://api.datacite.org/activities/a484a862-6634-427b-93fe-b33c3b94d259",
+          "new_related_identifiers": [
+            [
+              "Continues",
+              "10.5281/zenodo.18114856"
+            ],
+            [
+              "IsReferencedBy",
+              "10.5281/zenodo.19208560"
+            ],
+            [
+              "IsVersionOf",
+              "10.5281/zenodo.18157411"
+            ]
+          ]
+        },
+        {
+          "number": 8,
+          "action": "update",
+          "at": "2026-05-03T14:56:57Z",
+          "url": "https://api.datacite.org/activities/4d19f47c-f412-4438-a7ae-218f0d5597e4",
+          "new_aasm_state": "registered"
+        },
+        {
+          "number": 9,
+          "action": "update",
+          "at": "2026-05-03T14:56:58Z",
+          "url": "https://api.datacite.org/activities/fb51f471-7f50-4ae6-8b28-55ef164f39c1",
+          "new_related_identifiers": [
+            [
+              "IsVersionOf",
+              "10.5281/zenodo.18157411"
+            ]
+          ],
+          "new_aasm_state": "findable"
+        }
+      ]
+    },
+    "version_history": [
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18157412/activities",
+        "checked_at": "2026-12-14T07:24:46.010868+00:00",
+        "status": 200,
+        "events": [
+          {
+            "at": "2026-01-05T20:33:44.443Z",
+            "action": "create",
+            "event": "https://api.datacite.org/activities/e279f228-2cf2-4eff-a663-aa728c7e1132",
+            "url": "https://zenodo.org/doi/10.5281/zenodo.18157412",
+            "version_info": null,
+            "sizes": null,
+            "formats": null,
+            "content_url": null,
+            "related_identifiers": [
+              {
+                "relationType": "IsVersionOf",
+                "relatedIdentifier": "10.5281/zenodo.18157411",
+                "relatedIdentifierType": "DOI"
+              }
+            ],
+            "dates": [
+              {
+                "date": "2026-01-05",
+                "dateType": "Issued"
+              }
+            ],
+            "rights_list": [
+              "cc-by-4.0"
+            ],
+            "identifiers": [
+              {
+                "identifier": "oai:zenodo.org:18157412",
+                "identifierType": "oai"
+              }
+            ],
+            "aasm_state": "findable",
+            "titles": [
+              {
+                "title": "Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau"
+              }
+            ],
+            "mentions_reproducibility_package": false,
+            "claims_code_with_processed_results_or_outputs": false,
+            "proposed_material": null
+          },
+          {
+            "at": "2026-05-03T14:56:13Z",
+            "action": "update",
+            "event": "https://api.datacite.org/activities/8681e303-6e32-406c-9ac0-b055fd28f2d3",
+            "aasm_state": "registered"
+          }
+        ]
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18192407/activities",
+        "checked_at": "2026-12-14T07:24:46.867799+00:00",
+        "status": 200,
+        "events": [
+          {
+            "at": "2026-01-09T01:37:36.883Z",
+            "action": "create",
+            "event": "https://api.datacite.org/activities/0689f594-de7c-4206-b977-98e87e1f9fad",
+            "url": "https://zenodo.org/doi/10.5281/zenodo.18192407",
+            "version_info": null,
+            "sizes": null,
+            "formats": null,
+            "content_url": null,
+            "related_identifiers": [
+              {
+                "relationType": "IsVersionOf",
+                "relatedIdentifier": "10.5281/zenodo.18157411",
+                "relatedIdentifierType": "DOI"
+              }
+            ],
+            "dates": [
+              {
+                "date": "2026-01-09",
+                "dateType": "Issued"
+              }
+            ],
+            "rights_list": [
+              "cc-by-4.0"
+            ],
+            "identifiers": [
+              {
+                "identifier": "oai:zenodo.org:18192407",
+                "identifierType": "oai"
+              }
+            ],
+            "aasm_state": "findable",
+            "titles": [
+              {
+                "title": "Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau"
+              }
+            ],
+            "mentions_reproducibility_package": true,
+            "claims_code_with_processed_results_or_outputs": true,
+            "proposed_material": "analysis code and processed results"
+          },
+          {
+            "at": "2026-05-03T14:56:56Z",
+            "action": "update",
+            "event": "https://api.datacite.org/activities/bd4442e6-0247-4b3d-8b74-0d05769603ea",
+            "aasm_state": "registered"
+          }
+        ]
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18196992/activities",
+        "checked_at": "2026-12-14T07:24:48.258780+00:00",
+        "status": 200,
+        "events": [
+          {
+            "at": "2026-01-09T11:21:35.261Z",
+            "action": "create",
+            "event": "https://api.datacite.org/activities/1d015366-bc9e-4a63-8fa7-4ff9f660eb0c",
+            "url": "https://zenodo.org/doi/10.5281/zenodo.18196992",
+            "version_info": "v3",
+            "sizes": null,
+            "formats": null,
+            "content_url": null,
+            "related_identifiers": [
+              {
+                "relationType": "IsVersionOf",
+                "relatedIdentifier": "10.5281/zenodo.18157411",
+                "relatedIdentifierType": "DOI"
+              }
+            ],
+            "dates": [
+              {
+                "date": "2026-01-09",
+                "dateType": "Issued"
+              }
+            ],
+            "rights_list": [
+              "cc-by-4.0"
+            ],
+            "identifiers": [
+              {
+                "identifier": "oai:zenodo.org:18196992",
+                "identifierType": "oai"
+              }
+            ],
+            "aasm_state": "findable",
+            "titles": [
+              {
+                "title": "Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau"
+              }
+            ],
+            "mentions_reproducibility_package": true,
+            "claims_code_with_processed_results_or_outputs": true,
+            "proposed_material": "analysis code and processed outputs"
+          },
+          {
+            "at": "2026-03-24T00:17:06Z",
+            "action": "update",
+            "event": "https://api.datacite.org/activities/90e0496d-9e63-461c-8908-8ed65f7c2a77"
+          },
+          {
+            "at": "2026-03-24T23:30:50Z",
+            "action": "update",
+            "event": "https://api.datacite.org/activities/f71b1c9a-19f9-4405-afcf-442ac9d99ae5",
+            "related_identifiers": [
+              {
+                "relationType": "Continues",
+                "relatedIdentifier": "10.5281/zenodo.18114856",
+                "resourceTypeGeneral": "Preprint",
+                "relatedIdentifierType": "DOI"
+              },
+              {
+                "relationType": "IsReferencedBy",
+                "relatedIdentifier": "10.5281/zenodo.19208560",
+                "resourceTypeGeneral": "Preprint",
+                "relatedIdentifierType": "DOI"
+              },
+              {
+                "relationType": "IsVersionOf",
+                "relatedIdentifier": "10.5281/zenodo.18157411",
+                "relatedIdentifierType": "DOI"
+              }
+            ]
+          },
+          {
+            "at": "2026-05-03T14:56:53Z",
+            "action": "update",
+            "event": "https://api.datacite.org/activities/80dd99c7-e55e-4587-939e-b46dfb051061",
+            "aasm_state": "registered"
+          }
+        ]
+      }
+    ],
+    "version_checks": [
+      {
+        "url": "https://zenodo.org/api/records/18196992/files",
+        "checked_at": "2026-12-14T07:18:54.385753+00:00",
+        "error": "ReadTimeout"
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18196992",
+        "checked_at": "2026-12-14T07:19:02.817075+00:00",
+        "status": 404
+      },
+      {
+        "url": "https://doi.org/api/handles/10.5281/zenodo.18196992",
+        "checked_at": "2026-12-14T07:19:03.519995+00:00",
+        "status": 200,
+        "handle_urls": [
+          {
+            "url": "https://zenodo.org/doi/10.5281/zenodo.18196992",
+            "time": "2026-01-09T11:21:35Z"
+          }
+        ]
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=zenodo.org/records/18196992",
+        "checked_at": "2026-12-14T07:19:03.606881+00:00",
+        "status": 200,
+        "snapshots": {}
+      },
+      {
+        "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.18196992",
+        "checked_at": "2026-12-14T07:19:04.255707+00:00",
+        "status": 404
+      },
+      {
+        "url": "https://zenodo.org/api/records/18157412/files",
+        "checked_at": "2026-12-14T07:19:04.549035+00:00",
+        "status": 410,
+        "removal_date": "2026-05-03T14:56:12.832390+00:00",
+        "citation_text": "Camelia, P. (2026). Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau. Zenodo. https://doi.org/10.5281/zenodo.18157412",
+        "file_list_available": false
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18157412",
+        "checked_at": "2026-12-14T07:19:05.127020+00:00",
+        "status": 404
+      },
+      {
+        "url": "https://doi.org/api/handles/10.5281/zenodo.18157412",
+        "checked_at": "2026-12-14T07:19:05.829899+00:00",
+        "status": 200,
+        "handle_urls": [
+          {
+            "url": "https://zenodo.org/doi/10.5281/zenodo.18157412",
+            "time": "2026-01-05T20:33:44Z"
+          }
+        ]
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=zenodo.org/records/18157412",
+        "checked_at": "2026-12-14T07:19:05.895953+00:00",
+        "status": 200,
+        "snapshots": {}
+      },
+      {
+        "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.18157412",
+        "checked_at": "2026-12-14T07:19:08.328150+00:00",
+        "status": 404
+      },
+      {
+        "url": "https://zenodo.org/api/records/18192407/files",
+        "checked_at": "2026-12-14T07:19:08.659068+00:00",
+        "status": 410,
+        "removal_date": "2026-05-03T14:56:56.291673+00:00",
+        "citation_text": "Camelia, P. (2026). Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau. Zenodo. https://doi.org/10.5281/zenodo.18192407",
+        "file_list_available": false
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18192407",
+        "checked_at": "2026-12-14T07:19:09.144887+00:00",
+        "status": 404
+      },
+      {
+        "url": "https://doi.org/api/handles/10.5281/zenodo.18192407",
+        "checked_at": "2026-12-14T07:19:09.849130+00:00",
+        "status": 200,
+        "handle_urls": [
+          {
+            "url": "https://zenodo.org/doi/10.5281/zenodo.18192407",
+            "time": "2026-01-09T01:37:37Z"
+          }
+        ]
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=zenodo.org/records/18192407",
+        "checked_at": "2026-12-14T07:19:09.916932+00:00",
+        "status": 200,
+        "snapshots": {}
+      },
+      {
+        "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.18192407",
+        "checked_at": "2026-12-14T07:19:11.157963+00:00",
+        "status": 404
+      },
+      {
+        "url": "https://zenodo.org/api/records/18196992/files",
+        "checked_at": "2026-12-14T07:19:50.075963+00:00",
+        "status": 410,
+        "removal_date": "2026-05-03T14:56:53.458837+00:00",
+        "citation_text": "Camelia, P. (2026). Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau (Version v3). Zenodo. https://doi.org/10.5281/zenodo.18196992",
+        "file_list_available": false
+      },
+      {
+        "url": "https://zenodo.org/api/records/18196992",
+        "checked_at": "2026-12-14T07:19:50.912975+00:00",
+        "status": 410,
+        "removal_date": "2026-05-03T14:56:53.458837+00:00",
+        "citation_text": "Camelia, P. (2026). Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau (Version v3). Zenodo. https://doi.org/10.5281/zenodo.18196992",
+        "file_list_available": false
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18157411/activities",
+        "checked_at": "2026-12-14T07:20:00.206218+00:00",
+        "status": 200,
+        "description_history": [
+          {
+            "at": "2026-01-05T20:33:45.845Z",
+            "contains_reproducibility_package": false,
+            "contains_code": false,
+            "contains_data": true,
+            "contains_results": true
+          },
+          {
+            "at": "2026-01-09T01:37:37.045Z",
+            "contains_reproducibility_package": true,
+            "contains_code": true,
+            "contains_data": true,
+            "contains_results": true
+          },
+          {
+            "at": "2026-01-09T11:21:35.403Z",
+            "contains_reproducibility_package": true,
+            "contains_code": true,
+            "contains_data": true,
+            "contains_results": true
+          },
+          {
+            "at": "2026-05-03T14:56:58Z",
+            "contains_reproducibility_package": true,
+            "contains_code": true,
+            "contains_data": true,
+            "contains_results": true
+          }
+        ]
+      },
+      {
+        "url": "https://opusmagnum.org/khafre-project-gallery/",
+        "checked_at": "2026-12-14T07:20:00.901996+00:00",
+        "status": 200
+      }
+    ],
+    "open_indexes": [
+      {
+        "url": "https://api.openaire.eu/search/publications?format=json&title=Boundary-induced%20phase%20locking%20and%20guided%20helical%20modes",
+        "checked_at": "2026-12-14T07:22:23.757016+00:00",
+        "status": 200,
+        "results": {
+          "$": 0
+        }
+      },
+      {
+        "url": "https://api.openaire.eu/search/datasets?format=json&title=Giza%20Camelia",
+        "checked_at": "2026-12-14T07:22:24.994268+00:00",
+        "status": 405
+      },
+      {
+        "url": "https://api.openalex.org/works?filter=title.search:guided%20helical%20modes&per_page=30&select=doi,id,title",
+        "checked_at": "2026-12-14T07:22:25.509231+00:00",
+        "status": 200,
+        "count": 22,
+        "Giza_title_matches": []
+      },
+      {
+        "url": "https://api.datacite.org/dois?query=creators.name%3A%22Camelia%2C%20Pasquale%22&page[size]=100",
+        "checked_at": "2026-12-14T07:22:25.760745+00:00",
+        "status": 200,
+        "count": 41,
+        "relevant": [
+          {
+            "id": "10.5281/zenodo.18157411",
+            "title": "Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau"
+          },
+          {
+            "id": "10.5281/zenodo.19208559",
+            "title": "Constrained Form: A Rank-One Constructive Regime at Giza"
+          }
+        ]
+      },
+      {
+        "url": "https://api.github.com/search/repositories?q=%22Giza%22%20%22Camelia%22%20in%3Areadme%2Cdescription%2Cname",
+        "checked_at": "2026-12-14T07:22:27.125049+00:00",
+        "status": 200,
+        "results": 0,
+        "repos": [],
+        "complete": true
+      },
+      {
+        "url": "https://api.github.com/search/repositories?q=%22tomo_pillar_phase%22%20OR%20%22SAR-Chefren%22%20OR%20%22KP25-GIZA%22%20in%3Areadme%2Cdescription%2Cname",
+        "checked_at": "2026-12-14T07:22:27.380480+00:00",
+        "status": 200,
+        "results": 0,
+        "repos": [],
+        "complete": true
+      },
+      {
+        "url": "https://api.crossref.org/works?query.title=Boundary-induced%20phase%20locking%20and%20guided%20helical%20modes&query.author=Camelia&rows=5&select=DOI,title",
+        "checked_at": "2026-12-14T07:22:27.713547+00:00",
+        "status": 200,
+        "first_titles": [
+          "Local Guided Ant Search",
+          "T-duality for boundary-non-critical point-particle and string quantum mechanics",
+          "The Visibility of Ukrainian Women Refugees in the Romanian Public Sphere. Repres",
+          "Stochastic representation of solutions to degenerate elliptic and parabolic boun",
+          "Boundary Estimates for a Degenerate Parabolic Equation with Partial Dirichlet Bo"
+        ]
+      },
+      {
+        "url": "https://archive.org/advancedsearch.php?q=title%3A%22Boundary-induced%20phase%20locking%22&fl%5B%5D=identifier&rows=15&output=json",
+        "checked_at": "2026-12-14T07:24:29.950640+00:00",
+        "status": 200,
+        "numFound": 0,
+        "start": 0,
+        "docs": []
+      },
+      {
+        "url": "https://api.openaire.eu/search/datasets?format=json&keywords=Giza%20Camelia",
+        "checked_at": "2026-12-14T07:24:30.239106+00:00",
+        "status": 405
+      },
+      {
+        "url": "https://api.openaire.eu/search/software?format=json&keywords=Giza%20Camelia",
+        "checked_at": "2026-12-14T07:24:30.776661+00:00",
+        "status": 405
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.19208559",
+        "checked_at": "2026-12-14T07:24:31.289760+00:00",
+        "status": 200,
+        "title": "Constrained Form: A Rank-One Constructive Regime at Giza",
+        "summary_mentions_SAR": false
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18114856",
+        "checked_at": "2026-12-14T07:24:32.052423+00:00",
+        "status": 200,
+        "title": "Dimensional reduction as a limit to boundary phase inference",
+        "summary_mentions_SAR": false
+      },
+      {
+        "url": "https://api.datacite.org/dois/10.5281/zenodo.18196992/activities",
+        "checked_at": "2026-12-14T07:24:32.689830+00:00",
+        "status": 200,
+        "events": 4
+      },
+      {
+        "url": "https://www.spoletolistica.com/wp-content/uploads/2025/04/Evento-Giza_RemoteSensing-v2.pdf",
+        "checked_at": "2026-12-14T07:26:27.766365+00:00",
+        "status": 200,
+        "size": "74987020",
+        "range_check": [
+          {
+            "range": "bytes=0-49151",
+            "status": 206,
+            "length": 49152,
+            "has_khufu": false,
+            "has_rs14205231": true
+          },
+          {
+            "range": "bytes=-49152",
+            "status": 206,
+            "length": 49152,
+            "has_khufu": true,
+            "has_rs14205231": false
+          }
+        ],
+        "observed": "Two 48 KiB samples contain DOI 10.3390/rs14205231 and the 2022 Khufu outline. This is not the 2025 talk deck."
+      },
+      {
+        "url": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DJUdocRQ7NyQ",
+        "checked_at": "2026-12-14T07:26:28.910984+00:00",
+        "status": 200,
+        "title": "Filippo Biondi in Giza la punta dell’iceberg con Corrado Malanga e Armando Mei a SpoletOlistica 2025",
+        "channel": "Spoletolistica"
+      },
+      {
+        "url": "https://archive.org/advancedsearch.php?q=18196992%20AND%20Camelia&rows=5&output=json",
+        "checked_at": "2026-12-14T07:26:29.032512+00:00",
+        "status": 200,
+        "numFound": 0
+      },
+      {
+        "url": "https://api.openaire.eu/graph/v1/researchProducts?mainTitle=Boundary-induced%20phase%20locking%20and%20guided%20helical%20modes&pageSize=5",
+        "checked_at": "2026-12-14T07:26:29.204833+00:00",
+        "status": 405
+      }
+    ],
+    "archive_probes": [
+      {
+        "url": "https://index.commoncrawl.org/CC-MAIN-2026-04-index?url=zenodo.org%2Frecords%2F18196992&matchType=prefix&output=json",
+        "checked_at": "2026-12-14T07:25:28.618043+00:00",
+        "status": 502
+      },
+      {
+        "url": "https://index.commoncrawl.org/CC-MAIN-2026-08-index?url=zenodo.org%2Frecords%2F18196992&matchType=prefix&output=json",
+        "checked_at": "2026-12-14T07:25:35.433950+00:00",
+        "error": "ReadTimeout"
+      },
+      {
+        "url": "https://index.commoncrawl.org/CC-MAIN-2026-12-index?url=zenodo.org%2Frecords%2F18196992&matchType=prefix&output=json",
+        "checked_at": "2026-12-14T07:25:44.580295+00:00",
+        "status": 404,
+        "reply": "{\"message\": \"No Captures found for: zenodo.org/records/18196992\"}"
+      },
+      {
+        "url": "https://index.commoncrawl.org/CC-MAIN-2026-17-index?url=zenodo.org%2Frecords%2F18196992&matchType=prefix&output=json",
+        "checked_at": "2026-12-14T07:25:46.527363+00:00",
+        "error": "ReadTimeout"
+      }
+    ],
+    "march": [
+      {
+        "id": "abstract",
+        "url": "https://fightingmonarch.com/wp-content/uploads/2025/04/official-khafre-project-press-release.pdf",
+        "checked_at": "2026-12-14T07:24:33.532510+00:00",
+        "status": 200,
+        "length": 710762,
+        "sha256": "e63fa3a01523714edff16d3c52ecf86c6e750e19e22fdd13cb22f6252dc5be0b",
+        "pages": 7,
+        "page6_first_image_wh": [
+          642,
+          234
+        ],
+        "abstract_page6_image_sha256": "605a1a2bb458eefb5659a3e515f37b278f189f7a6aa03565c5098e515299a052",
+        "observed": "March 16 2025 conference abstract, hosted copy. Page 6 top image. The unscaled 642-pixel-wide raster cannot yield the 904-pixel span in Table 5 without a coordinate change. No polarimetric triptych appears in the seven-page brochure.",
+        "identification": "candidate only"
+      },
+      {
+        "id": "marchA",
+        "url": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.36.50-PM.png",
+        "checked_at": "2026-12-14T07:24:33.649903+00:00",
+        "status": 200,
+        "length": 1103193,
+        "sha256": "842e250e63e0dc36e3555595309025c16b638cbfd2514dfcda2f097ff7312d43",
+        "size": [
+          1372,
+          773
+        ],
+        "observed": "Broad false-colour field with a bright central doublet. Caption concerns paired vertical features.",
+        "identification": "candidate only",
+        "parent_url": "https://opusmagnum.org/khafre-project-gallery/"
+      },
+      {
+        "id": "marchB",
+        "url": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.03-PM.png",
+        "checked_at": "2026-12-14T07:24:34.507478+00:00",
+        "status": 200,
+        "length": 1202264,
+        "sha256": "f05167461de48bf6e98ee427c59eb26cf41039c19b18c47ccf4c79fb83bd3979",
+        "size": [
+          1374,
+          772
+        ],
+        "observed": "Wide eight-feature field, same general layout as the upper image of the conference abstract on p. 6. The photograph is a screen capture.",
+        "identification": "candidate only",
+        "parent_url": "https://opusmagnum.org/khafre-project-gallery/"
+      },
+      {
+        "id": "marchC",
+        "url": "https://opusmagnum.org/wp-content/uploads/2025/07/Screen-Shot-2025-04-19-at-7.37.29-PM.png",
+        "checked_at": "2026-12-14T07:24:35.089893+00:00",
+        "status": 200,
+        "length": 1345146,
+        "sha256": "b99c2dc38b2a066bbcfed877ae45d9c42c56d9c2b8f1039ad54f5df9ddfa66f3",
+        "size": [
+          1371,
+          770
+        ],
+        "observed": "Three single-feature panels next to a wider false-colour field. Compare the description in Fig. 4.",
+        "identification": "candidate only",
+        "parent_url": "https://opusmagnum.org/khafre-project-gallery/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "source": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=3460s",
+  "target": "Clean panel 3460 (c) later reused as 3790 (h)",
+  "method": "Search for an axis-aligned crop of 9\u2013100% source width and 12\u2013100% source height after compacting source to 120\u00d7240. Fit via upper 46% of the target. Test lower 44% separately. The same-raster control uses a (f) rendition of source (a); resize/interpolation may lose detail. Search can reject only straightforward crop reuse under the tested transforms.",
+  "tests": {
+    "3460_a": {
+      "time_s": 3460,
+      "source_box_native_xyxy": [
+        348,
+        112,
+        658,
+        944
+      ],
+      "fits": [
+        {
+          "r_fit_upper": 0.864301158783741,
+          "r_lower": 0.24294740241409873,
+          "r_lower_bandpass": 0.3366753963650795,
+          "source_compact_crop_xywh": [
+            15,
+            26,
+            34,
+            27
+          ]
+        },
+        {
+          "r_fit_upper": 0.8427857349465951,
+          "r_lower": 0.17845499302733941,
+          "r_lower_bandpass": 0.030790850229031688,
+          "source_compact_crop_xywh": [
+            15,
+            22,
+            35,
+            40
+          ]
+        },
+        {
+          "r_fit_upper": 0.8358411204578173,
+          "r_lower": 0.2382958679379408,
+          "r_lower_bandpass": 0.1212332156542118,
+          "source_compact_crop_xywh": [
+            18,
+            22,
+            29,
+            40
+          ]
+        },
+        {
+          "r_fit_upper": 0.8318041298863903,
+          "r_lower": 0.12167088411102892,
+          "r_lower_bandpass": 0.1312838905557706,
+          "source_compact_crop_xywh": [
+            15,
+            14,
+            35,
+            64
+          ]
+        },
+        {
+          "r_fit_upper": 0.8280110413646542,
+          "r_lower": -0.03946752631787268,
+          "r_lower_bandpass": 0.06684490559500372,
+          "source_compact_crop_xywh": [
+            15,
+            11,
+            35,
+            75
+          ]
+        }
+      ]
+    },
+    "3570_c": {
+      "time_s": 3570,
+      "source_box_native_xyxy": [
+        1052,
+        321,
+        1350,
+        816
+      ],
+      "fits": [
+        {
+          "r_fit_upper": 0.8357208852795671,
+          "r_lower": 0.14234079119657925,
+          "r_lower_bandpass": 0.3346042009783039,
+          "source_compact_crop_xywh": [
+            59,
+            70,
+            14,
+            23
+          ]
+        },
+        {
+          "r_fit_upper": 0.7826978168554142,
+          "r_lower": 0.08605409337816776,
+          "r_lower_bandpass": 0.33140145694729567,
+          "source_compact_crop_xywh": [
+            4,
+            27,
+            16,
+            28
+          ]
+        },
+        {
+          "r_fit_upper": 0.7813568213113322,
+          "r_lower": 0.06587445554390758,
+          "r_lower_bandpass": 0.2248099829230873,
+          "source_compact_crop_xywh": [
+            91,
+            5,
+            10,
+            40
+          ]
+        },
+        {
+          "r_fit_upper": 0.7614668089177296,
+          "r_lower": -0.19112056604951375,
+          "r_lower_bandpass": -0.08587835205116932,
+          "source_compact_crop_xywh": [
+            4,
+            41,
+            22,
+            28
+          ]
+        },
+        {
+          "r_fit_upper": 0.7245144274610017,
+          "r_lower": -0.04379497397955326,
+          "r_lower_bandpass": -0.15278872082948436,
+          "source_compact_crop_xywh": [
+            110,
+            7,
+            10,
+            52
+          ]
+        }
+      ]
+    },
+    "3570_d": {
+      "time_s": 3570,
+      "source_box_native_xyxy": [
+        1362,
+        321,
+        1504,
+        816
+      ],
+      "fits": [
+        {
+          "r_fit_upper": 0.8094753162394324,
+          "r_lower": 0.19159156694629356,
+          "r_lower_bandpass": 0.10351062902974321,
+          "source_compact_crop_xywh": [
+            12,
+            65,
+            23,
+            23
+          ]
+        },
+        {
+          "r_fit_upper": 0.758265618520283,
+          "r_lower": 0.04546918760536467,
+          "r_lower_bandpass": 0.0705938537233932,
+          "source_compact_crop_xywh": [
+            13,
+            63,
+            22,
+            28
+          ]
+        },
+        {
+          "r_fit_upper": 0.7516336280690504,
+          "r_lower": -0.050063090294379886,
+          "r_lower_bandpass": 0.061335163238775865,
+          "source_compact_crop_xywh": [
+            8,
+            29,
+            29,
+            40
+          ]
+        },
+        {
+          "r_fit_upper": 0.7489558482473948,
+          "r_lower": 0.04495796334186473,
+          "r_lower_bandpass": 0.04919902923813363,
+          "source_compact_crop_xywh": [
+            5,
+            19,
+            35,
+            28
+          ]
+        },
+        {
+          "r_fit_upper": 0.7456046251302711,
+          "r_lower": 0.050770311810172324,
+          "r_lower_bandpass": 0.16083813164851501,
+          "source_compact_crop_xywh": [
+            53,
+            33,
+            10,
+            28
+          ]
+        }
+      ]
+    },
+    "known_parent_3460a_to_3790f": {
+      "time_s": 3460,
+      "source_box_native_xyxy": [
+        348,
+        112,
+        658,
+        944
+      ],
+      "fits": [
+        {
+          "r_fit_upper": 0.9611489286286701,
+          "r_lower": 0.596742458292623,
+          "r_lower_bandpass": 0.48737656828121956,
+          "source_compact_crop_xywh": [
+            0,
+            0,
+            120,
+            240
+          ]
+        },
+        {
+          "r_fit_upper": 0.9286746438702255,
+          "r_lower": 0.5110616640075956,
+          "r_lower_bandpass": 0.37949613859181136,
+          "source_compact_crop_xywh": [
+            3,
+            0,
+            113,
+            240
+          ]
+        },
+        {
+          "r_fit_upper": 0.9182292220367728,
+          "r_lower": 0.24906018981792252,
+          "r_lower_bandpass": 0.03891407933837211,
+          "source_compact_crop_xywh": [
+            0,
+            1,
+            120,
+            228
+          ]
+        },
+        {
+          "r_fit_upper": 0.8903017370306997,
+          "r_lower": 0.2209897010275096,
+          "r_lower_bandpass": 0.034789842446856664,
+          "source_compact_crop_xywh": [
+            3,
+            0,
+            113,
+            228
+          ]
+        },
+        {
+          "r_fit_upper": 0.8757478538345775,
+          "r_lower": 0.21354181316357268,
+          "r_lower_bandpass": 0.0368937988939384,
+          "source_compact_crop_xywh": [
+            0,
+            1,
+            120,
+            216
+          ]
+        }
+      ]
+    },
+    "simulated_crop_positive": {
+      "time_s": 3460,
+      "source_box_native_xyxy": [
+        348,
+        112,
+        658,
+        944
+      ],
+      "true_compact_crop_xywh": [
+        38,
+        59,
+        49,
+        141
+      ],
+      "fits": [
+        {
+          "r_fit_upper": 1.0000000000000002,
+          "r_lower": 1.0,
+          "r_lower_bandpass": 1.0,
+          "source_compact_crop_xywh": [
+            38,
+            59,
+            49,
+            141
+          ]
+        },
+        {
+          "r_fit_upper": 0.9819721985671451,
+          "r_lower": 0.7295023165890692,
+          "r_lower_bandpass": 0.06394929536835217,
+          "source_compact_crop_xywh": [
+            39,
+            58,
+            47,
+            146
+          ]
+        },
+        {
+          "r_fit_upper": 0.9640087978367412,
+          "r_lower": 0.7449374031722013,
+          "r_lower_bandpass": 0.09754040348583638,
+          "source_compact_crop_xywh": [
+            36,
+            58,
+            53,
+            146
+          ]
+        },
+        {
+          "r_fit_upper": 0.9632034764083279,
+          "r_lower": 0.44595787063235187,
+          "r_lower_bandpass": 0.26512026482785944,
+          "source_compact_crop_xywh": [
+            36,
+            60,
+            53,
+            134
+          ]
+        },
+        {
+          "r_fit_upper": 0.9494971490573425,
+          "r_lower": 0.42843028960543056,
+          "r_lower_bandpass": 0.22227703381164618,
+          "source_compact_crop_xywh": [
+            39,
+            57,
+            47,
+            157
+          ]
+        }
+      ]
+    }
+  }
+}

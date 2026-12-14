@@ -1,0 +1,256 @@
+{
+ "rule": "https://github.com/kravtsovd/giza-radar-check/issues/37#issuecomment-7699184358",
+ "digest": "df220d76a54e2938d3cbe347b145a7293740d6259654a7cc076ef19393247333",
+ "check": "Uses slab geometry, direct sums and a fresh bisection over missing volume. Each reported layout has the indicated number of air cells. Same data, grid, orientations and material model.",
+ "intervals": 512,
+ "sites": {
+  "casing_base": {
+   "tested": [
+    {
+     "air": 1600,
+     "points": 32000,
+     "score": -137.10463716270044,
+     "difference": -2.842170943040401e-14
+    },
+    {
+     "air": 3200,
+     "points": 32000,
+     "score": -162.431958623877,
+     "difference": 8.526512829121202e-14
+    },
+    {
+     "air": 6400,
+     "points": 32000,
+     "score": -175.42877536118067,
+     "difference": 1.1368683772161603e-13
+    },
+    {
+     "air": 9600,
+     "points": 32000,
+     "score": -171.72210183809693,
+     "difference": -1.1368683772161603e-13
+    },
+    {
+     "air": 12800,
+     "points": 32000,
+     "score": -150.55886043255146,
+     "difference": -1.9895196601282805e-13
+    },
+    {
+     "air": 16000,
+     "points": 32000,
+     "score": -105.36767218227465,
+     "difference": -1.7053025658242404e-13
+    },
+    {
+     "air": 19200,
+     "points": 32000,
+     "score": -20.752639651554546,
+     "difference": -4.050093593832571e-13
+    },
+    {
+     "air": 19600,
+     "points": 32000,
+     "score": -6.075176581811434,
+     "difference": -2.824407374646398e-13
+    },
+    {
+     "air": 19700,
+     "points": 32000,
+     "score": -2.2230821342034233,
+     "difference": -2.3447910280083306e-13
+    },
+    {
+     "air": 19750,
+     "points": 32000,
+     "score": -0.2776228817060655,
+     "difference": -3.7925218521195347e-13
+    },
+    {
+     "air": 19775,
+     "points": 32000,
+     "score": 0.7085822100681298,
+     "difference": -2.7622348852673895e-13
+    },
+    {
+     "air": 19800,
+     "points": 32000,
+     "score": 1.6988145160601107,
+     "difference": -3.312905505481467e-13
+    },
+    {
+     "air": 20000,
+     "points": 32000,
+     "score": 9.77519313980008,
+     "difference": -3.481659405224491e-13
+    },
+    {
+     "air": 20800,
+     "points": 32000,
+     "score": 45.453735698243236,
+     "difference": -3.979039320256561e-13
+    },
+    {
+     "air": 22400,
+     "points": 32000,
+     "score": 136.01798752355387,
+     "difference": -7.389644451905042e-13
+    }
+   ],
+   "checks": [
+    {
+     "volume": 19700,
+     "excluded_above": 0.6224653652496129,
+     "lower70": 106.57049786159052
+    },
+    {
+     "volume": 19750,
+     "excluded_above": 0.6224450010102144,
+     "lower70": 107.2481850338014
+    },
+    {
+     "volume": 19775,
+     "excluded_above": 0.6224349313275446,
+     "lower70": 107.59801575394692
+    },
+    {
+     "volume": 19800,
+     "excluded_above": 0.622427575411948,
+     "lower70": 107.97255400308097
+    },
+    {
+     "volume": 22400,
+     "excluded_above": 0.634252231614489,
+     "lower70": 127.63419485646432
+    }
+   ],
+   "possible": 0.6171875,
+   "excluded_above": 0.622427575411948,
+   "lower70": 127.63419485646432
+  },
+  "lower_mouth_tip": {
+   "tested": [
+    {
+     "air": 1600,
+     "points": 32000,
+     "score": -50.26019092174499,
+     "difference": -2.842170943040401e-14
+    },
+    {
+     "air": 3200,
+     "points": 32000,
+     "score": -57.466472860741305,
+     "difference": 1.1368683772161603e-13
+    },
+    {
+     "air": 6400,
+     "points": 32000,
+     "score": -55.668117152152945,
+     "difference": 7.105427357601002e-14
+    },
+    {
+     "air": 9600,
+     "points": 32000,
+     "score": -31.04264939846894,
+     "difference": -1.4210854715202004e-14
+    },
+    {
+     "air": 11200,
+     "points": 32000,
+     "score": -7.683664441923611,
+     "difference": 8.881784197001252e-16
+    },
+    {
+     "air": 11600,
+     "points": 32000,
+     "score": -0.5601851033896992,
+     "difference": -1.3855583347321954e-13
+    },
+    {
+     "air": 11625,
+     "points": 32000,
+     "score": -0.09754570839163534,
+     "difference": -1.412203687323199e-13
+    },
+    {
+     "air": 11650,
+     "points": 32000,
+     "score": 0.3681767391209405,
+     "difference": -1.616484723854228e-13
+    },
+    {
+     "air": 11700,
+     "points": 32000,
+     "score": 1.3045161293273395,
+     "difference": 9.50350909079134e-14
+    },
+    {
+     "air": 11800,
+     "points": 32000,
+     "score": 3.2050818520840494,
+     "difference": -9.14823772291129e-14
+    },
+    {
+     "air": 12000,
+     "points": 32000,
+     "score": 7.105548162074342,
+     "difference": 2.4868995751603507e-14
+    },
+    {
+     "air": 12800,
+     "points": 32000,
+     "score": 24.178185644894484,
+     "difference": -3.552713678800501e-13
+    },
+    {
+     "air": 16000,
+     "points": 32000,
+     "score": 118.5733935915564,
+     "difference": -3.694822225952521e-13
+    },
+    {
+     "air": 19200,
+     "points": 32000,
+     "score": 269.2400735091744,
+     "difference": -7.958078640513122e-13
+    },
+    {
+     "air": 22400,
+     "points": 32000,
+     "score": 515.4167352319118,
+     "difference": -1.1368683772161603e-12
+    }
+   ],
+   "checks": [
+    {
+     "volume": 11600,
+     "excluded_above": 0.36713088298195923,
+     "lower70": 264.97781861509657
+    },
+    {
+     "volume": 11625,
+     "excluded_above": 0.36712059896480526,
+     "lower70": 265.90976436687583
+    },
+    {
+     "volume": 11650,
+     "excluded_above": 0.3671149693125575,
+     "lower70": 266.7789121759074
+    },
+    {
+     "volume": 11700,
+     "excluded_above": 0.36711379991182097,
+     "lower70": 268.54680662422743
+    },
+    {
+     "volume": 22400,
+     "excluded_above": 0.49127415731276164,
+     "lower70": 508.8328793834171
+    }
+   ],
+   "possible": 0.36328125,
+   "excluded_above": 0.36711379991182097,
+   "lower70": 508.8328793834171
+  }
+ }
+}

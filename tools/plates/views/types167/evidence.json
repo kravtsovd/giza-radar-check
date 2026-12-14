@@ -1,0 +1,88 @@
+{
+  "checked_on_utc": "2026-12-14",
+  "scope": "Historical turbine families and unit counts by plant",
+  "historical_inventory": [
+    {"plant": "Mosul 1", "scheme": "Main", "family": "Francis", "units": 4},
+    {"plant": "Mosul 2", "scheme": "Regulating", "family": "Kaplan", "units": 4},
+    {"plant": "Mosul 3", "scheme": "Pumped storage", "family": "Francis", "units": 2}
+  ],
+  "sources": [
+    {
+      "id": "elma-2008",
+      "title": "Optimal Operation Planning of Mosul Hydro Power Complex, Part I: Mathematical Models",
+      "date": "2008-10-16/2008-10-18",
+      "authors_as_printed": ["Dimo Stoilov", "Maria Kaneva", "Fawaz Syltan"],
+      "publication": "12th International Conference on Electrical Machines, Drives and Power Systems, vol. 1",
+      "url": "https://e-university.tu-sofia.bg/e-conf/files/227/ELMA2008_Proceedings_Vol1.pdf#page=182",
+      "pdf_pages": [182, 187],
+      "printed_pages": [169, 174],
+      "locator": "Table 2 and its preceding paragraph. Reference [1] and author biography on p. 174.",
+      "provenance": "Former cascade director as coauthor. Paper cites Mosul Dam System, Technical documentation, GEMOOD Ltd, 1986.",
+      "sha256": "26a65ba4e225edcd761d8fd85aae7151a4671cdf64b065853caba0f7aeb0228c",
+      "bytes": 17491360
+    },
+    {
+      "id": "jica-undp-2004",
+      "title": "Iraq electricity-sector emergency support baseline survey, final report",
+      "date": "2004-07",
+      "url": "https://openjicareport.jica.go.jp/pdf/11769403_06.pdf#page=32",
+      "cover_url": "https://openjicareport.jica.go.jp/pdf/11769403_01.pdf#page=1",
+      "pdf_pages": [32, 34],
+      "locator": "Annex generation sheets H4 (1/2) and H4 (2/2)",
+      "provenance": "The annex identifies ENAR as its source.",
+      "evidence": "Four main Francis units, four regulating units and two pumped-storage units. The last two groups have no populated turbine-family entries.",
+      "sha256": "50fa1ef2873539d509f86cc90c96a5b5dbee868b1edadd42a6d8e5982a1dd76f",
+      "bytes": 1483142,
+      "cover_pdf_sha256": "6937b2258fea9f5621ff2049d26a702d02d8d48088400249b1ce53d51883d74d"
+    },
+    {
+      "id": "jica-2011",
+      "title": "The Preparatory Survey on Study on South Jazira Irrigation Project in Iraq, final report",
+      "date": "2011-10",
+      "url": "https://openjicareport.jica.go.jp/pdf/12229571.pdf#page=221",
+      "main_station_url": "https://openjicareport.jica.go.jp/pdf/12229571.pdf#page=257",
+      "pdf_pages": [221, 257],
+      "printed_pages": ["3-51", "5-11"],
+      "evidence": "Names Mosul 1 Main, Mosul 2 Regulating and Mosul 3 Pumped Storage. The p. 5-11 Power House inset lists four Francis units for the main station.",
+      "sha256": "0e3b918dab0dac6db1037e9d33a2fcb0518ff421666b8fc4afe952d1516cd826",
+      "bytes": 13535979
+    },
+    {
+      "id": "iop-2021",
+      "date": "2021",
+      "title": "Mosul Dam between the threats of imminent collapse",
+      "authors": ["Maha Rasheed Abdul Hameed", "Ali Laftah Abbas"],
+      "doi": "10.1088/1757-899X/1076/1/012129",
+      "url": "https://iopscience.iop.org/article/10.1088/1757-899X/1076/1/012129/pdf#page=3",
+      "pdf_pages": [3],
+      "printed_pages": [2],
+      "locator": "§2.2.4",
+      "provenance": "Section cites Washington International Inc., Task Order 8 Mosul Dam Study, Final Report (2005).",
+      "evidence": "Four Francis units for the main plant and four Kaplan units for the regulating plant. No pump-turbine family supplied.",
+      "sha256": "67b0133b7ad7f7c1e1aa004e6162a8575b92f49002f7db27d6d94e84238fc0c9",
+      "sha256_note": "Hash of the retrieved copy. The publisher adds a request-specific cover notice, so future PDF hashes may differ.",
+      "bytes": 1082416
+    }
+  ],
+  "method": {
+    "discovery": "web.run for public source discovery, indexed extracts and reference tracing",
+    "verification": "Fetch exact publisher and archive responses via HTTPS into memory, compute SHA-256 over response bytes, extract pages with pdftotext -layout, verify numbered PDF pages against print page markers and table/section headings. Confirm the scanned JICA 2011 text on PDF p. 257 with pdftoppm and Tesseract."
+  },
+  "claim_reference": {
+    "talk_url": "https://www.youtube.com/watch?v=NvQXmtcwHA8&t=11353s",
+    "claim_excerpt_status": "Context supplied by parent. Audio attribution and pixels handled in the parent audit.",
+    "project_url": "https://www.harmonicsar.com/Mosul.html",
+    "project_html_sha256": "8487c542098fc595e2dee6513c5f7d0336cb2b716a7ce1a6bf82dd0cf3bbb8e6",
+    "project_html_bytes": 5242,
+    "project_html_observation": "The fetched page's own visible text does not supply a Francis or Kaplan machine list."
+  },
+  "interpretations": {
+    "one_named_plant": "A mixed pair conflicts with the historical inventory.",
+    "entire_complex": "Both turbine families are documented in the complex at separate plants. A Francis example could be associated with either Mosul 1 or Mosul 3.",
+    "evidence_limit": "Historical labels establish neither the identities of the video objects nor whether radar data resolved their shapes."
+  },
+  "original_records_unverified": [
+    "GEMOOD Ltd, Mosul Dam System, Technical documentation (1986)",
+    "Washington International Inc., Task Order 8 Mosul Dam Study, Final Report (2005)"
+  ]
+}

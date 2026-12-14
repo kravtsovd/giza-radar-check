@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-13 21:17:11 UTC",
+  "source": "https://www.accadradinuovo.com/Lab/giza_sar/camere_dicembre/figura24_crop_outlines_offsets.zip",
+  "discussion": "https://github.com/kravtsovd/giza-radar-check/issues/8#issuecomment-7680499156",
+  "type": "Retrospective stress test. The five conventional decodes and the four edge by order comparisons were already known.",
+  "question": "Can any deterministic map from each distinct RGB triple to one exact nearest row reverse the full-image lag? Can one rule reverse the result of another crop?",
+  "inputs": "Use the four saved masks, median 24 scale, flatten first four and last three entries only on 24b. For each valid pixel enumerate nearest ties by exact integer squared distance. Use index/904 in float32 as the stored value. Ignore any change in assignment between occurrences of one color in the same image.",
+  "target": "On 24b test vertical lags 2..40 and horizontal 2..90. On 25c,26c,27b use the full primary enlargement windows in enlargements.py. In each compare global and per-transition mean subtraction. Check eight 26c boxes on 24b with row subtraction and vertical 2..40, as a sensitivity example. Always use observed zero-lag energy, fixed masks, plain autocorrelation of adjacent differences.",
+  "algorithm": "Use a relaxation to all choices in the closed interval between the smallest and largest tied entries per color. Around each midpoint, bound the linear term by its exact maximum over the box. For the quadratic remainder use Cauchy and mask contraction, then tighten as needed. For counterexamples force tied endpoints from signed gradients and rescan every lag. This is an existence test, never a noise or error distribution.",
+  "decision": "Report guaranteed only if every challenger has a positive lower bound with rounding margin. A constructed counterexample must use one nearest integer index per RGB and beat the saved winner through a full direct scan. Leave any remaining case unresolved. Report sensitivity on subsets separately."
+}

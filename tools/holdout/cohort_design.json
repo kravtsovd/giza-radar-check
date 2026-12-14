@@ -1,0 +1,71 @@
+{
+  "title": "Does a shaft's open profile favor its own depth over other shafts in its building?",
+  "frozen_before_opening_profiles_or_score_values_utc": "2026-12-14T01:31:50.520666+00:00",
+  "status": "New retrospective, analyst-masked test of old sealed measurements. The outcomes and original publications were already available in the project. This is not a new blinded field trial and cannot change its verdicts.",
+  "hypothesis": "If open SAR depth curves retain small shaft-specific information, a shaft center should favor its own depth, relative to other depths in the same building, more than the same depth assignment at +40 m and -40 m controls.",
+  "input_sources": [
+    {
+      "cohort": "validation",
+      "folder_basename": "validation_work",
+      "expected_rows": 80,
+      "protocol": "https://github.com/kravtsovd/giza-radar-check/issues/2"
+    },
+    {
+      "cohort": "holdout",
+      "folder_basename": "third_work",
+      "expected_rows": 55,
+      "protocol": "https://github.com/kravtsovd/giza-radar-check/issues/25"
+    },
+    {
+      "cohort": "supplement",
+      "folder_basename": "third_total",
+      "expected_rows": 28,
+      "protocol": "https://github.com/kravtsovd/giza-radar-check/issues/25",
+      "role": "separate descriptive analysis, mixed-reference total depth"
+    }
+  ],
+  "upstream_references": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/1",
+    "release/tools/blind/predict.py",
+    "release/tools/blind/diagnostics.py",
+    "release/tools/validation/sites.py",
+    "release/tools/validation/judge.py",
+    "release/tools/holdout/core.py",
+    "release/tools/holdout/score.py",
+    "release/tools/holdout/totals.py"
+  ],
+  "measurement": {
+    "acquisitions": [
+      "20240916",
+      "20241004",
+      "20250602"
+    ],
+    "grid_m": [
+      0.25,
+      50.0,
+      0.25
+    ],
+    "profile_columns": [
+      "center_open",
+      "north_open",
+      "south_open"
+    ],
+    "membership": "Use original forecast order and original ID-to-depth assignment in the sealed scoring records. Check forecast SHA, original receipt of each _profiles file, exact ID set and label/group consistency. If original keys are available, compare them without revising data. No raw arrays, recenters, coordinate mutations, hand-exclusions, calibration or optical subset.",
+    "eligibility": "Main analysis pools validation and holdout while preserving buildings and cohorts. Within a cohort retain all fixed depths inside [0.25,50] m in each building with at least two eligible shafts at distinct measured depths. Keep zero profiles. Exclude only out-of-grid rows and buildings without within-building depth contrast. Report these counts. Never join two nominally separate buildings across study cohorts.",
+    "depth_score": "For each date, position and shaft, divide the curve by its own maximum (a zero vector stays zero), then take natural log(0.10+curve). Use each candidate label depth to evaluate that log profile by an exactly centered triangular kernel with 3 m half width, sampled at the original quarter-metre grid and normalized by its in-grid weight. The 3 m tolerance comes from the original field endpoint. The 0.10 floor comes from the original probabilistic profile check. No widening, rebinning, bin selection, re-estimation, or depth alignment.",
+    "comments": "This uses per-product curves, before the across-product median and peak. Unlike the old curve-at-depth rank and CRPS tests, it scores a within-building crossover assignment and compares actual center against both same-shaft geographic controls."
+  },
+  "primary_statistic": {
+    "formula": "For every building g, form matrix Q_g[i,j]=mean_dates(C_i(y_j) - (N_i(y_j)+S_i(y_j))/2). For each building compute mean observed diagonal minus mean of the entire square matrix. T is the unweighted mean of building contrasts. Each survey building contributes once. Singleton and tied-depth-only buildings are ineligible. This subtraction cancels any shared depth profile, and any constant shaft effect.",
+    "null_and_inference": "Permute depth indices uniformly inside each building and use the same permutation for all dates and positions. Preserve duplicate depths by permuting indexed labels. Do not exchange buildings, move coordinates, or simulate false empty shafts. Use 99,999 draws and NumPy PCG64 seed 841225, building order sorted by (cohort, area, frozen building ID). Count random T values >= observed T minus 1e-12 and use (1+count)/100000. Report null 2.5/50/97.5 percentiles, Monte Carlo error and observed effect.",
+    "positive_decision": "Require primary one-sided reference fraction <=0.05, positive center-only within-building contrast, positive center-versus-north and center-versus-south contrasts, positive pooled contrasts separately in both main cohorts and all three acquisition dates, and a positive pooled contrast after dropping any single building. Report each criterion. Anything else gives no robust support in this test. Reference fractions are conditional diagnostics because within-building exchangeability is not guaranteed.",
+    "effect_reporting": "Report signed log-support interaction and a descriptive percentile interval by resampling buildings within each cohort (9999 draws, PCG64 seed 841226), and weighted signs. Exp(T) expresses a geometric support ratio, not odds or a probability. Report per-date, per-cohort, per-position, leave-one-building-out and group-count diagnostics. No separate significance claims for these measures.",
+    "spatial_check": "Prespecified descriptive stress test using one shortest-distance pair of eligible shafts with distinct depths per building, choosing solely by fixed geography after the stated eligibility rule. No use of scores. Report pooled observed sign, proximity distribution and groups available if coordinates are available without raw arrays. Do not override the primary analysis. Coordinates and unwanted optical results are not needed for inference."
+  },
+  "assay_and_parity": {
+    "frozen_forecast_parity": "Independently reconstruct every center/north/south open peak and gated injection peak as median across the three normalized curves followed by the original lower-midpoint tie rule. Compare to frozen forecasts, use original injected target schedule, and independently count open and injection loss from published score rows when possible.",
+    "injection_scope": "Review the source to see whether the injection response receives the same gate as the tested open curve. Do not patch the upstream method. A gated injected branch can show its detector responds to added tracks. It cannot establish sensitivity of the ungated open estimator or of the acquisition and tracker.",
+    "positive_control": "Prior to data loading test crossover code on a deterministic tiny synthetic matrix with depth-specific center differences and shared/flat controls, on ties, and on an all-additive matrix, which must give zero. This checks statistic arithmetic only. Actual upstream injection is reported separately. Neither enters the main statistic or causal claims."
+  },
+  "limitations": "The conditional label comparison cannot distinguish physical depth from a shaft-specific surface or construction covariate associated with depth. Geographic shifts are comparators and may overlap the shaft stencil or fall on other features. A negative read concerns this full-profile contrast, these fields and the frozen absolute depth scale. It does not exclude nonlinear, remapped or position-specific information. This procedure does not yield a new bottom-depth prediction."
+}

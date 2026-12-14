@@ -1,0 +1,75 @@
+{
+ "montenero": {
+  "displayed_m": [
+   2.278,
+   2.285
+  ],
+  "calculated": 2.2846306484003143,
+  "diff_mm": 6.630648400314243,
+  "if_432_m": 0.022846306484003143,
+  "said_mm": 3
+ },
+ "frequencies": [
+  {
+   "hz": 4.32,
+   "model_lambda_m": 1388.888888888889,
+   "lengths_in_648_m": 0.46656
+  },
+  {
+   "hz": 432.0,
+   "model_lambda_m": 13.88888888888889,
+   "lengths_in_648_m": 46.656
+  },
+  {
+   "hz": 12500.0,
+   "model_lambda_m": 0.48,
+   "lengths_in_648_m": 1350.0
+  },
+  {
+   "hz": 25000.0,
+   "model_lambda_m": 0.24,
+   "lengths_in_648_m": 2700.0
+  }
+ ],
+ "speed_m_s": 6000,
+ "multiples": {
+  "12500": {
+   "4.32": {
+    "index": 2894,
+    "value": 12502.08,
+    "error_hz": 2.08,
+    "error_percent": 0.01664,
+    "is_exact": false,
+    "worst_possible_distance_hz": 2.16
+   },
+   "432.0": {
+    "index": 29,
+    "value": 12528.0,
+    "error_hz": 28.0,
+    "error_percent": 0.224,
+    "is_exact": false,
+    "worst_possible_distance_hz": 216.0
+   }
+  },
+  "25000": {
+   "4.32": {
+    "index": 5787,
+    "value": 24999.84,
+    "error_hz": -0.16,
+    "error_percent": -0.00064,
+    "is_exact": false,
+    "worst_possible_distance_hz": 2.16
+   },
+   "432.0": {
+    "index": 58,
+    "value": 25056.0,
+    "error_hz": 56.0,
+    "error_percent": 0.224,
+    "is_exact": false,
+    "worst_possible_distance_hz": 216.0
+   }
+  }
+ },
+ "scope": "The printed equation fixes the interpretation of the Italian number in the Montenero slide. The interview is a contextual reading. No propagation speed, frequency or scale is measured here. The assumed speed and the 648 m illustration belong to different claims.",
+ "grid": "A multiple of 4.32 is always within 2.16 Hz of any target in this range. A match at that accuracy cannot select a harmonic."
+}

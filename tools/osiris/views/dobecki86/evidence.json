@@ -1,0 +1,268 @@
+{
+  "title": "The 1997 Osiris Shaft radar screens: software, antenna and axes",
+  "checked_at_utc": "2026-12-14",
+  "scope": "The two enlarged radar profile views edited into Boris Said's Osiris Shaft footage, and the separate field equipment and laptop shots. This file records display settings and provenance. It does not interpret individual reflections or estimate geological dip.",
+  "results": {
+    "enlarged_screens": "High confidence visual identification of Interpex GRADIX, main Profile View. The film gives no exact build number. This is software for viewing and processing imported profiles.",
+    "filmed_acquisition_hardware": "Sensors & Software pulseEKKO 1000 is the leading hardware identification. The period manufacturer's photo labelled 225 MHz closely matches the filmed paired assembly. The footage does not show a readable manufacturer, model, frequency or serial number. The antenna assembly and the displayed profiles are not joined by an acquisition header in the film.",
+    "horizontal_axes": "GRADIX examples identify stacked X and Y plan coordinates in metres, aligned at shared station ticks. The visible lower row on A increases from 1.0 to 5.0. The same row on B displays values around 1.x and appears nearly constant. Its near-constant values are best explained by the local Y position of a traverse that changes mainly in X. Neither profile is positioned in a surveyed geographic frame.",
+    "vertical_axis": "The right-side 0.00, 1.00, 2.00 and 3.00 labels on both screens are most consistent with converted depth in metres. On A, the cropped status text also resembles DEPTH CON. For B, the depth-mode reading rests on its identical vertical format and scale. Film cropping prevents independently reading the full depth label or the site's velocity and zero datum.",
+    "migration": "Undetermined on each profile. The display mode and metre axes provide evidence about the display domain, while GRADIX lists depth conversion, FK migration and elevation statics as distinct operations."
+  },
+  "footage": {
+    "primary": {
+      "title": "Behind the Scenes with the Magical Eye Team on the Giza Plateau",
+      "creator": "Boris Said",
+      "url": "https://www.youtube.com/watch?v=RfHdbyUdVMA",
+      "local_frames": "../detail/RfHdbyUdVMA/",
+      "sample_size_px": [
+        640,
+        480
+      ],
+      "examples": {
+        "field_laptop": [
+          2056,
+          2057
+        ],
+        "screen_A_before_return": [
+          2068,
+          2072
+        ],
+        "field_antenna": [
+          2075,
+          2076,
+          2077,
+          2078
+        ],
+        "screen_B": [
+          2080,
+          2082,
+          2084
+        ],
+        "screen_A_with_two_fingertips": [
+          2104,
+          2106
+        ]
+      }
+    },
+    "derivative_copy": {
+      "title": "Revealing the Osiris Shaft",
+      "url": "https://www.youtube.com/watch?v=RzADEhrnKAc",
+      "local_frames": "../detail/RzADEhrnKAc/",
+      "sample_size_px": [
+        1280,
+        720
+      ],
+      "examples": {
+        "screen_A_before_return": [
+          2174,
+          2176,
+          2178
+        ],
+        "field_antenna": [
+          2182,
+          2184
+        ],
+        "screen_B": [
+          2186,
+          2188,
+          2190
+        ],
+        "screen_A_with_two_fingertips": [
+          2208,
+          2210,
+          2212
+        ]
+      },
+      "limit": "The larger frames repeat the same camera views and have the same cropped text. They are a second encoding of the footage, not a second observation of the survey."
+    },
+    "previous_frame_registration": {
+      "source": "../os84origin/evidence.json",
+      "finding": "The unobscured section in A at 2068 s correlates 0.962 at a two-pixel shift with the two-finger view at 2104 s. The comparison with B at 2080 s is 0.184. Treat the 2104 s cut as a repeat of A."
+    }
+  },
+  "software_match": {
+    "vendor_page": "https://www.interpex.com/dos_programs/gradix.htm",
+    "vendor_profile_view": "https://www.interpex.com/images/gradix2.gif",
+    "vendor_movie_view": "https://www.interpex.com/images/gradix14.gif",
+    "vendor_page_locator": "Displays, main Profile View image; Movie Viewer image; Projects; Input; Velocity Analysis & Depth Conversion; Non Interactive Processing.",
+    "visual_features": [
+      "The large upper plot sits within a grey beveled frame. The narrow right scale uses labels outside the plot edge.",
+      "Two stacked rows of labels sit above the profile at the same horizontal positions. The lower-right status shows a project value over a profile value.",
+      "A multi-column, three-row grid of beveled controls sits below the plot. At the far lower right there is a separate two-by-two group of arrow buttons.",
+      "A shallow status panel sits to the left of the main buttons, beneath the plot. Its vertical position and the shapes of the controls match the film.",
+      "The manufacturer's Movie View uses a playback strip and a different control group, providing a sibling screen that does not match the film as closely.",
+      "The vendor Profile View places the amplitude colour bar to the left of the radargram. The vendor Plot Preview labels the corresponding bar around +1, 0 and -1. Three partial, evenly spaced left-edge labels in the film fit the palette scale. They do not provide a second measured vertical time axis."
+    ],
+    "date_control": {
+      "url": "https://pubs.usgs.gov/sir/2004/5099/report.pdf#page=30",
+      "locator": "USGS SIR 2004-5099, printed p. 22, reference to Interpex's GRADIX user's manual, version 1, July 23, 1996, 230 pp.",
+      "finding": "The 1996 manual establishes availability before the field episode. The exact build in the film is unknown."
+    },
+    "import_boundary": "GRADIX imports native GSSI .dzt, pulseEKKO .dt1 and Malå .rd3, plus standard and custom formats. Identifying the display software alone does not identify the instrument.",
+    "field_laptop": "The 2056 s shot shows a partial radargram surrounded by a different-looking live-style layout. The app cannot be identified from this shot alone. EKKO_RUN is the stock period acquisition package for the leading hardware candidate. Its use in Giza is unverified.",
+    "access_boundary": "The public manufacturer page and images were opened directly. The linked current DOS demonstration page returned HTTP 404. The July 1996 manual was identified by citation. A full period GRADIX manual was not retrieved during this check.",
+    "vendor_print_preview": "https://www.interpex.com/images/gradix4.gif"
+  },
+  "hardware_match": {
+    "source": {
+      "title": "Norman E. Goldstein, Expedited Site Characterization Geophysics, LBL-35384, March 1994",
+      "url": "https://www.osti.gov/servlets/purl/10149236#page=106",
+      "mirror": "https://escholarship.org/content/qt4dx1d2qx/qt4dx1d2qx.pdf#page=103",
+      "doi": "https://doi.org/10.2172/10149236",
+      "locators": "Printed p. 32 identifies the pulseEKKO 1000 as a paired, clamp-together antenna system. Printed pp. 108-111 reproduce the Sensors & Software brochure. Printed p. 110 (OSTI PDF index 106, one-based) shows the paired assembly under a banner ending 225 MHz. Printed p. 111 lists MS-DOS control, EKKO_RUN and the period antenna options."
+    },
+    "comparison": "The 1997 frame shows one clearly lit low rectangular housing with cable entry on top and a second dark rectangular assembly opposite it. Two parallel rails and a transverse member join the rectangular housings across an open center. The p. 110 catalogue shows the same distinctive configuration. The low housings and their relative spacing are more specific evidence than the laptop, housing colour or survey line alone.",
+    "other_period_systems": [
+      {
+        "name": "GSSI SIR-2",
+        "url": "https://doczz.net/doc/1982495/sir-system-2",
+        "locator": "Manufacturer manual MN72-140A, May 1996, pp. 3-4, 25-28 and 45-47.",
+        "finding": "Built-in DC-2 display/keypad with separate data transfer for computer processing. Its existence and similar display functions do not account for the GRADIX interface or identify the paired antenna fixture."
+      },
+      {
+        "name": "Malå RAMAC/GPR with RAMAC2 and RADPRO",
+        "url": "https://sbgf.org.br/mysbgf/eventos/expanded_abstracts/I_SimBGf/GPR%20APLICADO%20A%20ESTUDOS%20DE%20CONTMINA%C3%87%C3%83O%20POR%20HIDROCARBONETOS.pdf#page=2",
+        "locator": "Dehaini and colleagues, 2004 SBGf meeting, section 3.2.",
+        "finding": "Firsthand example using 1997 RAMAC2 v2.28 and 1996 RADPRO v2.25. Portable PC field acquisition is therefore not unique to Sensors & Software. This case has no connection to the filmed shaft traverse."
+      }
+    ],
+    "later_manufacturer_cross_check": {
+      "url": "https://www.geology.co.jp/commodity/pE1000.pdf",
+      "locator": "Sensors & Software pulseEKKO 1000 brochure, pp. 1-2 and 4.",
+      "finding": "Confirms separately housed transmitter and receiver, configurable paired antennas, computer control, and 225 MHz shielded rectangles nominally 40 x 23 x 7 cm. The cover shows a similar linked two-box fixture with a different spacing. Several antenna options existed. The filmed configuration has no independent scale or readable tag for a frequency determination."
+    }
+  },
+  "screen_measurements": {
+    "method": "Read the original local JPEGs and compare the same locations in the derivative copy. Use enlarged luminance crops and compare relative tick positions. Enlargement preserves the blurred source and does not restore clipped digits. Pixel coordinates count from the top left of each 640 by 480 primary frame. Values below are approximate, with perspective variation across the frame.",
+    "screen_A": {
+      "primary_frame_seconds": [
+        2068,
+        2104
+      ],
+      "project": "WELL, high confidence after the field is identified in the vendor screenshot.",
+      "profile": "LINE17 is the best reading. The final characters have residual blur, and the displayed profile name is not a raw acquisition identifier.",
+      "lower_horizontal_coordinate": {
+        "reading": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0
+        ],
+        "tick_x_px_at_2104": [
+          165,
+          250,
+          336,
+          421,
+          506
+        ],
+        "pixels_per_coordinate_unit": 85.3,
+        "interpretation": "Lower row of the stacked GRADIX X/Y (m) ruler, consistent with local Y."
+      },
+      "upper_horizontal_coordinate": "A separate row is visible but clipped at the top. The complete X sequence cannot be certified from these copies.",
+      "vertical_coordinate": {
+        "readable_labels": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "approx_right_ticks_y_px_at_2068": [
+          78,
+          160,
+          240,
+          320
+        ],
+        "top_edge_candidate": "-0.54, approximate reading. A negative upper boundary is consistent with the equal tick spacing and a 0 label partway below the plot edge."
+      },
+      "footer": "One fragment resembles DEPTH CON, consistent with conversion to depth. The line below resembles a setting ending in 15 ns. Vendor Plot Preview and Matos p. 280 show AGC settings expressed in ns in the footer or plot controls. The fragment cannot establish total collection time or travel velocity.",
+      "finger_spacing": "The parent frame registration measured about 2.49 +/- 0.15 display units between fingertips along the plotted horizontal ruler. With the documented X/Y layout this is best treated as a local-coordinate component. The full in-plane length requires the matching upper-row X differences. The two fingertips are a demonstration, not identified pick coordinates or surveyed target edges."
+    },
+    "screen_B": {
+      "primary_frame_seconds": [
+        2080,
+        2082,
+        2084
+      ],
+      "project_profile": "The hand masks the GRADIX project and profile fields.",
+      "lower_horizontal_coordinate": {
+        "observation": "Five nearby values look like 1.x. Some glyphs resemble 1.9. The exact final digits and constancy cannot be certified.",
+        "approx_tick_x_px_at_2080": [
+          144,
+          230,
+          315,
+          400,
+          486
+        ],
+        "interpretation": "The values are consistent with Y coordinates of a line running mainly along the X direction of the local grid. Placement at distinct ticks and the GRADIX examples favor a second coordinate row over frame ghosting, duplicate time labels or repeated 1.9-unit intervals."
+      },
+      "upper_horizontal_coordinate": "The upper X row is truncated. There are visible changes across stations, but insufficient surviving label detail to certify its increments or compute a distance scale for B.",
+      "vertical_coordinate": {
+        "readable_labels": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "approx_right_ticks_y_px_at_2080": [
+          68,
+          150,
+          230,
+          311
+        ],
+        "top_edge_candidate": "-0.44, approximate reading. The zero label is approximately 35-36 px below the upper boundary, consistent with this reading at about 81 px per display unit."
+      },
+      "footer": "A truncated word remains at lower left. Several letters near the end could fit multiple words, including operation names. The frames do not read MIGRATION in full. Neither the fragment nor the trace shapes can distinguish migration from other processing."
+    }
+  },
+  "axis_evidence": [
+    {
+      "title": "Mateus Pimentel de Matos, UFMG doctoral thesis, 2015, Appendix I",
+      "url": "https://repositorio.ufmg.br/server/api/core/bitstreams/1c06c5f9-eb9c-4fc1-b440-98e09e5c3fa8/content#page=315",
+      "locators": "Printed pp. 275-280, especially p. 277 fig. I.1 (PDF page 312) and p. 280 fig. I.3 (PDF page 315). Methods identify Gradix 1.11.",
+      "finding": "The exports print X/Y (m) at the top. Fig. I.1(d) has two numbers stacked at a single station (5.00 over 0.00). Fig. I.3 shows the same example in TIME (ns) on both sides before conversion and DEPTH (m) on both sides after conversion. It documents analysis-menu depth conversion using the authors' own CMP velocity.",
+      "limit": "This confirms the package's coordinate and unit conventions. It supplies no acquisition calibration for Giza. The cited example also prevents assuming that the left and right vertical sides represent different physical quantities in GRADIX."
+    },
+    {
+      "title": "Universidad de Pamplona, Revista Ambiental Agua, Aire y Suelo, vol. 1, 2006",
+      "url": "https://ojs.unipamplona.edu.co/index.php/aaas/article/download/2049/2142/6575#page=4",
+      "locator": "Printed p. 57, fig. 8 and associated calibration paragraph.",
+      "finding": "An independent GRADIX profile for roots at known separation prints a two-line top ruler headed X/Y (m) and a depth axis in metres. The acquired hardware in this example was Malå, illustrating why a GRADIX screen alone cannot identify field equipment."
+    },
+    {
+      "title": "Interpex, GRADIX Movie Viewer example",
+      "url": "https://www.interpex.com/images/gradix14.gif",
+      "locator": "Upper caption rows above the plot.",
+      "finding": "The upper value changes between the two displayed stations. The lower value stays 0.0. Repeated second-coordinate labels are a normal GRADIX behavior."
+    }
+  ],
+  "provenance_and_limits": [
+    {
+      "source": "Michael Oristaglio, Jakob Haldorsen and Peder Englund, Ground-penetrating radar surveys on the Giza Plateau, SEG 2005, pp. 1101-1104",
+      "url": "https://doi.org/10.1190/1.2147873",
+      "open_copy": "https://www.researchgate.net/publication/240736576_Ground-penetrating_radar_surveys_on_the_Giza_Plateau",
+      "locator": "Summary and Introduction; discussion following Figure 2; References.",
+      "finding": "Reports a 2001 Sphinx front-paw-area 250 MHz survey and its 0.113 m/ns migration. It cites Dobecki's unpublished 1996 Schor Foundation report for earlier Giza work, without giving the shaft profile file, instrument model or velocity. The 2001 setup and processing cannot be transferred to the 1997 lower chamber screens."
+    },
+    {
+      "source": "Thomas L. Dobecki, Geophysical Exploration at the Giza Plateau, Egypt: A Ten-Year Odyssey, SAGEEP 2005, pp. 358-369",
+      "url": "https://www.earthdoc.org/content/papers/10.3997/2214-4609-pdb.183.358-369",
+      "doi": "https://doi.org/10.4133/1.2923481",
+      "finding": "The first-person abstract mentions 2D and 3D GPR in the enclosure and west of the Sphinx, without identifying shaft equipment or processing. The EAGE full text is purchase-gated, the GeoScienceWorld PDF returned 403, and OpenAlex reported no open repository copy. The full paper was not reviewed."
+    },
+    {
+      "source": "Ray Grasse, Uncovering the Lost Tomb of Osiris",
+      "url": "https://darklore.dailygrail.com/samples/DL10-RG.pdf#page=9",
+      "locator": "Printed pp. 32-38, February 18 sequence.",
+      "finding": "The participant describes Dobecki and two assistants taking GPR into the lowest chamber after the February 18, 1997 observation. The account does not name the model, software version, velocity or migration."
+    }
+  ],
+  "safe_use": [
+    "Use the plotted coordinate geometry only with its stated confidence. GRADIX display gain, zoom and separate horizontal and vertical scales are adjustable.",
+    "A conversion to metre labels does not provide the velocity model, how it was measured, or proof of depth accuracy. Depth conversion and geometric migration are separate operations.",
+    "For path distance use differences in both plan coordinates at identified stations. A stable Y is compatible with an X-directed local traverse and says nothing about geographic azimuth.",
+    "To resolve migration, seek the original GRADIX project and per-profile version history, or the native radar file, settings and survey geometry. A clear frame of the History view would also be informative.",
+    "The left-hand amplitude scale and any gain-window label in nanoseconds must not be used to derive the ranging velocity from this copy."
+  ]
+}

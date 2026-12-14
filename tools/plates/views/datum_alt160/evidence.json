@@ -1,0 +1,255 @@
+{
+  "checked_utc": "2026-12-14",
+  "scope": "Public measurement units and the origin of a number. This review does not assess physical construction or operational details.",
+  "conclusion": "No independent derivation of 341 m as a depth was found in the checked primary materials. The paper measures motion. A later section shown in talks is a different result. The origin of the spoken number remains uncertain.",
+  "article": {
+    "doi": "https://doi.org/10.1109/JSTARS.2020.3030977",
+    "record": "https://strathprints.strath.ac.uk/74281/",
+    "pdf": "https://pure.strath.ac.uk/ws/portalfiles/portal/113031316/Biondi_etal_IEEE_JSTAEORS_Monitoring_of_critical_infrastructures_by_micro_motion_estimation.pdf",
+    "publication": "Biondi et al., IEEE JSTARS 13 (2020), pp. 6337-6351",
+    "pdf_sha256": "d1f2158473ea713405eaf67324e5197bdc62a9d489658b91c58da434ffeb17da",
+    "bytes": 15792961,
+    "pages": 15,
+    "method": "Published PDF text via pdftotext -layout. Visually read the axis labels in figures 21 and 27. Page numbers below count the title page as 1.",
+    "text_checks": {
+      "substring_341": [
+        "6341 (printed page number)"
+      ],
+      "standalone_341": 0,
+      "tomogra_prefix": 0,
+      "limit": "A text search excludes lettering stored only in raster images."
+    },
+    "evidence": [
+      {
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          6339,
+          6340
+        ],
+        "item": "Figure 2 and the text on phase components",
+        "observation": "The sensor height uses a reference surface. Terrain height concerns topographic phase. The authors explain removing that contribution to isolate displacement. These heights do not set the vertical origin of a later interior image."
+      },
+      {
+        "pdf_pages": [
+          8
+        ],
+        "printed_pages": [
+          6344
+        ],
+        "item": "Case study 2, passage on cumulative displacement",
+        "observation": "The reported height difference concerns about 42 mm of cumulative displacement along the radar line of sight."
+      },
+      {
+        "pdf_pages": [
+          12
+        ],
+        "printed_pages": [
+          6348
+        ],
+        "item": "Table V",
+        "observation": "The field comparison uses mean velocities in mm per year. The separate distances in metres compare the positions of measurement points."
+      },
+      {
+        "pdf_pages": [
+          12
+        ],
+        "printed_pages": [
+          6348
+        ],
+        "item": "Figure 21",
+        "axes": {
+          "x": "Range (pixel)",
+          "y": "Azimuth (pixel)"
+        }
+      },
+      {
+        "pdf_pages": [
+          13
+        ],
+        "printed_pages": [
+          6349
+        ],
+        "item": "Figure 27",
+        "axes": {
+          "x": "Longitudinal distance (pixel)",
+          "y": "Energy (Pixel)"
+        },
+        "axis_endpoints": {
+          "x": [
+            0,
+            5000
+          ],
+          "y": [
+            0,
+            2.5
+          ]
+        },
+        "observation": "The ordinate represents energy. The lower tick of zero is unrelated to sea level or depth."
+      }
+    ]
+  },
+  "site": {
+    "url": "https://www.harmonicsar.com/Mosul.html",
+    "html_sha256": "8487c542098fc595e2dee6513c5f7d0336cb2b716a7ce1a6bf82dd0cf3bbb8e6",
+    "retrieval": "The site links six images. Three missing live images returned HTTP 404. Their April 2025 archive captures returned actual PNGs.",
+    "images": [
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_1.png",
+        "live_status": 200,
+        "inspected_sha256": "180b1dfb3e53ee9b9ed2ad28f6d0367477658d8c707d9d5e87f87b5f99028e2f",
+        "width_height": [
+          1078,
+          475
+        ],
+        "observation": "Photograph without a measurement scale."
+      },
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_2.png",
+        "live_status": 200,
+        "inspected_sha256": "b57e9cf5b9b0a72f39d60577bbc4d11da4c30c286c690da595a56ff235df792a",
+        "width_height": [
+          1431,
+          766
+        ],
+        "observation": "Color panel without labelled metric axes."
+      },
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_3.png",
+        "live_status": 200,
+        "inspected_sha256": "0ca4caa9b4f2061ac157ae71eb103d2967035e206e48f689422daa80510acbd9",
+        "width_height": [
+          1429,
+          767
+        ],
+        "observation": "Color panel without labelled metric axes."
+      },
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_4.png",
+        "live_status": 404,
+        "archive_url": "https://web.archive.org/web/20250405205912id_/https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_4.png",
+        "archive_status": 200,
+        "inspected_sha256": "1b75a32b31e2561e8298c54334a04c111439b18f384b64f2882efdff2fb06fba",
+        "width_height": [
+          942,
+          622
+        ],
+        "observation": "Photograph without a measurement scale."
+      },
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_5.png",
+        "live_status": 404,
+        "archive_url": "https://web.archive.org/web/20250405205912id_/https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_5.png",
+        "archive_status": 200,
+        "inspected_sha256": "8c76a15da92216f103176575f8d9f25fcc61ff4b9223d016d5f0bd6a8ddb0d57",
+        "width_height": [
+          946,
+          630
+        ],
+        "observation": "Photograph without a measurement scale."
+      },
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_6.png",
+        "live_status": 404,
+        "archive_url": "https://web.archive.org/web/20250405205914id_/https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_6.png",
+        "archive_status": 200,
+        "inspected_sha256": "b5b0b020f956d7d5db965d61f67b9d4e521541bddbd546741168fba5027f0855",
+        "width_height": [
+          946,
+          631
+        ],
+        "observation": "Photograph without a measurement scale."
+      }
+    ]
+  },
+  "speech": {
+    "method": "Public caption cue times in seconds from the beginning of each YouTube upload. Wording cross-checked against the two linked podcast transcripts where available. Short caption fragments are not verified verbatim audio. Dates refer to uploads.",
+    "items": [
+      {
+        "url": "https://www.youtube.com/watch?v=6PrqAi9Yf7M&t=4511s",
+        "upload_date": "2025-07-14",
+        "window": [
+          4511.679,
+          4531
+        ],
+        "evidence": "The Florence talk describes an internal passage verbally. No numeric depth or reference appears in this short window."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2869s",
+        "upload_date": "2025-10-28",
+        "window": [
+          2869,
+          2885
+        ],
+        "frames_seconds": [
+          2869,
+          2874
+        ],
+        "evidence": "The speaker describes a vertical section. The two displayed plots lack readable numeric scales. This leaves open the possibility of later processing distinct from the 2020 publication."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=bhaz6vd4nSI&t=7240s",
+        "upload_date": "2026-01-23",
+        "window": [
+          7240.8,
+          7250.96
+        ],
+        "podcast": "https://pod.wave.co/podcast/the-joe-rogan-experience/2443-filippo-biondi",
+        "podcast_segment": "669, starting 02:01:45 on the podcast clock",
+        "fragment": "height of 300 meters",
+        "evidence": "Biondi describes overall height on slide 36. This gives no vertical origin for the later section."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Y-5OG3DaO1c&t=1467s",
+        "upload_date": "2026-02-06",
+        "window": [
+          1467.6,
+          1474
+        ],
+        "fragment": "at a depth of 300 to 400 m",
+        "evidence": "The English edit repeats the depth range. Its caption alone cannot establish a new measurement or independent wording."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvQXmtcwHA8&t=11457s",
+        "upload_date": "2026-03-15",
+        "window": [
+          11457.88,
+          11467.32
+        ],
+        "podcast": "https://pod.wave.co/podcast/american-alchemy/breaking-new-scans-show-massive-structures-under-the-pyramids",
+        "podcast_segment": "1297, 03:10:59-03:11:08 on the podcast clock",
+        "fragment": "Is not, I think, 300 meters.",
+        "evidence": "The surrounding discussion concerns thickness. A possible hesitation or negation precedes the estimate. Neither transcript clearly replaces a depth, names a datum or mentions 341 here."
+      }
+    ],
+    "duplicate_check": {
+      "source": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2795s",
+      "other": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=6014s",
+      "source_window_seconds": [
+        2795,
+        2848
+      ],
+      "other_window_seconds": [
+        6014,
+        6067
+      ],
+      "caption_count_each": 17,
+      "exact_text_matches": 16,
+      "median_offset_seconds": 3219.36,
+      "offset_range_seconds": [
+        3219.319,
+        3219.361
+      ],
+      "number_cue_starts_seconds": [
+        2808.839,
+        6028.199
+      ],
+      "method": "Select start times in each half-open window. Compare caption strings exactly, then subtract matched cue times. The number cue contains a disfluent sequence in both tracks.",
+      "interpretation": "Count the two uploads as one statement. Captions alone cannot establish the precise spoken digits."
+    }
+  },
+  "strongest_alternative": "The authors could have made a separate later reconstruction, and the spoken number could be a rough reference to an illustration. The reviewed paper does not purport to establish these later depths. No explicit correction or measured conversion was located in the listed material.",
+  "test": "An independent depth claim would need an identified section, the vertical coordinate definition and units, its zero, and a surveyed comparison point. Without them the mechanism behind the wording cannot be proven."
+}

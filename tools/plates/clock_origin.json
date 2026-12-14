@@ -1,0 +1,416 @@
+{
+  "scope": "Two archived complex image offset proxies over the Khufu footprint. Neither trace samples a surveyed Khafre shaft or the proprietary author measurement.",
+  "conventions": "beta=4*pi*Bperp/(range*sin(theta)). Phase in radians is beta*z/lambda. Equivalent f_eff=beta*v/(2*pi*q*lambda), delay=q*z/v. The equivalent band is calculated, never observed. The archived P1 proxy clock is a choice of centers, distinct from pulse frequency and independent temporal resolution.",
+  "observations": "data/evidence/depth-audit/observations.json",
+  "sha256": "a4d5453c814089b3b6d2e5b5d67a54d013d87273c70cb56539e69b46b7ba54f2",
+  "clock": {
+    "historical_center_and_gap": {
+      "source": "geo-retest/slc_core.py",
+      "source_sha256": "74c6b2cde17375437fffcbb67ef9386c4cd5413e64b72df850140aa7daeb89fd",
+      "lines": [
+        68,
+        71
+      ]
+    },
+    "historical_sampling": {
+      "source": "depth-audit/replay.py",
+      "source_sha256": "dfacc62db99f49d40c8cf81c415ea37fd64a92866f14247795b24db8fdfb4c8e",
+      "lines": [
+        137,
+        160
+      ]
+    },
+    "check_from_public_telemetry": "tools/replay/inputs.json",
+    "alternative_axis": "tools/replay/measure.py"
+  },
+  "clock_note": "See the P1 bank in the historical replay, fractional half-window .236044 and paired separation .024932.",
+  "geometry": [
+    "tools/replay/geography.py",
+    "tools/khafre/protocol.json"
+  ],
+  "nuisance": "Separate complex constant and linear term in beta per trace. Gain is fractional reduction of remaining squared error. Both proxies combine image axes as real and imaginary offsets. This is not an interferometric complex phase measurement.",
+  "additional_evidence": "tools/plates/views/phase147/evidence.json",
+  "article_arithmetic": [
+    {
+      "source": "V22",
+      "v_m_s": 972.2222222222222,
+      "assumed_Hz": 200,
+      "range_m": 650000,
+      "aperture_m": 42000,
+      "spacing_m": 37.61574074074074,
+      "constant_velocity_round_trip_s": 0.07738095238095238,
+      "synthetic_two_way_frequency_span_Hz": 12.923076923076923
+    },
+    {
+      "source": "K1",
+      "v_m_s": 6000,
+      "assumed_Hz": 12500,
+      "range_m": 650000,
+      "aperture_m": 42000,
+      "spacing_m": 3.7142857142857144,
+      "constant_velocity_round_trip_s": 0.0012380952380952382,
+      "synthetic_two_way_frequency_span_Hz": 807.6923076923076
+    },
+    {
+      "source": "K22",
+      "v_m_s": 6000,
+      "assumed_Hz": 12500,
+      "range_m": 650000,
+      "aperture_m": 84000,
+      "spacing_m": 1.8571428571428572,
+      "constant_velocity_round_trip_s": 0.0006190476190476191,
+      "synthetic_two_way_frequency_span_Hz": 1615.3846153846152
+    },
+    {
+      "source": "K22",
+      "v_m_s": 6000,
+      "assumed_Hz": 25000,
+      "range_m": 650000,
+      "aperture_m": 42000,
+      "spacing_m": 1.8571428571428572,
+      "constant_velocity_round_trip_s": 0.0006190476190476191,
+      "synthetic_two_way_frequency_span_Hz": 1615.3846153846152
+    },
+    {
+      "source": "K22",
+      "v_m_s": 6000,
+      "assumed_Hz": 25000,
+      "range_m": 650000,
+      "aperture_m": 84000,
+      "spacing_m": 0.9285714285714286,
+      "constant_velocity_round_trip_s": 0.00030952380952380956,
+      "synthetic_two_way_frequency_span_Hz": 3230.7692307692305
+    },
+    {
+      "source": "P24",
+      "v_m_s": 6600,
+      "assumed_Hz": 22000,
+      "range_m": 650000,
+      "aperture_m": 75000,
+      "spacing_m": 1.3,
+      "constant_velocity_round_trip_s": 0.00039393939393939396,
+      "synthetic_two_way_frequency_span_Hz": 2538.4615384615386
+    }
+  ],
+  "proxy": [
+    {
+      "product": "CAPELLA_C13_SP_SLC_HH_20240916215711_20240916215743",
+      "footprint": {
+        "khufu_center_distance_m": 23.833119254627846,
+        "historic_map_point_en_m": [
+          20.70046170671333,
+          -11.81136988389609
+        ],
+        "replay_king_distance_m": 18.21074923090499,
+        "khafre_center_distance_m": 493.11423891368463,
+        "method": "Local WGS84 tangent plane, approximate center of four registered corners, ignores vertical differences."
+      },
+      "nominal_collect_s": 31.847119489,
+      "first_last_proxy_centers_s": [
+        8.406238271838482,
+        23.440881217161518
+      ],
+      "proxy_center_span_s": 15.034642945323036,
+      "row_step_s": 0.30682944786373545,
+      "proxy_row_rate_Hz": 3.2591395870324193,
+      "paired_gap_s": 0.794012383099748,
+      "assumed_speed_m_s": 6000.0,
+      "assumed_wavelength_m": 0.24,
+      "assumed_frequency_Hz": 25000.0,
+      "equivalent_two_way_bandwidth_Hz": 4718.790310447774,
+      "mean_frequency_step_Hz": 96.30184307036271,
+      "equivalent_one_way_bandwidth_Hz": 9437.580620895547,
+      "periodic_Fourier_grid_m": 0.6230410352184137,
+      "grid_if_first_to_last_m": 0.6357561583861363,
+      "mean_repeat_m": 31.152051760920685,
+      "at_648": {
+        "cycles_per_step": 20.801198103198352,
+        "bulk_rate_Hz": 67.79400819583742,
+        "folded_rate_Hz": -0.6479231318433847,
+        "individual_rates_hz_minmax": [
+          67.53170438128944,
+          67.93106580236956
+        ],
+        "delay_2z_v_s": 0.216
+      },
+      "max_error_over_eight_parameterizations": 9.095479684210733e-13,
+      "depth_multipliers": {
+        "cumulative": {
+          "n": 49,
+          "span_rad_at_648_m": 6273.999236778714,
+          "center_span_bin_m": 0.6489487686235075,
+          "max_deviation_from_constant": 1.161913777844322
+        },
+        "increment": {
+          "n": 49,
+          "span_rad_at_648_m": 0.769915416684909,
+          "center_span_bin_m": 5288.248541097406,
+          "max_deviation_from_constant": 0.00018729136252672307
+        },
+        "incremental_elapsed_then_divided": {
+          "n": 49,
+          "span_rad_at_648_m": 0.769915416684909,
+          "center_span_bin_m": 5288.248541097406,
+          "max_deviation_from_constant": 0.00018729136252672307
+        },
+        "cumulative_elapsed_then_divided": {
+          "n": 49,
+          "span_rad_at_648_m": 6273.999236778714,
+          "center_span_bin_m": 0.6489487686235075,
+          "max_deviation_from_constant": 1.161913777844322
+        },
+        "incremental_divided_by_step": {
+          "n": 49,
+          "span_rad_at_648_m": 6250.224056240804,
+          "center_span_bin_m": 0.6514172999905506,
+          "max_deviation_from_constant": 1.1619769345473574
+        },
+        "fixed_increment_with_same_elapsed": {
+          "n": 49,
+          "span_rad_at_648_m": 1.8735013540549517e-14,
+          "center_span_bin_m": null,
+          "max_deviation_from_constant": 6.938893903907228e-18
+        },
+        "note": "Each input here has 49 entries. t=0 is excluded. Multiplying by elapsed time and dividing by the same elapsed time preserves the chosen input exactly."
+      },
+      "single_component": {
+        "gain_648": 0.0008118873528795876,
+        "gain_648_row_index_trend": 0.0008114907404737082,
+        "gain_quadratic": 0.6754379588497811,
+        "gain_648_real_two_quadratures": 0.003215052961468956,
+        "interval": [
+          520.0,
+          800.0
+        ],
+        "step_m": 0.01,
+        "best_m": 528.76,
+        "best_gain": 0.39469164504203147,
+        "median_gain": 0.0037218077232107844,
+        "sign_similarity": 0.00304809059184246,
+        "one_mean_period_similarity": 0.9963887035623367,
+        "rows": 50,
+        "raw_proxy_norm_m": 0.0008560249578147615,
+        "half_double_scale_difference": 0.0,
+        "n_periods_to_648": 20.801198103198352
+      }
+    },
+    {
+      "product": "CAPELLA_C13_SP_SLC_HH_20241004001939_20241004002012",
+      "footprint": {
+        "khufu_center_distance_m": 23.833119254627846,
+        "historic_map_point_en_m": [
+          20.70046170671333,
+          -11.81136988389609
+        ],
+        "replay_king_distance_m": 18.21074923090499,
+        "khafre_center_distance_m": 493.11423891368463,
+        "method": "Local WGS84 tangent plane, approximate center of four registered corners, ignores vertical differences."
+      },
+      "nominal_collect_s": 32.86861774,
+      "first_last_proxy_centers_s": [
+        8.675868864179439,
+        24.19274887582056
+      ],
+      "proxy_center_span_s": 15.51688001164112,
+      "row_step_s": 0.31667102064573716,
+      "proxy_row_rate_Hz": 3.1578513182572188,
+      "paired_gap_s": 0.81948037749368,
+      "assumed_speed_m_s": 6000.0,
+      "assumed_wavelength_m": 0.24,
+      "assumed_frequency_Hz": 25000.0,
+      "equivalent_two_way_bandwidth_Hz": 5967.966174739493,
+      "mean_frequency_step_Hz": 121.79522805590804,
+      "equivalent_one_way_bandwidth_Hz": 11935.932349478986,
+      "periodic_Fourier_grid_m": 0.492630137959576,
+      "grid_if_first_to_last_m": 0.5026838142444654,
+      "mean_repeat_m": 24.6315068979788,
+      "at_648": {
+        "cycles_per_step": 26.30776926007613,
+        "bulk_rate_Hz": 83.07602383833814,
+        "folded_rate_Hz": 0.9718895636504641,
+        "individual_rates_hz_minmax": [
+          82.67564465273121,
+          83.28859032306063
+        ],
+        "delay_2z_v_s": 0.216
+      },
+      "max_error_over_eight_parameterizations": 1.8190092883826376e-12,
+      "depth_multipliers": {
+        "cumulative": {
+          "n": 49,
+          "span_rad_at_648_m": 7935.0245355749075,
+          "center_span_bin_m": 0.5131054177335803,
+          "max_deviation_from_constant": 1.4696079871177163
+        },
+        "increment": {
+          "n": 49,
+          "span_rad_at_648_m": 1.2195796577394002,
+          "center_span_bin_m": 3338.4486640251675,
+          "max_deviation_from_constant": 0.0002950502030664645
+        },
+        "incremental_elapsed_then_divided": {
+          "n": 49,
+          "span_rad_at_648_m": 1.2195796577394002,
+          "center_span_bin_m": 3338.4486640251675,
+          "max_deviation_from_constant": 0.0002950502030664645
+        },
+        "cumulative_elapsed_then_divided": {
+          "n": 49,
+          "span_rad_at_648_m": 7935.0245355749075,
+          "center_span_bin_m": 0.5131054177335803,
+          "max_deviation_from_constant": 1.4696079871177163
+        },
+        "incremental_divided_by_step": {
+          "n": 49,
+          "span_rad_at_648_m": 7895.989393709213,
+          "center_span_bin_m": 0.5156420400331548,
+          "max_deviation_from_constant": 1.469581933522995
+        },
+        "fixed_increment_with_same_elapsed": {
+          "n": 49,
+          "span_rad_at_648_m": 3.7470027081099033e-14,
+          "center_span_bin_m": null,
+          "max_deviation_from_constant": 1.3877787807814457e-17
+        },
+        "note": "Each input here has 49 entries. t=0 is excluded. Multiplying by elapsed time and dividing by the same elapsed time preserves the chosen input exactly."
+      },
+      "single_component": {
+        "gain_648": 0.009824511244590578,
+        "gain_648_row_index_trend": 0.009822425895128717,
+        "gain_quadratic": 0.6323045170231826,
+        "gain_648_real_two_quadratures": 0.01082792960710599,
+        "interval": [
+          520.0,
+          800.0
+        ],
+        "step_m": 0.01,
+        "best_m": 663.4,
+        "best_gain": 0.2875566512863452,
+        "median_gain": 0.006825616487414915,
+        "sign_similarity": 0.023050077028105104,
+        "one_mean_period_similarity": 0.9942242044501949,
+        "rows": 50,
+        "raw_proxy_norm_m": 0.0010794513018185703,
+        "half_double_scale_difference": 0.0,
+        "n_periods_to_648": 26.30776926007613
+      }
+    }
+  ],
+  "similarity_of_depth_curves": -0.03991998463557503,
+  "other_pass_gains_at_maximum": [
+    0.00047644796885176624,
+    0.0034735731697700086
+  ],
+  "orbit": [
+    {
+      "telemetry": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/9/16/CAPELLA_C13_SP_SLC_HH_20240916215711_20240916215743/CAPELLA_C13_SP_SLC_HH_20240916215711_20240916215743_extended.json",
+      "sha256": "1826640092384b7980e03f5fa30fe0d352517b7c655a0907f2e98ec7688d4a37",
+      "orbit_rows": 153,
+      "P1_max_absolute_difference": 2.220446049250313e-16,
+      "using_full_collection_max_absolute_difference": 1.3088785686970774,
+      "relative_velocity_elevation_component": 0.0027334174791353583,
+      "numerator_span_along": 2.3719227157013476,
+      "numerator_span_elevation": 0.006925694891903634,
+      "along_to_elevation_span_ratio": 342.48154917627164,
+      "along_width_m": 0.6357561583861363,
+      "elevation_width_m": 217.7347540224391,
+      "interpretation": "Nominal widths from first-to-last angular aperture, with the same assumed wavelength. These two physical hypotheses must be distinguished before assigning depth."
+    },
+    {
+      "telemetry": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/10/4/CAPELLA_C13_SP_SLC_HH_20241004001939_20241004002012/CAPELLA_C13_SP_SLC_HH_20241004001939_20241004002012_extended.json",
+      "sha256": "a878a0c1a23f6a4148d6fe64c365c8e470487c53b24bfe6023685876568f3598",
+      "orbit_rows": 155,
+      "P1_max_absolute_difference": 6.661338147750939e-16,
+      "using_full_collection_max_absolute_difference": 1.64945593345522,
+      "relative_velocity_elevation_component": -0.000220318422128718,
+      "numerator_span_along": 2.999826990629436,
+      "numerator_span_elevation": 0.004107903212992778,
+      "along_to_elevation_span_ratio": 730.257465935751,
+      "along_width_m": 0.5026838142444653,
+      "elevation_width_m": 367.088608357081,
+      "interpretation": "Nominal widths from first-to-last angular aperture, with the same assumed wavelength. These two physical hypotheses must be distinguished before assigning depth."
+    }
+  ],
+  "tex": {
+    "O20": {
+      "source": "https://arxiv.org/src/2012.03899v1",
+      "archive_sha256": "21822b2308a99959d2e854f7a85d2d011ef7a6cebf017058cc480ff4661bf7ec",
+      "member": "manuscriptv13.tex",
+      "raw_member_sha256": "204f6e05b5b18bbdd10ab63d0ee3147a79570204d5419c590b3c20f8ae74e6cd",
+      "label_rows": [
+        486,
+        495,
+        499
+      ],
+      "labels": [
+        "Eq_31",
+        "Eq_35",
+        "Eq_34"
+      ],
+      "phase_factor_count": 6,
+      "coefficients": [
+        "f_1"
+      ],
+      "phase_rows": [
+        488,
+        489,
+        491
+      ],
+      "time_multipliers": 6
+    },
+    "V1": {
+      "source": "https://arxiv.org/src/2206.09200v1",
+      "archive_sha256": "c7bbac81ff8dc591a4b11e5e7a8ca1eb7ca6f63f92b8e1661953b6143175ef1a",
+      "member": "templateArxiv.tex",
+      "raw_member_sha256": "9ee0e727a6d2cdb5275ae9d4aa3f06414e3bbd3d7a7896bb3b33df2287512044",
+      "label_rows": [
+        213,
+        222,
+        227
+      ],
+      "labels": [
+        "Eq_31",
+        "Eq_35",
+        "Eq_34"
+      ],
+      "phase_factor_count": 6,
+      "coefficients": [
+        "k_{z_2}",
+        "k_{z_{k-1}}"
+      ],
+      "phase_rows": [
+        215,
+        216,
+        218
+      ],
+      "time_multipliers": 6
+    },
+    "K1": {
+      "source": "https://arxiv.org/src/2208.00811v1",
+      "archive_sha256": "6182789a5a6e5c4b1da1c1ec45dbec315056c8c633863cf4d10e57bed140c492",
+      "member": "templateArxiv.tex",
+      "raw_member_sha256": "df0debc596feb9f432c6c9f26dc733c928c0f77afb287b0b1d667f81158f9c16",
+      "label_rows": [
+        453,
+        462,
+        466
+      ],
+      "labels": [
+        "Eq_31",
+        "Eq_35",
+        "Eq_34"
+      ],
+      "phase_factor_count": 6,
+      "coefficients": [
+        "k_{z_2}",
+        "k_{z_{k-1}}"
+      ],
+      "phase_rows": [
+        455,
+        456,
+        458
+      ],
+      "time_multipliers": 6
+    }
+  }
+}

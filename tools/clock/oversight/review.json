@@ -1,0 +1,130 @@
+{
+  "utc_date": "2026-12-14",
+  "title": "False-negative review of the four fixed Khafre #33 blocks",
+  "scope": "Re-read the exact Piramidi source and independently audit existing measured registration vectors and scores. No return samples, focusing, external code execution, altered project files, or interpretation of a geophysical void from a score.",
+  "sources": {
+    "main_protocol": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679534833",
+    "alias_update": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679710673",
+    "survey_sensitivity": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679777162",
+    "survey_edge_rule": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679807634",
+    "projection_only_update": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7681881313",
+    "upstream_source": "https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/cappela_mio.py",
+    "upstream_source_sha256_verified_from_public_raw": "8de26cf40cbb215df3d441638af307a7e103237b0988a07d0d750bd83d5bf6f1",
+    "code_in_project": "tools/clock/independent_*.py",
+    "records_in_project": "Raw rerun outputs in independent_work. For compact tables see data/evidence/clock/port.",
+    "previous_source_parity_review": "../bp_referee33/review.json",
+    "new_independent_calculation": "calculate.py",
+    "new_independent_calculation_results": "computed.json"
+  },
+  "bottom_line": {
+    "fixed_test": "No observed repeated recovery of the named heights. Nominal port 1/16 block-target passes, interior 2/16, survey 0/16. Each registration has zero common names on the first two dates and the separate two blocks, while each has 16/16 post-track injected passes.",
+    "does_not_test": "The positive check is circular displacement added to the recorded registration vectors. It is a sensitivity check conditional on an already valid input track. It provides no empirical power curve for real air voids, local stone motion, monopole sources, or different displacement laws.",
+    "changes_observed": "Amplitude weighting, geometry and flank choice change isolated passes. An individual projected target score changes by up to 0.241 adjusted R² under the projection-only alternative. The tested alternatives do not recover the repeated combination.",
+    "code_parity": "No reproducible sign, axis, phase factor, regression, or normalization error large enough to reverse the current fixed score is established. The 49-point image formula crosscheck and direct regression are narrower than an end-to-end physical validation."
+  },
+  "findings": [
+    {
+      "id": "post_track_injection_is_large_and_bypasses_image_measurement",
+      "status": "Measured limitation on the sensitivity claim",
+      "evidence": "All three registrations recover 16/16 injected known targets, all four images pass eight artificial patch registrations, and direct regression spot checks agree. For port centres the added circular radius is 25.16 to 231.08 mm. Across all 15 samples around known targets and registrations it is 21.67 to 694.19 mm. These are millimetres of estimated image translation, not calibrated material motion. The true high-SNR target signal, if any, has unknown amplitude and transfer to the tracker.",
+      "numeric_context": "The added circle has three times the RMS vector magnitude of the pre-existing post-arc track. Its nominal squared RMS is nine times the pre-existing track energy by construction, before the two vectors interfere. The stated 0.73/-0.41 pixel patch shift is exactly representable at 100x sampling and returned to floating residual 5.55e-17; one grid step is 3.996–4.243 mm in range and 2.535–2.620 mm in azimuth before combining coarse and residual estimates.",
+      "can_change": "A weak, sparse or incoherently coupled signal can fail before a fitting stage that always finds the planted track. The current data establish performance for the stated large additive input only.",
+      "influence_check": "Use a pre-fixed dose ladder with 0, 0.25, 0.5, 1, 2 and 3 times the measured RMS and random phase on all four frozen blocks. Distinguish adding to tracks, imposing motion before mask reconstruction, and embedding a synthetic FX point before focusing. Include a static case, off-grid shifts and scatterer contrast changes. Reserve several target sites and all four windows before inspecting the dose curve.",
+      "line_references": [
+        "independent_score.py:106-111;169-171",
+        "independent_track.py:19-22;66-71;141-147",
+        "cappela_mio.py:2820-2883"
+      ]
+    },
+    {
+      "id": "overlap_and_extents",
+      "status": "Intrinsic estimator and local decision limitations",
+      "evidence": "Successive masks in a pair differ by only six columns at each edge from width 127 or 131, giving 95.28–95.42% common support. Adjacent pairs move only one spectral bin, so their masks share 99.21–99.24% of support. Reported complex patch median coherence is 0.9498–0.9629. It mainly shows coherent shared imagery and does not validate an amplitude or time-varying displacement.",
+      "numeric_context": "In the deliberately simple model of equal-weight averages of bounded per-bin translation, differencing the equal overlap bounds the difference by 2×6/127 to 2×6/131 times the bound on translation, or 9.16–9.45%. This is not a SAR signal bound. The 24×32 residual core spans 6.08–6.29 m azimuth and 12.79–13.58 m range. The same nominal target and four controls have disjoint cropped cores, but their 128-square support windows overlap by as much as 53.23%. Adjacent support-rule cores at neighboring centres share approximately 70.31–88.80% of pixels across measured cases. An eight-column run spans about 7.1–7.35 m in the physical east–west grid.",
+      "can_change": "A genuinely local signal could fail the eight-column rule or be diluted by the common look support. Conversely, overlapping registrations are correlated and a passing run is not eight independent confirmations. Dropping the ellipse gate alone does not remove this rule.",
+      "influence_check": "Using the same frozen centres and saved image, run only the affected short stencils with separations 6, 12 and 24, re-fit the geometry for each choice and compare absolute measured shifts and empirical static cases. Save raw centre values before the support rule and then apply support lengths 1, 4 and 8 as diagnostics with the same sites and depth rivals.",
+      "line_references": [
+        "independent_geometry.py:106-119",
+        "independent_track.py:52-63;91-105",
+        "independent_score.py:69-79;118",
+        "cappela_mio.py:2512-2569;2649-2699;2799-2817"
+      ]
+    },
+    {
+      "id": "true_surface_azimuth_and_base_datum",
+      "status": "Measured geometric mismatch, with direct sensitivity already available",
+      "evidence": "At the same 3D model surface points, matching path and delay rate instead of the port's planar azimuth places the known centres up to 8.54, 14.89, 11.63, 14.26 m away in azimuth in chronological block order 16Sep-first, 04Oct-first, 16Sep-late, 04Oct-late. The largest is 58.7 native azimuth samples and exceeds the 12-azimuth-pixel half-width of the residual core. Range differences are no more than 0.022 m. Whole-block path fit differs from the midpoint solution by less than 0.00055 pixel on either axis and static point squared coherence is at least 0.99764.",
+      "numeric_context": "The surveyed base differs by about +14.31 m E, −15.85 m N and +27.54 m U in September or +13.73 m U in October from the port's inferred centre/assumed HAE. These shift the image positions differently per block, up to 22.72 m in azimuth and 17.60 m in range for the base point. The independent survey registration changes several things at once; the path label isolates 3D projection.",
+      "observed_impact": "All four path blocks were checked. No new known-site pass was created. 16Sep-first port kh_disc remains and changes .08472 to .17491. The 16Sep-first and 04Oct-first interior hits disappear. All measured survey cases are exactly equal under path and primary settings. The three nominal drawing hits disappear, and a new 04Oct-late rim4 −648 pass scores .244258 versus .300553 at its shallower +17.1 m above base partner. The new deep score is weaker by .056294 and it does not repeat.",
+      "can_change": "The old registration can miss a physically corresponding surface point. The mathematically better projection does not fix mis-modelled scatterer positions, stepped surfaces, foreshortening or overlap with other echoes. The correction was not tuned to the measurements.",
+      "influence_check": "Independently identify two sharp exterior landmarks on each focused image and compare absolute positions to PVP projections. Run the same frozen test on independently confirmed geometry and compare tracked pre-fit shifts as well as final ranks.",
+      "line_references": [
+        "independent_image.py:71-93",
+        "independent_locations.py:22-61;83-124",
+        "independent_projection.py:12-59",
+        "cappela_mio.py:1838-1857;2944-2959"
+      ]
+    },
+    {
+      "id": "surface_proxy_vs_direct_echo_and_phase_angle",
+      "status": "Scope of the claimed physical mechanism",
+      "evidence": "Native range toward the side comes from a surface sample, while target depth only selects a temporal basis. At the four source points, their local surface minus target heights are about 25 to 129 m. If modelling direct returns instead, a far-field range shift of (surface height minus target height) cot(incidence) is about 25.6–160.1 m across the four blocks, at incidence 38.69–45.00 degrees. The 128-range-pixel support has only 25.57–27.16 m half-span; the 32-pixel range core has 6.39–6.79 m half-span.",
+      "numeric_context": "The code duplicates the source rate G(t)=4π[dB/dt]/[r sin θ] times absolute file time, then applies the same two phase-length constants 0.0368588 and 0.0807482 m. This is a distinguishable forward law, not an experimentally demonstrated displacement-to-depth law. For time-varying slope, t·G'(t) is generally not a time integral and a shift of the time origin is not absorbed by a constant rotation.",
+      "can_change": "The false-negative question for direct underground echoes and for the published surface proxy are different experiments. A failure of this code on the fixed points cannot exclude an interior target under a different physical observation model.",
+      "influence_check": "For a direct-return hypothesis, first calculate actual path sensitivity, attenuation and plausible incident/aperture visibility of an independently surveyed feature. For the surface proxy, use a calibrated scene where both the source forcing and physical surface motion were independently measured. A rank-one shaking source should also be tested because the strict ellipse rule can reject it by design.",
+      "line_references": [
+        "independent_geometry.py:19-35;122-143",
+        "independent_locations.py:75-97",
+        "cappela_mio.py:2526-2570;2765-2795"
+      ]
+    },
+    {
+      "id": "point_rank_vs_upstream_native_regional_statistic",
+      "status": "Confirmed endpoint mismatch with the pinned port; intended in #33",
+      "evidence": "Piramidi averages adjusted R² over its known wireframe convex-hull voxel cells and uses 1000 translated hulls. #33 uses one centre, an eight-neighbor positivity rule, four eastward decoys and one best within ±2 m, with depth competitors every 8 m. The independent code follows this published difference and its 3/4 same-target repeat rule.",
+      "numeric_context": "The 48 nominal group/block known scores are three reused registrations, not 48 independent cases. Out of 16 each, 7/7/6 have any supported score in the requested band, 3/3/1 beat all spatial controls, 1/3/1 rank within one depth rival, and 1/2/0 pass both tests in port/interior/survey. The global peak is more than 2 m away for all 48 nominal group/block cases. In port the same-name set is empty on both pairs even if spatial comparison is dropped. Removing the ellipse gate while retaining spatial support yields 1/1/1 isolated hits and zero repeats.",
+      "can_change": "The fixed-point test can miss signal that is diffuse or offset across an architectural object. It is strong against a claim of transferable numeric height at those centres on these blocks. It cannot replace the native regional test or establish theoretical absence of signal.",
+      "influence_check": "Re-run a small predeclared two-target voxel hull with the exact upstream statistic, separately from the #33 endpoint. Keep rotated and translated targets at equivalent surface geometries and enforce their actual 30 m distance after wrapping.",
+      "line_references": [
+        "independent_score.py:90-173;254-277",
+        "cappela_mio.py:2702-2746;3023-3060"
+      ]
+    },
+    {
+      "id": "amplitude_and_flanks_change_single_block_reads",
+      "status": "Measured sensitivity and remaining plausible upstream-matched weakness",
+      "evidence": "The port's extra AmpSF matches two factors applied to formatted CI4 samples. The frozen single-AmpSF test on 16Sep-first changes normalized images by L2 0.08374, cosine 0.99673, and adds the low entrance while retaining kh_disc in port and interior (2/4, still below 3/4). It loses the rim7 -648 hit. The factor min/max ratios in all four files are 3.082, 2.805, 2.457 and 5.431 before squaring, so the relative extreme weights with two factors span ratios 9.50, 7.87, 6.03 and 29.50.",
+      "numeric_context": "Removing the edge survey south arc point changes 16Sep-first kh_disc from .06536 to .10425, recovering one isolated candidate from 0/4 to 1/4. The other survey blocks have zero default passes in either version. The measured centre DC magnitude is .014–.562 times post-arc vector RMS; the no-offset fit can penalize a reference-induced constant term.",
+      "can_change": "Weighting and flank geometry can alter the apparent isolated positives and sensitivity. The single-factor result exists for one block only. A broad motion shared by the target and both arcs can be removed by subtraction before the test.",
+      "influence_check": "Use the same four blocks, first recompute only one fixed site/each flank with weights once and twice, then inspect signed displacement and fit margins. Compare pre-subtraction and post-subtraction curves and common-mode motions on both flanks. A separate intercept-enabled fit has to apply the same intercept rule to all sites and decoys.",
+      "line_references": [
+        "independent_image.py:134-146;182-242",
+        "independent_score.py:17-40;43-71",
+        "cappela_mio.py:563-607;2962-2972"
+      ]
+    },
+    {
+      "id": "isolated_false_hits_and_local_alias",
+      "status": "Measured false-coincidence mechanism, both synthetic and in empirical diagnostics",
+      "evidence": "16Sep-first port kh_disc score .084721 beats local decoys but the global peak is .33916 at about +29.68 m, and the weak rule admits that one stronger rival. The interior pass at +5.809 m uses the same center pixel [1031,682], the same curve value and overlapping ±2 m bands as port +4.122 m. They are one positive episode. Its analogous interior shuffled late October case passes at .06448 while a stronger global peak .08261 occurs at +10.07 m.",
+      "deep_examples": "The default first September rim7 -648 score .120369 has shallow partner .120026 (difference .000344). The late September rim5 -648 score .241111 has stronger partner .289128. First October rim5 -1200 .169446 has stronger partner .172792. One common shuffle yields isolated rim6 passes at -1200 (first September) and -648 (first October), with no repeat. A single shuffle is a falsifying opportunity, not a false-positive rate.",
+      "alias_scope": "At one constructed continuous point, the first blocks give minimum squared window overlaps .99672/.99762 between exact 648 and shallow response. The common 10.58 m shallow solution for this specific deep model is broken by the late blocks: the all-four continuous upper bound at this one point is about −.008 adjusted R² over 0.1–315.74 m from the local surface. Different sampled rim points and model classes are separate. No universal inseparability or guaranteed uniqueness follows.",
+      "influence_check": "Report top several shallow rivals on the same fine grid before declaring a deep recovery. Use a series of phase-randomized or circular-shift nulls preserving look autocorrelation, recording the complete repeat rule each time. Keep the present single shuffle as descriptive diagnostic.",
+      "line_references": [
+        "independent_score.py:123-169;254-277",
+        "independent_bounds.py",
+        "../independent_work/independent_bounds.json"
+      ]
+    }
+  ],
+  "source_match_and_arithmetic_controls": {
+    "matches": [
+      "CPHD FX CI4, negative file sign, 8x interpolation, Hamming, stable differential path and positive carrier correction for the selected sign.",
+      "The native independently checked subaperture and carrier equations match the pinned source for these even sample counts and reported constant SCSS. The real absolute reflectivity correspondence remains unvalidated at the selected target points.",
+      "PCC shift then 24×32 refinement, adequate even-grid DFT phase convention, range/az order, modal median subtraction, no intercept and strict axis ratio greater than 0.1 follow the pinned source."
+    ],
+    "numbers": "The first-chunk C++/NumPy normalized difference over 49 points lies 3.79e−8 to 6.49e−8 for the selected weighting. The maximum difference on the four direct window-fit spot checks was 4.81e−14. These validate arithmetic under shared assumptions only.",
+    "limits": "The control and statistics sources were inspected at their known hashes. The cached score hash excludes the imported independent_bounds.windows function; it is a reproducibility weakness if the dependency changes, with no evidence of changed dependency in these measurements."
+  },
+  "replay": "From the checkout root, run .venv/bin/python source-work/port81review/calculate.py. It reads the frozen JSON scores and matching filled track tables sequentially, uses one numeric thread, checks recorded NPZ hashes and reproduces flank offset RMS before deriving the added injection radii. Paths are relative to this folder. The snapshot includes four completed path files and one completed once file."
+}

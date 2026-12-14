@@ -1,0 +1,539 @@
+{
+  "source": "https://github.com/kravtsovd/giza-radar-check/issues/25",
+  "results": {
+    "AB": {
+      "exact": {
+        "n": 55,
+        "buildings": 31,
+        "weighted_loss_m": 12.92997311827957,
+        "distinct_losses": 21661,
+        "best_m": 11.502016129032258,
+        "worst_m": 14.516639784946237,
+        "mean_m": 12.951618876941458,
+        "sd_m": 0.45147155664430916,
+        "all_indexed": "144949258973708550144000",
+        "strictly_better": "71400651814670067302400",
+        "tied": "40565414707671859200",
+        "fraction_equal_or_better": 0.49287052403859494,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.006000000000002,
+            "max_m": 18.126
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 7,
+            "min_m": 3.8875,
+            "max_m": 7.0125
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 19.883333333333333,
+            "max_m": 19.883333333333333
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 9,
+            "indexed": "362880",
+            "losses": 187,
+            "min_m": 11.305555555555554,
+            "max_m": 15.661111111111111
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 434,
+            "min_m": 13.59388888888889,
+            "max_m": 14.92388888888889
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      },
+      "mae": {
+        "mae_m": 12.331272727272724,
+        "per_group_m": 12.92997311827957,
+        "within_3m": 20
+      },
+      "baseline": {
+        "mae_m": 1.8057272727272726,
+        "per_group_m": 2.032983870967742,
+        "within_3m": 50
+      },
+      "prior_depth_7_5m": {
+        "mae_m": 4.598545454545455,
+        "per_group_m": 4.558198924731183,
+        "within_3m": 9
+      },
+      "shifts": {
+        "mae_m": 10.790545454545455,
+        "per_group_m": 10.417163978494624,
+        "within_3m": 14
+      },
+      "rank_correlation": -0.041491083557359504,
+      "range_m": [
+        0.17,
+        13.05
+      ],
+      "median_depth_m": 2.85,
+      "outside": 2,
+      "inside": {
+        "n": 53,
+        "groups": 30,
+        "mae_m": 11.737547169811316,
+        "median_mae_m": 1.766698113207547,
+        "hits": 20,
+        "median_hits": 48
+      },
+      "center_vs_eval_median": {
+        "center_wins": 5,
+        "ties": 0,
+        "center_loses": 50
+      },
+      "center_vs_shifts": {
+        "center_wins": 27,
+        "ties": 1,
+        "center_loses": 27
+      },
+      "location_oracle": {
+        "mae_m": 2.6829090909090914,
+        "per_group_m": 2.561129032258065,
+        "within_3m": 40
+      },
+      "lower_grid_hits": 9,
+      "lower_grid_n": 11,
+      "minimum_perfect_repairs_for_mae": 27,
+      "leave_one_building_out_min_mae_m": 11.448461538461535,
+      "leave_one_building_out_max_comparator_mae_m": 1.9823584905660374,
+      "min_sum_truth_change_with_benchmark_fixed_m": 598.7679999999998,
+      "min_error_given_measured_range_m": 6.080909090909089,
+      "deeper_than_3m": {
+        "n": 24,
+        "groups": 19,
+        "mae_m": 11.180833333333332,
+        "median_mae_m": 1.756666666666667,
+        "hits": 5,
+        "median_hits": 20
+      },
+      "deeper_than_5m": {
+        "n": 10,
+        "groups": 8,
+        "mae_m": 9.344999999999999,
+        "median_mae_m": 2.545,
+        "hits": 2,
+        "median_hits": 7
+      }
+    },
+    "A": {
+      "exact": {
+        "n": 15,
+        "buildings": 9,
+        "weighted_loss_m": 13.813518518518519,
+        "distinct_losses": 63,
+        "best_m": 12.507962962962964,
+        "worst_m": 16.04685185185185,
+        "mean_m": 14.199907407407407,
+        "sd_m": 1.0545996768419104,
+        "all_indexed": "69120",
+        "strictly_better": "32400",
+        "tied": "2592",
+        "fraction_equal_or_better": 0.50625,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.006000000000002,
+            "max_m": 18.126
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 7,
+            "min_m": 3.8875,
+            "max_m": 7.0125
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 19.883333333333333,
+            "max_m": 19.883333333333333
+          }
+        ]
+      },
+      "mae": {
+        "mae_m": 14.525333333333332,
+        "per_group_m": 13.813518518518517,
+        "within_3m": 5
+      },
+      "baseline": {
+        "mae_m": 2.038666666666667,
+        "per_group_m": 2.3449999999999998,
+        "within_3m": 14
+      },
+      "prior_depth_7_5m": {
+        "mae_m": 5.082000000000002,
+        "per_group_m": 5.056111111111111,
+        "within_3m": 1
+      },
+      "shifts": {
+        "mae_m": 10.616999999999999,
+        "per_group_m": 10.816296296296295,
+        "within_3m": 2
+      },
+      "rank_correlation": -0.39356055817933416,
+      "range_m": [
+        0.17,
+        13.05
+      ],
+      "median_depth_m": 3.0,
+      "outside": 2,
+      "inside": {
+        "n": 13,
+        "groups": 8,
+        "mae_m": 12.442307692307692,
+        "median_mae_m": 2.0326923076923076,
+        "hits": 5,
+        "median_hits": 11
+      },
+      "center_vs_eval_median": {
+        "center_wins": 2,
+        "ties": 0,
+        "center_loses": 13
+      },
+      "center_vs_shifts": {
+        "center_wins": 7,
+        "ties": 0,
+        "center_loses": 8
+      },
+      "location_oracle": {
+        "mae_m": 2.308666666666667,
+        "per_group_m": 2.1996296296296296,
+        "within_3m": 11
+      },
+      "lower_grid_hits": 2,
+      "lower_grid_n": 2,
+      "minimum_perfect_repairs_for_mae": 7,
+      "leave_one_building_out_min_mae_m": 11.248333333333333,
+      "leave_one_building_out_max_comparator_mae_m": 2.3608333333333333,
+      "min_sum_truth_change_with_benchmark_fixed_m": 193.416,
+      "min_error_given_measured_range_m": 8.26,
+      "deeper_than_3m": {
+        "n": 7,
+        "groups": 6,
+        "mae_m": 6.071428571428571,
+        "median_mae_m": 1.7678571428571426,
+        "hits": 3,
+        "median_hits": 6
+      },
+      "deeper_than_5m": {
+        "n": 2,
+        "groups": 2,
+        "mae_m": 1.9499999999999997,
+        "median_mae_m": 8.0,
+        "hits": 1,
+        "median_hits": 0
+      }
+    },
+    "B": {
+      "exact": {
+        "n": 40,
+        "buildings": 22,
+        "weighted_loss_m": 12.568522727272727,
+        "distinct_losses": 13976,
+        "best_m": 11.090492424242424,
+        "worst_m": 13.89064393939394,
+        "mean_m": 12.440955387205388,
+        "sd_m": 0.467520962576252,
+        "all_indexed": "2097066825429811200",
+        "strictly_better": "1264863203544268800",
+        "tied": "773647751577600",
+        "fraction_equal_or_better": 0.6035271913838243,
+        "strata": [
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 9,
+            "indexed": "362880",
+            "losses": 187,
+            "min_m": 11.305555555555554,
+            "max_m": 15.661111111111111
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 434,
+            "min_m": 13.59388888888889,
+            "max_m": 14.92388888888889
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      },
+      "mae": {
+        "mae_m": 11.508500000000002,
+        "per_group_m": 12.568522727272727,
+        "within_3m": 15
+      },
+      "baseline": {
+        "mae_m": 1.8902499999999995,
+        "per_group_m": 2.081098484848485,
+        "within_3m": 34
+      },
+      "prior_depth_7_5m": {
+        "mae_m": 4.41725,
+        "per_group_m": 4.354507575757576,
+        "within_3m": 8
+      },
+      "shifts": {
+        "mae_m": 10.855625,
+        "per_group_m": 10.253882575757576,
+        "within_3m": 12
+      },
+      "rank_correlation": 0.16459943300233365,
+      "range_m": [
+        1.0,
+        11.2
+      ],
+      "median_depth_m": 2.525,
+      "outside": 0,
+      "inside": {
+        "n": 40,
+        "groups": 22,
+        "mae_m": 11.508500000000002,
+        "median_mae_m": 1.8902499999999995,
+        "hits": 15,
+        "median_hits": 34
+      },
+      "center_vs_eval_median": {
+        "center_wins": 5,
+        "ties": 0,
+        "center_loses": 35
+      },
+      "center_vs_shifts": {
+        "center_wins": 20,
+        "ties": 1,
+        "center_loses": 19
+      },
+      "location_oracle": {
+        "mae_m": 2.82325,
+        "per_group_m": 2.7090151515151515,
+        "within_3m": 29
+      },
+      "lower_grid_hits": 7,
+      "lower_grid_n": 9,
+      "minimum_perfect_repairs_for_mae": 20,
+      "leave_one_building_out_min_mae_m": 10.981315789473685,
+      "leave_one_building_out_max_comparator_mae_m": 2.005,
+      "min_sum_truth_change_with_benchmark_fixed_m": 399.85200000000003,
+      "min_error_given_measured_range_m": 6.362500000000001,
+      "deeper_than_3m": {
+        "n": 17,
+        "groups": 13,
+        "mae_m": 13.284705882352942,
+        "median_mae_m": 1.8858823529411761,
+        "hits": 2,
+        "median_hits": 14
+      },
+      "deeper_than_5m": {
+        "n": 8,
+        "groups": 6,
+        "mae_m": 11.193749999999998,
+        "median_mae_m": 2.05625,
+        "hits": 1,
+        "median_hits": 6
+      }
+    },
+    "S": {
+      "exact": {
+        "n": 28,
+        "buildings": 11,
+        "weighted_loss_m": 13.834393939393939,
+        "distinct_losses": 3615,
+        "best_m": 13.332727272727272,
+        "worst_m": 14.401060606060605,
+        "mean_m": 13.939141414141414,
+        "sd_m": 0.16193918489291567,
+        "all_indexed": "3439853568",
+        "strictly_better": "898477056",
+        "tied": "3852288",
+        "fraction_equal_or_better": 0.2623162079903978,
+        "strata": [
+          {
+            "pool": "S",
+            "size": 1,
+            "groups": 2,
+            "indexed": "2",
+            "losses": 1,
+            "min_m": 17.45,
+            "max_m": 17.45
+          },
+          {
+            "pool": "S",
+            "size": 2,
+            "groups": 3,
+            "indexed": "48",
+            "losses": 12,
+            "min_m": 12.236666666666668,
+            "max_m": 13.413333333333332
+          },
+          {
+            "pool": "S",
+            "size": 3,
+            "groups": 4,
+            "indexed": "31104",
+            "losses": 206,
+            "min_m": 10.8125,
+            "max_m": 12.149166666666668
+          },
+          {
+            "pool": "S",
+            "size": 4,
+            "groups": 2,
+            "indexed": "1152",
+            "losses": 10,
+            "min_m": 15.9,
+            "max_m": 17.3375
+          }
+        ]
+      },
+      "mae": {
+        "mae_m": 13.648928571428572,
+        "per_group_m": 13.83439393939394,
+        "within_3m": 7
+      },
+      "baseline": {
+        "mae_m": 0.9960714285714286,
+        "per_group_m": 0.9481060606060606,
+        "within_3m": 27
+      },
+      "prior_depth_7_5m": {
+        "mae_m": 3.213214285714286,
+        "per_group_m": 3.2468939393939396,
+        "within_3m": 11
+      },
+      "shifts": {
+        "mae_m": 10.173928571428572,
+        "per_group_m": 10.538939393939394,
+        "within_3m": 5
+      },
+      "rank_correlation": 0.14301395779452364,
+      "range_m": [
+        1.7,
+        7.45
+      ],
+      "median_depth_m": 4.26,
+      "outside": 0,
+      "inside": {
+        "n": 28,
+        "groups": 11,
+        "mae_m": 13.648928571428572,
+        "median_mae_m": 0.9960714285714286,
+        "hits": 7,
+        "median_hits": 27
+      },
+      "center_vs_eval_median": {
+        "center_wins": 2,
+        "ties": 0,
+        "center_loses": 26
+      },
+      "center_vs_shifts": {
+        "center_wins": 12,
+        "ties": 1,
+        "center_loses": 15
+      },
+      "location_oracle": {
+        "mae_m": 2.784642857142857,
+        "per_group_m": 2.42719696969697,
+        "within_3m": 18
+      },
+      "lower_grid_hits": 1,
+      "lower_grid_n": 4,
+      "minimum_perfect_repairs_for_mae": 18,
+      "leave_one_building_out_min_mae_m": 11.677916666666667,
+      "leave_one_building_out_max_comparator_mae_m": 1.1076923076923078,
+      "min_sum_truth_change_with_benchmark_fixed_m": 359.858,
+      "min_error_given_measured_range_m": 11.1125,
+      "deeper_than_3m": {
+        "n": 24,
+        "groups": 11,
+        "mae_m": 13.212499999999999,
+        "median_mae_m": 0.7879166666666668,
+        "hits": 5,
+        "median_hits": 23
+      },
+      "deeper_than_5m": {
+        "n": 6,
+        "groups": 4,
+        "mae_m": 19.008333333333333,
+        "median_mae_m": 0.5999999999999998,
+        "hits": 0,
+        "median_hits": 6
+      }
+    }
+  },
+  "notes": [
+    "Post-reveal finite count over indexed assignments with repeats, using centimeter arithmetic.",
+    "Loss is an equal average across buildings. Rank is descriptive. Independence is not assumed.",
+    "The earlier-label prior uses its fixed median of 7.50 m. The other median uses the evaluation cohort.",
+    "The location oracle takes the best of actual and both displaced forecasts after seeing each truth.",
+    "The repair count alters forecasts only. It keeps the measured values and evaluation benchmark intact.",
+    "The range bound replaces each truth by the most favorable value in the observed range."
+  ]
+}

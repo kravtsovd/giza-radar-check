@@ -1,0 +1,541 @@
+{
+  "title": "Independent pre-read audit of the coherent moving-point follow-up to issue 33",
+  "protocol": {
+    "url": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7683719602",
+    "read_only_api_url": "https://api.github.com/repos/kravtsovd/giza-radar-check/issues/comments/7683719602",
+    "snapshot_sha256": "6b63ed3f4834ae440f636bd00c3c5da0fa2f437496fb66f30f1449e6dbd051a5"
+  },
+  "scope": "Static code audit and independent calculations using 16 target-by-block PVP geometries. No CPHD SIGNAL samples or results from the moving-point run were read. The main implementation and pinned external code were inspected as text and were never executed by this audit.",
+  "public_sources": {
+    "2024-09-16_Capella_C13_CPHD": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/9/16/CAPELLA_C13_SP_CPHD_HH_20240916215711_20240916215743/CAPELLA_C13_SP_CPHD_HH_20240916215711_20240916215743.cphd",
+    "2024-10-04_Capella_C13_CPHD": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2024/10/4/CAPELLA_C13_SP_CPHD_HH_20241004001939_20241004002012/CAPELLA_C13_SP_CPHD_HH_20241004001939_20241004002012.cphd",
+    "frozen_initial_test": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679534833",
+    "Piramidi_pinned_backprojection": "https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/cappela_mio.py#L558-L670",
+    "Piramidi_explanation_of_negative_file_sign": "https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/cappela_mio.py#L4234-L4238",
+    "Piramidi_crop_and_shift_estimator": "https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/cappela_mio.py#L2603-L2646",
+    "Piramidi_same_SLC_look_formation": "https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/cappela_mio.py#L2820-L2883",
+    "Piramidi_code_sha256": "8de26cf40cbb215df3d441638af307a7e103237b0988a07d0d750bd83d5bf6f1",
+    "NGA_sarpy_SGN_convention": "https://sarpy.readthedocs.io/en/stable/io/phase_history/cphd1_elements/global.html#sarpy.io.phase_history.cphd1_elements.Global.GlobalType.SGN",
+    "Bessel_identity": "https://dlmf.nist.gov/10.12",
+    "Bessel_zeros": "https://dlmf.nist.gov/10.21",
+    "NGA_CPHD_standard_registry": "https://nsgreg.nga.mil/doc/view?i=5388"
+  },
+  "local_implementation_hashes": {
+    "release/tools/clock/independent_point.py": "504cfc39e008da92bd1417bf37c16f82b80a219497d2e8ec13d23fe8efec5600",
+    "release/tools/clock/independent_image.py": "bdd0fbadbbb06a09270fee9cf0bda10fc9753c375f5c0b814bfbb539e41d4d83",
+    "release/tools/clock/independent_backproject.cpp": "08c16a499ef0dc36c7c6141b6d8a85f56671bdd0c888811db496ad40c3802d82",
+    "release/tools/clock/independent_geometry.py": "bf6920152b1321f955e04c6a8d5e30300ad1f48e8463ed3a936ff934de0fd2b1",
+    "release/tools/clock/independent_track.py": "7bf6db8628cd97648630fe39b7712a814f80c26f6dadf27ae325e070a46744ea",
+    "release/tools/clock/independent_score.py": "73a2eef42ee71c8da79cca166c4814902b63faa1bdae892ed175123b8d403bcb"
+  },
+  "code_audit": [
+    {
+      "status": "matches",
+      "lines": "independent_point.py 22-50 and 121-146",
+      "evidence": "One trajectory per inserted point and one Tx/Rcv differential geometric path per recorded pulse. The spot uses the existing central target pixel in the focus plane. The imposed horizontal range/along-track circle uses the frozen local template's phase with linear interpolation and linear endpoint extrapolation in TxTime. Radii 0, 1, 10 mm are as specified."
+    },
+    {
+      "status": "matches_effective_port_sign",
+      "lines": "independent_point.py 63-85, 121-145; independent_backproject.cpp 26-36; pinned Piramidi 594-607, 661-668, 4235-4238",
+      "evidence": "The negative path phase in the injected echo is cancelled by the positive image phase. An unnormalised IFFT of centered FX bins puts its range peak at positive d times SCSS times M / c. Tx and Rx legs are already included in d, so another factor of two would be an error. Center frequency is SC0+(N/2)SCSS for these even-length records.",
+      "scope_note": "Both products say SGN=+1. The documented Piramidi default multiplies that header sign by -1, citing the physical site orientation. This audit verifies the effective convention and the stated port, not an independent end-to-end calibration of the products' convention. The internal direct sums check the arithmetic under the chosen sign."
+    },
+    {
+      "status": "matches",
+      "lines": "independent_image.py 134-146; independent_point.py 88-107, 139-146, 217-256; independent_backproject.cpp 33-38",
+      "evidence": "Formatted SarPy reads introduce one AmpSF and the port multiplies by another. The artificial signal is defined at fixed physical FX amplitude before the extra port weight, so echo() has one AmpSF. Linear addition after deterministic focusing is equivalent to addition before focusing up to float32 arithmetic and without re-quantization to CI4. Gains are set from static 24×32 power and are kept for moving cases at the same initial scatterer phase."
+    },
+    {
+      "status": "matches",
+      "lines": "independent_point.py 53-60, 156-201, 217-286; independent_track.py 29-63, 74-111",
+      "evidence": "The artificial point is backprojected on the full azimuth rows of the required range columns. The bank filters along azimuth only, so no required patch samples are discarded. Affected target, rival, and flank tracks are recomputed and the stationary control is processed with the same tracker. The output reports both depth and spatial conditions, global height within 2 m, and retains only marks present in all four blocks and absent from the static joint hits on every block when applying the three-of-four criterion.",
+      "interpretation": "The ellipse-filtered port is the primary interpretation of the frozen original defaults. The no-ellipse variant is computed independently as a diagnostic. A hit from just one version does not establish robustness to the ellipse rule."
+    },
+    {
+      "status": "bounded_discretization",
+      "lines": "independent_point.py 22-43; independent_backproject.cpp 7-10, 26-36",
+      "evidence": "A separate PVP replay compared stable float32 focusing geometry against direct double-precision two-leg range at the sixteen inserted pixels. This bounds the simulated focal precision at those points.",
+      "largest_float32_path_error_mm": 0.08021504618227482,
+      "largest_float32_carrier_error_rad": 0.019827116244690052
+    },
+    {
+      "status": "model_scope",
+      "lines": "independent_point.py 24-43, 217-254",
+      "evidence": "An ideal point has frequency-independent reflectivity, no antenna/aspect fluctuation and one fixed complex scattering phase relative to the recorded background. The physical bounce clock is near TxTime plus 2.52-2.74 ms. The phase is deliberately defined in TxTime by protocol. If an independent motion clock were defined at the bounce instead, that offset would be mostly a constant rotation in the circle, up to about 0.81 radians here. During the 19.54-20.42 microsecond transmission pulse, the phase of the fastest imposed mechanical trajectory changes at most about 0.0063 radians. The one-position-per-pulse approximation is appropriate at these tens-of-hertz template rates."
+    }
+  ],
+  "analytical_predictions": {
+    "exact_uncropped_estimator_identity": "Let S be the 2-D spectrum of the single coherent image and M_a and M_b the two nonnegative rectangular azimuth masks, constant along range. Then the full unwindowed cross spectrum of the two looks is |S|² M_a M_b, a real nonnegative array. For any displacement the magnitude of its inverse Fourier sum cannot exceed the sum of its weights at zero displacement. Zero therefore always maximizes the full-image correlation, regardless of motion, reflector phase, or clutter. Ties are possible. This proof applies before spatial cropping or recentering. The actual finite-patch estimator can yield nonzero shifts because cropping mixes frequencies.",
+    "uniform_linear_position_averages": {
+      "formula": "Let u=2*pi*f*dt, look length L, and center separation D bins. For the harmonic x(t)=A*exp(i*2*pi*f*t), the paired difference at midpoint t has complex multiplier H(f)=2*i*sin(D*u/2)*sin(L*u/2)/(L*sin(u/2)).",
+      "exact_bound_for_this_linear_model": "For identical weights, the overlapping L-D samples cancel. The remaining 2D unit terms give |H| <= 2D/L. Here the bound is 0.094488 for 127 and 0.091603 for 131. The actual weighted, nonuniform calculation uses each interpolated PVP time and AmpSF. The bound is only for uniformly weighted position averages.",
+      "not_the_tracker": "PCC estimates shifts of finite coherent SAR patches. The weighted average is an explanatory reference and cannot be read as actual measured displacement or a bound on the tracker. In this linear model even the largest predicted 10 mm difference is below half the .01-pixel azimuth step (about 1.27 to 1.31 mm)."
+    },
+    "constant_LOS_nonlinear_harmonic": {
+      "formula": "With signed carrier modulation exp(-i*mu*cos(phi)), phi=2*pi*f*t+phi0 and linear azimuth wavenumber k_y=dot_k*t, the Hamming-at-peak, narrowband field of look j at y is the sum over n of (-i)^n J_n(mu) exp(i*n*phi0) exp(i*2*pi*(dot_k*y+n*f)*t_j) D_L(2*pi*(dot_k*y+n*f)*dt). D_L(u)=sin(L*u/2)/(L*sin(u/2)). The paired field difference replaces the look-center part by exp(i*2*pi*(dot_k*y+n*f)*midtime) times 2*i*sin(pi*(dot_k*y+n*f)*D*dt). At y=0 its RMS over phase is sqrt(sum_n |J_n(mu) H(n*f)|²).",
+      "interpretation": "The central coherent power tends to J0(mu)^2 for a long uniform aperture. The first sidebands lie at y=+-f/dot_k and disappear from a small central patch when that distance exceeds its half width. At an exact uniform-window null the center response at all integer harmonics is equal between looks. The actual metadata is nonuniform and retains a nonzero coherent difference. Interference and crop leakage can steer correlation peaks even if real displacement averages away.",
+      "model_limits": "The constant-LOS identity is exact for the simplified harmonic field. The separate 16-case idealized calculation uses actual slow-time geometry and the full nonlinear carrier phase with discrete Hamming frequency sums. It interpolates the known PVP to the azimuth-frequency bin coordinates, uses a local planar separable spatial mapping, includes the occupied common bank, and omits clutter and the full pulse-by-pulse image algorithm. Predicted 24×32 power and separate 1-D PCC cuts are diagnostic, not outputs of independent_point.py."
+    }
+  },
+  "numbers": {
+    "September_16": {
+      "template_frequency_Hz": [
+        8.618203717892307,
+        40.97865885824578
+      ],
+      "aperture_cycles_between_pair_centers": [
+        9.032556286876716,
+        43.04583234420349
+      ],
+      "look_duration_s": [
+        0.55148207519699,
+        0.5525450714334639
+      ],
+      "look_center_separation_s": [
+        0.026261051199856666,
+        0.026311670068260185
+      ],
+      "linear_look_average_first_null_Hz": [
+        1.7955566623336316,
+        1.7990176451294089
+      ],
+      "linear_look_difference_first_null_Hz": [
+        38.005949352728535,
+        38.07920682190582
+      ],
+      "pair_sampling_nominal_Nyquist_Hz": [
+        114.0178480581856,
+        114.23762046571746
+      ],
+      "first_carrier_sideband_distance_m": [
+        15.16049671248781,
+        71.88690337875528
+      ],
+      "first_J0_null_horizontal_radius_mm": [
+        8.408403992974375,
+        8.416259383631706
+      ],
+      "ten_mm_path_phase_index_rad": [
+        2.857356752065862,
+        2.8600261829773164
+      ],
+      "ten_mm_linear_difference_max_over_pairs_mm": [
+        0.061446975754103364,
+        0.7501617043299935
+      ],
+      "ten_mm_linear_difference_RMS_over_pairs_mm": [
+        0.026804721433602553,
+        0.7128719781402637
+      ],
+      "radius_1_mm": {
+        "ideal_coherent_carrier_phase_only_energy_at_static_location": [
+          0.9593978752756207,
+          0.9599079596121879
+        ],
+        "idealized_24x32_isolated_point_power_vs_static": [
+          0.9595678658152744,
+          0.9599472313754025
+        ],
+        "coherent_center_complex_difference_RMS_vs_static_amplitude": [
+          0.0004954108732562335,
+          0.014397205437649677
+        ],
+        "toy_single_point_cut_vector_RMS_mm": [
+          0.9861844660599042,
+          34.23163923599985
+        ],
+        "toy_single_point_cut_unchanged_fraction": [
+          0.016597510373443983,
+          0.8583333333333333
+        ],
+        "idealized_24x32_point_vs_measured_patch_power_when_calibrated_at_100x": [
+          95.95678658152744,
+          95.99472313754025
+        ]
+      },
+      "radius_10_mm": {
+        "ideal_coherent_carrier_phase_only_energy_at_static_location": [
+          0.0419295278644318,
+          0.04674484544154936
+        ],
+        "idealized_24x32_isolated_point_power_vs_static": [
+          0.041514579997810865,
+          0.04557542501466779
+        ],
+        "coherent_center_complex_difference_RMS_vs_static_amplitude": [
+          0.004698682017309395,
+          0.0546048792205075
+        ],
+        "toy_single_point_cut_vector_RMS_mm": [
+          20.484895642245622,
+          457.94493168184107
+        ],
+        "toy_single_point_cut_unchanged_fraction": [
+          0.0,
+          0.03333333333333333
+        ],
+        "idealized_24x32_point_vs_measured_patch_power_when_calibrated_at_100x": [
+          4.151457999781086,
+          4.557542501466779
+        ]
+      }
+    },
+    "October_04": {
+      "template_frequency_Hz": [
+        10.763428026624613,
+        50.5786007062405
+      ],
+      "aperture_cycles_between_pair_centers": [
+        10.808445614527283,
+        50.79868516253258
+      ],
+      "look_duration_s": [
+        0.5284354289425863,
+        0.5286891463281052
+      ],
+      "look_center_separation_s": [
+        0.02438932748965783,
+        0.024401037522835622
+      ],
+      "linear_look_average_first_null_Hz": [
+        1.877031936641795,
+        1.8779331548596063
+      ],
+      "linear_look_difference_first_null_Hz": [
+        40.98186395001252,
+        41.00154054776807
+      ],
+      "pair_sampling_nominal_Nyquist_Hz": [
+        122.94559185003756,
+        123.00462164330422
+      ],
+      "first_carrier_sideband_distance_m": [
+        17.54018238540739,
+        82.44467967034632
+      ],
+      "first_J0_null_horizontal_radius_mm": [
+        9.55759586197102,
+        9.561749274623942
+      ],
+      "ten_mm_path_phase_index_rad": [
+        2.5150477058397382,
+        2.5161406617582553
+      ],
+      "ten_mm_linear_difference_max_over_pairs_mm": [
+        0.0631924670145802,
+        0.7432986407160952
+      ],
+      "ten_mm_linear_difference_RMS_over_pairs_mm": [
+        0.03441425465787291,
+        0.7126087935456517
+      ],
+      "radius_1_mm": {
+        "ideal_coherent_carrier_phase_only_energy_at_static_location": [
+          0.96856808904913,
+          0.9688373834360777
+        ],
+        "idealized_24x32_isolated_point_power_vs_static": [
+          0.9686287625517582,
+          0.9688644680874782
+        ],
+        "coherent_center_complex_difference_RMS_vs_static_amplitude": [
+          0.0005976888743156264,
+          0.012652353992118207
+        ],
+        "toy_single_point_cut_vector_RMS_mm": [
+          1.1153956304644759,
+          27.79910138640222
+        ],
+        "toy_single_point_cut_unchanged_fraction": [
+          0.016129032258064516,
+          0.8064516129032258
+        ],
+        "idealized_24x32_point_vs_measured_patch_power_when_calibrated_at_100x": [
+          96.86287625517582,
+          96.88644680874782
+        ]
+      },
+      "radius_10_mm": {
+        "ideal_coherent_carrier_phase_only_energy_at_static_location": [
+          0.003026350419073238,
+          0.0037219873351180513
+        ],
+        "idealized_24x32_isolated_point_power_vs_static": [
+          0.00354029167613084,
+          0.0043859149728818995
+        ],
+        "coherent_center_complex_difference_RMS_vs_static_amplitude": [
+          0.005247507819146479,
+          0.055791497321752016
+        ],
+        "toy_single_point_cut_vector_RMS_mm": [
+          208.76626565750416,
+          3483.198436196629
+        ],
+        "toy_single_point_cut_unchanged_fraction": [
+          0.0,
+          0.0
+        ],
+        "idealized_24x32_point_vs_measured_patch_power_when_calibrated_at_100x": [
+          0.354029167613084,
+          0.43859149728818997
+        ]
+      }
+    },
+    "all_sixteen": {
+      "template_frequency_Hz": [
+        8.618203717892307,
+        50.5786007062405
+      ],
+      "aperture_cycles_between_pair_centers": [
+        9.032556286876716,
+        50.79868516253258
+      ],
+      "look_duration_s": [
+        0.5284354289425863,
+        0.5525450714334639
+      ],
+      "look_center_separation_s": [
+        0.02438932748965783,
+        0.026311670068260185
+      ],
+      "linear_look_average_first_null_Hz": [
+        1.7955566623336316,
+        1.8779331548596063
+      ],
+      "linear_look_difference_first_null_Hz": [
+        38.005949352728535,
+        41.00154054776807
+      ],
+      "pair_sampling_nominal_Nyquist_Hz": [
+        114.0178480581856,
+        123.00462164330422
+      ],
+      "first_carrier_sideband_distance_m": [
+        15.16049671248781,
+        82.44467967034632
+      ],
+      "first_J0_null_horizontal_radius_mm": [
+        8.408403992974375,
+        9.561749274623942
+      ],
+      "ten_mm_path_phase_index_rad": [
+        2.5150477058397382,
+        2.8600261829773164
+      ],
+      "ten_mm_linear_difference_max_over_pairs_mm": [
+        0.061446975754103364,
+        0.7501617043299935
+      ],
+      "ten_mm_linear_difference_RMS_over_pairs_mm": [
+        0.026804721433602553,
+        0.7128719781402637
+      ],
+      "radius_1_mm": {
+        "ideal_coherent_carrier_phase_only_energy_at_static_location": [
+          0.9593978752756207,
+          0.9688373834360777
+        ],
+        "idealized_24x32_isolated_point_power_vs_static": [
+          0.9595678658152744,
+          0.9688644680874782
+        ],
+        "coherent_center_complex_difference_RMS_vs_static_amplitude": [
+          0.0004954108732562335,
+          0.014397205437649677
+        ],
+        "toy_single_point_cut_vector_RMS_mm": [
+          0.9861844660599042,
+          34.23163923599985
+        ],
+        "toy_single_point_cut_unchanged_fraction": [
+          0.016129032258064516,
+          0.8583333333333333
+        ],
+        "idealized_24x32_point_vs_measured_patch_power_when_calibrated_at_100x": [
+          95.95678658152744,
+          96.88644680874782
+        ]
+      },
+      "radius_10_mm": {
+        "ideal_coherent_carrier_phase_only_energy_at_static_location": [
+          0.003026350419073238,
+          0.04674484544154936
+        ],
+        "idealized_24x32_isolated_point_power_vs_static": [
+          0.00354029167613084,
+          0.04557542501466779
+        ],
+        "coherent_center_complex_difference_RMS_vs_static_amplitude": [
+          0.004698682017309395,
+          0.055791497321752016
+        ],
+        "toy_single_point_cut_vector_RMS_mm": [
+          20.484895642245622,
+          3483.198436196629
+        ],
+        "toy_single_point_cut_unchanged_fraction": [
+          0.0,
+          0.03333333333333333
+        ],
+        "idealized_24x32_point_vs_measured_patch_power_when_calibrated_at_100x": [
+          0.354029167613084,
+          4.557542501466779
+        ]
+      }
+    },
+    "units": "Frequency is mechanical Hz unless expressly listed as RF in the detailed output. Intensities are power ratios. Distances are metres or millimetres as labeled.",
+    "per_target_by_block": [
+      {
+        "block": "20240916_100000_image",
+        "target": "kh_disc",
+        "frequency_Hz": 9.562245,
+        "first_sideband_m": 16.775153,
+        "linear_10mm_RMS_mm": 0.712872,
+        "isolated_point_10mm_24x32_power_ratio": 0.04557542501466779
+      },
+      {
+        "block": "20240916_100000_image",
+        "target": "kh_ing_basso",
+        "frequency_Hz": 8.89232,
+        "first_sideband_m": 15.599972,
+        "linear_10mm_RMS_mm": 0.154228,
+        "isolated_point_10mm_24x32_power_ratio": 0.04383754774926354
+      },
+      {
+        "block": "20240916_100000_image",
+        "target": "kh_orizz",
+        "frequency_Hz": 31.226429,
+        "first_sideband_m": 54.779622,
+        "linear_10mm_RMS_mm": 0.183024,
+        "isolated_point_10mm_24x32_power_ratio": 0.04353379872766281
+      },
+      {
+        "block": "20240916_100000_image",
+        "target": "kh_camera",
+        "frequency_Hz": 40.978659,
+        "first_sideband_m": 71.886903,
+        "linear_10mm_RMS_mm": 0.047904,
+        "isolated_point_10mm_24x32_power_ratio": 0.044758149386861464
+      },
+      {
+        "block": "20241004_100000_image",
+        "target": "kh_disc",
+        "frequency_Hz": 11.922058,
+        "first_sideband_m": 19.436071,
+        "linear_10mm_RMS_mm": 0.712609,
+        "isolated_point_10mm_24x32_power_ratio": 0.004208267503788131
+      },
+      {
+        "block": "20241004_100000_image",
+        "target": "kh_ing_basso",
+        "frequency_Hz": 11.227106,
+        "first_sideband_m": 18.303424,
+        "linear_10mm_RMS_mm": 0.05095,
+        "isolated_point_10mm_24x32_power_ratio": 0.004017936500484949
+      },
+      {
+        "block": "20241004_100000_image",
+        "target": "kh_orizz",
+        "frequency_Hz": 38.43064,
+        "first_sideband_m": 62.646555,
+        "linear_10mm_RMS_mm": 0.064468,
+        "isolated_point_10mm_24x32_power_ratio": 0.0035958504084357174
+      },
+      {
+        "block": "20241004_100000_image",
+        "target": "kh_camera",
+        "frequency_Hz": 50.578601,
+        "first_sideband_m": 82.44468,
+        "linear_10mm_RMS_mm": 0.034414,
+        "isolated_point_10mm_24x32_power_ratio": 0.00354029167613084
+      },
+      {
+        "block": "20240916_216384_image",
+        "target": "kh_disc",
+        "frequency_Hz": 9.282879,
+        "first_sideband_m": 16.329671,
+        "linear_10mm_RMS_mm": 0.434668,
+        "isolated_point_10mm_24x32_power_ratio": 0.04555502811025102
+      },
+      {
+        "block": "20240916_216384_image",
+        "target": "kh_ing_basso",
+        "frequency_Hz": 8.618204,
+        "first_sideband_m": 15.160497,
+        "linear_10mm_RMS_mm": 0.512883,
+        "isolated_point_10mm_24x32_power_ratio": 0.04453734550556573
+      },
+      {
+        "block": "20240916_216384_image",
+        "target": "kh_orizz",
+        "frequency_Hz": 29.895358,
+        "first_sideband_m": 52.588272,
+        "linear_10mm_RMS_mm": 0.218464,
+        "isolated_point_10mm_24x32_power_ratio": 0.042605133245853195
+      },
+      {
+        "block": "20240916_216384_image",
+        "target": "kh_camera",
+        "frequency_Hz": 39.766764,
+        "first_sideband_m": 69.952064,
+        "linear_10mm_RMS_mm": 0.026805,
+        "isolated_point_10mm_24x32_power_ratio": 0.041514579997810865
+      },
+      {
+        "block": "20241004_216384_image",
+        "target": "kh_disc",
+        "frequency_Hz": 11.429644,
+        "first_sideband_m": 18.625541,
+        "linear_10mm_RMS_mm": 0.219896,
+        "isolated_point_10mm_24x32_power_ratio": 0.0043859149728818995
+      },
+      {
+        "block": "20241004_216384_image",
+        "target": "kh_ing_basso",
+        "frequency_Hz": 10.763428,
+        "first_sideband_m": 17.540182,
+        "linear_10mm_RMS_mm": 0.610141,
+        "isolated_point_10mm_24x32_power_ratio": 0.004055338453347323
+      },
+      {
+        "block": "20241004_216384_image",
+        "target": "kh_orizz",
+        "frequency_Hz": 36.842762,
+        "first_sideband_m": 60.033287,
+        "linear_10mm_RMS_mm": 0.099992,
+        "isolated_point_10mm_24x32_power_ratio": 0.003862667352943035
+      },
+      {
+        "block": "20241004_216384_image",
+        "target": "kh_camera",
+        "frequency_Hz": 48.488279,
+        "first_sideband_m": 79.004417,
+        "linear_10mm_RMS_mm": 0.07988,
+        "isolated_point_10mm_24x32_power_ratio": 0.0037918220261089954
+      }
+    ]
+  },
+  "disposition": [
+    "No arithmetic or implementation mismatch with the frozen moving-point plan was identified. The negative phase sign is the calibrated port convention. The Hamming and nonlinear coherent harmonic formulae were cross-checked by direct small sums.",
+    "A negative injection result, if observed, diagnoses limited sensitivity of this common-SLC, finite-patch tracker to this point, waveform, background and normalization. It cannot supply a bound on all real motion. A large finite-patch shift is evidence of coherent image deformation unless separately shown to equal the physical displacement.",
+    "The most useful existing outputs to reconcile later are moving point-only core retention, which is expected to be small near the first J0 zero, and the measured target-vs-static track change. The 100× input is normalized in the static image and does not guarantee a dominant moving peak in any one look.",
+    "A further positive control could predefine two pulse groups with known temporal weighting and estimate their independent point response, or compare with a matched moving-trajectory likelihood directly on phase history. Either answers a different sensitivity question and should be reported separately."
+  ],
+  "reproduction": {
+    "python": "NumPy and SciPy. Script forces one thread. Reuses only public-product XML/PVP caches and frozen baseline mapping metadata.",
+    "command": "python3 tools/clock/sideband/window.py",
+    "verify_command": "python3 tools/clock/sideband/window.py --verify",
+    "script_sha256": "054e16ad3dff52dbae4c54a04e3a66e462137bb1186ac2f73f691f00f6de40ec",
+    "pvp_expectations_SHA256": "f1c9820a0006656db9f7601488c938ff3e7bd4fe594b98ca9b68a94ab065734d",
+    "verification": {
+      "hamming_closed_form_absolute_error": 2.6737711109153337e-15,
+      "nonlinear_harmonic_RMS_max_absolute_error": 5.568462357885551e-16,
+      "global_same_SLC_correlation_integer_peak": [
+        0,
+        0
+      ]
+    },
+    "where": "From the package root, provide pulse_work and independent_work. Two baseline hashes describe the reports before contributor comments were removed."
+  }
+}

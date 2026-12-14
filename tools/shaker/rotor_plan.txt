@@ -1,0 +1,25 @@
+Can we recognize a real rotating object from these same kinds of pulses? This is a positive control for motion, separate from any claim of underground imaging.
+
+**Known already.** The [Vienna slides, PDF pp.25-26](https://lps25.esa.int/lps25-presentations/presentations/1304/_1304.pdf#page=26) show lines near a Dutch wind farm. The slides give 2.69 or 3 seconds. The open file with the printed name spans approximately 24.55 seconds. I have seen a pilot intensity result at WT4 in the public focused image. A roughly 0.35 Hz line was also present nearby. The pulse header and timing are known, downloading the signal is in progress. No range and Doppler data from these pulses have been viewed or scored. This is a new test on a known scene.
+
+[Capella 8 March 2023](https://registry.opendata.aws/capella_opendata/), collect 72aaa515-51c3-4322-8c42-fa882321e4a5. [Public phase history](https://capella-open-data.s3.us-west-2.amazonaws.com/data/2023/3/8/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831.cphd). Bind the complete object using its multipart digest and length. Use all complete consecutive 128-pulse groups, report the remainder. Use relative times in the pulse records. The absolute time in the header conflicts with the companion image. No alignment to a particular blade position is known.
+
+Take the eight 101 m rotors of Hartelbrug II. Use the [as-built coordinates](https://services.arcgis.com/nSZVuSZjHpEZZbRo/ArcGIS/rest/services/Windturbines/FeatureServer/0) ordered east to west. Use the [manufacturer dimensions](https://repository.officiele-overheidspublicaties.nl/externebijlagen/exb-2021-8590/1/bijlage/exb-2021-8590.pdf), approximating the hub as 99 m above the reference height of 46.68 m. This omits local terrain, nacelle offset, path corrections and tower flexion. Positions follow as ID, latitude, longitude.
+
+- WT1 1106 51.86633235 4.27503047
+- WT2 1105 51.86612471 4.27044030
+- WT3 1108 51.86696421 4.26202629
+- WT4 1110 51.86859250 4.25695599
+- WT5 1115 51.87085160 4.25054335
+- WT6 1116 51.87285813 4.24480055
+- WT7 1117 51.87526333 4.23956726
+- WT8 1119 51.87888572 4.23667914
+
+Follow each putative hub using the measured platform positions. Use a Hann window in the reported radio band and in slow time. Form local range and Doppler power. Let x be range away from the radar relative to the tracked point. Let y be the rate of change of x divided by minus a reference angular speed of 10 rpm. One blade at nearly constant speed would follow an approximately rotating spoke in this plane. A sinusoid x = A cos(wt) gives y = A (w / w0) sin(wt). Three equally spaced blades should give a third angular moment which spins three times per turn. Reversing the rotation of a real rotor can be absorbed in the unknown phase of its projected motion. The sign of this moment is a check of the relationship between velocity and distance. It does not tell us which way the rotor turns.
+
+Use the third moment of excess log power in an annulus 6 through 45 m. Omit frequencies below 200 Hz in absolute value. Subtract a Doppler median per range sample in each group, then a range median per frequency over the whole strip for that hub. Use positive excess above 6 dB capped at 24 dB above that floor. Use the same kernel throughout. Report also the sixth moment as a diagnostic. Allow constant range shifts -12 to +12 m by 2 m around each center. Use comparison centers at -160, -80, +80 and +160 m in slant range with the same search. These controls can include other real returns.
+
+First fit on the first half of the complete groups. Remove the complex mean in each half separately. Search from 4.8 through 14.7 rpm in 0.05 rpm steps. Maximize absolute correlation of the third moment with the indicated positive complex exponential, normalized by the norms, over speeds and shifts. Hold speed, shift and phase fixed into the second half, with time measured continuously from the start. Use the real part of the normalized complex correlation after rotating back by the phase fitted on the first half. Refit all comparison centers and the wrong sign on the first half in the same way. Report each of the eight rows even on failure.
+
+A strong repeat requires at least 0.20 absolute training correlation, at least 0.15 in held real correlation, held phase within 45 degrees of the prediction and a strictly higher held score than all four offsets and the reversed sign. Require at least three hubs to call a repeated signature in the farm. Report separately if any method or threshold is changed. Test the calculation first on an ideal three-spoke pattern and a stationary control on the same clocks. Misses in uncontrolled wind, weak return or acceleration are inconclusive. No controller telemetry is in hand. A pass here would support a rotational signature, without establishing a calibrated speed, micrometer sensitivity or detection of buried objects.
+

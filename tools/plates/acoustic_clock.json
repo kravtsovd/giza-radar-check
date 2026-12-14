@@ -1,0 +1,2055 @@
+{
+  "sources": {
+    "preprint": "https://arxiv.org/pdf/2208.00811#page=11",
+    "paper": "https://www.mdpi.com/2072-4292/14/20/5231/pdf#page=14",
+    "retraction": "https://www.mdpi.com/2072-4292/18/16/2679",
+    "cited_68": "https://doi.org/10.1119/1.16011",
+    "cited_68_scan": "https://aquahue.net/aquahue/papers/str_01.pdf#page=2",
+    "scan_sha256": "cb60167daaf95a35370e2d86a8fd6c89d6ba0bd0bdc2968da78632932c2728e3",
+    "preprint_and_paper_sha256": "pdf_results.json",
+    "centroid": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=4405s",
+    "clock_10_s": "https://www.youtube.com/watch?v=w0iwJKcc188&t=577s",
+    "clock_15_s": "https://www.youtube.com/watch?v=6BBWf19RMAk&t=4203s",
+    "density_answer": "https://www.youtube.com/watch?v=w0iwJKcc188&t=674s",
+    "speed_answer": "https://www.youtube.com/watch?v=kIZw3wasi8M&t=1935s",
+    "earth_material": "https://www.epa.gov/environmental-geophysics/seismic-velocities",
+    "shallow_path": "https://www.ldolphin.org/egypt/egypt2/index.html#ivd4",
+    "regional": "https://gi.copernicus.org/articles/8/29/2019/#section6",
+    "coordinates": "../khafre/protocol.json",
+    "geometry": "../khafre/geometry.py",
+    "reported_scale": "https://fightingmonarch.com/wp-content/uploads/2025/04/official-khafre-project-press-release.pdf#page=5",
+    "two_levels": "https://www.youtube.com/watch?v=6BBWf19RMAk&t=4129s"
+  },
+  "spring": {
+    "variable": "u = r/L. All coefficients give F/k in length units.",
+    "series": [
+      {
+        "power_u": 1,
+        "coef_L": -4,
+        "coef_L0": 4
+      },
+      {
+        "power_u": 3,
+        "coef_L": 0,
+        "coef_L0": -8
+      },
+      {
+        "power_u": 5,
+        "coef_L": 0,
+        "coef_L0": 24
+      },
+      {
+        "power_u": 7,
+        "coef_L": 0,
+        "coef_L0": -80
+      },
+      {
+        "power_u": 9,
+        "coef_L": 0,
+        "coef_L0": 280
+      },
+      {
+        "power_u": 11,
+        "coef_L": 0,
+        "coef_L0": -1008
+      }
+    ],
+    "fixes": [
+      "Eq. 13 is odd in signed transverse displacement. Eqs. 14 and 15 insert an extra r in the first factor. This gives an even leading power and a wrong unit. The derivative at zero must be -4 k (L-L0)/L.",
+      "At order five Eq. 14 gives 8 k L0 u^5. Direct expansion gives 24 k L0 u^5.",
+      "The unnumbered intermediate line on p. 409 of ref. 68 also has a suspect first term. Its numbered Eq. 2 agrees with the cubic truncation from Eq. 13, including the linear term.",
+      "Eq. 16 right side has units 1/s^2. It gives omega0 squared, as in ref. 68 Eq. 3.",
+      "Use K=2 L0/[L^2 (L-L0)] for the coefficient multiplying r^2 when L>L0. Eq. 17 shows (L-L0) outside the fraction and reuses the stiffness symbol. K has units 1/m^2.",
+      "For L=L0 the linear term is zero. Use the unfactored polynomial. The small-amplitude harmonic frequency vanishes for that model.",
+      "For positive tension the repaired linear model determines 4(k/m)(1-L0/L). Multiplying L and L0 by the same factor preserves this combination even at fixed k/m.",
+      "With linear damping gamma, the free underdamped oscillation has angular frequency sqrt(omega0^2-gamma^2/4). Eq. 20 alone is no solution for a general forcing term in Eq. 19."
+    ]
+  },
+  "delay": {
+    "uniform": [
+      {
+        "m": 648,
+        "assumed_m_s": 6000,
+        "one_way_s": 0.108,
+        "two_way_s": 0.216,
+        "attenuation_free_time_fraction_if_entire_axis_is_T": [
+          {
+            "T_s": 10,
+            "one_way": 0.0108,
+            "two_way": 0.0216
+          },
+          {
+            "T_s": 15,
+            "one_way": 0.0072,
+            "two_way": 0.0144
+          }
+        ]
+      },
+      {
+        "m": 648,
+        "assumed_m_s": 3000.0,
+        "one_way_s": 0.216,
+        "two_way_s": 0.432,
+        "attenuation_free_time_fraction_if_entire_axis_is_T": [
+          {
+            "T_s": 10,
+            "one_way": 0.0216,
+            "two_way": 0.0432
+          },
+          {
+            "T_s": 15,
+            "one_way": 0.0144,
+            "two_way": 0.0288
+          }
+        ]
+      },
+      {
+        "m": 1200,
+        "assumed_m_s": 6000,
+        "one_way_s": 0.2,
+        "two_way_s": 0.4,
+        "attenuation_free_time_fraction_if_entire_axis_is_T": [
+          {
+            "T_s": 10,
+            "one_way": 0.02,
+            "two_way": 0.04
+          },
+          {
+            "T_s": 15,
+            "one_way": 0.013333333333333334,
+            "two_way": 0.02666666666666667
+          }
+        ]
+      },
+      {
+        "m": 1200,
+        "assumed_m_s": 3000.0,
+        "one_way_s": 0.4,
+        "two_way_s": 0.8,
+        "attenuation_free_time_fraction_if_entire_axis_is_T": [
+          {
+            "T_s": 10,
+            "one_way": 0.04,
+            "two_way": 0.08
+          },
+          {
+            "T_s": 15,
+            "one_way": 0.02666666666666667,
+            "two_way": 0.05333333333333334
+          }
+        ]
+      }
+    ],
+    "layered": {
+      "648": {
+        "corners": 32,
+        "one_way_s": [
+          0.17383157894736842,
+          0.25557142857142856
+        ],
+        "two_way_s": [
+          0.34766315789473684,
+          0.5111428571428571
+        ]
+      },
+      "1200": {
+        "corners": 32,
+        "one_way_s": [
+          0.31909473684210526,
+          0.45271428571428574
+        ],
+        "two_way_s": [
+          0.6381894736842105,
+          0.9054285714285715
+        ]
+      }
+    },
+    "basis": "19.8 m divided by 6.6 ms is a shallow direct P-wave speed. 6000 m/s is the paper assumption. The other 32 corner choices use delay_plan.json, extending a shallow third layer hypothetically. No deep velocity log or vertical ray is assumed observed.",
+    "dimensions": "P speed in a homogeneous isotropic elastic medium is sqrt((bulk modulus + 4 shear modulus / 3)/density). Density times delay has units kg s/m^3. Medium type may inform a speed prior.",
+    "axis": "Axis fractions assume a direct linear row clock covering the stated dwell. That extra assumption is absent from the two recorded explanations."
+  },
+  "convention": [
+    "Diagnostic only. Adopt exp(i K_z z), with K_z=4 pi B/(lambda R sin theta). Eq. 22 also prints 2 pi and t. With physical t the exponent retains time. An undocumented normalization or different coordinate could change the mapping.",
+    "One-way tau=z/v in a homogeneous vertical path. Then K_z z = 2 pi [2 B f/(R sin theta)] tau. With two-way delay replace the coefficient in brackets by half. These are equivalent ways to label a single phase if conventions are consistent.",
+    "Under the project along-track surrogate, B=0 at mid-aperture and its derivative is projected spacecraft speed U. G=R sin(theta)/(2U) seconds. The midpoint rate in cycles per second is tau f/G. For an ideal Fourier trace of length T, one cycle over T maps to lambda G/T metres. The full T is not tau.",
+    "The numbers are predictions for a candidate phase on alternative open scenes. They do not establish a physical coupling or a measured vibration at f. They do not assert the motion was observed. An actual elevation-sensitive baseline can behave very differently.",
+    "The pooled rate holds distance fixed over both layouts and both assumed surface levels. For the first layout the three separate rows add roof height only in roof_base. Prior scores are the existing adjusted displacement fits in result.json. They test consistency of shifts with these phase rates. They are not fits to a Doppler centroid.",
+    "A single unknown harmonic source also has unknown phase. In x(t)=A cos(2 pi f(t-tau)+phi), changing tau by d and phi by 2 pi f d leaves x unchanged. A known input, multiple coherent frequencies, a shared clock, spatial constraints or a propagation model can supply extra information.",
+    "The full phase model is invariant under scaling both speed and depth by the same positive number, or scaling assumed frequency and depth inversely at fixed speed. Independent metrology is necessary for absolute depth."
+  ],
+  "geometry_sha256": "f30abb210f6eabb586cd248b8a1e0716e0c993b8069a37325d62a17f679e3988",
+  "comparisons": [
+    {
+      "day": "20240916",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            35.03265404864421,
+            34.738338483105025,
+            38.37189784497159,
+            37.984155600708846,
+            39.44272674258964,
+            37.91333285410454,
+            36.59278073110612,
+            35.65403536499795
+          ],
+          "bounds": {
+            "lo": 34.738338483105025,
+            "median": 37.25305679260533,
+            "hi": 39.44272674258964
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 18,
+            "depth_competitors_at_least": 12,
+            "marks_above_control_median": 3,
+            "mean": 0.008719208786948443
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            33.960469169711494,
+            33.963640453297735,
+            33.96246192542431,
+            33.965759633162556,
+            33.96471297292197,
+            33.968293765640404,
+            33.96817166049557,
+            33.97140961423945
+          ],
+          "bounds": {
+            "lo": 33.960469169711494,
+            "median": 33.96523630304226,
+            "hi": 33.97140961423945
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 14,
+            "depth_competitors_at_least": 11,
+            "marks_above_control_median": 3,
+            "mean": 0.013573156796868699
+          }
+        },
+        "base_base": {
+          "Hz": [
+            33.960469202728724,
+            33.96364045070392,
+            33.96246194836758,
+            33.96575963521923,
+            33.96471297397452,
+            33.96829375628872,
+            33.9681716487261,
+            33.97140960035762
+          ],
+          "bounds": {
+            "lo": 33.960469202728724,
+            "median": 33.96523630459687,
+            "hi": 33.97140960035762
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 17,
+            "depth_competitors_at_least": 13,
+            "marks_above_control_median": 3,
+            "mean": 0.013555154434831171
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 6000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.48,
+      "seconds_per_Hz": 0.0002407996595382113,
+      "as_in_geometry_py_s": {
+        "lo": 39.738074133508746,
+        "median": 39.745622282591825,
+        "hi": 39.75210098699201
+      },
+      "one_way_s": 0.108,
+      "trace_cycles_per_second": {
+        "lo": 33.960469169711494,
+        "median": 33.966004871476386,
+        "hi": 33.97245662848129
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 339.60469169711496,
+        "median": 339.66004871476383,
+        "hi": 339.7245662848129
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 1.9074275584084197,
+          "median": 1.9077898695644078,
+          "hi": 1.9081008473756165
+        },
+        "15": {
+          "lo": 1.2716183722722798,
+          "median": 1.2718599130429384,
+          "hi": 1.2720672315837442
+        }
+      },
+      "alias_interval_m": {
+        "lo": 79212.21990373037,
+        "median": 79227.26606935548,
+        "hi": 79240.18044854542
+      }
+    },
+    {
+      "day": "20240916",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            63.96194260062067,
+            63.67032849887717,
+            67.3028839295923,
+            66.91795084377324,
+            68.37563038618984,
+            66.84928680261304,
+            65.52863066412085,
+            64.59264355490564
+          ],
+          "bounds": {
+            "lo": 63.67032849887717,
+            "median": 66.18895873336695,
+            "hi": 68.37563038618984
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            62.88975772168796,
+            62.895630469069886,
+            62.893448010045006,
+            62.89955487622695,
+            62.89761661652217,
+            62.9042477141489,
+            62.90402159351032,
+            62.91001780414713
+          ],
+          "bounds": {
+            "lo": 62.88975772168796,
+            "median": 62.898585746374565,
+            "hi": 62.91001780414713
+          }
+        },
+        "base_base": {
+          "Hz": [
+            62.88975778283096,
+            62.89563046426652,
+            62.89344805253256,
+            62.89955488003561,
+            62.89761661847133,
+            62.90424769683097,
+            62.90402157171499,
+            62.910017778440036
+          ],
+          "bounds": {
+            "lo": 62.88975778283096,
+            "median": 62.89858574925347,
+            "hi": 62.910017778440036
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 6000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.48,
+      "seconds_per_Hz": 0.0002407996595382113,
+      "as_in_geometry_py_s": {
+        "lo": 39.738074133508746,
+        "median": 39.745622282591825,
+        "hi": 39.75210098699201
+      },
+      "one_way_s": 0.2,
+      "trace_cycles_per_second": {
+        "lo": 62.88975772168796,
+        "median": 62.90000902125256,
+        "hi": 62.911956719409794
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 628.8975772168795,
+        "median": 629.0000902125256,
+        "hi": 629.119567194098
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 1.9074275584084197,
+          "median": 1.9077898695644078,
+          "hi": 1.9081008473756165
+        },
+        "15": {
+          "lo": 1.2716183722722798,
+          "median": 1.2718599130429384,
+          "hi": 1.2720672315837442
+        }
+      },
+      "alias_interval_m": {
+        "lo": 79212.21990373037,
+        "median": 79227.26606935548,
+        "hi": 79240.18044854542
+      }
+    },
+    {
+      "day": "20240916",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            70.06530809728842,
+            69.47667696621005,
+            76.74379568994318,
+            75.96831120141769,
+            78.88545348517928,
+            75.82666570820908,
+            73.18556146221223,
+            71.3080707299959
+          ],
+          "bounds": {
+            "lo": 69.47667696621005,
+            "median": 74.50611358521066,
+            "hi": 78.88545348517928
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 12,
+            "depth_competitors_at_least": 19,
+            "marks_above_control_median": 1,
+            "mean": 0.002955096780291225
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            67.92093833942299,
+            67.92728090659547,
+            67.92492385084861,
+            67.93151926632511,
+            67.92942594584395,
+            67.93658753128081,
+            67.93634332099114,
+            67.9428192284789
+          ],
+          "bounds": {
+            "lo": 67.92093833942299,
+            "median": 67.93047260608452,
+            "hi": 67.9428192284789
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 0,
+            "depth_competitors_at_least": 3,
+            "marks_above_control_median": 1,
+            "mean": 0.02132501873815769
+          }
+        },
+        "base_base": {
+          "Hz": [
+            67.92093840545745,
+            67.92728090140784,
+            67.92492389673517,
+            67.93151927043846,
+            67.92942594794904,
+            67.93658751257745,
+            67.9363432974522,
+            67.94281920071523
+          ],
+          "bounds": {
+            "lo": 67.92093840545745,
+            "median": 67.93047260919374,
+            "hi": 67.94281920071523
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 16,
+            "depth_competitors_at_least": 8,
+            "marks_above_control_median": 2,
+            "mean": 0.006237770193154676
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 6000,
+      "assumed_Hz": 25000,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002407996595382113,
+      "as_in_geometry_py_s": {
+        "lo": 39.738074133508746,
+        "median": 39.745622282591825,
+        "hi": 39.75210098699201
+      },
+      "one_way_s": 0.108,
+      "trace_cycles_per_second": {
+        "lo": 67.92093833942299,
+        "median": 67.93200974295277,
+        "hi": 67.94491325696258
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 679.2093833942299,
+        "median": 679.3200974295277,
+        "hi": 679.4491325696258
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.9537137792042099,
+          "median": 0.9538949347822039,
+          "hi": 0.9540504236878082
+        },
+        "15": {
+          "lo": 0.6358091861361399,
+          "median": 0.6359299565214692,
+          "hi": 0.6360336157918721
+        }
+      },
+      "alias_interval_m": {
+        "lo": 39606.10995186518,
+        "median": 39613.63303467774,
+        "hi": 39620.09022427271
+      }
+    },
+    {
+      "day": "20240916",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            127.92388520124133,
+            127.34065699775434,
+            134.6057678591846,
+            133.83590168754648,
+            136.75126077237968,
+            133.69857360522607,
+            131.0572613282417,
+            129.18528710981127
+          ],
+          "bounds": {
+            "lo": 127.34065699775434,
+            "median": 132.3779174667339,
+            "hi": 136.75126077237968
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            125.77951544337591,
+            125.79126093813977,
+            125.78689602009001,
+            125.7991097524539,
+            125.79523323304434,
+            125.8084954282978,
+            125.80804318702064,
+            125.82003560829426
+          ],
+          "bounds": {
+            "lo": 125.77951544337591,
+            "median": 125.79717149274913,
+            "hi": 125.82003560829426
+          }
+        },
+        "base_base": {
+          "Hz": [
+            125.77951556566192,
+            125.79126092853303,
+            125.78689610506513,
+            125.79910976007122,
+            125.79523323694266,
+            125.80849539366194,
+            125.80804314342998,
+            125.82003555688007
+          ],
+          "bounds": {
+            "lo": 125.77951556566192,
+            "median": 125.79717149850694,
+            "hi": 125.82003555688007
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 6000,
+      "assumed_Hz": 25000,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002407996595382113,
+      "as_in_geometry_py_s": {
+        "lo": 39.738074133508746,
+        "median": 39.745622282591825,
+        "hi": 39.75210098699201
+      },
+      "one_way_s": 0.2,
+      "trace_cycles_per_second": {
+        "lo": 125.77951544337591,
+        "median": 125.80001804250512,
+        "hi": 125.82391343881959
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 1257.795154433759,
+        "median": 1258.0001804250512,
+        "hi": 1258.239134388196
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.9537137792042099,
+          "median": 0.9538949347822039,
+          "hi": 0.9540504236878082
+        },
+        "15": {
+          "lo": 0.6358091861361399,
+          "median": 0.6359299565214692,
+          "hi": 0.6360336157918721
+        }
+      },
+      "alias_interval_m": {
+        "lo": 39606.10995186518,
+        "median": 39613.63303467774,
+        "hi": 39620.09022427271
+      }
+    },
+    {
+      "day": "20240916",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            70.06530809728842,
+            69.47667696621005,
+            76.74379568994318,
+            75.96831120141769,
+            78.88545348517928,
+            75.82666570820908,
+            73.18556146221223,
+            71.3080707299959
+          ],
+          "bounds": {
+            "lo": 69.47667696621005,
+            "median": 74.50611358521066,
+            "hi": 78.88545348517928
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 12,
+            "depth_competitors_at_least": 19,
+            "marks_above_control_median": 1,
+            "mean": 0.002955096780291225
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            67.92093833942299,
+            67.92728090659547,
+            67.92492385084861,
+            67.93151926632511,
+            67.92942594584395,
+            67.93658753128081,
+            67.93634332099114,
+            67.9428192284789
+          ],
+          "bounds": {
+            "lo": 67.92093833942299,
+            "median": 67.93047260608452,
+            "hi": 67.9428192284789
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 0,
+            "depth_competitors_at_least": 3,
+            "marks_above_control_median": 1,
+            "mean": 0.02132501873815769
+          }
+        },
+        "base_base": {
+          "Hz": [
+            67.92093840545745,
+            67.92728090140784,
+            67.92492389673517,
+            67.93151927043846,
+            67.92942594794904,
+            67.93658751257745,
+            67.9363432974522,
+            67.94281920071523
+          ],
+          "bounds": {
+            "lo": 67.92093840545745,
+            "median": 67.93047260919374,
+            "hi": 67.94281920071523
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 16,
+            "depth_competitors_at_least": 8,
+            "marks_above_control_median": 2,
+            "mean": 0.006237770193154676
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 3000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002407996595382113,
+      "as_in_geometry_py_s": {
+        "lo": 39.738074133508746,
+        "median": 39.745622282591825,
+        "hi": 39.75210098699201
+      },
+      "one_way_s": 0.216,
+      "trace_cycles_per_second": {
+        "lo": 67.92093833942299,
+        "median": 67.93200974295277,
+        "hi": 67.94491325696258
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 679.2093833942299,
+        "median": 679.3200974295277,
+        "hi": 679.4491325696258
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.9537137792042099,
+          "median": 0.9538949347822039,
+          "hi": 0.9540504236878082
+        },
+        "15": {
+          "lo": 0.6358091861361399,
+          "median": 0.6359299565214692,
+          "hi": 0.6360336157918721
+        }
+      },
+      "alias_interval_m": {
+        "lo": 39606.10995186518,
+        "median": 39613.63303467774,
+        "hi": 39620.09022427271
+      }
+    },
+    {
+      "day": "20240916",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            127.92388520124133,
+            127.34065699775434,
+            134.6057678591846,
+            133.83590168754648,
+            136.75126077237968,
+            133.69857360522607,
+            131.0572613282417,
+            129.18528710981127
+          ],
+          "bounds": {
+            "lo": 127.34065699775434,
+            "median": 132.3779174667339,
+            "hi": 136.75126077237968
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            125.77951544337591,
+            125.79126093813977,
+            125.78689602009001,
+            125.7991097524539,
+            125.79523323304434,
+            125.8084954282978,
+            125.80804318702064,
+            125.82003560829426
+          ],
+          "bounds": {
+            "lo": 125.77951544337591,
+            "median": 125.79717149274913,
+            "hi": 125.82003560829426
+          }
+        },
+        "base_base": {
+          "Hz": [
+            125.77951556566192,
+            125.79126092853303,
+            125.78689610506513,
+            125.79910976007122,
+            125.79523323694266,
+            125.80849539366194,
+            125.80804314342998,
+            125.82003555688007
+          ],
+          "bounds": {
+            "lo": 125.77951556566192,
+            "median": 125.79717149850694,
+            "hi": 125.82003555688007
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 3000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002407996595382113,
+      "as_in_geometry_py_s": {
+        "lo": 39.738074133508746,
+        "median": 39.745622282591825,
+        "hi": 39.75210098699201
+      },
+      "one_way_s": 0.4,
+      "trace_cycles_per_second": {
+        "lo": 125.77951544337591,
+        "median": 125.80001804250512,
+        "hi": 125.82391343881959
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 1257.795154433759,
+        "median": 1258.0001804250512,
+        "hi": 1258.239134388196
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.9537137792042099,
+          "median": 0.9538949347822039,
+          "hi": 0.9540504236878082
+        },
+        "15": {
+          "lo": 0.6358091861361399,
+          "median": 0.6359299565214692,
+          "hi": 0.6360336157918721
+        }
+      },
+      "alias_interval_m": {
+        "lo": 39606.10995186518,
+        "median": 39613.63303467774,
+        "hi": 39620.09022427271
+      }
+    },
+    {
+      "day": "20241004",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            43.01178782036768,
+            42.65259013743535,
+            47.10481198443777,
+            46.63138651924995,
+            48.4137846224606,
+            46.53743545871569,
+            44.90742199346259,
+            43.75490733405454
+          ],
+          "bounds": {
+            "lo": 42.65259013743535,
+            "median": 45.72242872608914,
+            "hi": 48.4137846224606
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 3,
+            "depth_competitors_at_least": 10,
+            "marks_above_control_median": 4,
+            "mean": 0.009448805099807084
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            41.69539916043841,
+            41.70139675892304,
+            41.69184933174688,
+            41.698188121480385,
+            41.689823053211555,
+            41.69502282598841,
+            41.68644712500759,
+            41.68997602828125
+          ],
+          "bounds": {
+            "lo": 41.68644712500759,
+            "median": 41.69343607886765,
+            "hi": 41.70139675892304
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 10,
+            "depth_competitors_at_least": 17,
+            "marks_above_control_median": 4,
+            "mean": 0.009626330485614495
+          }
+        },
+        "base_base": {
+          "Hz": [
+            41.69539913954613,
+            41.70139673339933,
+            41.69184933108192,
+            41.69818815417167,
+            41.68982305324832,
+            41.69502283917147,
+            41.686447112661135,
+            41.68997598330637
+          ],
+          "bounds": {
+            "lo": 41.686447112661135,
+            "median": 41.69343608512669,
+            "hi": 41.70139673339933
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 25,
+            "depth_competitors_at_least": 12,
+            "marks_above_control_median": 3,
+            "mean": 0.003346788498259229
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 6000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.48,
+      "seconds_per_Hz": 0.0002232117793983157,
+      "as_in_geometry_py_s": {
+        "lo": 32.37301637171504,
+        "median": 32.380145566300406,
+        "hi": 32.38620606035357
+      },
+      "one_way_s": 0.108,
+      "trace_cycles_per_second": {
+        "lo": 41.684413342031995,
+        "median": 41.69221529099684,
+        "hi": 41.70139675892304
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 416.84413342031996,
+        "median": 416.9221529099684,
+        "hi": 417.0139675892304
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 1.5539047858423218,
+          "median": 1.5542469871824194,
+          "hi": 1.5545378908969716
+        },
+        "15": {
+          "lo": 1.0359365238948812,
+          "median": 1.036164658121613,
+          "hi": 1.0363585939313142
+        }
+      },
+      "alias_interval_m": {
+        "lo": 69615.7160715707,
+        "median": 69631.04686374572,
+        "hi": 69644.07949649192
+      }
+    },
+    {
+      "day": "20241004",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            78.53009080888928,
+            78.17600219133274,
+            82.62009104481474,
+            82.15206528939991,
+            83.92733759371488,
+            82.05541786603915,
+            80.4180991740246,
+            79.26859061740524
+          ],
+          "bounds": {
+            "lo": 78.17600219133274,
+            "median": 81.23675852003188,
+            "hi": 83.92733759371488
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            77.21370214896002,
+            77.22480881282044,
+            77.20712839212385,
+            77.21886689163034,
+            77.20337602446584,
+            77.21300523331188,
+            77.1971243055696,
+            77.20365931163195
+          ],
+          "bounds": {
+            "lo": 77.1971243055696,
+            "median": 77.21006681271786,
+            "hi": 77.22480881282044
+          }
+        },
+        "base_base": {
+          "Hz": [
+            77.21370211027062,
+            77.2248087655543,
+            77.20712839089244,
+            77.21886695216975,
+            77.20337602453392,
+            77.21300525772494,
+            77.19712428270581,
+            77.20365922834513
+          ],
+          "bounds": {
+            "lo": 77.19712428270581,
+            "median": 77.21006682430868,
+            "hi": 77.2248087655543
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 6000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.48,
+      "seconds_per_Hz": 0.0002232117793983157,
+      "as_in_geometry_py_s": {
+        "lo": 32.37301637171504,
+        "median": 32.380145566300406,
+        "hi": 32.38620606035357
+      },
+      "one_way_s": 0.2,
+      "trace_cycles_per_second": {
+        "lo": 77.19335804079999,
+        "median": 77.2078060944386,
+        "hi": 77.22480881282044
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 771.9335804079999,
+        "median": 772.0780609443859,
+        "hi": 772.2480881282045
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 1.5539047858423218,
+          "median": 1.5542469871824194,
+          "hi": 1.5545378908969716
+        },
+        "15": {
+          "lo": 1.0359365238948812,
+          "median": 1.036164658121613,
+          "hi": 1.0363585939313142
+        }
+      },
+      "alias_interval_m": {
+        "lo": 69615.7160715707,
+        "median": 69631.04686374572,
+        "hi": 69644.07949649192
+      }
+    },
+    {
+      "day": "20241004",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            86.02357564073536,
+            85.3051802748707,
+            94.20962396887553,
+            93.2627730384999,
+            96.8275692449212,
+            93.07487091743138,
+            89.81484398692518,
+            87.50981466810909
+          ],
+          "bounds": {
+            "lo": 85.3051802748707,
+            "median": 91.44485745217828,
+            "hi": 96.8275692449212
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 5,
+            "depth_competitors_at_least": 15,
+            "marks_above_control_median": 4,
+            "mean": 0.0035981210790949625
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            83.39079832087683,
+            83.40279351784608,
+            83.38369866349376,
+            83.39637624296077,
+            83.37964610642311,
+            83.39004565197682,
+            83.37289425001518,
+            83.3799520565625
+          ],
+          "bounds": {
+            "lo": 83.37289425001518,
+            "median": 83.3868721577353,
+            "hi": 83.40279351784608
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 4,
+            "depth_competitors_at_least": 16,
+            "marks_above_control_median": 4,
+            "mean": 0.00481395352481398
+          }
+        },
+        "base_base": {
+          "Hz": [
+            83.39079827909227,
+            83.40279346679866,
+            83.38369866216384,
+            83.39637630834333,
+            83.37964610649664,
+            83.39004567834294,
+            83.37289422532227,
+            83.37995196661274
+          ],
+          "bounds": {
+            "lo": 83.37289422532227,
+            "median": 83.38687217025338,
+            "hi": 83.40279346679866
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 28,
+            "depth_competitors_at_least": 20,
+            "marks_above_control_median": 3,
+            "mean": 0.0008925847472820436
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 6000,
+      "assumed_Hz": 25000,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002232117793983157,
+      "as_in_geometry_py_s": {
+        "lo": 32.37301637171504,
+        "median": 32.380145566300406,
+        "hi": 32.38620606035357
+      },
+      "one_way_s": 0.108,
+      "trace_cycles_per_second": {
+        "lo": 83.36882668406399,
+        "median": 83.38443058199368,
+        "hi": 83.40279351784608
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 833.6882668406399,
+        "median": 833.8443058199368,
+        "hi": 834.0279351784608
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.7769523929211609,
+          "median": 0.7771234935912097,
+          "hi": 0.7772689454484858
+        },
+        "15": {
+          "lo": 0.5179682619474406,
+          "median": 0.5180823290608065,
+          "hi": 0.5181792969656571
+        }
+      },
+      "alias_interval_m": {
+        "lo": 34807.85803578535,
+        "median": 34815.52343187286,
+        "hi": 34822.03974824596
+      }
+    },
+    {
+      "day": "20241004",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            157.06018161777857,
+            156.35200438266548,
+            165.24018208962949,
+            164.30413057879983,
+            167.85467518742976,
+            164.1108357320783,
+            160.8361983480492,
+            158.53718123481048
+          ],
+          "bounds": {
+            "lo": 156.35200438266548,
+            "median": 162.47351704006377,
+            "hi": 167.85467518742976
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            154.42740429792005,
+            154.44961762564088,
+            154.4142567842477,
+            154.43773378326068,
+            154.40675204893168,
+            154.42601046662375,
+            154.3942486111392,
+            154.4073186232639
+          ],
+          "bounds": {
+            "lo": 154.3942486111392,
+            "median": 154.4201336254357,
+            "hi": 154.44961762564088
+          }
+        },
+        "base_base": {
+          "Hz": [
+            154.42740422054123,
+            154.4496175311086,
+            154.41425678178487,
+            154.4377339043395,
+            154.40675204906785,
+            154.4260105154499,
+            154.39424856541163,
+            154.40731845669026
+          ],
+          "bounds": {
+            "lo": 154.39424856541163,
+            "median": 154.42013364861737,
+            "hi": 154.4496175311086
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 6000,
+      "assumed_Hz": 25000,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002232117793983157,
+      "as_in_geometry_py_s": {
+        "lo": 32.37301637171504,
+        "median": 32.380145566300406,
+        "hi": 32.38620606035357
+      },
+      "one_way_s": 0.2,
+      "trace_cycles_per_second": {
+        "lo": 154.38671608159999,
+        "median": 154.4156121888772,
+        "hi": 154.44961762564088
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 1543.8671608159998,
+        "median": 1544.1561218887718,
+        "hi": 1544.496176256409
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.7769523929211609,
+          "median": 0.7771234935912097,
+          "hi": 0.7772689454484858
+        },
+        "15": {
+          "lo": 0.5179682619474406,
+          "median": 0.5180823290608065,
+          "hi": 0.5181792969656571
+        }
+      },
+      "alias_interval_m": {
+        "lo": 34807.85803578535,
+        "median": 34815.52343187286,
+        "hi": 34822.03974824596
+      }
+    },
+    {
+      "day": "20241004",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            86.02357564073536,
+            85.3051802748707,
+            94.20962396887553,
+            93.2627730384999,
+            96.8275692449212,
+            93.07487091743138,
+            89.81484398692518,
+            87.50981466810909
+          ],
+          "bounds": {
+            "lo": 85.3051802748707,
+            "median": 91.44485745217828,
+            "hi": 96.8275692449212
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 5,
+            "depth_competitors_at_least": 15,
+            "marks_above_control_median": 4,
+            "mean": 0.0035981210790949625
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            83.39079832087683,
+            83.40279351784608,
+            83.38369866349376,
+            83.39637624296077,
+            83.37964610642311,
+            83.39004565197682,
+            83.37289425001518,
+            83.3799520565625
+          ],
+          "bounds": {
+            "lo": 83.37289425001518,
+            "median": 83.3868721577353,
+            "hi": 83.40279351784608
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 4,
+            "depth_competitors_at_least": 16,
+            "marks_above_control_median": 4,
+            "mean": 0.00481395352481398
+          }
+        },
+        "base_base": {
+          "Hz": [
+            83.39079827909227,
+            83.40279346679866,
+            83.38369866216384,
+            83.39637630834333,
+            83.37964610649664,
+            83.39004567834294,
+            83.37289422532227,
+            83.37995196661274
+          ],
+          "bounds": {
+            "lo": 83.37289422532227,
+            "median": 83.38687217025338,
+            "hi": 83.40279346679866
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 28,
+            "depth_competitors_at_least": 20,
+            "marks_above_control_median": 3,
+            "mean": 0.0008925847472820436
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 3000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002232117793983157,
+      "as_in_geometry_py_s": {
+        "lo": 32.37301637171504,
+        "median": 32.380145566300406,
+        "hi": 32.38620606035357
+      },
+      "one_way_s": 0.216,
+      "trace_cycles_per_second": {
+        "lo": 83.36882668406399,
+        "median": 83.38443058199368,
+        "hi": 83.40279351784608
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 833.6882668406399,
+        "median": 833.8443058199368,
+        "hi": 834.0279351784608
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.7769523929211609,
+          "median": 0.7771234935912097,
+          "hi": 0.7772689454484858
+        },
+        "15": {
+          "lo": 0.5179682619474406,
+          "median": 0.5180823290608065,
+          "hi": 0.5181792969656571
+        }
+      },
+      "alias_interval_m": {
+        "lo": 34807.85803578535,
+        "median": 34815.52343187286,
+        "hi": 34822.03974824596
+      }
+    },
+    {
+      "day": "20241004",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            157.06018161777857,
+            156.35200438266548,
+            165.24018208962949,
+            164.30413057879983,
+            167.85467518742976,
+            164.1108357320783,
+            160.8361983480492,
+            158.53718123481048
+          ],
+          "bounds": {
+            "lo": 156.35200438266548,
+            "median": 162.47351704006377,
+            "hi": 167.85467518742976
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            154.42740429792005,
+            154.44961762564088,
+            154.4142567842477,
+            154.43773378326068,
+            154.40675204893168,
+            154.42601046662375,
+            154.3942486111392,
+            154.4073186232639
+          ],
+          "bounds": {
+            "lo": 154.3942486111392,
+            "median": 154.4201336254357,
+            "hi": 154.44961762564088
+          }
+        },
+        "base_base": {
+          "Hz": [
+            154.42740422054123,
+            154.4496175311086,
+            154.41425678178487,
+            154.4377339043395,
+            154.40675204906785,
+            154.4260105154499,
+            154.39424856541163,
+            154.40731845669026
+          ],
+          "bounds": {
+            "lo": 154.39424856541163,
+            "median": 154.42013364861737,
+            "hi": 154.4496175311086
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 3000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.0002232117793983157,
+      "as_in_geometry_py_s": {
+        "lo": 32.37301637171504,
+        "median": 32.380145566300406,
+        "hi": 32.38620606035357
+      },
+      "one_way_s": 0.4,
+      "trace_cycles_per_second": {
+        "lo": 154.38671608159999,
+        "median": 154.4156121888772,
+        "hi": 154.44961762564088
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 1543.8671608159998,
+        "median": 1544.1561218887718,
+        "hi": 1544.496176256409
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.7769523929211609,
+          "median": 0.7771234935912097,
+          "hi": 0.7772689454484858
+        },
+        "15": {
+          "lo": 0.5179682619474406,
+          "median": 0.5180823290608065,
+          "hi": 0.5181792969656571
+        }
+      },
+      "alias_interval_m": {
+        "lo": 34807.85803578535,
+        "median": 34815.52343187286,
+        "hi": 34822.03974824596
+      }
+    },
+    {
+      "day": "20250602",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            51.576590114777545,
+            51.12860195550715,
+            56.489146717622916,
+            55.901547689865595,
+            58.05952892432654,
+            55.7915714792818,
+            53.85603938742504,
+            52.461207863827035
+          ],
+          "bounds": {
+            "lo": 51.12860195550715,
+            "median": 54.82380543335342,
+            "hi": 58.05952892432654
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 14,
+            "depth_competitors_at_least": 8,
+            "marks_above_control_median": 1,
+            "mean": 0.0009850924631372854
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            49.99807311314846,
+            49.988385441669095,
+            49.99780053486161,
+            49.98764621531601,
+            49.99591554933001,
+            49.98622771961866,
+            49.993226923893474,
+            49.98539893045091
+          ],
+          "bounds": {
+            "lo": 49.98539893045091,
+            "median": 49.990806182781284,
+            "hi": 49.99807311314846
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 16,
+            "depth_competitors_at_least": 19,
+            "marks_above_control_median": 1,
+            "mean": 0.0006658447897613246
+          }
+        },
+        "base_base": {
+          "Hz": [
+            49.9980730783999,
+            49.98838546567254,
+            49.99780050040009,
+            49.98764618679072,
+            49.995915548413514,
+            49.98622772401705,
+            49.99322695221452,
+            49.98539898724438
+          ],
+          "bounds": {
+            "lo": 49.98539898724438,
+            "median": 49.99080620894353,
+            "hi": 49.9980730783999
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 30,
+            "depth_competitors_at_least": 18,
+            "marks_above_control_median": 1,
+            "mean": 0.0005059658658714272
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 6000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.48,
+      "seconds_per_Hz": 0.00020528420536417816,
+      "as_in_geometry_py_s": {
+        "lo": 27.00104055900062,
+        "median": 27.004724200982608,
+        "hi": 27.008717421075254
+      },
+      "one_way_s": 0.108,
+      "trace_cycles_per_second": {
+        "lo": 49.98386183812555,
+        "median": 49.991253088060404,
+        "hi": 49.99807311314846
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 499.8386183812555,
+        "median": 499.9125308806041,
+        "hi": 499.98073113148456
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 1.29604994683203,
+          "median": 1.2962267616471652,
+          "hi": 1.2964184362116122
+        },
+        "15": {
+          "lo": 0.8640332978880199,
+          "median": 0.8641511744314434,
+          "hi": 0.8642789574744081
+        }
+      },
+      "alias_interval_m": {
+        "lo": 63134.42110818083,
+        "median": 63143.03428009153,
+        "hi": 63152.37131428308
+      }
+    },
+    {
+      "day": "20250602",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            94.16754128523733,
+            93.71130066507712,
+            99.0798656917643,
+            98.48361668809775,
+            100.6486421700521,
+            98.37243212932734,
+            96.44286232259356,
+            95.04136250828522
+          ],
+          "bounds": {
+            "lo": 93.71130066507712,
+            "median": 97.40764722596045,
+            "hi": 100.6486421700521
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            92.58902428360825,
+            92.57108415123906,
+            92.58851950900299,
+            92.56971521354816,
+            92.58502879505556,
+            92.56708836966419,
+            92.58004985906199,
+            92.5655535749091
+          ],
+          "bounds": {
+            "lo": 92.5655535749091,
+            "median": 92.57556700515053,
+            "hi": 92.58902428360825
+          }
+        },
+        "base_base": {
+          "Hz": [
+            92.58902421925906,
+            92.57108419568989,
+            92.58851944518534,
+            92.56971516072355,
+            92.58502879335835,
+            92.56708837780934,
+            92.58004991150837,
+            92.56555368008219
+          ],
+          "bounds": {
+            "lo": 92.56555368008219,
+            "median": 92.57556705359913,
+            "hi": 92.58902421925906
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 6000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.48,
+      "seconds_per_Hz": 0.00020528420536417816,
+      "as_in_geometry_py_s": {
+        "lo": 27.00104055900062,
+        "median": 27.004724200982608,
+        "hi": 27.008717421075254
+      },
+      "one_way_s": 0.2,
+      "trace_cycles_per_second": {
+        "lo": 92.56270710763991,
+        "median": 92.57639460751926,
+        "hi": 92.58902428360825
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 925.627071076399,
+        "median": 925.7639460751927,
+        "hi": 925.8902428360825
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 1.29604994683203,
+          "median": 1.2962267616471652,
+          "hi": 1.2964184362116122
+        },
+        "15": {
+          "lo": 0.8640332978880199,
+          "median": 0.8641511744314434,
+          "hi": 0.8642789574744081
+        }
+      },
+      "alias_interval_m": {
+        "lo": 63134.42110818083,
+        "median": 63143.03428009153,
+        "hi": 63152.37131428308
+      }
+    },
+    {
+      "day": "20250602",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            103.15318022955509,
+            102.2572039110143,
+            112.97829343524583,
+            111.80309537973119,
+            116.11905784865309,
+            111.5831429585636,
+            107.71207877485008,
+            104.92241572765407
+          ],
+          "bounds": {
+            "lo": 102.2572039110143,
+            "median": 109.64761086670684,
+            "hi": 116.11905784865309
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 32,
+            "depth_competitors_at_least": 32,
+            "marks_above_control_median": 0,
+            "mean": 0.0
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            99.99614622629691,
+            99.97677088333819,
+            99.99560106972322,
+            99.97529243063202,
+            99.99183109866001,
+            99.97245543923732,
+            99.98645384778695,
+            99.97079786090183
+          ],
+          "bounds": {
+            "lo": 99.97079786090183,
+            "median": 99.98161236556257,
+            "hi": 99.99614622629691
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 3,
+            "depth_competitors_at_least": 13,
+            "marks_above_control_median": 1,
+            "mean": 0.00044002117664232454
+          }
+        },
+        "base_base": {
+          "Hz": [
+            99.9961461567998,
+            99.97677093134509,
+            99.99560100080018,
+            99.97529237358144,
+            99.99183109682703,
+            99.9724554480341,
+            99.98645390442904,
+            99.97079797448876
+          ],
+          "bounds": {
+            "lo": 99.97079797448876,
+            "median": 99.98161241788706,
+            "hi": 99.9961461567998
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 32,
+            "depth_competitors_at_least": 32,
+            "marks_above_control_median": 0,
+            "mean": 0.0
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 6000,
+      "assumed_Hz": 25000,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.00020528420536417816,
+      "as_in_geometry_py_s": {
+        "lo": 27.00104055900062,
+        "median": 27.004724200982608,
+        "hi": 27.008717421075254
+      },
+      "one_way_s": 0.108,
+      "trace_cycles_per_second": {
+        "lo": 99.9677236762511,
+        "median": 99.98250617612081,
+        "hi": 99.99614622629691
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 999.677236762511,
+        "median": 999.8250617612082,
+        "hi": 999.9614622629691
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.648024973416015,
+          "median": 0.6481133808235826,
+          "hi": 0.6482092181058061
+        },
+        "15": {
+          "lo": 0.43201664894400993,
+          "median": 0.4320755872157217,
+          "hi": 0.43213947873720404
+        }
+      },
+      "alias_interval_m": {
+        "lo": 31567.210554090416,
+        "median": 31571.517140045766,
+        "hi": 31576.18565714154
+      }
+    },
+    {
+      "day": "20250602",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            188.33508257047467,
+            187.42260133015424,
+            198.1597313835286,
+            196.9672333761955,
+            201.2972843401042,
+            196.74486425865467,
+            192.8857246451871,
+            190.08272501657044
+          ],
+          "bounds": {
+            "lo": 187.42260133015424,
+            "median": 194.8152944519209,
+            "hi": 201.2972843401042
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            185.1780485672165,
+            185.14216830247813,
+            185.17703901800598,
+            185.13943042709633,
+            185.17005759011113,
+            185.13417673932838,
+            185.16009971812397,
+            185.1311071498182
+          ],
+          "bounds": {
+            "lo": 185.1311071498182,
+            "median": 185.15113401030106,
+            "hi": 185.1780485672165
+          }
+        },
+        "base_base": {
+          "Hz": [
+            185.17804843851812,
+            185.14216839137978,
+            185.17703889037068,
+            185.1394303214471,
+            185.1700575867167,
+            185.13417675561868,
+            185.16009982301674,
+            185.13110736016438
+          ],
+          "bounds": {
+            "lo": 185.13110736016438,
+            "median": 185.15113410719826,
+            "hi": 185.17804843851812
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 6000,
+      "assumed_Hz": 25000,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.00020528420536417816,
+      "as_in_geometry_py_s": {
+        "lo": 27.00104055900062,
+        "median": 27.004724200982608,
+        "hi": 27.008717421075254
+      },
+      "one_way_s": 0.2,
+      "trace_cycles_per_second": {
+        "lo": 185.12541421527982,
+        "median": 185.15278921503852,
+        "hi": 185.1780485672165
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 1851.254142152798,
+        "median": 1851.5278921503855,
+        "hi": 1851.780485672165
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.648024973416015,
+          "median": 0.6481133808235826,
+          "hi": 0.6482092181058061
+        },
+        "15": {
+          "lo": 0.43201664894400993,
+          "median": 0.4320755872157217,
+          "hi": 0.43213947873720404
+        }
+      },
+      "alias_interval_m": {
+        "lo": 31567.210554090416,
+        "median": 31571.517140045766,
+        "hi": 31576.18565714154
+      }
+    },
+    {
+      "day": "20250602",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            103.15318022955509,
+            102.2572039110143,
+            112.97829343524583,
+            111.80309537973119,
+            116.11905784865309,
+            111.5831429585636,
+            107.71207877485008,
+            104.92241572765407
+          ],
+          "bounds": {
+            "lo": 102.2572039110143,
+            "median": 109.64761086670684,
+            "hi": 116.11905784865309
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 32,
+            "depth_competitors_at_least": 32,
+            "marks_above_control_median": 0,
+            "mean": 0.0
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            99.99614622629691,
+            99.97677088333819,
+            99.99560106972322,
+            99.97529243063202,
+            99.99183109866001,
+            99.97245543923732,
+            99.98645384778695,
+            99.97079786090183
+          ],
+          "bounds": {
+            "lo": 99.97079786090183,
+            "median": 99.98161236556257,
+            "hi": 99.99614622629691
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 3,
+            "depth_competitors_at_least": 13,
+            "marks_above_control_median": 1,
+            "mean": 0.00044002117664232454
+          }
+        },
+        "base_base": {
+          "Hz": [
+            99.9961461567998,
+            99.97677093134509,
+            99.99560100080018,
+            99.97529237358144,
+            99.99183109682703,
+            99.9724554480341,
+            99.98645390442904,
+            99.97079797448876
+          ],
+          "bounds": {
+            "lo": 99.97079797448876,
+            "median": 99.98161241788706,
+            "hi": 99.9961461567998
+          },
+          "previous_shift_test": {
+            "layout_competitors_at_least": 32,
+            "depth_competitors_at_least": 32,
+            "marks_above_control_median": 0,
+            "mean": 0.0
+          }
+        }
+      },
+      "m": 648,
+      "speed_m_s": 3000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.00020528420536417816,
+      "as_in_geometry_py_s": {
+        "lo": 27.00104055900062,
+        "median": 27.004724200982608,
+        "hi": 27.008717421075254
+      },
+      "one_way_s": 0.216,
+      "trace_cycles_per_second": {
+        "lo": 99.9677236762511,
+        "median": 99.98250617612081,
+        "hi": 99.99614622629691
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 999.677236762511,
+        "median": 999.8250617612082,
+        "hi": 999.9614622629691
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.648024973416015,
+          "median": 0.6481133808235826,
+          "hi": 0.6482092181058061
+        },
+        "15": {
+          "lo": 0.43201664894400993,
+          "median": 0.4320755872157217,
+          "hi": 0.43213947873720404
+        }
+      },
+      "alias_interval_m": {
+        "lo": 31567.210554090416,
+        "median": 31571.517140045766,
+        "hi": 31576.18565714154
+      }
+    },
+    {
+      "day": "20250602",
+      "original_orientation_by_datum": {
+        "roof_base": {
+          "Hz": [
+            188.33508257047467,
+            187.42260133015424,
+            198.1597313835286,
+            196.9672333761955,
+            201.2972843401042,
+            196.74486425865467,
+            192.8857246451871,
+            190.08272501657044
+          ],
+          "bounds": {
+            "lo": 187.42260133015424,
+            "median": 194.8152944519209,
+            "hi": 201.2972843401042
+          }
+        },
+        "roof_local": {
+          "Hz": [
+            185.1780485672165,
+            185.14216830247813,
+            185.17703901800598,
+            185.13943042709633,
+            185.17005759011113,
+            185.13417673932838,
+            185.16009971812397,
+            185.1311071498182
+          ],
+          "bounds": {
+            "lo": 185.1311071498182,
+            "median": 185.15113401030106,
+            "hi": 185.1780485672165
+          }
+        },
+        "base_base": {
+          "Hz": [
+            185.17804843851812,
+            185.14216839137978,
+            185.17703889037068,
+            185.1394303214471,
+            185.1700575867167,
+            185.13417675561868,
+            185.16009982301674,
+            185.13110736016438
+          ],
+          "bounds": {
+            "lo": 185.13110736016438,
+            "median": 185.15113410719826,
+            "hi": 185.17804843851812
+          }
+        }
+      },
+      "m": 1200,
+      "speed_m_s": 3000,
+      "assumed_Hz": 12500,
+      "wavelength_m": 0.24,
+      "seconds_per_Hz": 0.00020528420536417816,
+      "as_in_geometry_py_s": {
+        "lo": 27.00104055900062,
+        "median": 27.004724200982608,
+        "hi": 27.008717421075254
+      },
+      "one_way_s": 0.4,
+      "trace_cycles_per_second": {
+        "lo": 185.12541421527982,
+        "median": 185.15278921503852,
+        "hi": 185.1780485672165
+      },
+      "direction": "absolute, along the orbit near the aperture midpoint",
+      "cycles_in_10_seconds": {
+        "lo": 1851.254142152798,
+        "median": 1851.5278921503855,
+        "hi": 1851.780485672165
+      },
+      "m_per_frequency_bin_by_elapsed_seconds": {
+        "10": {
+          "lo": 0.648024973416015,
+          "median": 0.6481133808235826,
+          "hi": 0.6482092181058061
+        },
+        "15": {
+          "lo": 0.43201664894400993,
+          "median": 0.4320755872157217,
+          "hi": 0.43213947873720404
+        }
+      },
+      "alias_interval_m": {
+        "lo": 31567.210554090416,
+        "median": 31571.517140045766,
+        "hi": 31576.18565714154
+      }
+    }
+  ]
+}

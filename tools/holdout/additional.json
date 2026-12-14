@@ -1,0 +1,48 @@
+{
+  "title": "G 8746 and G 3030 checks following the archival review",
+  "study": "https://github.com/kravtsovd/giza-radar-check/issues/25",
+  "basis": "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7677133104",
+  "maps": [
+    "https://giza.fas.harvard.edu/mapsandplans/71146/full/",
+    "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_5.pdf#page=228",
+    "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+    "https://www.arcgis.com/home/item.html?id=b3d3eae1f3b343729d5e4b8729d81fcc"
+  ],
+  "records": [
+    {
+      "id": "S1003",
+      "building_group": "Bd6de596e4b2e7b95",
+      "lat": 29.9742208,
+      "lon": 31.13609,
+      "horizontal_uncertainty_m": 5
+    },
+    {
+      "id": "S1004",
+      "building_group": "Bd6de596e4b2e7b95",
+      "lat": 29.9741864,
+      "lon": 31.1360619,
+      "horizontal_uncertainty_m": 5
+    },
+    {
+      "id": "S1002",
+      "building_group": "Bd6de596e4b2e7b95",
+      "lat": 29.9742431,
+      "lon": 31.1360868,
+      "horizontal_uncertainty_m": 5
+    },
+    {
+      "id": "G3030B",
+      "building_group": "Ag_c7147df791",
+      "lat": 29.9805765,
+      "lon": 31.1278368,
+      "horizontal_uncertainty_m": 3.75
+    }
+  ],
+  "apply_offset_before_tracking": {
+    "id": "G3030B",
+    "east_m": 2.475,
+    "north_m": -0.28,
+    "choice": "Midpoint of the discrepancy range for the dark aperture on a level-19 optical tile. No residual learned from a depth. Geodesic offset from the original point, seven decimals."
+  },
+  "tests": "Use the open peak and depth estimates at 40 m north and south. S1002 is repeated unaltered and must agree at all three locations. S1004 only, then S1003 and S1004. Both scenarios remove the last whole group G 8402. Add the single G 3030 B sensitivity last. Use the five vertical alternatives in A plus one transcription correction in B and keep the other 4 textual values. Compare absolute errors, hits and exact weighted permutation rankings. This ranks only the modified, post-reveal ledger. Keep the original trial intact."
+}

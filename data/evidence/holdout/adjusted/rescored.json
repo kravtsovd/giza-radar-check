@@ -1,0 +1,892 @@
+{
+  "location_check": {
+    "center": 31.25,
+    "north": 0.75,
+    "south": 6.25
+  },
+  "assessed": {
+    "keep_list": {
+      "buildings": 31,
+      "forecast": {
+        "n": 55,
+        "within_3m": 21,
+        "mae_m": 12.379090909090905,
+        "weighted_mae_m": 12.974112903225805,
+        "spearman": -0.02031106730443386
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 50,
+        "mae_m": 1.722,
+        "weighted_mae_m": 1.9596505376344084,
+        "spearman": -0.6607784195472624
+      },
+      "shifted_weighted_mae_m": 10.432486559139784,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 36,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.949999999999998,
+          "max_hits": 29,
+          "n_moved_for_min_error": 54
+        },
+        "overlap": {
+          "min_mae_m": 11.57181818181818,
+          "max_hits": 25,
+          "n_moved_for_min_error": 35
+        },
+        "same_building": {
+          "min_mae_m": 11.715454545454543,
+          "max_hits": 24,
+          "n_moved_for_min_error": 25
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.8534545454545455,
+          "weighted_mae_m": 2.153010752688172,
+          "spearman": -0.120961057670277
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 46,
+          "mae_m": 1.819,
+          "weighted_mae_m": 2.1117473118279566,
+          "spearman": -0.15694769002584796
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 42,
+          "mae_m": 2.078090909090909,
+          "weighted_mae_m": 2.308252688172043,
+          "spearman": -0.4892043979359552
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 40,
+          "mae_m": 2.100909090909091,
+          "weighted_mae_m": 2.2659408602150535,
+          "spearman": -0.3646389570118206
+        }
+      },
+      "exact": {
+        "n": 55,
+        "buildings": 31,
+        "weighted_loss_m": 12.974112903225807,
+        "distinct_losses": 21210,
+        "best_m": 11.58002688172043,
+        "worst_m": 14.531747311827957,
+        "mean_m": 12.995059737156511,
+        "sd_m": 0.44127494020904057,
+        "all_indexed": "144949258973708550144000",
+        "strictly_better": "71469296958495286886400",
+        "tied": "41746169116282060800",
+        "fraction_equal_or_better": 0.4933522505319087,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.206000000000001,
+            "max_m": 18.146
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 6,
+            "min_m": 4.175,
+            "max_m": 6.725
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 20.33,
+            "max_m": 20.33
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 9,
+            "indexed": "362880",
+            "losses": 187,
+            "min_m": 11.305555555555554,
+            "max_m": 15.661111111111111
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 440,
+            "min_m": 13.588333333333333,
+            "max_m": 14.929444444444444
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      }
+    },
+    "keep_list_move_3030": {
+      "buildings": 31,
+      "forecast": {
+        "n": 55,
+        "within_3m": 21,
+        "mae_m": 12.374545454545451,
+        "weighted_mae_m": 12.966048387096773,
+        "spearman": -0.020872367485766565
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 50,
+        "mae_m": 1.722,
+        "weighted_mae_m": 1.9596505376344084,
+        "spearman": -0.6607784195472624
+      },
+      "shifted_weighted_mae_m": 10.359905913978494,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 36,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.945454545454544,
+          "max_hits": 29,
+          "n_moved_for_min_error": 54
+        },
+        "overlap": {
+          "min_mae_m": 11.567272727272726,
+          "max_hits": 25,
+          "n_moved_for_min_error": 35
+        },
+        "same_building": {
+          "min_mae_m": 11.71090909090909,
+          "max_hits": 24,
+          "n_moved_for_min_error": 25
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.8534545454545455,
+          "weighted_mae_m": 2.153010752688172,
+          "spearman": -0.120961057670277
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 46,
+          "mae_m": 1.8361818181818184,
+          "weighted_mae_m": 2.121908602150538,
+          "spearman": -0.2015612146046419
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 42,
+          "mae_m": 2.078090909090909,
+          "weighted_mae_m": 2.308252688172043,
+          "spearman": -0.4892043979359552
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 40,
+          "mae_m": 2.100909090909091,
+          "weighted_mae_m": 2.2659408602150535,
+          "spearman": -0.3646389570118206
+        }
+      },
+      "exact": {
+        "n": 55,
+        "buildings": 31,
+        "weighted_loss_m": 12.966048387096775,
+        "distinct_losses": 21210,
+        "best_m": 11.571962365591398,
+        "worst_m": 14.523682795698925,
+        "mean_m": 12.98699522102748,
+        "sd_m": 0.44127494020904057,
+        "all_indexed": "144949258973708550144000",
+        "strictly_better": "71469296958495286886400",
+        "tied": "41746169116282060800",
+        "fraction_equal_or_better": 0.4933522505319087,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.156,
+            "max_m": 18.096
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 6,
+            "min_m": 4.175,
+            "max_m": 6.725
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 20.33,
+            "max_m": 20.33
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 9,
+            "indexed": "362880",
+            "losses": 187,
+            "min_m": 11.305555555555554,
+            "max_m": 15.661111111111111
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 440,
+            "min_m": 13.588333333333333,
+            "max_m": 14.929444444444444
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      }
+    },
+    "add_1004": {
+      "buildings": 30,
+      "forecast": {
+        "n": 54,
+        "within_3m": 20,
+        "mae_m": 12.430555555555554,
+        "weighted_mae_m": 12.744083333333332,
+        "spearman": -0.0456129385786393
+      },
+      "evaluation": {
+        "n": 54,
+        "within_3m": 49,
+        "mae_m": 1.7109259259259262,
+        "weighted_mae_m": 1.9530833333333333,
+        "spearman": -0.6478162853790264
+      },
+      "shifted_weighted_mae_m": 9.70398611111111,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 34,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.906481481481482,
+          "max_hits": 29,
+          "n_moved_for_min_error": 53
+        },
+        "overlap": {
+          "min_mae_m": 11.50648148148148,
+          "max_hits": 25,
+          "n_moved_for_min_error": 35
+        },
+        "same_building": {
+          "min_mae_m": 11.652777777777775,
+          "max_hits": 24,
+          "n_moved_for_min_error": 27
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 54,
+          "within_3m": 43,
+          "mae_m": 1.8590740740740739,
+          "weighted_mae_m": 2.1322777777777775,
+          "spearman": -0.13997449659926456
+        },
+        "8": {
+          "n": 54,
+          "within_3m": 45,
+          "mae_m": 1.7485185185185186,
+          "weighted_mae_m": 2.007833333333333,
+          "spearman": -0.04697004470790718
+        },
+        "16": {
+          "n": 54,
+          "within_3m": 40,
+          "mae_m": 2.095740740740741,
+          "weighted_mae_m": 2.3025555555555552,
+          "spearman": -0.4559090188371854
+        },
+        "32": {
+          "n": 54,
+          "within_3m": 38,
+          "mae_m": 2.132407407407407,
+          "weighted_mae_m": 2.2796666666666665,
+          "spearman": -0.44177077214276217
+        }
+      },
+      "exact": {
+        "n": 54,
+        "buildings": 30,
+        "weighted_loss_m": 12.744083333333334,
+        "distinct_losses": 21246,
+        "best_m": 11.251861111111111,
+        "worst_m": 14.336972222222222,
+        "mean_m": 12.804043209876543,
+        "sd_m": 0.45158850441613607,
+        "all_indexed": "16105473219300950016000",
+        "strictly_better": "7389704996901869322240",
+        "tied": "4213501509406556160",
+        "fraction_equal_or_better": 0.4590935266372884,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.206000000000001,
+            "max_m": 18.146
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 6,
+            "min_m": 4.175,
+            "max_m": 6.725
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 20.33,
+            "max_m": 20.33
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 8,
+            "indexed": "40320",
+            "losses": 141,
+            "min_m": 9.1,
+            "max_m": 13.85
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 599,
+            "min_m": 14.424444444444443,
+            "max_m": 16.015555555555558
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      }
+    },
+    "add_1004_move_3030": {
+      "buildings": 30,
+      "forecast": {
+        "n": 54,
+        "within_3m": 20,
+        "mae_m": 12.425925925925924,
+        "weighted_mae_m": 12.73575,
+        "spearman": -0.046206415754569775
+      },
+      "evaluation": {
+        "n": 54,
+        "within_3m": 49,
+        "mae_m": 1.7109259259259262,
+        "weighted_mae_m": 1.9530833333333333,
+        "spearman": -0.6478162853790264
+      },
+      "shifted_weighted_mae_m": 9.628986111111109,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 34,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.901851851851852,
+          "max_hits": 29,
+          "n_moved_for_min_error": 53
+        },
+        "overlap": {
+          "min_mae_m": 11.50185185185185,
+          "max_hits": 25,
+          "n_moved_for_min_error": 35
+        },
+        "same_building": {
+          "min_mae_m": 11.648148148148145,
+          "max_hits": 24,
+          "n_moved_for_min_error": 27
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 54,
+          "within_3m": 43,
+          "mae_m": 1.8590740740740739,
+          "weighted_mae_m": 2.1322777777777775,
+          "spearman": -0.13997449659926456
+        },
+        "8": {
+          "n": 54,
+          "within_3m": 45,
+          "mae_m": 1.7660185185185184,
+          "weighted_mae_m": 2.0183333333333335,
+          "spearman": -0.09179342503133453
+        },
+        "16": {
+          "n": 54,
+          "within_3m": 40,
+          "mae_m": 2.095740740740741,
+          "weighted_mae_m": 2.3025555555555552,
+          "spearman": -0.4559090188371854
+        },
+        "32": {
+          "n": 54,
+          "within_3m": 38,
+          "mae_m": 2.132407407407407,
+          "weighted_mae_m": 2.2796666666666665,
+          "spearman": -0.44177077214276217
+        }
+      },
+      "exact": {
+        "n": 54,
+        "buildings": 30,
+        "weighted_loss_m": 12.73575,
+        "distinct_losses": 21246,
+        "best_m": 11.243527777777778,
+        "worst_m": 14.32863888888889,
+        "mean_m": 12.79570987654321,
+        "sd_m": 0.45158850441613607,
+        "all_indexed": "16105473219300950016000",
+        "strictly_better": "7389704996901869322240",
+        "tied": "4213501509406556160",
+        "fraction_equal_or_better": 0.4590935266372884,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.156,
+            "max_m": 18.096
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 6,
+            "min_m": 4.175,
+            "max_m": 6.725
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 20.33,
+            "max_m": 20.33
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 8,
+            "indexed": "40320",
+            "losses": 141,
+            "min_m": 9.1,
+            "max_m": 13.85
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 599,
+            "min_m": 14.424444444444443,
+            "max_m": 16.015555555555558
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      }
+    },
+    "add_both": {
+      "buildings": 30,
+      "forecast": {
+        "n": 55,
+        "within_3m": 21,
+        "mae_m": 12.23181818181818,
+        "weighted_mae_m": 12.57325,
+        "spearman": -0.0504477954022258
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 50,
+        "mae_m": 1.723545454545455,
+        "weighted_mae_m": 1.9646944444444445,
+        "spearman": -0.6384256282908843
+      },
+      "shifted_weighted_mae_m": 9.719263888888888,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 37,
+      "overlapping": 47,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.680909090909092,
+          "max_hits": 30,
+          "n_moved_for_min_error": 55
+        },
+        "overlap": {
+          "min_mae_m": 11.282727272727271,
+          "max_hits": 26,
+          "n_moved_for_min_error": 36
+        },
+        "same_building": {
+          "min_mae_m": 11.426363636363636,
+          "max_hits": 25,
+          "n_moved_for_min_error": 28
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.8179999999999996,
+          "weighted_mae_m": 2.0983888888888886,
+          "spearman": -0.07758146876613836
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 47,
+          "mae_m": 1.7070909090909085,
+          "weighted_mae_m": 1.9748333333333334,
+          "spearman": 0.030802357254699753
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 41,
+          "mae_m": 2.0988181818181815,
+          "weighted_mae_m": 2.3091388888888886,
+          "spearman": -0.4561578802707306
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 39,
+          "mae_m": 2.0859090909090905,
+          "weighted_mae_m": 2.2350555555555554,
+          "spearman": -0.36458847641426567
+        }
+      },
+      "exact": {
+        "n": 55,
+        "buildings": 30,
+        "weighted_loss_m": 12.57325,
+        "distinct_losses": 20840,
+        "best_m": 11.086027777777778,
+        "worst_m": 14.163361111111112,
+        "mean_m": 12.633171296296297,
+        "sd_m": 0.45188659776448875,
+        "all_indexed": "21473964292401266688000",
+        "strictly_better": "9854240702230733783040",
+        "tied": "6342554829906247680",
+        "fraction_equal_or_better": 0.4591878389473659,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.206000000000001,
+            "max_m": 18.146
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 6,
+            "min_m": 4.175,
+            "max_m": 6.725
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 20.33,
+            "max_m": 20.33
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 8,
+            "indexed": "40320",
+            "losses": 141,
+            "min_m": 9.1,
+            "max_m": 13.85
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 8,
+            "indexed": "10321920",
+            "losses": 160,
+            "min_m": 14.461875,
+            "max_m": 15.876875
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 4,
+            "indexed": "31104",
+            "losses": 362,
+            "min_m": 6.908333333333334,
+            "max_m": 10.208333333333334
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      }
+    },
+    "add_both_move_3030": {
+      "buildings": 30,
+      "forecast": {
+        "n": 55,
+        "within_3m": 21,
+        "mae_m": 12.227272727272725,
+        "weighted_mae_m": 12.564916666666665,
+        "spearman": -0.05104549014276028
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 50,
+        "mae_m": 1.723545454545455,
+        "weighted_mae_m": 1.9646944444444445,
+        "spearman": -0.6384256282908843
+      },
+      "shifted_weighted_mae_m": 9.644263888888887,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 37,
+      "overlapping": 47,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.676363636363638,
+          "max_hits": 30,
+          "n_moved_for_min_error": 55
+        },
+        "overlap": {
+          "min_mae_m": 11.278181818181817,
+          "max_hits": 26,
+          "n_moved_for_min_error": 36
+        },
+        "same_building": {
+          "min_mae_m": 11.42181818181818,
+          "max_hits": 25,
+          "n_moved_for_min_error": 28
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.8179999999999996,
+          "weighted_mae_m": 2.0983888888888886,
+          "spearman": -0.07758146876613836
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 47,
+          "mae_m": 1.724272727272727,
+          "weighted_mae_m": 1.9853333333333334,
+          "spearman": 0.0029364053327449085
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 41,
+          "mae_m": 2.0988181818181815,
+          "weighted_mae_m": 2.3091388888888886,
+          "spearman": -0.4561578802707306
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 39,
+          "mae_m": 2.0859090909090905,
+          "weighted_mae_m": 2.2350555555555554,
+          "spearman": -0.36458847641426567
+        }
+      },
+      "exact": {
+        "n": 55,
+        "buildings": 30,
+        "weighted_loss_m": 12.564916666666667,
+        "distinct_losses": 20840,
+        "best_m": 11.077694444444445,
+        "worst_m": 14.155027777777779,
+        "mean_m": 12.624837962962964,
+        "sd_m": 0.45188659776448875,
+        "all_indexed": "21473964292401266688000",
+        "strictly_better": "9854240702230733783040",
+        "tied": "6342554829906247680",
+        "fraction_equal_or_better": 0.4591878389473659,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.156,
+            "max_m": 18.096
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 6,
+            "min_m": 4.175,
+            "max_m": 6.725
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 20.33,
+            "max_m": 20.33
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 8,
+            "indexed": "40320",
+            "losses": 141,
+            "min_m": 9.1,
+            "max_m": 13.85
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 8,
+            "indexed": "10321920",
+            "losses": 160,
+            "min_m": 14.461875,
+            "max_m": 15.876875
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 4,
+            "indexed": "31104",
+            "losses": 362,
+            "min_m": 6.908333333333334,
+            "max_m": 10.208333333333334
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      }
+    }
+  },
+  "limits": "Use the open peak and depth estimates at 40 m north and south. S1002 is repeated unaltered and must agree at all three locations. S1004 only, then S1003 and S1004. Both scenarios remove the last whole group G 8402. Add the single G 3030 B sensitivity last. Use the five vertical alternatives in A plus one transcription correction in B and keep the other 4 textual values. Compare absolute errors, hits and exact weighted permutation rankings. This ranks only the modified, post-reveal ledger. Keep the original trial intact."
+}

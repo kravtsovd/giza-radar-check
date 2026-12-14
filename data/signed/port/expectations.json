@@ -1,0 +1,4906 @@
+[
+  {
+    "block": "20240916_100000_image",
+    "frequency_Hz": 9649999872.0,
+    "native_frequency_step_Hz": 18518.518518518515,
+    "num_frequency_samples": 27000,
+    "SC0_Hz": 9399999872.0,
+    "transmit_pulse_width_s": 2.0416e-05,
+    "one_way_time_s_quantiles": [
+      0.0027319730059511826,
+      0.002732038889289523,
+      0.002732693089871674,
+      0.0027334576310061643,
+      0.002733549390214307
+    ],
+    "pvp_block_sha256": "b3524f592d1e3aec76b27e55f199de0127803f68d30cbdc12cf762c4d103a43b",
+    "pvp_xml_sha256": "3124c12e7ae5fccbe7a19f551bab0f61bc136775301857c9d167c74666fdf9e5",
+    "baseline_mapping_metadata_sha256": "78a5fcf01dc900dee47e5fc7196ab5879747f2821ee67f0db48f1655d82b1b09",
+    "baseline_image_metadata_sha256": "5fae9afde85820eea8aa4c290598f79610d76afc044f15fcd322a4f07051336a",
+    "input_baseline_mapping": "20240916_100000_image_score.json",
+    "input_baseline_image_metadata": "20240916_100000_image.json",
+    "SLC_geometry_spacing_m_az_rg": [
+      0.2617917695618287,
+      0.42431926764826106
+    ],
+    "native_mask_width_and_separation_bins": [
+      127,
+      6
+    ],
+    "pair_step_bins": 1,
+    "azimuth_fft_rows": 1531,
+    "pairs": 241,
+    "common_support_bins": [
+      -184,
+      188
+    ],
+    "active_bank_bins": [
+      -184,
+      188
+    ],
+    "models": [
+      {
+        "id": "kh_disc",
+        "port_target_height_m": 4.122,
+        "modeled_surface_height_m": 31.78252427184468,
+        "rc": [
+          1031,
+          682
+        ],
+        "depth_m": 27.66052427184468,
+        "physical_surface_and_range_spot_distance_m": 45.09412709970806,
+        "phase_fit_nominal_hz": 9.562244833460014,
+        "phase_local_frequency_hz_quantiles": [
+          9.560551314625531,
+          9.560788685205866,
+          9.562380034303507,
+          9.56296925087068,
+          9.564420851081902
+        ],
+        "phase_aperture_cycles": 10.044952806488185,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.05067302845418453,
+          "carrier_absolute_phase_error_max_rad": 0.010374557547678643
+        },
+        "sampled_center_time_minmax_s": [
+          10.57413219419989,
+          11.624620084291681
+        ],
+        "pulse_time_minmax_s": [
+          10.252401158834372,
+          11.926041830834373
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -1.9025672592931642e-06,
+          -1.7673606382828666e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004374859637046313,
+          0.004375044742829193,
+          0.004376989019442945,
+          0.004379435953045352,
+          0.004379738817211987
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.0262532778237059,
+          0.02625407382200624,
+          0.02626193411665767,
+          0.026271046013555475,
+          0.026272136093435705
+        ],
+        "first_lowpass_zero_hz": 1.7989571628017504,
+        "first_difference_zero_hz": 38.07792661263705,
+        "pair_center_sample_nyquist_nominal_hz": 114.23377983791116,
+        "linear_exact_nominal_harmonic": {
+          "hz": 9.562244833460014,
+          "uniform_bin_exact_gain": 0.07130221636430309,
+          "pvp_weighted_gain_quantiles": [
+            0.06828005439553343,
+            0.06941430382610395,
+            0.07127290019723799,
+            0.07319798575361547,
+            0.07496375712259866
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.06833103854266126,
+          0.06942115703017836,
+          0.07126515954079561,
+          0.07322193687212199,
+          0.07501617043299935
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.07128719781402637,
+          "10": 0.7128719781402637
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.07239290168464245,
+            "pvp_weighted_gain_quantiles": [
+              0.06905629178230391,
+              0.07068532658407449,
+              0.07233115821013678,
+              0.07406315881590426,
+              0.07544642741102192
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09293346875706074,
+            "pvp_weighted_gain_quantiles": [
+              0.08860715722680527,
+              0.09074726345442621,
+              0.0928459246541999,
+              0.09504841076332116,
+              0.09682791666724408
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.032353274547970406,
+            "pvp_weighted_gain_quantiles": [
+              0.031040778967319795,
+              0.03158208421650761,
+              0.032373614723000335,
+              0.033215262617429415,
+              0.03415361950066592
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.05871745470565419,
+            "pvp_weighted_gain_quantiles": [
+              0.05569591996715716,
+              0.057319381658631444,
+              0.05860691746432225,
+              0.060164647816959654,
+              0.061396260457744115
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.08295861003322738,
+            "pvp_weighted_gain_quantiles": [
+              0.0788647876184328,
+              0.08105724700134055,
+              0.08284390563760721,
+              0.0849341391599054,
+              0.08602404984530505
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.06347319677415275,
+            "pvp_weighted_gain_quantiles": [
+              0.06064808927031173,
+              0.06160069030181212,
+              0.06336605938478654,
+              0.0652751493392693,
+              0.06713032428325066
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.020866806704341854,
+            "pvp_weighted_gain_quantiles": [
+              0.01724376905528153,
+              0.019280295211153715,
+              0.0208395661854221,
+              0.023097245941873575,
+              0.025461001282485782
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.013103453690097782,
+            "pvp_weighted_gain_quantiles": [
+              0.00900597358895971,
+              0.010891541698407774,
+              0.013100898767724084,
+              0.014962816513729715,
+              0.0167744091754936
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.020651625983895278,
+            "pvp_weighted_gain_quantiles": [
+              0.017393528833517927,
+              0.0188800522948329,
+              0.020626238322958464,
+              0.022298271133981824,
+              0.024957041894217828
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0032030832646616878,
+            "pvp_weighted_gain_quantiles": [
+              0.0005283036933235284,
+              0.0015326722249692113,
+              0.003373486606825529,
+              0.005063472454723172,
+              0.008132981624689508
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.012461614249745456,
+            "pvp_weighted_gain_quantiles": [
+              0.00805164147847319,
+              0.01052803146223943,
+              0.01256831797294898,
+              0.014479324715536082,
+              0.01700847759803302
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.018642034576731432,
+            "pvp_weighted_gain_quantiles": [
+              0.014974923188028707,
+              0.01677190256043665,
+              0.018589528469063973,
+              0.02055501655054314,
+              0.02236224956063601
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.005486570678859078,
+            "pvp_weighted_gain_quantiles": [
+              0.001911848512903544,
+              0.0033866076328696927,
+              0.005694686148008974,
+              0.007610172832277718,
+              0.0093099526837585
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.014250033544711565,
+            "pvp_weighted_gain_quantiles": [
+              0.010548994928909403,
+              0.012629623010155947,
+              0.014251877911116538,
+              0.015850679964827592,
+              0.01761281967219463
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.5700242915533626,
+        "first_sideband_azimuth_offset_m": 16.775153226193428,
+        "first_sideband_vs_core_and_support_half_width": [
+          5.339852501306245,
+          1.0012223439949208
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.415981452703011,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.856539671351225,
+          2.8566236534602236,
+          2.857451113943936,
+          2.8584073483503984,
+          2.8585215349087827
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.04327232632212765,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9597951708402483,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9999999999999998,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.0088538291640243e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9594402440498634,
+            "idealized_24x32_isolated_point_power_vs_static": 0.959574985849991,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.014397205437649677,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.014282440064716526,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              15.368922860628873
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 15.368922860628865,
+            "toy_single_point_cut_unchanged_fraction": 0.04149377593360996
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.046475166687608496,
+            "idealized_24x32_isolated_point_power_vs_static": 0.04557542501466779,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0546048792205075,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.054601416455705445,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              256.0177754998104
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 256.0177754998104,
+            "toy_single_point_cut_unchanged_fraction": 0.02074688796680498
+          }
+        }
+      },
+      {
+        "id": "kh_ing_basso",
+        "port_target_height_m": -5.658,
+        "modeled_surface_height_m": 19.864077669902905,
+        "rc": [
+          1058,
+          696
+        ],
+        "depth_m": 25.522077669902906,
+        "physical_surface_and_range_spot_distance_m": 28.004566992278757,
+        "phase_fit_nominal_hz": 8.892320130093182,
+        "phase_local_frequency_hz_quantiles": [
+          8.89074413621344,
+          8.890965687727652,
+          8.892445864010284,
+          8.892994799747113,
+          8.894343243912724
+        ],
+        "phase_aperture_cycles": 9.341252208351678,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.04184327553957701,
+          "carrier_absolute_phase_error_max_rad": 0.008934005120030647
+        },
+        "sampled_center_time_minmax_s": [
+          10.575091672957214,
+          11.625584321794268
+        ],
+        "pulse_time_minmax_s": [
+          10.252401158834372,
+          11.926041830834373
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          1.0768422257001475e-05,
+          1.0908807682952215e-05
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004374880564839145,
+          0.004375065647237886,
+          0.004377010018296268,
+          0.004379456976844942,
+          0.004379759907539693
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.02625340318815006,
+          0.026254199565468282,
+          0.026262060109777607,
+          0.02627117190007695,
+          0.026272262085292653
+        ],
+        "first_lowpass_zero_hz": 1.7989485322440324,
+        "first_difference_zero_hz": 38.077743932498684,
+        "pair_center_sample_nyquist_nominal_hz": 114.23323179749605,
+        "linear_exact_nominal_harmonic": {
+          "hz": 8.892320130093182,
+          "uniform_bin_exact_gain": 0.015381003669036062,
+          "pvp_weighted_gain_quantiles": [
+            0.013711634545623843,
+            0.014430631518671227,
+            0.015404409090431866,
+            0.01656347251355362,
+            0.01749045406658003
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.013660998569091453,
+          0.014412062390925628,
+          0.015403027977922654,
+          0.016559903592307506,
+          0.017485584707944504
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.015422846783306464,
+          "10": 0.15422846783306463
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.07239315569650323,
+            "pvp_weighted_gain_quantiles": [
+              0.06988635375339643,
+              0.07077492660446208,
+              0.07214773377145624,
+              0.07441654750625316,
+              0.07625405075990996
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.0929333296670306,
+            "pvp_weighted_gain_quantiles": [
+              0.08963598623941849,
+              0.09083246997576781,
+              0.0925935966532739,
+              0.0954753029981842,
+              0.09792007274355265
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.03235475331457117,
+            "pvp_weighted_gain_quantiles": [
+              0.03135197147186153,
+              0.031575783968140377,
+              0.03232035612912545,
+              0.033391971794938385,
+              0.034172795344599056
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.05871447725149169,
+            "pvp_weighted_gain_quantiles": [
+              0.0561277632979695,
+              0.05737745884836671,
+              0.05850140251573358,
+              0.060487713169966734,
+              0.062058778566466875
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.08295721938186933,
+            "pvp_weighted_gain_quantiles": [
+              0.07975436175620419,
+              0.08107368613051401,
+              0.082687314166567,
+              0.08515679532610984,
+              0.08752639800924834
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.063477471929389,
+            "pvp_weighted_gain_quantiles": [
+              0.06122036114700184,
+              0.061800314910880734,
+              0.06329238738948942,
+              0.0655246040517885,
+              0.0674758850482718
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.020875729204373947,
+            "pvp_weighted_gain_quantiles": [
+              0.017631819208753337,
+              0.019049983986455566,
+              0.020867706843039152,
+              0.022711791789059837,
+              0.02435593258477952
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.013095145077990327,
+            "pvp_weighted_gain_quantiles": [
+              0.009843317645536842,
+              0.01129875724425694,
+              0.013083688767189324,
+              0.015135676520548019,
+              0.01640189263766306
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.020648009486062463,
+            "pvp_weighted_gain_quantiles": [
+              0.017219676984596692,
+              0.018921790223444344,
+              0.020708298270359436,
+              0.022371359104882686,
+              0.024126953046050916
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0032045654427586647,
+            "pvp_weighted_gain_quantiles": [
+              0.0005336411512476092,
+              0.0016473811921367781,
+              0.003467928227245111,
+              0.005279950257431197,
+              0.006896136267452181
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.012454825105419213,
+            "pvp_weighted_gain_quantiles": [
+              0.00984939874384725,
+              0.010743859490571592,
+              0.012464973695071112,
+              0.014147658784059563,
+              0.015579820453409249
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.01864653342710626,
+            "pvp_weighted_gain_quantiles": [
+              0.014787583974612316,
+              0.016809770381257406,
+              0.018708005057790338,
+              0.020484614657089333,
+              0.02243921684403553
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.005487429220451847,
+            "pvp_weighted_gain_quantiles": [
+              0.0012832651008616426,
+              0.0030961403193617977,
+              0.005682387826348512,
+              0.0077260441762928705,
+              0.00940085057168413
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.014246396163776624,
+            "pvp_weighted_gain_quantiles": [
+              0.010884338988655066,
+              0.012629746883144548,
+              0.014223358268982257,
+              0.01606451156907796,
+              0.017608095657255417
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.5700215568425808,
+        "first_sideband_azimuth_offset_m": 15.599971656070048,
+        "first_sideband_vs_core_and_support_half_width": [
+          4.9657697038439945,
+          0.931081819470749
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.41594165700355,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.8565532028675595,
+          2.8566371830936226,
+          2.857464625713669,
+          2.858420840610063,
+          2.8585350248994867
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.04327452031063731,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.959794796435636,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.5238058444641333e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9599079596121879,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9599376646593767,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.003043898376891216,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0030932893847441145,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              34.23163923599985
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 34.23163923599985,
+            "toy_single_point_cut_unchanged_fraction": 0.016597510373443983
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.04287517741112165,
+            "idealized_24x32_isolated_point_power_vs_static": 0.04383754774926354,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.01870224627284428,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.019062192327744233,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              457.94493168184107
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 457.94493168184107,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_orizz",
+        "port_target_height_m": -4.11,
+        "modeled_surface_height_m": 92.69902912621362,
+        "rc": [
+          895,
+          615
+        ],
+        "depth_m": 96.80902912621362,
+        "physical_surface_and_range_spot_distance_m": 131.07370546435106,
+        "phase_fit_nominal_hz": 31.22642876797168,
+        "phase_local_frequency_hz_quantiles": [
+          31.22090995634844,
+          31.221689393550108,
+          31.2268703206819,
+          31.228782834656588,
+          31.233542896775727
+        ],
+        "phase_aperture_cycles": 32.801998651275724,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.07665390148758888,
+          "carrier_absolute_phase_error_max_rad": 0.01833591891890734
+        },
+        "sampled_center_time_minmax_s": [
+          10.569228189693236,
+          11.619691761312055
+        ],
+        "pulse_time_minmax_s": [
+          10.252401158834372,
+          11.926041830834373
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          5.473573573056001e-06,
+          5.651270047479784e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004374759971938147,
+          0.004374945040679368,
+          0.004376888997641437,
+          0.004379335594074707,
+          0.004379638425756838
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.026252679068953455,
+          0.026253474931694498,
+          0.026261333985848623,
+          0.026270444578798548,
+          0.02627153453849118
+        ],
+        "first_lowpass_zero_hz": 1.7989982730369782,
+        "first_difference_zero_hz": 38.078796779282705,
+        "pair_center_sample_nyquist_nominal_hz": 114.23639033784812,
+        "linear_exact_nominal_harmonic": {
+          "hz": 31.22642876797168,
+          "uniform_bin_exact_gain": 0.01827247324520465,
+          "pvp_weighted_gain_quantiles": [
+            0.015329271002254475,
+            0.016211783750199445,
+            0.018310092068953815,
+            0.019957486646233983,
+            0.021660079201562467
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.015351863878520298,
+          0.016232256687031165,
+          0.01832728331186278,
+          0.01992643005396738,
+          0.02167582862170257
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.018302369782504168,
+          "10": 0.1830236978250417
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.07239169175711287,
+            "pvp_weighted_gain_quantiles": [
+              0.06843389045699459,
+              0.07044193233791013,
+              0.07220673992918795,
+              0.07397689103510359,
+              0.0749782563066471
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09293413118155006,
+            "pvp_weighted_gain_quantiles": [
+              0.08788107007741001,
+              0.09041277079148935,
+              0.09272978895683293,
+              0.09503817454956422,
+              0.09633620716046813
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.032346230755946025,
+            "pvp_weighted_gain_quantiles": [
+              0.030511591687463785,
+              0.031453445631947435,
+              0.03233923603583813,
+              0.03313183411660082,
+              0.03359277736517503
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.05873163553068749,
+            "pvp_weighted_gain_quantiles": [
+              0.05569589456051413,
+              0.056994761343410985,
+              0.058654520487697294,
+              0.06012226033123042,
+              0.06127455044210396
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.08296522602940976,
+            "pvp_weighted_gain_quantiles": [
+              0.07843590686177536,
+              0.08063274808551389,
+              0.08281574522165457,
+              0.0848221276623586,
+              0.08605157689582832
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.06345281924919365,
+            "pvp_weighted_gain_quantiles": [
+              0.059478850230377495,
+              0.0612587703196365,
+              0.06338591336313353,
+              0.06512213364947926,
+              0.06647129712519767
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.02082429766900108,
+            "pvp_weighted_gain_quantiles": [
+              0.017502573105364065,
+              0.018644954937327957,
+              0.020806317050585662,
+              0.02286871528318622,
+              0.024477030096654275
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.01314302362333926,
+            "pvp_weighted_gain_quantiles": [
+              0.009684267343010387,
+              0.01090307582734415,
+              0.013102347247090673,
+              0.01527655989405936,
+              0.016563209312168873
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.020668835925980508,
+            "pvp_weighted_gain_quantiles": [
+              0.017765319545098777,
+              0.019004110515549393,
+              0.02059757322558401,
+              0.02227411985948376,
+              0.02388686020229795
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.003196021434127437,
+            "pvp_weighted_gain_quantiles": [
+              0.0007540517130334537,
+              0.0015872058892138355,
+              0.003472021525165711,
+              0.005357863816091599,
+              0.006789469728602928
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.012493920474952687,
+            "pvp_weighted_gain_quantiles": [
+              0.00903657469527478,
+              0.010747078167372354,
+              0.012394017319088398,
+              0.014459950842173466,
+              0.016347714622879754
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.018620539667178037,
+            "pvp_weighted_gain_quantiles": [
+              0.01587476497245321,
+              0.016921880582292843,
+              0.018581576415151017,
+              0.02044828253997564,
+              0.021278249399064506
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.0054824482321590975,
+            "pvp_weighted_gain_quantiles": [
+              0.0020350379717570654,
+              0.003749949705447856,
+              0.005482754614230497,
+              0.0072758811086363895,
+              0.008432769348948422
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.014267223154591467,
+            "pvp_weighted_gain_quantiles": [
+              0.012301069815203236,
+              0.012949819177666383,
+              0.014269450250571742,
+              0.015821111647829636,
+              0.017418445152755046
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.5700373178961772,
+        "first_sideband_azimuth_offset_m": 54.77962194338135,
+        "first_sideband_vs_core_and_support_half_width": [
+          17.437402646089097,
+          3.2695129961417058
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.416171039556824,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.8564752055602685,
+          2.8565591969749735,
+          2.857386745579264,
+          2.8583430759477877,
+          2.858457273651118
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.043261874842219106,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9597969544337323,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.1216807380855863e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9597692094854837,
+            "idealized_24x32_isolated_point_power_vs_static": 0.959790164787889,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0036647583075994773,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0036604119169920896,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              5.741021659961465
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 5.741021659961464,
+            "toy_single_point_cut_unchanged_fraction": 0.0995850622406639
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.04352525968132541,
+            "idealized_24x32_isolated_point_power_vs_static": 0.04353379872766281,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.014447828957338192,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.014402886083212947,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              104.5286136834202
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 104.5286136834202,
+            "toy_single_point_cut_unchanged_fraction": 0.008298755186721992
+          }
+        }
+      },
+      {
+        "id": "kh_camera",
+        "port_target_height_m": -2.135,
+        "modeled_surface_height_m": 125.80582524271846,
+        "rc": [
+          789,
+          582
+        ],
+        "depth_m": 127.94082524271846,
+        "physical_surface_and_range_spot_distance_m": 178.05539378057426,
+        "phase_fit_nominal_hz": 40.97865885824578,
+        "phase_local_frequency_hz_quantiles": [
+          40.97143360667683,
+          40.97244742264114,
+          40.97923942184569,
+          40.981735710534686,
+          40.988002424415455
+        ],
+        "phase_aperture_cycles": 43.04583234420349,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.06638525519520044,
+          "carrier_absolute_phase_error_max_rad": 0.01653549502116812
+        },
+        "sampled_center_time_minmax_s": [
+          10.565427155183055,
+          11.615879554793294
+        ],
+        "pulse_time_minmax_s": [
+          10.252401158834372,
+          11.926041830834373
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -1.3856882560503436e-05,
+          -1.3815361795010972e-05
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004374713078414416,
+          0.004374898082050027,
+          0.004376841866642778,
+          0.0043792881685948085,
+          0.004379591070934552
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.02625239665052348,
+          0.026253192972653317,
+          0.026261051199856666,
+          0.026270160599950642,
+          0.02627125007517961
+        ],
+        "first_lowpass_zero_hz": 1.7990176451294089,
+        "first_difference_zero_hz": 38.07920682190582,
+        "pair_center_sample_nyquist_nominal_hz": 114.23762046571746,
+        "linear_exact_nominal_harmonic": {
+          "hz": 40.97865885824578,
+          "uniform_bin_exact_gain": 0.004480699824500556,
+          "pvp_weighted_gain_quantiles": [
+            0.00128877073337027,
+            0.0028046311081483485,
+            0.004675939186120794,
+            0.006534790105200926,
+            0.00878158755543985
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.0012684872144985994,
+          0.0028060954805315197,
+          0.004685490588566683,
+          0.00654054402054229,
+          0.00876717216716288
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.00479042559134823,
+          "10": 0.047904255913482297
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.0723911216204731,
+            "pvp_weighted_gain_quantiles": [
+              0.06906598998477005,
+              0.07062624973647988,
+              0.07234057795433868,
+              0.07439061658405557,
+              0.07574981977572258
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09293444326946096,
+            "pvp_weighted_gain_quantiles": [
+              0.0886372667930192,
+              0.09069192503243625,
+              0.09285352593418984,
+              0.09549356898414775,
+              0.09731893227929543
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.03234291159756794,
+            "pvp_weighted_gain_quantiles": [
+              0.031031979789167823,
+              0.03160138394653763,
+              0.03236524149257279,
+              0.03334479656894969,
+              0.03389853314097085
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.05873831683975135,
+            "pvp_weighted_gain_quantiles": [
+              0.05580828579471478,
+              0.057349668777697184,
+              0.05864203288828005,
+              0.06028485588092319,
+              0.06185646828344913
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.0829683389746831,
+            "pvp_weighted_gain_quantiles": [
+              0.07894096235944706,
+              0.08096524755952185,
+              0.08291686870977265,
+              0.08500956385388495,
+              0.08646137501430698
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.06344320913841942,
+            "pvp_weighted_gain_quantiles": [
+              0.06067537572588315,
+              0.0616698383147698,
+              0.06325857182056238,
+              0.06560407815077135,
+              0.06680641898091784
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.020804261747501246,
+            "pvp_weighted_gain_quantiles": [
+              0.01752583174625234,
+              0.018982135712421487,
+              0.020739082206605287,
+              0.023041480391014998,
+              0.024012884046274528
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.013161666004734379,
+            "pvp_weighted_gain_quantiles": [
+              0.010283802945208689,
+              0.011094357637332018,
+              0.013084325447734078,
+              0.015144377123957704,
+              0.01701966521509028
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.020676936104273007,
+            "pvp_weighted_gain_quantiles": [
+              0.018165950075476722,
+              0.019008035079217625,
+              0.020657674672370164,
+              0.022484255550335536,
+              0.02401473593512734
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0031926927559295386,
+            "pvp_weighted_gain_quantiles": [
+              0.0005526312460546392,
+              0.001467997257105169,
+              0.003413715072071896,
+              0.005205067659990631,
+              0.006693778192360827
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.012509125131133557,
+            "pvp_weighted_gain_quantiles": [
+              0.009401782745867062,
+              0.010638947264636888,
+              0.012577683642960894,
+              0.014558097384980843,
+              0.017437348478767503
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.018610373333089188,
+            "pvp_weighted_gain_quantiles": [
+              0.015641856615688364,
+              0.016734449637697237,
+              0.018605091338884234,
+              0.020540097157828646,
+              0.022396076390408536
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.005480486793510081,
+            "pvp_weighted_gain_quantiles": [
+              0.00240105276963371,
+              0.0035343994617089733,
+              0.005666944499432027,
+              0.007349061880247755,
+              0.009031118283763125
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.014275245055489648,
+            "pvp_weighted_gain_quantiles": [
+              0.011519155557415449,
+              0.012856570016288343,
+              0.014288192659727271,
+              0.015785587414261816,
+              0.018085487223762808
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.5700434562098023,
+        "first_sideband_azimuth_offset_m": 71.88690337875528,
+        "first_sideband_vs_core_and_support_half_width": [
+          22.882977916340167,
+          4.290558359313781
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.416259383631706,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.8564451472451298,
+          2.856529144936813,
+          2.857356752065862,
+          2.858313144602623,
+          2.8584273494376244
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.04325700502908504,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9597977855159966,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.1641920935021532e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9596932224358289,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9597239011132226,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0009597749825849582,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0009032483528491883,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              3.5971054192757377
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 3.5971054192757346,
+            "toy_single_point_cut_unchanged_fraction": 0.15352697095435686
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.044793140335336865,
+            "idealized_24x32_isolated_point_power_vs_static": 0.044758149386861464,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.007240961261978059,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.007081171065171142,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              50.27752845983348
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 50.277528459833505,
+            "toy_single_point_cut_unchanged_fraction": 0.012448132780082987
+          }
+        }
+      }
+    ]
+  },
+  {
+    "block": "20241004_100000_image",
+    "frequency_Hz": 9600000000.0,
+    "native_frequency_step_Hz": 20576.131687242796,
+    "num_frequency_samples": 29160,
+    "SC0_Hz": 9300000000.0,
+    "transmit_pulse_width_s": 1.9541333333333332e-05,
+    "one_way_time_s_quantiles": [
+      0.0025184747864237522,
+      0.002518560996728514,
+      0.002519398466973133,
+      0.0025203469072368366,
+      0.002520459148983356
+    ],
+    "pvp_block_sha256": "1dd20971ac482c105e39a2967d59de338e83688adf3f1bbd8cfb408aac794d90",
+    "pvp_xml_sha256": "fc8b0a6d0234fbdf2cb3e9c4092b87f6104de4bac726927b09cf1779488b04d6",
+    "baseline_mapping_metadata_sha256": "ccec38e893f463bff3ff921941c0d8dc267713941db7590c06c3bc1ee939690b",
+    "baseline_image_metadata_sha256": "1b63112ce0e99fd0a5fd2afde17448bd2145961be2a8037518128ab92c1f1125",
+    "input_baseline_mapping": "20241004_100000_image_score.json",
+    "input_baseline_image_metadata": "20241004_100000_image.json",
+    "SLC_geometry_spacing_m_az_rg": [
+      0.25355700300509026,
+      0.39959597084194715
+    ],
+    "native_mask_width_and_separation_bins": [
+      131,
+      6
+    ],
+    "pair_step_bins": 1,
+    "azimuth_fft_rows": 1581,
+    "pairs": 248,
+    "common_support_bins": [
+      -196,
+      187
+    ],
+    "active_bank_bins": [
+      -196,
+      187
+    ],
+    "models": [
+      {
+        "id": "kh_disc",
+        "port_target_height_m": 4.122,
+        "modeled_surface_height_m": 32.169811320754725,
+        "rc": [
+          545,
+          999
+        ],
+        "depth_m": 28.047811320754725,
+        "physical_surface_and_range_spot_distance_m": 51.4435938436079,
+        "phase_fit_nominal_hz": 11.922057694299271,
+        "phase_local_frequency_hz_quantiles": [
+          11.920074091844349,
+          11.92039002460326,
+          11.922274194545839,
+          11.922571722604168,
+          11.927823030687643
+        ],
+        "phase_aperture_cycles": 11.975626382346197,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.02522359136492014,
+          "carrier_absolute_phase_error_max_rad": 0.00445229645316123
+        },
+        "sampled_center_time_minmax_s": [
+          10.11944139802212,
+          11.123944773763036
+        ],
+        "pulse_time_minmax_s": [
+          9.828014886834373,
+          11.43097620950104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -2.7900851087281353e-06,
+          -2.7755001461571283e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004063974211884869,
+          0.004064225780790487,
+          0.004066771568160377,
+          0.0040698257526262435,
+          0.004070196579364804
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.02438938974852789,
+          0.024390443549559392,
+          0.02440062940896226,
+          0.02441208033073252,
+          0.02441343045484956
+        ],
+        "first_lowpass_zero_hz": 1.877063331027622,
+        "first_difference_zero_hz": 40.982549394103074,
+        "pair_center_sample_nyquist_nominal_hz": 122.94764818230924,
+        "linear_exact_nominal_harmonic": {
+          "hz": 11.922057694299271,
+          "uniform_bin_exact_gain": 0.07115964563372061,
+          "pvp_weighted_gain_quantiles": [
+            0.06765165496511767,
+            0.06903875313929375,
+            0.07124474204134541,
+            0.07340297723745624,
+            0.07430554750421946
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.06758044454843308,
+          0.06901799674168478,
+          0.07129461751231143,
+          0.07338537635892721,
+          0.07432986407160952
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.07126087935456517,
+          "10": 0.7126087935456517
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.06800167069786814,
+            "pvp_weighted_gain_quantiles": [
+              0.06436546386994088,
+              0.06593413102368594,
+              0.06809523683671159,
+              0.0700088299795118,
+              0.07092941888021836
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103198611020508,
+            "pvp_weighted_gain_quantiles": [
+              0.08611274332000822,
+              0.08825312162226749,
+              0.09114389781615168,
+              0.09377997109765666,
+              0.0950451626677203
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.01864396280474064,
+            "pvp_weighted_gain_quantiles": [
+              0.017836040159450894,
+              0.018104242768405603,
+              0.018744770455707924,
+              0.01937848754357903,
+              0.01965084703733554
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07786361177916173,
+            "pvp_weighted_gain_quantiles": [
+              0.07340967918509252,
+              0.0753544626835035,
+              0.07794852634196148,
+              0.0802587546689303,
+              0.08164735563694475
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07120429461462738,
+            "pvp_weighted_gain_quantiles": [
+              0.06773268878444527,
+              0.06904333688088161,
+              0.07130702769690456,
+              0.07343232440230851,
+              0.0743373673645916
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.002020848841222232,
+            "pvp_weighted_gain_quantiles": [
+              0.0004592750325573012,
+              0.0008698058062895832,
+              0.0025068511865254757,
+              0.0042918355087945515,
+              0.00537960397832767
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.05335027702260381,
+            "pvp_weighted_gain_quantiles": [
+              0.04951463980633317,
+              0.05155452658612997,
+              0.05338813317893952,
+              0.0553456108720433,
+              0.056628746970625685
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.03852261668480958,
+            "pvp_weighted_gain_quantiles": [
+              0.03586694321870636,
+              0.036798112654395136,
+              0.03858458468014546,
+              0.040537848206888306,
+              0.041637970853261846
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.00168168332781711,
+            "pvp_weighted_gain_quantiles": [
+              9.709967591264442e-05,
+              0.0005156414777265109,
+              0.002052636362416551,
+              0.0040484337068980945,
+              0.005296788020437226
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0019422460735310156,
+            "pvp_weighted_gain_quantiles": [
+              0.00026798805230970717,
+              0.0007717192250274044,
+              0.002327642935064162,
+              0.0041210904594175994,
+              0.006155150516137276
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.01482741755085321,
+            "pvp_weighted_gain_quantiles": [
+              0.01173536328344254,
+              0.013108943017720242,
+              0.01492698347553249,
+              0.016543356627254254,
+              0.018986219756988183
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.0024117664684711183,
+            "pvp_weighted_gain_quantiles": [
+              0.00038164144035191444,
+              0.0008683622917569505,
+              0.0025822405514916305,
+              0.004635956952057881,
+              0.006344384125406692
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.0024974908507887526,
+            "pvp_weighted_gain_quantiles": [
+              0.0001785826929043616,
+              0.0010586830170789285,
+              0.002775322387838475,
+              0.004626716255255528,
+              0.005374135137868594
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011903008850154937,
+            "pvp_weighted_gain_quantiles": [
+              0.008845738421848244,
+              0.009843406557652753,
+              0.011940679028177593,
+              0.013966592092052036,
+              0.015072843437639585
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.6133985451338213,
+        "first_sideband_azimuth_offset_m": 19.436071032249206,
+        "first_sideband_vs_core_and_support_half_width": [
+          6.387804583682713,
+          1.1977133594405087
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.557846052049054,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.514464903270932,
+          2.5146155572884696,
+          2.5160747982336615,
+          2.5177197121546686,
+          2.517913917511272
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.0031744551078307644,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687203642913937,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 5.898388978676247e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9686465502550463,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9686676957677002,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.012652353992118207,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.012568050033147373,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              10.609494182442045
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 10.609494182442038,
+            "toy_single_point_cut_unchanged_fraction": 0.04435483870967742
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.003651697344469212,
+            "idealized_24x32_isolated_point_power_vs_static": 0.004208267503788131,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.055791497321752016,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.05562194816340226,
+            "toy_single_point_cut_rms_shift_mm": [
+              47.352272114279984,
+              1914.7508680302237
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 1915.3362953530852,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_ing_basso",
+        "port_target_height_m": -5.658,
+        "modeled_surface_height_m": 20.588679245283032,
+        "rc": [
+          515,
+          1048
+        ],
+        "depth_m": 26.246679245283033,
+        "physical_surface_and_range_spot_distance_m": 32.8338887007999,
+        "phase_fit_nominal_hz": 11.22710573003917,
+        "phase_local_frequency_hz_quantiles": [
+          11.22523673884076,
+          11.225533863474253,
+          11.227310449351515,
+          11.227591000724853,
+          11.232535944988088
+        ],
+        "phase_aperture_cycles": 11.277739498239818,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.023823347873985767,
+          "carrier_absolute_phase_error_max_rad": 0.005719061516153636
+        },
+        "sampled_center_time_minmax_s": [
+          10.118376895969078,
+          11.122896987813482
+        ],
+        "pulse_time_minmax_s": [
+          9.828014886834373,
+          11.43097620950104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          2.1597566295383785e-06,
+          2.2555952572389515e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004064042133860468,
+          0.004064293720274037,
+          0.00406683958713927,
+          0.004069893839653993,
+          0.004070264676045099
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.02438979752832182,
+          0.024390851650714397,
+          0.024401037522835622,
+          0.02441248867040393,
+          0.024413839535949222
+        ],
+        "first_lowpass_zero_hz": 1.877031936641795,
+        "first_difference_zero_hz": 40.98186395001252,
+        "pair_center_sample_nyquist_nominal_hz": 122.94559185003756,
+        "linear_exact_nominal_harmonic": {
+          "hz": 11.22710573003917,
+          "uniform_bin_exact_gain": 0.004752879343329554,
+          "pvp_weighted_gain_quantiles": [
+            0.001981312395383569,
+            0.0035149268450160713,
+            0.004965430119764283,
+            0.007019707807595696,
+            0.008104965452287154
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.0020579584046396637,
+          0.0035776273218129286,
+          0.004939216292340505,
+          0.006752094519021512,
+          0.008144345559695579
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.005094967847785929,
+          "10": 0.05094967847785929
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.06800252873309241,
+            "pvp_weighted_gain_quantiles": [
+              0.06485710063539629,
+              0.0659941995454779,
+              0.06781086765642125,
+              0.07040438808396202,
+              0.07184653404247168
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103172008428723,
+            "pvp_weighted_gain_quantiles": [
+              0.08683640174572327,
+              0.08831294031164222,
+              0.09079376890466583,
+              0.09427153140223928,
+              0.09619870290570827
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.018648961629377778,
+            "pvp_weighted_gain_quantiles": [
+              0.01785600934875631,
+              0.01811428554240883,
+              0.018642780371401282,
+              0.019576217368935337,
+              0.02056944762987652
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07785738940324113,
+            "pvp_weighted_gain_quantiles": [
+              0.07427716330283488,
+              0.0754853119061764,
+              0.07773719003897539,
+              0.08074735852455354,
+              0.08230930066520424
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07121605803089517,
+            "pvp_weighted_gain_quantiles": [
+              0.06793161123285633,
+              0.06912857909480812,
+              0.07093922083832122,
+              0.07399286181877444,
+              0.07623879420219479
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.0019901260190582277,
+            "pvp_weighted_gain_quantiles": [
+              0.0002555366766482475,
+              0.0009235157943112792,
+              0.00249389153639144,
+              0.0048747285076488145,
+              0.006169661284718788
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.05333363994351686,
+            "pvp_weighted_gain_quantiles": [
+              0.05026630910557461,
+              0.051255988259185224,
+              0.05311227726172494,
+              0.05593241171591247,
+              0.05780320898465655
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.03853880634513366,
+            "pvp_weighted_gain_quantiles": [
+              0.0357025857729404,
+              0.036791049852941,
+              0.038294700690143,
+              0.040706016151522674,
+              0.04367362964905259
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.0016560657730201602,
+            "pvp_weighted_gain_quantiles": [
+              0.0001379064120413586,
+              0.0004644669632447135,
+              0.002110485083762143,
+              0.004846944339008315,
+              0.0066701436667260935
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0019423734069801367,
+            "pvp_weighted_gain_quantiles": [
+              0.00017797433988963482,
+              0.0007830130826427044,
+              0.0023136040225074043,
+              0.004141169058813482,
+              0.005514585117679089
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.014818782003240358,
+            "pvp_weighted_gain_quantiles": [
+              0.010464928592534941,
+              0.01316744661869883,
+              0.014705806247180596,
+              0.017290364767001413,
+              0.018578816584122776
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.0023752452783674383,
+            "pvp_weighted_gain_quantiles": [
+              0.00014593778458017696,
+              0.0008379831302679748,
+              0.002697771405948964,
+              0.004559635910818467,
+              0.0063958316540261165
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.002493562673023758,
+            "pvp_weighted_gain_quantiles": [
+              0.00030471325995367997,
+              0.0009954307471809645,
+              0.0027733254378373966,
+              0.00461536496585902,
+              0.005912249975088718
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011931687771143496,
+            "pvp_weighted_gain_quantiles": [
+              0.008507032651930485,
+              0.010199042210139292,
+              0.011997599897475064,
+              0.014048243406496273,
+              0.015740069798974455
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.6133882858792329,
+        "first_sideband_azimuth_offset_m": 18.303423766800826,
+        "first_sideband_vs_core_and_support_half_width": [
+          6.015551910705649,
+          1.1279159832573094
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.55759586197102,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.514530798319519,
+          2.514681449759338,
+          2.5161406617582553,
+          2.5177855364174673,
+          2.517979736776819
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.003178115637580082,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687187460925012,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 6.186282550784951e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9688373834360777,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9688644680874782,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0008279257266001695,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0008418310709991922,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              27.79910138640222
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 27.79910138640222,
+            "toy_single_point_cut_unchanged_fraction": 0.016129032258064516
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.0031488444280335886,
+            "idealized_24x32_isolated_point_power_vs_static": 0.004017936500484949,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.005247507819146479,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0052802843393938625,
+            "toy_single_point_cut_rms_shift_mm": [
+              7.3322708279864415,
+              2524.593169612935
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 2524.603817285354,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_orizz",
+        "port_target_height_m": -4.11,
+        "modeled_surface_height_m": 92.6490566037736,
+        "rc": [
+          702,
+          745
+        ],
+        "depth_m": 96.7590566037736,
+        "physical_surface_and_range_spot_distance_m": 148.03909169284353,
+        "phase_fit_nominal_hz": 38.43063982190016,
+        "phase_local_frequency_hz_quantiles": [
+          38.42427368674887,
+          38.425291099515434,
+          38.43134028599226,
+          38.43228388962907,
+          38.44920739263932
+        ],
+        "phase_aperture_cycles": 38.59996327053372,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.007259775884449482,
+          "carrier_absolute_phase_error_max_rad": 0.00181735678877638
+        },
+        "sampled_center_time_minmax_s": [
+          10.125000464124122,
+          11.129416544918426
+        ],
+        "pulse_time_minmax_s": [
+          9.828014886834373,
+          11.43097620950104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -1.7194789972307944e-05,
+          -1.7037835334576812e-05
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004063621883199531,
+          0.004063873417123887,
+          0.004066418771207836,
+          0.004069472489496384,
+          0.0040698432103418725
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.024387274811694226,
+          0.02438832847820933,
+          0.024398512627247015,
+          0.024409961758468768,
+          0.02441131170117572
+        ],
+        "first_lowpass_zero_hz": 1.877226182484929,
+        "first_difference_zero_hz": 40.98610498425428,
+        "pair_center_sample_nyquist_nominal_hz": 122.95831495276285,
+        "linear_exact_nominal_harmonic": {
+          "hz": 38.43063982190016,
+          "uniform_bin_exact_gain": 0.006278160149868252,
+          "pvp_weighted_gain_quantiles": [
+            0.0033526844305683504,
+            0.004491133270129682,
+            0.006319895742710437,
+            0.008083734972482208,
+            0.00962261416096036
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.003334902279228957,
+          0.004492730811042062,
+          0.006318202483007344,
+          0.00808022989349449,
+          0.009625936127510408
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.006446835340902655,
+          "10": 0.06446835340902654
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.06799722007569993,
+            "pvp_weighted_gain_quantiles": [
+              0.06523184081044194,
+              0.06628243150771199,
+              0.06775289312273862,
+              0.07021131155644621,
+              0.07152452352181064
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103336477319957,
+            "pvp_weighted_gain_quantiles": [
+              0.08728842488952462,
+              0.08872930709811894,
+              0.09072945016692399,
+              0.09404286177481118,
+              0.09573022302283712
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.018618034228402674,
+            "pvp_weighted_gain_quantiles": [
+              0.017939151160055775,
+              0.018121907817320287,
+              0.018632421282347697,
+              0.01939560587458291,
+              0.01983503841891181
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07789586130889456,
+            "pvp_weighted_gain_quantiles": [
+              0.07444638150554853,
+              0.07587242609072523,
+              0.0775971964923215,
+              0.0805225492113784,
+              0.0819138719733922
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07114318996061254,
+            "pvp_weighted_gain_quantiles": [
+              0.06856355446172109,
+              0.0693720584012244,
+              0.07092779873658335,
+              0.07367455664354895,
+              0.07490992512345415
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.0021802021721669335,
+            "pvp_weighted_gain_quantiles": [
+              0.0002913601281414506,
+              0.0010512057427533908,
+              0.002446453059794948,
+              0.004318135579249425,
+              0.005849374110709035
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.05343630853458901,
+            "pvp_weighted_gain_quantiles": [
+              0.050185109453507404,
+              0.051656279524878,
+              0.053312261564284646,
+              0.055381413535497054,
+              0.057092212555261514
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.0384383271167517,
+            "pvp_weighted_gain_quantiles": [
+              0.035600745862579136,
+              0.036823241956069494,
+              0.03831161815339951,
+              0.04045794744414456,
+              0.04112420195348698
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.0018145767335698178,
+            "pvp_weighted_gain_quantiles": [
+              0.0001029922597140169,
+              0.0004970400853908168,
+              0.0020223931758632345,
+              0.004257577038510497,
+              0.006470255364958626
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0019415140823140335,
+            "pvp_weighted_gain_quantiles": [
+              0.00015606504311606355,
+              0.0007875682648093071,
+              0.002244461512363582,
+              0.003909851262648036,
+              0.004862097194467818
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.014871720837276713,
+            "pvp_weighted_gain_quantiles": [
+              0.011704246908050924,
+              0.012888036796860522,
+              0.014849712022732879,
+              0.017124185823727097,
+              0.01853251241341969
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.002601086161278551,
+            "pvp_weighted_gain_quantiles": [
+              0.00019164350517730802,
+              0.000928449284363739,
+              0.0027154967589172077,
+              0.004526573856417957,
+              0.005980416062585928
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.00251771233332249,
+            "pvp_weighted_gain_quantiles": [
+              0.00027220884029247706,
+              0.0012631502573483577,
+              0.002786420903079058,
+              0.004604110493821138,
+              0.005662954238537509
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011752780651756648,
+            "pvp_weighted_gain_quantiles": [
+              0.00862138167854254,
+              0.009825573832048644,
+              0.01183606316541096,
+              0.013785369598439226,
+              0.015145686613031043
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.613451762755909,
+        "first_sideband_azimuth_offset_m": 62.6465553693284,
+        "first_sideband_vs_core_and_support_half_width": [
+          20.589241152501558,
+          3.8604827160940425
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.559143806912637,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.5141231568003355,
+          2.5142738241084706,
+          2.5157332144712976,
+          2.517378331316617,
+          2.517572562513848
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.0031555026020108306,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687287560052081,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 6.461361393121678e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9686664765244059,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9686548958366008,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0011282160012067535,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0011080954346623562,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              2.1481260936795405
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 2.14812609367954,
+            "toy_single_point_cut_unchanged_fraction": 0.3185483870967742
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.0032987235555259065,
+            "idealized_24x32_isolated_point_power_vs_static": 0.0035958504084357174,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.005329783132969228,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.005174345870055094,
+            "toy_single_point_cut_rms_shift_mm": [
+              6.587569473877447,
+              241.14128459537778
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 241.23124840675624,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_camera",
+        "port_target_height_m": -2.135,
+        "modeled_surface_height_m": 126.10566037735852,
+        "rc": [
+          804,
+          585
+        ],
+        "depth_m": 128.24066037735852,
+        "physical_surface_and_range_spot_distance_m": 201.85890761159126,
+        "phase_fit_nominal_hz": 50.5786007062405,
+        "phase_local_frequency_hz_quantiles": [
+          50.57024487420515,
+          50.571581304399686,
+          50.579518750341286,
+          50.5807509141809,
+          50.60302232344144
+        ],
+        "phase_aperture_cycles": 50.79868516253258,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.023330911062657833,
+          "carrier_absolute_phase_error_max_rad": 0.0053131234300600955
+        },
+        "sampled_center_time_minmax_s": [
+          10.128592457277882,
+          11.13295392311497
+        ],
+        "pulse_time_minmax_s": [
+          9.828014886834373,
+          11.43097620950104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -7.906335229179717e-06,
+          -7.736285869697213e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004063399717932015,
+          0.0040636512065599815,
+          0.0040661963394548195,
+          0.004069249707262479,
+          0.00406962044477055
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.02438594168100039,
+          0.02438699497249388,
+          0.024397178036728917,
+          0.024408625738975332,
+          0.02440997608949047
+        ],
+        "first_lowpass_zero_hz": 1.8773288717492242,
+        "first_difference_zero_hz": 40.988347033191395,
+        "pair_center_sample_nyquist_nominal_hz": 122.9650410995742,
+        "linear_exact_nominal_harmonic": {
+          "hz": 50.5786007062405,
+          "uniform_bin_exact_gain": 0.003092471792396837,
+          "pvp_weighted_gain_quantiles": [
+            0.0003820126698571671,
+            0.0016233538612539658,
+            0.003324910231551185,
+            0.004985531224361515,
+            0.00615826636764086
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.0004548104408187224,
+          0.0016757579079244838,
+          0.0032972813209495035,
+          0.004968564007003681,
+          0.006319246701458021
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.003441425465787291,
+          "10": 0.03441425465787291
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.06799441385875545,
+            "pvp_weighted_gain_quantiles": [
+              0.065197595140101,
+              0.06600828050576105,
+              0.0678535206774722,
+              0.06991880980046442,
+              0.07230550639454962
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103423300710498,
+            "pvp_weighted_gain_quantiles": [
+              0.08731544769650727,
+              0.08835423595819906,
+              0.09084989343642022,
+              0.09362980678946092,
+              0.09687852118962569
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.01860168593003297,
+            "pvp_weighted_gain_quantiles": [
+              0.017799528778474162,
+              0.018114258935092956,
+              0.018655362698147892,
+              0.019264628252548103,
+              0.020020671536527618
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07791617304538477,
+            "pvp_weighted_gain_quantiles": [
+              0.07478743742092556,
+              0.07551369141624165,
+              0.0778150067165759,
+              0.08025941596250026,
+              0.0831487910935264
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07110458639248472,
+            "pvp_weighted_gain_quantiles": [
+              0.06808044417695339,
+              0.06906288704138785,
+              0.07091807624496224,
+              0.07323385462761932,
+              0.07552510596016643
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.0022806728556170144,
+            "pvp_weighted_gain_quantiles": [
+              0.000505849044342072,
+              0.0010853606877847626,
+              0.002666534854391468,
+              0.0043596185949151605,
+              0.0049614874488450224
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.05349032480151365,
+            "pvp_weighted_gain_quantiles": [
+              0.049895910855614956,
+              0.051507053983221,
+              0.053379806775643523,
+              0.055540756328685124,
+              0.057219284494556114
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.038384910423498925,
+            "pvp_weighted_gain_quantiles": [
+              0.03527731719624694,
+              0.03661141659200935,
+              0.0383727705138074,
+              0.040231507684967256,
+              0.04112992311604476
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.001898381433043463,
+            "pvp_weighted_gain_quantiles": [
+              0.00015202249406655322,
+              0.0006961359972036931,
+              0.002241541150724595,
+              0.004199700408448374,
+              0.005541201958525204
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0019409907730444692,
+            "pvp_weighted_gain_quantiles": [
+              5.3116427748625634e-05,
+              0.0007515688312148356,
+              0.002378214854354176,
+              0.0040782811435325465,
+              0.005550967560036355
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.014899232862272418,
+            "pvp_weighted_gain_quantiles": [
+              0.011387059299707106,
+              0.012929064870727104,
+              0.01494180810948128,
+              0.016994510482413627,
+              0.019307586814014517
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.0027203524637983032,
+            "pvp_weighted_gain_quantiles": [
+              0.0003430973872804811,
+              0.0012375216689483517,
+              0.0029630507460886536,
+              0.004659161715813772,
+              0.0068457695699323555
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.0025303281608108326,
+            "pvp_weighted_gain_quantiles": [
+              0.0004294343269038763,
+              0.0013105311717038362,
+              0.0027828946159984963,
+              0.004559888684123033,
+              0.009444410961624879
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011656800964431484,
+            "pvp_weighted_gain_quantiles": [
+              0.008108453300449143,
+              0.009481435765594329,
+              0.011697034450429796,
+              0.013674061629360563,
+              0.015414684354698562
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.6134853201986858,
+        "first_sideband_azimuth_offset_m": 82.44467967034632,
+        "first_sideband_vs_core_and_support_half_width": [
+          27.096037147871375,
+          5.080506965225883
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.559962561890124,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.5139075979222776,
+          2.514058273452024,
+          2.5155177566096123,
+          2.51716300000648,
+          2.517357247343008
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.0031435755801017054,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687340486166076,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 6.537829870141676e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9686599924655634,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9686800689585927,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0005976888743156264,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0005493499786692656,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              5.898288719950596
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 5.898288719950594,
+            "toy_single_point_cut_unchanged_fraction": 0.0846774193548387
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.0033968855238215995,
+            "idealized_24x32_isolated_point_power_vs_static": 0.00354029167613084,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0052823936573913035,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.005105823127116405,
+            "toy_single_point_cut_rms_shift_mm": [
+              5.775108394283512,
+              396.15404152021955
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 396.1961338652481,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "block": "20240916_216384_image",
+    "frequency_Hz": 9649999872.0,
+    "native_frequency_step_Hz": 18518.518518518515,
+    "num_frequency_samples": 27000,
+    "SC0_Hz": 9399999872.0,
+    "transmit_pulse_width_s": 2.0416e-05,
+    "one_way_time_s_quantiles": [
+      0.002734155649831038,
+      0.0027342573134029992,
+      0.0027352335484298607,
+      0.002736320221545885,
+      0.002736447775760098
+    ],
+    "pvp_block_sha256": "d134f3cf6445d55ce3b3324f4352a995e166b7e970e4bfa5ce2130f76dd86e6a",
+    "pvp_xml_sha256": "3124c12e7ae5fccbe7a19f551bab0f61bc136775301857c9d167c74666fdf9e5",
+    "baseline_mapping_metadata_sha256": "10af386aa2ba205cc228381858ec5b24871e7d845f5827d5e7a577c332e44939",
+    "baseline_image_metadata_sha256": "7dcc0c70510a9b5a21fa89c84b7fe8af6db33ef811579dad7d9f0b418e92d3d2",
+    "input_baseline_mapping": "20240916_216384_image_score.json",
+    "input_baseline_image_metadata": "20240916_216384_image.json",
+    "SLC_geometry_spacing_m_az_rg": [
+      0.2620138929093186,
+      0.42393654964168853
+    ],
+    "native_mask_width_and_separation_bins": [
+      127,
+      6
+    ],
+    "pair_step_bins": 1,
+    "azimuth_fft_rows": 1531,
+    "pairs": 240,
+    "common_support_bins": [
+      -184,
+      187
+    ],
+    "active_bank_bins": [
+      -184,
+      187
+    ],
+    "models": [
+      {
+        "id": "kh_disc",
+        "port_target_height_m": 4.122,
+        "modeled_surface_height_m": 31.93756097560977,
+        "rc": [
+          1000,
+          658
+        ],
+        "depth_m": 27.81556097560977,
+        "physical_surface_and_range_spot_distance_m": 45.2050520211459,
+        "phase_fit_nominal_hz": 9.282879022144433,
+        "phase_local_frequency_hz_quantiles": [
+          9.24466181503171,
+          9.25769462127626,
+          9.282997389296007,
+          9.307397229511448,
+          9.310052065249517
+        ],
+        "phase_aperture_cycles": 9.729145239924035,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.07006409578025341,
+          "carrier_absolute_phase_error_max_rad": 0.015127639658341262
+        },
+        "sampled_center_time_minmax_s": [
+          22.459675687354807,
+          23.507762941114994
+        ],
+        "pulse_time_minmax_s": [
+          22.136926556167705,
+          23.812141793501038
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -2.3838918430385547e-06,
+          -2.33426857221275e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004382039887456557,
+          0.004382333868099053,
+          0.004385258911636214,
+          0.004388686607383008,
+          0.004389098499089528
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.0262987029432864,
+          0.02629991941864205,
+          0.026311553469817284,
+          0.026324436214957815,
+          0.02632594418813028
+        ],
+        "first_lowpass_zero_hz": 1.7955646192606602,
+        "first_difference_zero_hz": 38.00611777435064,
+        "pair_center_sample_nyquist_nominal_hz": 114.01835332305193,
+        "linear_exact_nominal_harmonic": {
+          "hz": 9.282879022144433,
+          "uniform_bin_exact_gain": 0.043609777151735515,
+          "pvp_weighted_gain_quantiles": [
+            0.041312680878494594,
+            0.042055516213083455,
+            0.04359168237588398,
+            0.04508202384934159,
+            0.04654064177311015
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.0391066484249749,
+          0.04030899019385727,
+          0.04394156761522992,
+          0.04569631197599295,
+          0.04676690051822637
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.04346682131232556,
+          "10": 0.43466821312325554
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.07249283964518587,
+            "pvp_weighted_gain_quantiles": [
+              0.06980812385715672,
+              0.07061930504559512,
+              0.0723218652156854,
+              0.0743420825957229,
+              0.07518209296966716
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.092878186867269,
+            "pvp_weighted_gain_quantiles": [
+              0.08946401505211096,
+              0.09048475909307975,
+              0.09264509720317943,
+              0.09524340730186233,
+              0.0962721028510344
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.03293493401411296,
+            "pvp_weighted_gain_quantiles": [
+              0.031688473381180096,
+              0.03199160976087742,
+              0.032902510092973285,
+              0.03377384420287148,
+              0.03443682309658784
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.05753705681764956,
+            "pvp_weighted_gain_quantiles": [
+              0.05555004554666847,
+              0.05611244493345821,
+              0.057399157846151405,
+              0.05898942269144678,
+              0.05967320582408823
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.08236620197875119,
+            "pvp_weighted_gain_quantiles": [
+              0.07955721370205589,
+              0.08033360518374685,
+              0.08210886895591904,
+              0.08444958622638114,
+              0.0851836104150585
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.0650768195635605,
+            "pvp_weighted_gain_quantiles": [
+              0.06237766104502561,
+              0.06312211390793447,
+              0.06500049767105519,
+              0.06702068937716402,
+              0.06813131480677027
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.024325498391093475,
+            "pvp_weighted_gain_quantiles": [
+              0.0215009904751011,
+              0.0225350473647355,
+              0.024246749929609554,
+              0.026322734734628022,
+              0.027505676354230537
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.009803210009652332,
+            "pvp_weighted_gain_quantiles": [
+              0.006799558820769025,
+              0.00807751029763675,
+              0.00990000640862932,
+              0.011423309762690789,
+              0.012468707215439554
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.019139154989341947,
+            "pvp_weighted_gain_quantiles": [
+              0.01704070216214091,
+              0.017767339500662793,
+              0.019136002696776712,
+              0.020569044193848158,
+              0.021681792716146574
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0037735545960987677,
+            "pvp_weighted_gain_quantiles": [
+              0.0014274065717553126,
+              0.002369690553282892,
+              0.00391115740204175,
+              0.005528395961430582,
+              0.00593237237433405
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.009620739190556529,
+            "pvp_weighted_gain_quantiles": [
+              0.007138496637821192,
+              0.007793286770865687,
+              0.009671751070343237,
+              0.011274844163919419,
+              0.012450467943061101
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.020032429486340365,
+            "pvp_weighted_gain_quantiles": [
+              0.01722981430384006,
+              0.018226485094480015,
+              0.020102494269436975,
+              0.021700316875504642,
+              0.02263866178156422
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.005630869191147181,
+            "pvp_weighted_gain_quantiles": [
+              0.003081868104426139,
+              0.0039480686229826315,
+              0.005711210982199089,
+              0.0074473145141813555,
+              0.009024363779362854
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.012088026208321551,
+            "pvp_weighted_gain_quantiles": [
+              0.009087837886418114,
+              0.010336488093305141,
+              0.01208942962145557,
+              0.013684856089045827,
+              0.015630687417003172
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.56846698841787,
+        "first_sideband_azimuth_offset_m": 16.3296712232668,
+        "first_sideband_vs_core_and_support_half_width": [
+          5.193640383577675,
+          0.9738075719208141
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.408441841373802,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.858755953258272,
+          2.858874603277911,
+          2.8600133093182736,
+          2.861279354470579,
+          2.861427872627653
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.043688889691786206,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9597241439377945,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9999999999999996,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.1688140601561393e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9593978752756207,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9595678658152744,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.008879339519541367,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.008764523403067742,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              27.09078789419869
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 27.090787894198705,
+            "toy_single_point_cut_unchanged_fraction": 0.029166666666666667
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.04674484544154936,
+            "idealized_24x32_isolated_point_power_vs_static": 0.04555502811025102,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.04619634626466224,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.04594196658303703,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              402.1091711755937
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 402.10917117559393,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_ing_basso",
+        "port_target_height_m": -5.658,
+        "modeled_surface_height_m": 19.960975609756087,
+        "rc": [
+          1023,
+          669
+        ],
+        "depth_m": 25.618975609756088,
+        "physical_surface_and_range_spot_distance_m": 28.268686730961843,
+        "phase_fit_nominal_hz": 8.618203717892307,
+        "phase_local_frequency_hz_quantiles": [
+          8.582721574699862,
+          8.59482270923639,
+          8.618313019720803,
+          8.64096814307455,
+          8.643431770726643
+        ],
+        "phase_aperture_cycles": 9.032556286876716,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.08021504618227482,
+          "carrier_absolute_phase_error_max_rad": 0.01782091536408496
+        },
+        "sampled_center_time_minmax_s": [
+          22.460500752591514,
+          23.508592651625673
+        ],
+        "pulse_time_minmax_s": [
+          22.136926556167705,
+          23.812141793501038
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          2.615348520862426e-06,
+          2.6646767281590655e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004382059338190913,
+          0.0043823533142131055,
+          0.004385278344710031,
+          0.004388706041476453,
+          0.004389117924365138
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.02629881963306957,
+          0.026300036071313572,
+          0.026311670068260185,
+          0.02632455278430399,
+          0.02632607802786424
+        ],
+        "first_lowpass_zero_hz": 1.7955566623336316,
+        "first_difference_zero_hz": 38.005949352728535,
+        "pair_center_sample_nyquist_nominal_hz": 114.0178480581856,
+        "linear_exact_nominal_harmonic": {
+          "hz": 8.618203717892307,
+          "uniform_bin_exact_gain": 0.051136452078753176,
+          "pvp_weighted_gain_quantiles": [
+            0.049025328815343355,
+            0.04964716932518118,
+            0.051129395500400375,
+            0.05279274710785498,
+            0.053630609631554985
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.04730431655625806,
+          0.04800441058660199,
+          0.05130906138667884,
+          0.054122931708172395,
+          0.05692156615850232
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.05128834267610116,
+          "10": 0.5128834267610116
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.07249307425254649,
+            "pvp_weighted_gain_quantiles": [
+              0.06992316036832706,
+              0.07082539960975606,
+              0.07241208152459971,
+              0.07473075936096771,
+              0.07608079333222903
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.0928780557712769,
+            "pvp_weighted_gain_quantiles": [
+              0.08956231842270283,
+              0.09068835623884414,
+              0.09274882166658299,
+              0.09575042481109142,
+              0.09743924065273256
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.03293629912804898,
+            "pvp_weighted_gain_quantiles": [
+              0.03159928443408626,
+              0.03205268732051787,
+              0.03291171430810157,
+              0.03407016286586275,
+              0.03489860156428612
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.05753426476052193,
+            "pvp_weighted_gain_quantiles": [
+              0.05534191214252615,
+              0.05595060851302922,
+              0.057609543121629206,
+              0.059357326698713415,
+              0.06028640354497993
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.08236470455575913,
+            "pvp_weighted_gain_quantiles": [
+              0.07938991632849494,
+              0.0804473787138231,
+              0.08233715539336098,
+              0.08513286819178255,
+              0.08634346865931673
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.06508039742166029,
+            "pvp_weighted_gain_quantiles": [
+              0.062205741190173844,
+              0.06316894065973773,
+              0.06491099163528823,
+              0.06758813571523367,
+              0.06881538943540899
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.024333489673970102,
+            "pvp_weighted_gain_quantiles": [
+              0.02120220153503576,
+              0.022081986447023985,
+              0.024421348150028256,
+              0.02682093125352927,
+              0.028488706638388813
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.009795397613820823,
+            "pvp_weighted_gain_quantiles": [
+              0.0061234953177575335,
+              0.007563758950421569,
+              0.009820236195926965,
+              0.012110021799416462,
+              0.013136867143469797
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.019135399618886204,
+            "pvp_weighted_gain_quantiles": [
+              0.01588233805038994,
+              0.017567218955457757,
+              0.019200575792070587,
+              0.020732318500707114,
+              0.02279373101523351
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0037748581070161068,
+            "pvp_weighted_gain_quantiles": [
+              0.0011696311246863612,
+              0.0020826760882362415,
+              0.003962687843795673,
+              0.00592786625503391,
+              0.00753588900013287
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.009613698631595505,
+            "pvp_weighted_gain_quantiles": [
+              0.006665659741790243,
+              0.007772023709913448,
+              0.009621173401869227,
+              0.011371581880872441,
+              0.012957934797724948
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.020034776892840268,
+            "pvp_weighted_gain_quantiles": [
+              0.017119856912122956,
+              0.018441536337313935,
+              0.020026217261561896,
+              0.02177986041260761,
+              0.02329515312516426
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.0056307355813845885,
+            "pvp_weighted_gain_quantiles": [
+              0.0023381695033822683,
+              0.0035707255475902933,
+              0.0057687556578732615,
+              0.007883562294489065,
+              0.008964783719987572
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.012081324518172856,
+            "pvp_weighted_gain_quantiles": [
+              0.008275979011413297,
+              0.010111275376492106,
+              0.012119366454340943,
+              0.014239831601466399,
+              0.014896049199086806
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.5684644692936367,
+        "first_sideband_azimuth_offset_m": 15.16049671248781,
+        "first_sideband_vs_core_and_support_half_width": [
+          4.8217852573103706,
+          0.9040847357456946
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.408403992974375,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.8587688267231135,
+          2.858887476849509,
+          2.8600261829773164,
+          2.8612922266468677,
+          2.8614407445423833
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.04369098534725076,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9597237869148673,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.645166723621711e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9597405583569333,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9597993619591743,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.010282749375038158,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.010276140437530772,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              30.206027824425238
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 30.20602782442525,
+            "toy_single_point_cut_unchanged_fraction": 0.020833333333333332
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.04393587380820881,
+            "idealized_24x32_isolated_point_power_vs_static": 0.04453734550556573,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.053378506608700686,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.053344745082599294,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              380.4918535186079
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 380.49185351860797,
+            "toy_single_point_cut_unchanged_fraction": 0.0125
+          }
+        }
+      },
+      {
+        "id": "kh_orizz",
+        "port_target_height_m": -4.11,
+        "modeled_surface_height_m": 91.82048780487804,
+        "rc": [
+          886,
+          603
+        ],
+        "depth_m": 95.93048780487804,
+        "physical_surface_and_range_spot_distance_m": 129.886966448373,
+        "phase_fit_nominal_hz": 29.89535842600666,
+        "phase_local_frequency_hz_quantiles": [
+          29.772304393491506,
+          29.814275030711123,
+          29.895738953665287,
+          29.974301141900618,
+          29.982851096587673
+        ],
+        "phase_aperture_cycles": 31.33185724462871,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.07227389141917229,
+          "carrier_absolute_phase_error_max_rad": 0.015084867545282498
+        },
+        "sampled_center_time_minmax_s": [
+          22.455550359060457,
+          23.503614390485016
+        ],
+        "pulse_time_minmax_s": [
+          22.136926556167705,
+          23.812141793501038
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          8.821643415757308e-06,
+          8.868008620765977e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004381942730297794,
+          0.004382236721916399,
+          0.0043851618147030536,
+          0.00438858951934229,
+          0.004389001437736795
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.026298120076774012,
+          0.026299336578583167,
+          0.02631097088821832,
+          0.026323853765737225,
+          0.026325361750693332
+        ],
+        "first_lowpass_zero_hz": 1.7956043769310015,
+        "first_difference_zero_hz": 38.0069593117062,
+        "pair_center_sample_nyquist_nominal_hz": 114.02087793511859,
+        "linear_exact_nominal_harmonic": {
+          "hz": 29.89535842600666,
+          "uniform_bin_exact_gain": 0.021808614834532836,
+          "pvp_weighted_gain_quantiles": [
+            0.0190154058725873,
+            0.02020563084123305,
+            0.021755737234127284,
+            0.02351551013812845,
+            0.02511038951730633
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.01812324228874572,
+          0.01967420611199416,
+          0.021731203097074825,
+          0.02392784209056711,
+          0.025134056752086725
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.0218464078963043,
+          "10": 0.21846407896304298
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.07249166741823063,
+            "pvp_weighted_gain_quantiles": [
+              0.0698909918230868,
+              0.0705773597433167,
+              0.0722302075180977,
+              0.07443689881457967,
+              0.07618295301138371
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09287884180189283,
+            "pvp_weighted_gain_quantiles": [
+              0.08956802593900652,
+              0.09047511206674622,
+              0.09250839846314973,
+              0.09536497228328678,
+              0.09761043379818168
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.032928113131516425,
+            "pvp_weighted_gain_quantiles": [
+              0.031645074555956096,
+              0.03201336438536345,
+              0.03284777931541507,
+              0.033931893221391334,
+              0.034593525631865005
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.0575510059949649,
+            "pvp_weighted_gain_quantiles": [
+              0.05543636241782779,
+              0.055936179964041315,
+              0.057305711518930214,
+              0.0593105779567793,
+              0.060480278380005074
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.08237367644115268,
+            "pvp_weighted_gain_quantiles": [
+              0.07954907349839584,
+              0.0802563543072179,
+              0.0820129412449041,
+              0.08454044468637383,
+              0.08644310439060966
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.06505892940186954,
+            "pvp_weighted_gain_quantiles": [
+              0.062068597656025994,
+              0.06296395870382189,
+              0.06502754960545187,
+              0.06711423806312923,
+              0.06809818204207002
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.024285560159774226,
+            "pvp_weighted_gain_quantiles": [
+              0.020869723420967014,
+              0.022009081549939455,
+              0.02430551021306351,
+              0.02645974098289434,
+              0.02762477092128602
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.009842241082302394,
+            "pvp_weighted_gain_quantiles": [
+              0.0056984999644726815,
+              0.007638658510853566,
+              0.00990436271174897,
+              0.012059834489687359,
+              0.013787440496484081
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.0191579049745424,
+            "pvp_weighted_gain_quantiles": [
+              0.016143816567191712,
+              0.01741195748199307,
+              0.019079416528675855,
+              0.020898912624064115,
+              0.02286488393007573
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0037670386343007342,
+            "pvp_weighted_gain_quantiles": [
+              0.0007327761112128508,
+              0.002031146375885504,
+              0.004006884652750333,
+              0.005773812694410821,
+              0.007020366088488944
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.009655893688691904,
+            "pvp_weighted_gain_quantiles": [
+              0.006396024589826938,
+              0.007851255455461887,
+              0.009537917428833675,
+              0.011549486707923572,
+              0.013232522083161046
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.020020634984008887,
+            "pvp_weighted_gain_quantiles": [
+              0.017417281074939794,
+              0.018087327824965502,
+              0.02001393375623956,
+              0.021857567797821616,
+              0.02291360274335591
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.005631502718319621,
+            "pvp_weighted_gain_quantiles": [
+              0.0025622566922463637,
+              0.003928759355169632,
+              0.00568514825929375,
+              0.00762692067586384,
+              0.009367481567725556
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.012121405227129674,
+            "pvp_weighted_gain_quantiles": [
+              0.009115937972664943,
+              0.010266401712421923,
+              0.012185004840395081,
+              0.013833902228815581,
+              0.014769657409485203
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.5684795755021125,
+        "first_sideband_azimuth_offset_m": 52.58827179428818,
+        "first_sideband_vs_core_and_support_half_width": [
+          16.72566265169021,
+          3.1360617471919148
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.408630920777204,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.8586916425647426,
+          2.8588102920919445,
+          2.8599489980629285,
+          2.861215050989636,
+          2.8613635704940985
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.043678421094374746,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.959725927447973,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.1194366516904659e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9598730088170878,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9598265850408114,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.004368569984404935,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.004372093234658316,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              2.6741680964502734
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 2.6741680964502748,
+            "toy_single_point_cut_unchanged_fraction": 0.32083333333333336
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.041948643052260634,
+            "idealized_24x32_isolated_point_power_vs_static": 0.042605133245853195,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.016688176100610366,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.01667174053560552,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              59.77109678208067
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 59.771096782080654,
+            "toy_single_point_cut_unchanged_fraction": 0.020833333333333332
+          }
+        }
+      },
+      {
+        "id": "kh_camera",
+        "port_target_height_m": -2.135,
+        "modeled_surface_height_m": 126.41951219512197,
+        "rc": [
+          792,
+          577
+        ],
+        "depth_m": 128.55451219512196,
+        "physical_surface_and_range_spot_distance_m": 178.64661325610825,
+        "phase_fit_nominal_hz": 39.766764046777055,
+        "phase_local_frequency_hz_quantiles": [
+          39.60310095217012,
+          39.65892613262099,
+          39.76727027649206,
+          39.87175496999894,
+          39.883125830274984
+        ],
+        "phase_aperture_cycles": 41.67711707945198,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.07864448707550764,
+          "carrier_absolute_phase_error_max_rad": 0.019827116244690052
+        },
+        "sampled_center_time_minmax_s": [
+          22.452165594271463,
+          23.500217662841777
+        ],
+        "pulse_time_minmax_s": [
+          22.136926556167705,
+          23.812141793501038
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -2.4888750544960203e-06,
+          -2.315417876985748e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.00438189354552776,
+          0.0043821875964233925,
+          0.004385112806176039,
+          0.004388540526399254,
+          0.004388952517757616
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.026297825644817863,
+          0.0262990417091018,
+          0.026310676837056235,
+          0.026323560001240764,
+          0.026324941189443507
+        ],
+        "first_lowpass_zero_hz": 1.7956244448128333,
+        "first_difference_zero_hz": 38.00738408187164,
+        "pair_center_sample_nyquist_nominal_hz": 114.02215224561492,
+        "linear_exact_nominal_harmonic": {
+          "hz": 39.766764046777055,
+          "uniform_bin_exact_gain": 0.0019459229457453188,
+          "pvp_weighted_gain_quantiles": [
+            0.00014886046276311172,
+            0.000689684900246639,
+            0.0023413093224903345,
+            0.00430157093960369,
+            0.00575355980388737
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          7.654903354133121e-05,
+          0.0006178109851628235,
+          0.0023238180521952916,
+          0.0044702392345237554,
+          0.006144697575410337
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.0026804721433602552,
+          "10": 0.026804721433602553
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.07249107574021156,
+            "pvp_weighted_gain_quantiles": [
+              0.06903559988244638,
+              0.07037301024399542,
+              0.07246237952859186,
+              0.07478303061860406,
+              0.07526461972087597
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09287917231943964,
+            "pvp_weighted_gain_quantiles": [
+              0.0885039332681895,
+              0.0901118636310248,
+              0.0928675920404638,
+              0.0957375867507023,
+              0.0963489153124128
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.0329246702956698,
+            "pvp_weighted_gain_quantiles": [
+              0.031204346401920453,
+              0.031932380036870295,
+              0.03293722092261025,
+              0.0340371361754803,
+              0.03444173576685058
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.05755804586953777,
+            "pvp_weighted_gain_quantiles": [
+              0.05490949690836149,
+              0.05567016952225566,
+              0.05763305657709659,
+              0.05937881195421943,
+              0.0600061037046258
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.08237744441738941,
+            "pvp_weighted_gain_quantiles": [
+              0.07839108241616966,
+              0.07963863272726504,
+              0.08243318187505565,
+              0.08490466044069409,
+              0.08551156698982275
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.06504989103079385,
+            "pvp_weighted_gain_quantiles": [
+              0.060955293416954465,
+              0.06272362738173512,
+              0.06507878575728163,
+              0.06733354392427751,
+              0.06826649606444074
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.02426539551296636,
+            "pvp_weighted_gain_quantiles": [
+              0.021012976454728712,
+              0.0217964743666168,
+              0.02436178176693641,
+              0.02638937902622,
+              0.028454541208044044
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.009861939397863697,
+            "pvp_weighted_gain_quantiles": [
+              0.006190307360202628,
+              0.007653905566885098,
+              0.009851901262649485,
+              0.012462822128022936,
+              0.013659185512488518
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.019167360167749673,
+            "pvp_weighted_gain_quantiles": [
+              0.015905487176508335,
+              0.017109161011258183,
+              0.019173555762725968,
+              0.021344896310185373,
+              0.02358102718431658
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0037637478877897523,
+            "pvp_weighted_gain_quantiles": [
+              0.0006267298509978141,
+              0.002213216775775938,
+              0.003975342409579964,
+              0.0059872342076521335,
+              0.007593199348044971
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.009673622603877271,
+            "pvp_weighted_gain_quantiles": [
+              0.005047894250235783,
+              0.007725835813606587,
+              0.009751067149783013,
+              0.011631709548694637,
+              0.013786523671206127
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.020014640259633294,
+            "pvp_weighted_gain_quantiles": [
+              0.016402857804160908,
+              0.018239300064494316,
+              0.020089831917815548,
+              0.021931702382139696,
+              0.022934436691221305
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.005631800943053679,
+            "pvp_weighted_gain_quantiles": [
+              0.0029212015867967995,
+              0.003671952621691525,
+              0.005770965185695545,
+              0.00764302159506118,
+              0.009288429571200917
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.012138185801760949,
+            "pvp_weighted_gain_quantiles": [
+              0.007950728418147203,
+              0.010381731386560181,
+              0.012081614413720515,
+              0.014370482470242581,
+              0.016114883030442177
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.5684859288954833,
+        "first_sideband_azimuth_offset_m": 69.95206393945453,
+        "first_sideband_vs_core_and_support_half_width": [
+          22.248204463107264,
+          4.171538336832612
+        ],
+        "theoretical_J0_first_null_radius_mm": 8.408727327195939,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.858658869740146,
+          2.858777517382917,
+          2.8599162086252483,
+          2.861182250837235,
+          2.8613307693988124
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.04367308387711957,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9597268367657003,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 1.0892074392614738e-16,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9599019968120786,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9599472313754025,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0004954108732562335,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0003938340133364546,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.986184466059904
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.9861844660599042,
+            "toy_single_point_cut_unchanged_fraction": 0.8583333333333333
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.0419295278644318,
+            "idealized_24x32_isolated_point_power_vs_static": 0.041514579997810865,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.004698682017309395,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.004414573408656781,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              20.484895642245622
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 20.484895642245622,
+            "toy_single_point_cut_unchanged_fraction": 0.03333333333333333
+          }
+        }
+      }
+    ]
+  },
+  {
+    "block": "20241004_216384_image",
+    "frequency_Hz": 9600000000.0,
+    "native_frequency_step_Hz": 20576.131687242796,
+    "num_frequency_samples": 29160,
+    "SC0_Hz": 9300000000.0,
+    "transmit_pulse_width_s": 1.9541333333333332e-05,
+    "one_way_time_s_quantiles": [
+      0.0025182315712033443,
+      0.002518313786937387,
+      0.002519115333861066,
+      0.002520027843944117,
+      0.0025201360818218888
+    ],
+    "pvp_block_sha256": "92025770113194b79e252bd5a2c2eefacad78066850396a2dcbd48fc22d6f7fa",
+    "pvp_xml_sha256": "fc8b0a6d0234fbdf2cb3e9c4092b87f6104de4bac726927b09cf1779488b04d6",
+    "baseline_mapping_metadata_sha256": "0a5e29dc5b212bbea7c1daaec858d2e1e2d7896e3314ee8a9f44beac4a15d478",
+    "baseline_image_metadata_sha256": "f5d0a8cf27f7c9cb8830d26aea61151b844eedff325e9757663c5bba8f7cc353",
+    "input_baseline_mapping": "20241004_216384_image_score.json",
+    "input_baseline_image_metadata": "20241004_216384_image.json",
+    "SLC_geometry_spacing_m_az_rg": [
+      0.25353280453831023,
+      0.39968154865544747
+    ],
+    "native_mask_width_and_separation_bins": [
+      131,
+      6
+    ],
+    "pair_step_bins": 1,
+    "azimuth_fft_rows": 1581,
+    "pairs": 248,
+    "common_support_bins": [
+      -195,
+      188
+    ],
+    "active_bank_bins": [
+      -195,
+      188
+    ],
+    "models": [
+      {
+        "id": "kh_disc",
+        "port_target_height_m": 4.122,
+        "modeled_surface_height_m": 32.169811320754725,
+        "rc": [
+          587,
+          1024
+        ],
+        "depth_m": 28.047811320754725,
+        "physical_surface_and_range_spot_distance_m": 51.440945095182684,
+        "phase_fit_nominal_hz": 11.42964375132953,
+        "phase_local_frequency_hz_quantiles": [
+          11.373208390839427,
+          11.388454417385287,
+          11.429844706273666,
+          11.469696685160123,
+          11.474031890424035
+        ],
+        "phase_aperture_cycles": 11.477255887355831,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.039724865928292274,
+          "carrier_absolute_phase_error_max_rad": 0.0076053891949872865
+        },
+        "sampled_center_time_minmax_s": [
+          21.495218029964178,
+          22.499398539780945
+        ],
+        "pulse_time_minmax_s": [
+          21.20470606550104,
+          22.80746465750104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          5.563580021572534e-06,
+          5.585620044712414e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004062771330350046,
+          0.004063012454670556,
+          0.004065464552891029,
+          0.004068424307348195,
+          0.0040687846159492835
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.02438195044962299,
+          0.024382963832178462,
+          0.024392787317346176,
+          0.02440387363653258,
+          0.024405183884255166
+        ],
+        "first_lowpass_zero_hz": 1.8776667923057286,
+        "first_difference_zero_hz": 40.995724965341736,
+        "pair_center_sample_nyquist_nominal_hz": 122.98717489602522,
+        "linear_exact_nominal_harmonic": {
+          "hz": 11.42964375132953,
+          "uniform_bin_exact_gain": 0.021798167055064852,
+          "pvp_weighted_gain_quantiles": [
+            0.01996845625232003,
+            0.020299781055569496,
+            0.02184562901238834,
+            0.02343041193743723,
+            0.026133109770344522
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.015389569621063134,
+          0.016783651522245632,
+          0.021712273079410573,
+          0.026585556137728106,
+          0.02823530112601126
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.021989608085274347,
+          "10": 0.21989608085274348
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.06798518057352174,
+            "pvp_weighted_gain_quantiles": [
+              0.06569787240178777,
+              0.06643019722745751,
+              0.06799006306907804,
+              0.07035080520747419,
+              0.07200120695116012
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103708405663921,
+            "pvp_weighted_gain_quantiles": [
+              0.08801827802915735,
+              0.08899951129412989,
+              0.09105943293233251,
+              0.09421785933142213,
+              0.09645272064551931
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.018547896553896413,
+            "pvp_weighted_gain_quantiles": [
+              0.017779855984201114,
+              0.018061246294088902,
+              0.018587899558668217,
+              0.019321434429112466,
+              0.020299104199725443
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07798288284525702,
+            "pvp_weighted_gain_quantiles": [
+              0.07521783401895298,
+              0.07615572669289533,
+              0.07798684271014264,
+              0.08079421312875297,
+              0.08261469810082817
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07097715645369766,
+            "pvp_weighted_gain_quantiles": [
+              0.06808878744026363,
+              0.06919300021566055,
+              0.07095317460258851,
+              0.07343640585010994,
+              0.07514511406366992
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.0026112203904686696,
+            "pvp_weighted_gain_quantiles": [
+              0.00044410605494811604,
+              0.0012092773933888264,
+              0.0030011288041075054,
+              0.004701752868300913,
+              0.006732402245950669
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.05366680446195864,
+            "pvp_weighted_gain_quantiles": [
+              0.05064801802868058,
+              0.05183515344026686,
+              0.053612919788702196,
+              0.056241577955965565,
+              0.057890587083578256
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.038207682342838806,
+            "pvp_weighted_gain_quantiles": [
+              0.03545914364481218,
+              0.03640358638683162,
+              0.03820326545960676,
+              0.040169416468541094,
+              0.04217208364017845
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.0021741827711693807,
+            "pvp_weighted_gain_quantiles": [
+              0.0001690263348470905,
+              0.000687475054723013,
+              0.0025023447816066692,
+              0.0047935755454367734,
+              0.006521735691214271
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.001938930262568166,
+            "pvp_weighted_gain_quantiles": [
+              0.0001118670457407843,
+              0.0007878097350274325,
+              0.0021162371056525605,
+              0.004091378609902835,
+              0.006045373299246285
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.014987445402817942,
+            "pvp_weighted_gain_quantiles": [
+              0.009692784482295417,
+              0.012940284627273901,
+              0.014955814425659141,
+              0.017319086268075386,
+              0.019615128824845864
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.00311215633042776,
+            "pvp_weighted_gain_quantiles": [
+              0.0002988897533652181,
+              0.0012817665151319364,
+              0.0034052366953603442,
+              0.005647140398340455,
+              0.00757168901534013
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.0025710875571013547,
+            "pvp_weighted_gain_quantiles": [
+              0.00017639976645961422,
+              0.0011006679513442899,
+              0.0028417150409369126,
+              0.0046830616189028,
+              0.006907408559958097
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011334251217850302,
+            "pvp_weighted_gain_quantiles": [
+              0.007449346743989755,
+              0.009471768636462024,
+              0.0114258074346885,
+              0.013417404294560922,
+              0.01628230052791146
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.613654312715157,
+        "first_sideband_azimuth_offset_m": 18.62554130966384,
+        "first_sideband_vs_core_and_support_half_width": [
+          6.12200241818195,
+          1.1478754534091156
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.559642134755878,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.514056544912321,
+          2.5142007559827837,
+          2.515602073588693,
+          2.5171891913699094,
+          2.5173769836120625
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.0031482405510832806,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687319774648524,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 5.813515647641796e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.96856808904913,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9686652649283594,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.003874757829519115,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0038587288220103314,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              25.992846740567877
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 25.992846740567852,
+            "toy_single_point_cut_unchanged_fraction": 0.024193548387096774
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.0037219873351180513,
+            "idealized_24x32_isolated_point_power_vs_static": 0.0043859149728818995,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.023497431804273543,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.023346860102405817,
+            "toy_single_point_cut_rms_shift_mm": [
+              22.968371813640555,
+              3483.1227081196666
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 3483.198436196629,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_ing_basso",
+        "port_target_height_m": -5.658,
+        "modeled_surface_height_m": 20.588679245283032,
+        "rc": [
+          561,
+          1076
+        ],
+        "depth_m": 26.246679245283033,
+        "physical_surface_and_range_spot_distance_m": 32.87227993181352,
+        "phase_fit_nominal_hz": 10.763428026624613,
+        "phase_local_frequency_hz_quantiles": [
+          10.710283876801968,
+          10.72464230448726,
+          10.76361450069758,
+          10.801145729728233,
+          10.805223796245278
+        ],
+        "phase_aperture_cycles": 10.808445614527283,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.039468519389629364,
+          "carrier_absolute_phase_error_max_rad": 0.00954633617464834
+        },
+        "sampled_center_time_minmax_s": [
+          21.494290726510595,
+          22.498488024460325
+        ],
+        "pulse_time_minmax_s": [
+          21.20470606550104,
+          22.80746465750104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          1.3820858910662537e-05,
+          1.3889214969253771e-05
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004062839340651436,
+          0.004063080463221879,
+          0.004065532744821354,
+          0.004068492668406876,
+          0.004068852996855554
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.024382358902457213,
+          0.02438337232665617,
+          0.024393196468928124,
+          0.024404283310041564,
+          0.024405593759333044
+        ],
+        "first_lowpass_zero_hz": 1.8776352978544202,
+        "first_difference_zero_hz": 40.995037336488174,
+        "pair_center_sample_nyquist_nominal_hz": 122.98511200946453,
+        "linear_exact_nominal_harmonic": {
+          "hz": 10.763428026624613,
+          "uniform_bin_exact_gain": 0.06095863282777235,
+          "pvp_weighted_gain_quantiles": [
+            0.05783143272305827,
+            0.05860263971318988,
+            0.06105596589327531,
+            0.06275471516530678,
+            0.06393473208840499
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.057476046162904484,
+          0.05802223390180835,
+          0.060819652580500025,
+          0.06454566005217327,
+          0.0660190238110217
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.06101413458848754,
+          "10": 0.6101413458848755
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.06798604104749295,
+            "pvp_weighted_gain_quantiles": [
+              0.06505785417498863,
+              0.06596161271286818,
+              0.0680873899376955,
+              0.06980069353677136,
+              0.07070231533762295
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103681872905611,
+            "pvp_weighted_gain_quantiles": [
+              0.08716390154366886,
+              0.08832751219640518,
+              0.09116716279270565,
+              0.09347904397401677,
+              0.09464000102169515
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.018552909237319854,
+            "pvp_weighted_gain_quantiles": [
+              0.017595967647289483,
+              0.01797361465609344,
+              0.018634981627678897,
+              0.019092824274585335,
+              0.019598212246924058
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07797667388169767,
+            "pvp_weighted_gain_quantiles": [
+              0.07484695490677025,
+              0.07544427212709079,
+              0.07809454279654182,
+              0.08010083641123569,
+              0.08114935114692962
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07098905870946286,
+            "pvp_weighted_gain_quantiles": [
+              0.06756961425510624,
+              0.06866807114204236,
+              0.07116877464593614,
+              0.07269498429314689,
+              0.07407433730930092
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.00258041791210897,
+            "pvp_weighted_gain_quantiles": [
+              0.0003596845005877254,
+              0.0011942596940503207,
+              0.0028124491968828866,
+              0.004601590342599147,
+              0.005255108575378124
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.05365043896934678,
+            "pvp_weighted_gain_quantiles": [
+              0.05062475548035684,
+              0.051452617263211015,
+              0.05375646616709255,
+              0.05560266774906862,
+              0.05634296933541053
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.0382242938798143,
+            "pvp_weighted_gain_quantiles": [
+              0.035205901184324616,
+              0.03630716494697018,
+              0.038263873959316984,
+              0.039801162369833915,
+              0.04062963556521169
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.0021484766845605028,
+            "pvp_weighted_gain_quantiles": [
+              0.0002820104328072055,
+              0.0006721107411910751,
+              0.002414730658679843,
+              0.004514210124827353,
+              0.005267968132523473
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0019391442996905793,
+            "pvp_weighted_gain_quantiles": [
+              0.00022339588571738584,
+              0.0007667745645386726,
+              0.002199184381856672,
+              0.003920007763390279,
+              0.004722823197800166
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.014979374605767364,
+            "pvp_weighted_gain_quantiles": [
+              0.012279706283641154,
+              0.013141167491405514,
+              0.014981276944744968,
+              0.0168338319960774,
+              0.018493646104673484
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.0030756853203372826,
+            "pvp_weighted_gain_quantiles": [
+              0.0005715755225284709,
+              0.0012708539855661278,
+              0.0032871300180578812,
+              0.005139164095444901,
+              0.005955811051235531
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.0025673384806342617,
+            "pvp_weighted_gain_quantiles": [
+              0.00028935719220970005,
+              0.0011337003011083404,
+              0.002727225783543866,
+              0.004521662929982061,
+              0.00541852988758153
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011364742658551051,
+            "pvp_weighted_gain_quantiles": [
+              0.00816707975682399,
+              0.009682764386807761,
+              0.011350582010970865,
+              0.013207188403707779,
+              0.014271489571684566
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.6136440197782254,
+        "first_sideband_azimuth_offset_m": 17.54018238540739,
+        "first_sideband_vs_core_and_support_half_width": [
+          5.765257352445481,
+          1.0809857535835277
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.559393162326744,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.5141221227829322,
+          2.514266328471187,
+          2.5156675919273948,
+          2.5172546453157127,
+          2.517442429772861
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.003151867706433428,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687303680349134,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 5.813515647641796e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9688022180473426,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9688133904687583,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.010747745665389058,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.010775901047858038,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              20.60276432395514
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 20.602764323955142,
+            "toy_single_point_cut_unchanged_fraction": 0.024193548387096774
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.003026350419073238,
+            "idealized_24x32_isolated_point_power_vs_static": 0.004055338453347323,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.05524721538870964,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.05543848618463784,
+            "toy_single_point_cut_rms_shift_mm": [
+              70.50288378630363,
+              1232.6045500452858
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 1234.6192260832988,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_orizz",
+        "port_target_height_m": -4.11,
+        "modeled_surface_height_m": 92.6490566037736,
+        "rc": [
+          724,
+          753
+        ],
+        "depth_m": 96.7590566037736,
+        "physical_surface_and_range_spot_distance_m": 148.23818248931957,
+        "phase_fit_nominal_hz": 36.842761746947644,
+        "phase_local_frequency_hz_quantiles": [
+          36.660815708015825,
+          36.70996906218429,
+          36.84340870249109,
+          36.97189536332761,
+          36.98586021233915
+        ],
+        "phase_aperture_cycles": 36.99300812617813,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.0014851102605462074,
+          "carrier_absolute_phase_error_max_rad": 0.00036076405619958504
+        },
+        "sampled_center_time_minmax_s": [
+          21.50006057260008,
+          22.504153453163582
+        ],
+        "pulse_time_minmax_s": [
+          21.20470606550104,
+          22.80746465750104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          5.1303305639294194e-06,
+          5.184362052546021e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004062417075591185,
+          0.004062658177849343,
+          0.004065125102179934,
+          0.004068068296705363,
+          0.00406842847454314
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.024379904677111597,
+          0.024380836216676017,
+          0.024390750613079604,
+          0.02440173948898803,
+          0.024403278548824403
+        ],
+        "first_lowpass_zero_hz": 1.8778235833790233,
+        "first_difference_zero_hz": 40.99914823710868,
+        "pair_center_sample_nyquist_nominal_hz": 122.99744471132603,
+        "linear_exact_nominal_harmonic": {
+          "hz": 36.842761746947644,
+          "uniform_bin_exact_gain": 0.00980548566603975,
+          "pvp_weighted_gain_quantiles": [
+            0.005317112744755062,
+            0.007850933405864118,
+            0.009811239109650942,
+            0.012273455238926695,
+            0.01392148434968556
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.004383838469661959,
+          0.007578678270812881,
+          0.009817760185955066,
+          0.012304087948212283,
+          0.014315758528047185
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.009999198340295855,
+          "10": 0.09999198340295855
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.06798089704459503,
+            "pvp_weighted_gain_quantiles": [
+              0.0648444606490223,
+              0.0662391545718669,
+              0.06783750312552939,
+              0.07079027130981431,
+              0.07429768243077756
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103840375613736,
+            "pvp_weighted_gain_quantiles": [
+              0.08685597476142148,
+              0.08868179701412567,
+              0.09084346170545383,
+              0.09478130474797057,
+              0.0993633810467345
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.01852294316789483,
+            "pvp_weighted_gain_quantiles": [
+              0.017613353618705092,
+              0.01799510047974199,
+              0.018581670022555747,
+              0.019435974207256825,
+              0.02099850931287282
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07801376755588528,
+            "pvp_weighted_gain_quantiles": [
+              0.07450672920491139,
+              0.07585051869952503,
+              0.07788906710443383,
+              0.08128369616532845,
+              0.08438572016398524
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07091782413518412,
+            "pvp_weighted_gain_quantiles": [
+              0.06749519173703329,
+              0.06888164825761975,
+              0.07079696490684036,
+              0.07389623795324736,
+              0.07843748461196672
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.002764551454082248,
+            "pvp_weighted_gain_quantiles": [
+              0.0006059714254861365,
+              0.0016256485965819678,
+              0.003127073950321641,
+              0.005249941775231033,
+              0.007079938955822144
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.05374802514365857,
+            "pvp_weighted_gain_quantiles": [
+              0.05049590342884959,
+              0.05166085953703308,
+              0.05370245247320249,
+              0.056608512920273926,
+              0.05892232797215864
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.03812469788393441,
+            "pvp_weighted_gain_quantiles": [
+              0.035101926825123496,
+              0.03632275601757506,
+              0.038053205071790365,
+              0.0405670395802449,
+              0.04406729241679994
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.002302159430489481,
+            "pvp_weighted_gain_quantiles": [
+              0.0001124503051345786,
+              0.0009407521094634934,
+              0.002555562978439138,
+              0.005042613688619531,
+              0.007437376255872468
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.0019377972076956575,
+            "pvp_weighted_gain_quantiles": [
+              0.00022062662043415693,
+              0.0006323278197716196,
+              0.0022599056790154545,
+              0.0048887324401937545,
+              0.007420192278748978
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.015027163180365077,
+            "pvp_weighted_gain_quantiles": [
+              0.01167656567400427,
+              0.012825117948629354,
+              0.01514329393709106,
+              0.017520854461781008,
+              0.01988255794185096
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.00329357561855449,
+            "pvp_weighted_gain_quantiles": [
+              0.00023861481570684514,
+              0.0012527745559842748,
+              0.0034992535439014386,
+              0.005638386403767643,
+              0.00836103457446722
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.002589596961669973,
+            "pvp_weighted_gain_quantiles": [
+              0.00027457197756214493,
+              0.0011855663070000526,
+              0.002899034109272346,
+              0.005477714630484122,
+              0.009210230617352554
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011181159193656764,
+            "pvp_weighted_gain_quantiles": [
+              0.006229968028877849,
+              0.009372493380823136,
+              0.011278951717151348,
+              0.013124246385054949,
+              0.017032299557485323
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.6137055547772294,
+        "first_sideband_azimuth_offset_m": 60.033287070900464,
+        "first_sideband_vs_core_and_support_half_width": [
+          19.73225489176921,
+          3.6997977922067267
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.560939650142744,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.5137148415387074,
+          2.513859080732409,
+          2.5152606811610494,
+          2.5168481352177214,
+          2.517035968103651
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.00312937258314792,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687403629778178,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 1.0,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 5.63993860503722e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9686244846753216,
+            "idealized_24x32_isolated_point_power_vs_static": 0.968647435001767,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0017694117550440106,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0017323214620787166,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              1.1153956304644757
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 1.1153956304644759,
+            "toy_single_point_cut_unchanged_fraction": 0.8064516129032258
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.003612694136569892,
+            "idealized_24x32_isolated_point_power_vs_static": 0.003862667352943035,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.008976978583209033,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.00872181973751758,
+            "toy_single_point_cut_rms_shift_mm": [
+              11.304701334776304,
+              208.45996595104566
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 208.76626565750416,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      },
+      {
+        "id": "kh_camera",
+        "port_target_height_m": -2.135,
+        "modeled_surface_height_m": 126.10566037735852,
+        "rc": [
+          809,
+          584
+        ],
+        "depth_m": 128.24066037735852,
+        "physical_surface_and_range_spot_distance_m": 201.6264154333379,
+        "phase_fit_nominal_hz": 48.48827870007443,
+        "phase_local_frequency_hz_quantiles": [
+          48.24879362996296,
+          48.31348902188069,
+          48.489119779977734,
+          48.658249990149685,
+          48.67663194496895
+        ],
+        "phase_aperture_cycles": 48.68335431658174,
+        "complex_focus_precision_on_injected_pixel": {
+          "range_path_absolute_error_max_mm": 0.021704589016735554,
+          "carrier_absolute_phase_error_max_rad": 0.00482016273341124
+        },
+        "sampled_center_time_minmax_s": [
+          21.50307248770725,
+          22.507110474854358
+        ],
+        "pulse_time_minmax_s": [
+          21.20470606550104,
+          22.80746465750104
+        ],
+        "focus_plane_vs_surface_center_times_difference_s_minmax": [
+          -2.2946770066312183e-06,
+          -2.1796495808246164e-06
+        ],
+        "mask_time_bin_dt_s_quantiles": [
+          0.004062196175016908,
+          0.004062437182554035,
+          0.004064887914942972,
+          0.004067846263893315,
+          0.004068206412366493
+        ],
+        "pair_center_separation_s_quantiles": [
+          0.024378496408580475,
+          0.02437950923857528,
+          0.02438932748965783,
+          0.0244004082986514,
+          0.024401718063217004
+        ],
+        "first_lowpass_zero_hz": 1.8779331548596063,
+        "first_difference_zero_hz": 41.00154054776807,
+        "pair_center_sample_nyquist_nominal_hz": 123.00462164330422,
+        "linear_exact_nominal_harmonic": {
+          "hz": 48.48827870007443,
+          "uniform_bin_exact_gain": 0.007648385516272211,
+          "pvp_weighted_gain_quantiles": [
+            0.0047016088835068505,
+            0.005744253270459249,
+            0.00778495234778679,
+            0.009431671866269462,
+            0.012306511599726198
+          ]
+        },
+        "linear_actual_nonuniform_template_gain_quantiles": [
+          0.0027002829835633367,
+          0.004362182320656214,
+          0.007730555459388987,
+          0.011071883096089398,
+          0.013004686460342696
+        ],
+        "linear_actual_template_expected_vector_RMS_mm": {
+          "1": 0.00798800760541785,
+          "10": 0.07988007605417849
+        },
+        "linear_frequency_sweep": [
+          {
+            "hz": 0.0,
+            "uniform_bin_exact_gain": 0.0,
+            "pvp_weighted_gain_quantiles": [
+              0.0,
+              0.0,
+              0.0,
+              1.1102230246251565e-16,
+              1.1102230246251565e-16
+            ]
+          },
+          {
+            "hz": 0.5,
+            "uniform_bin_exact_gain": 0.0679779037813835,
+            "pvp_weighted_gain_quantiles": [
+              0.06547445266173521,
+              0.06647477757635555,
+              0.06795940311722591,
+              0.07013711893261007,
+              0.07081154696123407
+            ]
+          },
+          {
+            "hz": 1.0,
+            "uniform_bin_exact_gain": 0.09103932482588302,
+            "pvp_weighted_gain_quantiles": [
+              0.08763773606894736,
+              0.08902526269425398,
+              0.09099694690926852,
+              0.0939083872541848,
+              0.09496303213127116
+            ]
+          },
+          {
+            "hz": 2.0,
+            "uniform_bin_exact_gain": 0.018505506401865438,
+            "pvp_weighted_gain_quantiles": [
+              0.017954770907109154,
+              0.018102387281269342,
+              0.018533495307815666,
+              0.019217141430743778,
+              0.019907717520294934
+            ]
+          },
+          {
+            "hz": 5.0,
+            "uniform_bin_exact_gain": 0.07803532542954066,
+            "pvp_weighted_gain_quantiles": [
+              0.0749207495715235,
+              0.07626883221137576,
+              0.0780050121790489,
+              0.0803740131530881,
+              0.08180453490489592
+            ]
+          },
+          {
+            "hz": 10.0,
+            "uniform_bin_exact_gain": 0.07087628297662356,
+            "pvp_weighted_gain_quantiles": [
+              0.06876875569843649,
+              0.06926936088840299,
+              0.07086924506061329,
+              0.07309482975465967,
+              0.07412738402712368
+            ]
+          },
+          {
+            "hz": 15.0,
+            "uniform_bin_exact_gain": 0.0028716897591663402,
+            "pvp_weighted_gain_quantiles": [
+              0.00044402618539946833,
+              0.001428063564903945,
+              0.003133998872200363,
+              0.004937020747930798,
+              0.006123562362246604
+            ]
+          },
+          {
+            "hz": 20.0,
+            "uniform_bin_exact_gain": 0.053804535074473636,
+            "pvp_weighted_gain_quantiles": [
+              0.05107747624304145,
+              0.0518957714258609,
+              0.05381640722452552,
+              0.05597710991850934,
+              0.05738934520701251
+            ]
+          },
+          {
+            "hz": 25.0,
+            "uniform_bin_exact_gain": 0.038066422850134674,
+            "pvp_weighted_gain_quantiles": [
+              0.034587098946042394,
+              0.03650432653628371,
+              0.03803245038947715,
+              0.039824058526298875,
+              0.040905017302160764
+            ]
+          },
+          {
+            "hz": 30.0,
+            "uniform_bin_exact_gain": 0.0023915956535568344,
+            "pvp_weighted_gain_quantiles": [
+              0.00024436602387243065,
+              0.0008147608212383551,
+              0.0025951891410010593,
+              0.004852348489995844,
+              0.006058719818323234
+            ]
+          },
+          {
+            "hz": 40.0,
+            "uniform_bin_exact_gain": 0.001936938530687441,
+            "pvp_weighted_gain_quantiles": [
+              0.00017980303378124294,
+              0.0007711799401823907,
+              0.0022202052846320135,
+              0.0038521361443488145,
+              0.004599756246053455
+            ]
+          },
+          {
+            "hz": 50.0,
+            "uniform_bin_exact_gain": 0.015054462640089434,
+            "pvp_weighted_gain_quantiles": [
+              0.011543259838391814,
+              0.013151519526752005,
+              0.01517727566410636,
+              0.01714197574208033,
+              0.01849010868290106
+            ]
+          },
+          {
+            "hz": 60.0,
+            "uniform_bin_exact_gain": 0.0034202081689271415,
+            "pvp_weighted_gain_quantiles": [
+              0.0009001154689540212,
+              0.001741035153875389,
+              0.0036206428459812003,
+              0.005509688536299374,
+              0.007435291037990309
+            ]
+          },
+          {
+            "hz": 80.0,
+            "uniform_bin_exact_gain": 0.0026023772623451572,
+            "pvp_weighted_gain_quantiles": [
+              0.00015796660638706515,
+              0.0011453727931041533,
+              0.0029511803108364094,
+              0.004939886236982094,
+              0.006580143236227519
+            ]
+          },
+          {
+            "hz": 100.0,
+            "uniform_bin_exact_gain": 0.011072905033969757,
+            "pvp_weighted_gain_quantiles": [
+              0.0065515456151982645,
+              0.009017512614209593,
+              0.011123410006777634,
+              0.01352345192058434,
+              0.014367642300296659
+            ]
+          }
+        ],
+        "main_spatial_wavenumber_slope_cycles_per_m_s": 0.6137413646514233,
+        "first_sideband_azimuth_offset_m": 79.004416995119,
+        "first_sideband_vs_core_and_support_half_width": [
+          25.96784833524406,
+          4.8689715628582615
+        ],
+        "theoretical_J0_first_null_radius_mm": 9.561749274623942,
+        "ten_mm_carrier_phase_index_rad_quantiles": [
+          2.513501672454526,
+          2.5136459291647593,
+          2.5150477058397382,
+          2.5166353693777435,
+          2.5168232275923237
+        ],
+        "ten_mm_predicted_long_uniform_phase_J0_power": 0.0031176289932821565,
+        "one_mm_predicted_long_uniform_phase_J0_power": 0.9687455936735625,
+        "finite_patch_single_point_cuts": {
+          "0": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9999999999999996,
+            "idealized_24x32_isolated_point_power_vs_static": 1.0,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 5.132421601683305e-17,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              0.0
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 0.0,
+            "toy_single_point_cut_unchanged_fraction": 1.0
+          },
+          "1": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.9686290896269011,
+            "idealized_24x32_isolated_point_power_vs_static": 0.9686287625517582,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.0014129343197455914,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.0013575989041201253,
+            "toy_single_point_cut_rms_shift_mm": [
+              0.0,
+              4.837847733950455
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 4.837847733950455,
+            "toy_single_point_cut_unchanged_fraction": 0.11290322580645161
+          },
+          "10": {
+            "ideal_coherent_carrier_phase_only_energy_at_static_location": 0.0036227062138241258,
+            "idealized_24x32_isolated_point_power_vs_static": 0.0037918220261089954,
+            "coherent_center_complex_difference_RMS_vs_static_amplitude": 0.010996992118620888,
+            "constant_LOS_uniform_Hz_phase_averaged_coherent_center_difference_RMS": 0.011232929555793783,
+            "toy_single_point_cut_rms_shift_mm": [
+              9.65100199806497,
+              281.48725681523564
+            ],
+            "toy_single_point_cut_vector_RMS_mm": 281.65265414856833,
+            "toy_single_point_cut_unchanged_fraction": 0.0
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "as_of_utc": "2026-12-14",
+  "scope": "Historical image provenance and independent terrain context for the Carlin Canyon railway demonstration.",
+  "verdict": {
+    "public_author_images": "Two public LinkedIn clips and posters, the Rome slide, and the filmed Malta demonstration are available. The June poster and the Rome slide show the same render.",
+    "known_target": "The May post calls the railway a reference. The checked authors' sources describe a known target demonstration.",
+    "rail_bore_selected": null,
+    "rail_surface_to_crown_depth_m": null,
+    "author_vertical_units": null,
+    "blind_validation_evidence": null,
+    "catalog_scene_id": null,
+    "reason": "The image lacks a depth axis or physical transform, named bore or matched slice position, and a surveyed feature-to-image comparison. Known-target presentation frames cannot establish blind detection performance."
+  },
+  "sources": [
+    {
+      "id": "biondi-may",
+      "url": "https://www.linkedin.com/posts/filippo-biondi-ph-d-52254b40_harmonicsar-space-mining-activity-7067206880908996608-AQ0L",
+      "date_from_post_id_utc": "2023-05-24T18:37:02.763Z",
+      "date_method": "The LinkedIn activity ID shifted right 22 bits gives UTC epoch milliseconds. The native poster CDN pathname timestamp is 2023-05-24T18:36:48.760Z.",
+      "observation": "Proposes Doppler tomographic analysis of the Carlin tunnel railway as a reference.",
+      "asset_http_status": 200,
+      "asset_provider_id": "D4E05AQEPMgE-vbdHOw",
+      "poster": {
+        "width": 1024,
+        "height": 720,
+        "bytes": 87976,
+        "sha256": "214c4cb58ae1ea78a6dd4e97157dfa6a0f1808552e0d50dfe6fff4bbb2503270"
+      },
+      "video": {
+        "rendition": "LinkedIn public 640p MP4 source",
+        "width": 910,
+        "height": 640,
+        "bytes": 7187397,
+        "frames": 2925,
+        "fps": 30,
+        "duration_s": 97.5,
+        "audio_streams": 1,
+        "sha256": "3a96f8397c378269fd256bd3e94f54af006b88f8dd75179c23cdbd80dba76597",
+        "visual_review": "Sampled every five seconds. Greyscale slice changes opacity over one background view. The audio track was not transcribed for this audit."
+      }
+    },
+    {
+      "id": "biondi-june",
+      "url": "https://www.linkedin.com/posts/filippo-biondi-ph-d-52254b40_harmonicsar-radar-spacemining-activity-7074315053797117952-tbye",
+      "date_from_post_id_utc": "2023-06-13T09:22:23.243Z",
+      "date_method": "The LinkedIn activity ID shifted right 22 bits gives UTC epoch milliseconds. The native poster CDN pathname timestamp is 2023-06-13T09:22:17.678Z.",
+      "observation": "Proposes acoustic depth analysis of the railway using one SLC SAR image and refers to patent application PCT/EP2023/064345.",
+      "asset_http_status": 200,
+      "asset_provider_id": "D4D05AQFwVtHdiuFBaw",
+      "poster": {
+        "width": 772,
+        "height": 720,
+        "bytes": 62164,
+        "sha256": "3dd119c1e98aef60e17160976309e964f3fcb8328f2ac43fad7e40ede82f7b84"
+      },
+      "video": {
+        "rendition": "LinkedIn public 640p MP4 source",
+        "width": 688,
+        "height": 640,
+        "bytes": 1700656,
+        "frames": 940,
+        "fps": 30,
+        "duration_s": 31.333333,
+        "audio_streams": 0,
+        "sha256": "e41dc75200006392ee6a5f06e59e5449acb442dd7e7d9d4ef4bbb9222ec0d3a4",
+        "visual_review": "Sampled every two seconds. Three screen framings show a changing-opacity slice over a surface image. No scale, units, named bore or survey labels were visible in the samples."
+      }
+    },
+    {
+      "id": "rome-2023",
+      "event_date": "2023-09-16",
+      "publisher_upload_date": "2023-11-29",
+      "url": "https://www.youtube.com/watch?v=oXF4Y6q8bX0&t=3425s",
+      "label": "Carlin (Nevada USA), railroad tunnel",
+      "caption_source": "source-work/captions/oXF4Y6q8bX0.ui.json3.gz",
+      "caption_gzip_sha256": "2748625881a797e15a2af40b3be4ad99718bac720c734431aea18e8e61ddb40b",
+      "caption_checks": [
+        {"timestamp_s": 3425, "quantity_m": 1200, "quantity": "approximate tunnel length", "hedging": "mi sembra"},
+        {"timestamp_s": 3440, "observation": "Malanga says the route of the tunnel inside the mountain is visible."}
+      ],
+      "frames": [
+        {"timestamp_s": 3425, "local_source": "source-work/detail/oXF4Y6q8bX0/003425.jpg", "sha256": "78b6fb10b3532877450e4da79359d0457e1dd4a05d11f0daa3b4eae5795c4583"},
+        {"timestamp_s": 3430, "local_source": "source-work/detail/oXF4Y6q8bX0/003430.jpg", "sha256": "2364a13cd14282ad7cf2e560362f42e90598cc9236a772ef0333a68b07741e5c"}
+      ],
+      "frame_size_px": [1280, 720]
+    },
+    {
+      "id": "malta-2025",
+      "event_date": "2025-06-14",
+      "url": "https://www.youtube.com/watch?v=qTLbRqFIWNQ&t=1425s",
+      "public_screenshot_url": "https://www.metabunk.org/attachments/screenshot-2025-06-16-at-1-11-11%E2%80%AFpm-png.81510/",
+      "screenshot_sha256": "bbb171222fd1bed984bbe1a5d68bdfc9fe4926b706e0726956326662067bb678",
+      "screenshot_size_px": [1600, 905],
+      "observation": "The public screenshot shows the author in front of a canyon image, a wider camera-framed view within the known-tunnel demonstration. The image shows no visible quantitative depth scale. The next cited screenshot from the archive is Osiris, at 30:42."
+    },
+    {
+      "id": "brothers-2025",
+      "url": "https://www.youtube.com/watch?v=uC1YPwPYsdo&t=2463s",
+      "date": "2025-07-18",
+      "existing_transcript": "source-work/readings/uC1YPwPYsdo.json",
+      "caption_source_record_digest": "3804010d920507992351c8893a0264114b308b35a33778430880c65c6114e9a8",
+      "observation": "At 41:03-41:29 Biondi identifies the Nevada rail example and mentions separate mining experiments as context. At 41:29-41:54 he switches to Gran Sasso and assigns its own 1.4 km figure to that site."
+    },
+    {
+      "id": "american-alchemy-2026",
+      "url": "https://www.youtube.com/watch?v=NvQXmtcwHA8&t=10405s",
+      "transcript_url": "https://uap.ab7.ai/corpus/NvQXmtcwHA8/",
+      "date": "2026-03-15",
+      "observation": "After the interviewers introduce the Carlin slide, Biondi describes it as processed data around 2:53:43. They move into Gran Sasso. The Carlin exchange does not state a depth or bore."
+    },
+    {
+      "id": "mining-negative-provenance",
+      "url": "https://www.harmonicsar.com/HarmonicSAR/Mining/Carlin_1.png",
+      "hosting_page_url": "https://www.harmonicsar.com/Mining.html",
+      "archive_capture_url": "https://web.archive.org/web/20230424231950id_/https://www.harmonicsar.com/HarmonicSAR/Mining/Carlin_1.png",
+      "archive_timestamp_utc": "2023-04-24T23:19:50Z",
+      "sha256_same_for_archive_live_and_local": "0e1feb3968fc861d6755396fc84b4d9771bd7e4c2ac2d26b718342cfbc715b54",
+      "observation": "Mine example, labelled Goldstrike pit 2014 in the reference photograph. Its metre-labelled axes do not calibrate the railway render. The photo date is not a date for a radar scene."
+    },
+    {
+      "id": "patent",
+      "url": "https://patents.google.com/patent/WO2024008365A1/en",
+      "observation": "PCT/EP2023/064345 matches the June post. The indexed patent text has no Carlin match and supplies no railway case ground-truth attachment."
+    },
+    {
+      "id": "cordova-1963",
+      "url": "https://rosap.ntl.bts.gov/view/dot/88121/dot_88121_DS1.pdf#page=5",
+      "catalog_url": "https://rosap.ntl.bts.gov/view/dot/88121",
+      "date": "1963-01-17",
+      "sha256": "a4de1975c19ac71c10c81e06310cafe36961f9e51479632d6dd3a49d9b86b11e",
+      "publication_sha512_verified": "c3e0be41331dac1c95d5c6eba4940229454f68a2a3ff2f71c90d3bc7f03f07e41ad6c937b3ecacad75062753ae298f5aa2128df2384e78f2ce6c98db9852c76b",
+      "railroad_tunnel_elevation_ft": 4960,
+      "observation": "Firsthand inspection of Southern Pacific Railroad and Western Pacific Railroad tunnels, both parallel to the proposed highway tunnel. The reported number is elevation. Page 9's schematics illustrate bedding, without a bore-specific ground-to-crown profile."
+    },
+    {
+      "id": "fhwa-1976",
+      "url": "https://rosap.ntl.bts.gov/view/dot/30165/dot_30165_DS1.pdf#page=66",
+      "catalog_url": "https://rosap.ntl.bts.gov/view/dot/30165",
+      "plate_i_url": "https://rosap.ntl.bts.gov/view/dot/30165/dot_30165_DS1.pdf#page=347",
+      "report_number": "FHWA-RD-76-72",
+      "date": "1976",
+      "sha256": "9b924b2a8fb783592156315b9ce6851da4a808265fef33f6835531e6872642be",
+      "publication_sha512_verified": "cf9281b4d5b5e41fe180ccff95e6a2c9a00a5bbfd79499bb33fce352cd11744631e53fa56d90f99111915166a955e7853a29046045923cd937bddc2947eb8c94",
+      "riverbed_elevation_approximate_ft": 5000,
+      "slope_elevation_above_ft": 5500,
+      "ridge_relief_approximate_ft": 500,
+      "observation": "Section 5.1.1 describes terrain in the highway tunnel study. Plate I contains terrain cross-sections and depicts the highway bore in C-C′. It does not identify a rail crown and a surface point paired with the author image."
+    },
+    {
+      "id": "hall-2002",
+      "url": "https://unpress.nevada.edu/9780874174991/connecting-the-west/",
+      "viewed_text_url": "https://dokumen.pub/connecting-the-west-historic-railroad-stops-and-stage-stations-in-elko-county-nevada-0874174996-9780874174991-9780874175615.html",
+      "observation": "Shawn Hall, Connecting the West, Tonka and Vivian sections, pp. 177-178, names Southern Pacific Tunnel 1 and dates completion to February 1903."
+    },
+    {
+      "id": "western-pacific-chronology",
+      "url": "https://utahrails.net/wp/wp-in-ut.html",
+      "observation": "Chronology records Western Pacific railroad construction reaching Carlin on 19 March 1909. This is a route construction date, not a separately surveyed opening or claim of cover for the bore."
+    }
+  ],
+  "numerical_checks": {
+    "image_comparison": {
+      "input": "June LinkedIn poster against the painted image area in each Rome frame.",
+      "method": "Convert both rasters to PIL mode L. Crop Rome to [250,76,924,670) in pixel coordinates. Resize the poster to 674x594 with PIL default bicubic resampling for mode L. In common coordinates crop the ROI, Gaussian blur with radius 1.2 pixels, and flatten for Pearson correlation.",
+      "full_test_roi_xyxy": [20, 15, 640, 530],
+      "full_test_pixels": 319300,
+      "full_test_r_for_3425_and_3430": [0.990139, 0.990229],
+      "curtain_test_roi_xyxy": [300, 210, 410, 410],
+      "curtain_test_pixels": 22000,
+      "curtain_test_r_for_3425_and_3430": [0.989053, 0.989290],
+      "rome_full_frame_r": 0.9990480871796444,
+      "interpretation": "The curtain and landscape pixel patterns establish image reuse. Pixel agreement is not a measurement in metres, identity of an acquisition, or a repeat observation."
+    },
+    "terrain_context": {
+      "m_per_ft": 0.3048,
+      "fhwa_ridge_approximate_m": 152.4,
+      "difference_between_reference_elevations_ft": 540,
+      "difference_between_reference_elevations_m": 164.592,
+      "formula": "(5500 - 4960) * 0.3048",
+      "interpretation": "The nominal difference compares historical terrain and rail elevation references, not a co-located measurement or a strict upper bound. Tunnel roof elevation, matching surface point and author image transform are missing."
+    }
+  }
+}

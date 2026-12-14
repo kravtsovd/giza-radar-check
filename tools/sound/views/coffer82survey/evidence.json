@@ -1,0 +1,833 @@
+{
+  "as_of_local_date": "2026-12-13",
+  "conclusion": [
+    "The best direct historical measurements place the coffer centre 3.35-3.36 m west and 0.24-0.26 m north of the King's Chamber centre.",
+    "The public 2024 laser-survey derivative places its projected centre approximately 3.25 m west. The published view does not recover the two north/south endpoint coordinates. The surviving record cannot validate a physical focus or a burial-time head position to 5 cm.",
+    "Both the conference video and the author's PDF place the coloured stripe near the coffer midpoint in a north/south section. In the publisher's raster, its apparent position is about 0.94-0.97 m north of the drawn interior south wall, before physical field registration."
+  ],
+  "reference_frame": {
+    "origin": "Centre of the finished chamber's approximately rectangular wall footprint. East and north are positive. This is independent of the pyramid-wide north-south axis. Readings concern the horizontally projected midpoints of the exterior end faces unless noted.",
+    "nominal_EW_NS_m": [
+      10.48,
+      5.23
+    ],
+    "smyth_room_EW_NS_in": [
+      412.55,
+      206.3
+    ],
+    "petrie_room_base_EW_NS_in": [
+      412.655,
+      206.295
+    ],
+    "petrie_room_base_EW_NS_m": [
+      10.481437,
+      5.239893
+    ],
+    "petrie_room_base_note": "1883 section 52 uses side lengths with opened joints subtracted to estimate the construction dimensions. Section 51 and plate XIII describe the actual deformed room. Restoring the stated 0.19, 0.14, 0.41 and 0.38 in gaps changes the half-EW and half-NS scales by 3.81 and 3.30 mm.",
+    "dormion_room_EW_NS_m": [
+      10.47,
+      5.235
+    ],
+    "physical_formulas": [
+      "One British inch equals 0.0254 m.",
+      "E_N = 0.0254*(NW-to-W + outside width/2) - EW/2. E_S substitutes SW-to-W.",
+      "N_N = NS/2 - 0.0254*mean(NE-to-N, NW-to-N). N_S = 0.0254*mean(SW-to-S, SE-to-S) - NS/2.",
+      "Take the midpoint of the two exterior end coordinates. Report azimuth clockwise from chamber north as atan2(E_N - E_S, N_N - N_S). Neglecting yaw in the projected half-width changes E by under 1 mm at roughly two degrees."
+    ],
+    "image_formulas": [
+      "Register room corners without using the coffer. Map them to (+/-EW/2, +/-NS/2) by both least-squares affine and four-corner projective fits. Map the four coffer corners and then average each short end.",
+      "In an orthogonal section use E = sign*(mean(x_coffer)-mean(x_walls))*EW/(x_right-x_left). A north/south-looking elevation gives E only."
+    ],
+    "uncertainty_convention": "Quoted allowances are conservative reading allowances, not calibrated confidence intervals. Drawing, scan distortion, mismatched datums and unknown fabrication or publication geometry cannot be treated as independent random errors."
+  },
+  "measured_poses": {
+    "perring_1837": {
+      "primary": "https://qa-digitalcollections.nypl.org/items/97ff1ce0-c6d9-012f-66bc-3c075448cc4b",
+      "publication": "The Pyramids of Gizeh, Part I, Plate III, Fig. 1. Plate signature 1837, collection issued 1839. Plate IV figures 2 and 3 separately show the coffer in east-west projection.",
+      "plate_IV_catalogue": "https://qa-digitalcollections.nypl.org/items/9aa88a90-c6d9-012f-5840-3c075448cc4b",
+      "plate_IV_image": "https://qa-iiif.nypl.org/iiif/3/1527190/full/!1800,1800/0/default.jpg",
+      "plate_III_sha256": "c3bb9e569128ed22d9e096b4ea9e860b01e04eeb704dc7ff0ca916def71c9753",
+      "plate_IV_sha256": "fe7efc72a81b0bf4232a9a5b59dde766255bf6fb4dcc367fe8311f8e10fc30f9",
+      "plan": {
+        "image": "https://qa-iiif.nypl.org/iiif/3/1527189/full/!1800,1800/0/default.jpg",
+        "processing": {
+          "crop_xyxy": [
+            810,
+            780,
+            1110,
+            945
+          ],
+          "upsample": 3
+        },
+        "room": {
+          "SE": [
+            823,
+            429
+          ],
+          "SW": [
+            76,
+            432
+          ],
+          "NW": [
+            72,
+            60
+          ],
+          "NE": [
+            820,
+            58
+          ]
+        },
+        "coffer": {
+          "SE": [
+            248,
+            310
+          ],
+          "SW": [
+            178,
+            315
+          ],
+          "NW": [
+            172,
+            151
+          ],
+          "NE": [
+            241,
+            147
+          ]
+        },
+        "fits": {
+          "affine": {
+            "north_midpoint_E_N_m": [
+              -3.366368488063884,
+              1.3605860951737978
+            ],
+            "south_midpoint_E_N_m": [
+              -3.29690693170539,
+              -0.9436070668763032
+            ],
+            "coffer_midpoint_E_N_m": [
+              -3.331637709884637,
+              0.20848951414874728
+            ],
+            "azimuth_from_chamber_N_degrees_clockwise": -1.7266994612857383,
+            "axis_length_m": 2.3052399085236632
+          },
+          "projective": {
+            "north_midpoint_E_N_m": [
+              -3.369303299987003,
+              1.3606803596375259
+            ],
+            "south_midpoint_E_N_m": [
+              -3.301895259316442,
+              -0.9412904568567326
+            ],
+            "coffer_midpoint_E_N_m": [
+              -3.3355992796517224,
+              0.20969495139039662
+            ],
+            "azimuth_from_chamber_N_degrees_clockwise": -1.6772987987024148,
+            "axis_length_m": 2.3029575514842406
+          }
+        }
+      },
+      "projection_check": {
+        "IIIF_raster_size_px": [
+          1800,
+          1288
+        ],
+        "north_panel_crop_xyxy_rotate_deg_upsample": [
+          [
+            470,
+            673,
+            644,
+            952
+          ],
+          90,
+          3
+        ],
+        "south_panel_crop_xyxy_rotate_deg_upsample": [
+          [
+            1175,
+            669,
+            1350,
+            949
+          ],
+          270,
+          3
+        ],
+        "readings": [
+          {
+            "source": "Perring1837 IV Fig2 looking N",
+            "row_px": 115,
+            "wall_edges_x_px": [
+              31.0,
+              767.0
+            ],
+            "coffer_edges_x_px": [
+              597.0,
+              666.0
+            ],
+            "polarity": -1,
+            "coffer_center_E_m": -3.311051769701087,
+            "coffer_width_projection_m": 0.98263471875
+          },
+          {
+            "source": "Perring1837 IV Fig3 looking S",
+            "row_px": 110,
+            "wall_edges_x_px": [
+              47.0,
+              784.0
+            ],
+            "coffer_edges_x_px": [
+              147.0,
+              215.5
+            ],
+            "polarity": 1,
+            "coffer_center_E_m": -3.3314472418588874,
+            "coffer_width_projection_m": 0.9741905488466757
+          }
+        ]
+      },
+      "allowance_m": 0.12,
+      "limit": "The plate does not print coffer-wall clearances. The machining and ageing of the lithograph, corners and the centre of the hatch border are limiting. Plate I is much smaller. It was visually checked and is not a separate precise observation."
+    },
+    "smyth_1865": {
+      "primary": "https://watchtowerdocuments.org/wp-content/documents/1867_Life_and_Work_at_the_Great_Pyramid_02_Smyth_bw.pdf#page=163",
+      "publication": "Life and Work at the Great Pyramid, 1867, vol. II. Printed pp. 101-102 (PDF 159-160) give March 11, 16, 18, 19, 20 and dimensions. Printed pp. 104-105 (PDF 162-163) give location and six offsets. Printed p. 119 (PDF 181) gives 89.71 x 38.65 in mean outside length and width.",
+      "primary_sha256": "6206f7a3af88468121b9fd80666ffd46e0ad33742934fdd98d837583143420d5",
+      "width_range_in_raw": [
+        38.5,
+        39.2
+      ],
+      "width_mean_in": 38.65,
+      "locations": {
+        "north_midpoint_E_N_m": [
+          -3.3820099999999993,
+          1.397
+        ],
+        "south_midpoint_E_N_m": [
+          -3.31851,
+          -0.8864600000000002
+        ],
+        "coffer_midpoint_E_N_m": [
+          -3.3502599999999996,
+          0.2552699999999999
+        ],
+        "azimuth_from_chamber_N_degrees_clockwise": -1.5929092600332184,
+        "axis_length_m": 2.284342754842189
+      },
+      "allowance_m": 0.06,
+      "limit": "Smyth measured along the coffer faces and observed a tilted southern end and damaged rims. The original corner geometry would shift some offsets by centimetres."
+    },
+    "petrie_1882": {
+      "primary": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=124",
+      "publication": "The Pyramids and Temples of Gizeh, 1883, sections 51-52 on pp. 79-81, section 55 on p. 83, sections 58-59 on pp. 84-86. The offset table is printed p. 85 (PDF p. 124), dimensions printed p. 86 (PDF p. 125).",
+      "chamber_wall_datum": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=122",
+      "outside_LWH_in": [
+        89.62,
+        38.5,
+        41.31
+      ],
+      "inside_LW_depth_in": [
+        78.06,
+        26.81,
+        34.42
+      ],
+      "south_end_thickness_in": 5.89,
+      "before_lift_base": {
+        "north_midpoint_E_N_m": [
+          -3.3974405,
+          1.3701394999999998
+        ],
+        "south_midpoint_E_N_m": [
+          -3.3156525,
+          -0.8968104999999997
+        ],
+        "coffer_midpoint_E_N_m": [
+          -3.3565465000000003,
+          0.23666450000000006
+        ],
+        "azimuth_from_chamber_N_degrees_clockwise": -2.0662456483129557,
+        "axis_length_m": 2.2684249115727853
+      },
+      "before_lift_rim": {
+        "north_midpoint_E_N_m": [
+          -3.3969325,
+          1.3931265
+        ],
+        "south_midpoint_E_N_m": [
+          -3.3166685,
+          -0.8861425
+        ],
+        "coffer_midpoint_E_N_m": [
+          -3.3568005000000003,
+          0.25349199999999994
+        ],
+        "azimuth_from_chamber_N_degrees_clockwise": -2.0168259655247014,
+        "axis_length_m": 2.280681802456669
+      },
+      "south_rim_point_limit": "The SE-S top clearance was actually obtained 10 inches below the rim because the corner was damaged.",
+      "allowance_m": 0.04
+    },
+    "maragioglio_rinaldi_1965": {
+      "plan": {
+        "image": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav.pdf#page=8",
+        "processing": {
+          "pdftoppm_dpi": 125,
+          "crop_xyxy": [
+            380,
+            2630,
+            1510,
+            3890
+          ]
+        },
+        "room": {
+          "SE": [
+            108,
+            1093
+          ],
+          "SW": [
+            116,
+            62
+          ],
+          "NW": [
+            626,
+            64
+          ],
+          "NE": [
+            621,
+            1095
+          ]
+        },
+        "coffer": {
+          "SE": [
+            290,
+            311
+          ],
+          "SW": [
+            284,
+            210
+          ],
+          "NW": [
+            509,
+            197
+          ],
+          "NE": [
+            514,
+            301
+          ]
+        },
+        "fits": {
+          "affine": {
+            "north_midpoint_E_N_m": [
+              -3.351760097866342,
+              1.4499152250494622
+            ],
+            "south_midpoint_E_N_m": [
+              -3.226064267741421,
+              -0.8469349896488414
+            ],
+            "coffer_midpoint_E_N_m": [
+              -3.2889121828038816,
+              0.3014901177003104
+            ],
+            "azimuth_from_chamber_N_degrees_clockwise": -3.1324045053731617,
+            "axis_length_m": 2.3002870148028127
+          },
+          "projective": {
+            "north_midpoint_E_N_m": [
+              -3.342852311104336,
+              1.4526364137617673
+            ],
+            "south_midpoint_E_N_m": [
+              -3.2166674389456094,
+              -0.848498713425045
+            ],
+            "coffer_midpoint_E_N_m": [
+              -3.279759875024973,
+              0.30206885016836116
+            ],
+            "azimuth_from_chamber_N_degrees_clockwise": -3.13872353489803,
+            "axis_length_m": 2.3045922623177364
+          }
+        }
+      },
+      "sources": [
+        "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/maragioglio_piramidi.pdf#page=51",
+        "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/maragioglio_piramidi.pdf#page=131"
+      ],
+      "publication": "L'Architettura delle Piramidi Menfite, Part IV (1965), Tav. 7 fig. 10, pp. 48-52 and Observation 32 p. 130.",
+      "limit": "The plate credits Perring, Petrie and the authors' surveys. It shows a c. 2.28 x 0.98 m external coffer and a different skew than in Petrie. We cannot certify a distinct coffer position survey from the attribution alone. The figure's comparison allowance is 0.10 m."
+    },
+    "dormion_1996": {
+      "primary": [
+        "https://martouf.ch/utile/fichiers/scan-livre-dormion-plan-pyramide-kheops.pdf#page=21",
+        "https://martouf.ch/utile/fichiers/scan-livre-dormion-plan-pyramide-kheops.pdf#page=24"
+      ],
+      "date_cross_check": "https://www.academia.edu/108550810/LA_CHAMBRE_DE_LA_HERSE_DE_STRABON_",
+      "publication": "La chambre de Cheops, Fayard 2004, printed p. 296 plan 12, p. 298 section B.B and p. 299 plan 13, PDF pp. 21, 23, 24. The drawings are dated February 1996. Houdin confirms the date of the set in note 84 of his memoir. This dating is the documented drawing date.",
+      "pdf_sha256": "12b4988c6507c44837e96557cb6ada46f04d226fbb90839e7a7318e6b0f0dbd7",
+      "p296_source_image_sha256": "253e37e30645cb6204e53a5d8e022fd8e4a4d01d7a29d3220c1ff4f5d7323fa7",
+      "p296_image_processing": "pdfimages -f 21 -l 21 -j. Use the second extracted image (1464 x 2016, not the watermark). Use crop and scale stored with each reading.",
+      "p299_image_processing": "pdftoppm -f 24 -l 24 -r 110 -singlefile -png. Apply the recorded crop and scale.",
+      "axes": "Plan 12 has W to the right and N down. Plan 13 has W up and N to the right, with a north arrow. The NE entrance and the floor excavation identify polarity in both.",
+      "registration": {
+        "p296_plan_12": {
+          "readings_px": {
+            "room": {
+              "SE": [
+                91,
+                272
+              ],
+              "SW": [
+                1240,
+                332
+              ],
+              "NW": [
+                1250,
+                899
+              ],
+              "NE": [
+                98,
+                875
+              ]
+            },
+            "coffer": {
+              "SE": [
+                1008,
+                490
+              ],
+              "SW": [
+                1109,
+                498
+              ],
+              "NW": [
+                1117,
+                749
+              ],
+              "NE": [
+                1015,
+                745
+              ]
+            },
+            "display_scale": 2,
+            "crop": [
+              761,
+              575,
+              1451,
+              1089
+            ],
+            "radius_px_room": 5,
+            "radius_px_coffer": 4,
+            "max_unmodelled_paper_bow_m": 0.1
+          },
+          "fits": {
+            "affine": {
+              "north_midpoint_E_N_m": [
+                -3.5878766837391316,
+                1.23479525733664
+              ],
+              "south_midpoint_E_N_m": [
+                -3.5528451492684487,
+                -1.0258257838933376
+              ],
+              "coffer_midpoint_E_N_m": [
+                -3.57036091650379,
+                0.10448473672165126
+              ],
+              "azimuth_from_chamber_N_degrees_clockwise": -0.8878084366284361,
+              "axis_length_m": 2.2608924566327957
+            },
+            "projective": {
+              "north_midpoint_E_N_m": [
+                -3.498711700967526,
+                1.2656154065349625
+              ],
+              "south_midpoint_E_N_m": [
+                -3.467542948115001,
+                -1.0455347692103465
+              ],
+              "coffer_midpoint_E_N_m": [
+                -3.4831273245412637,
+                0.11004031866230801
+              ],
+              "azimuth_from_chamber_N_degrees_clockwise": -0.7726584593639778,
+              "axis_length_m": 2.3113603410117505
+            }
+          },
+          "finite_sensitivity_min_max_EN_m": {
+            "north_midpoint_E_N_m": [
+              [
+                -3.652,
+                1.181
+              ],
+              [
+                -3.432,
+                1.314
+              ]
+            ],
+            "south_midpoint_E_N_m": [
+              [
+                -3.592,
+                -1.099
+              ],
+              [
+                -3.42,
+                -0.974
+              ]
+            ],
+            "coffer_midpoint_E_N_m": [
+              [
+                -3.615,
+                0.06
+              ],
+              [
+                -3.435,
+                0.154
+              ]
+            ]
+          }
+        },
+        "p299_plan_13": {
+          "readings_px": {
+            "room": {
+              "SE": [
+                174,
+                930
+              ],
+              "SW": [
+                163,
+                138
+              ],
+              "NW": [
+                590,
+                122
+              ],
+              "NE": [
+                597,
+                909
+              ]
+            },
+            "coffer": {
+              "SE": [
+                306,
+                313
+              ],
+              "SW": [
+                302,
+                241
+              ],
+              "NW": [
+                489,
+                228
+              ],
+              "NE": [
+                492,
+                301
+              ]
+            },
+            "display_scale": 3,
+            "crop": [
+              72,
+              722,
+              322,
+              1075
+            ],
+            "radius_px_room": 5,
+            "radius_px_coffer": 4,
+            "max_unmodelled_paper_bow_m": 0.1
+          },
+          "fits": {
+            "affine": {
+              "north_midpoint_E_N_m": [
+                -3.3864349471213373,
+                1.384634608824757
+              ],
+              "south_midpoint_E_N_m": [
+                -3.328285577753472,
+                -0.9131725792511491
+              ],
+              "coffer_midpoint_E_N_m": [
+                -3.3573602624374046,
+                0.23573101478680392
+              ],
+              "azimuth_from_chamber_N_degrees_clockwise": -1.4496440379917899,
+              "axis_length_m": 2.2985428477039935
+            },
+            "projective": {
+              "north_midpoint_E_N_m": [
+                -3.406088096377179,
+                1.3742794127717097
+              ],
+              "south_midpoint_E_N_m": [
+                -3.3388065288974507,
+                -0.9180771678277544
+              ],
+              "coffer_midpoint_E_N_m": [
+                -3.372447312637315,
+                0.22810112247197767
+              ],
+              "azimuth_from_chamber_N_degrees_clockwise": -1.6811710345724837,
+              "axis_length_m": 2.2933437382870014
+            }
+          },
+          "finite_sensitivity_min_max_EN_m": {
+            "north_midpoint_E_N_m": [
+              [
+                -3.496,
+                1.29
+              ],
+              [
+                -3.274,
+                1.455
+              ]
+            ],
+            "south_midpoint_E_N_m": [
+              [
+                -3.425,
+                -0.994
+              ],
+              [
+                -3.244,
+                -0.842
+              ]
+            ],
+            "coffer_midpoint_E_N_m": [
+              [
+                -3.448,
+                0.149
+              ],
+              [
+                -3.259,
+                0.307
+              ]
+            ]
+          }
+        }
+      },
+      "section_BB": {
+        "source": "Dormion p298 cross section B.B, looking N",
+        "row_px": 590,
+        "wall_edges_x_px": [
+          417.0,
+          657.0
+        ],
+        "coffer_edges_x_px": [
+          447.0,
+          469.5
+        ],
+        "polarity": 1,
+        "coffer_center_E_m": -3.439221515625,
+        "coffer_width_projection_m": 0.9826347187500001
+      },
+      "section_BB_processing": "pdftoppm -f 23 -l 23 -r 95 -singlefile -png. Native rendered coordinates. North view identified by the entrance at right.",
+      "projective_centre_disagreement_m": [
+        0.11068001190394883,
+        0.11806080380966966
+      ],
+      "limit": "These are two photographed, curved pages of one publication. Plan 12 is strongly bowed near the spine. Changing transforms and sheets changes the reproduced centre by more than 5 cm. West-clearance annotations at the box are too soft for decimal-grade reading. Use the Plan 13 estimate as indicative, with at least 0.15-0.20 m allowance across the supplied renderings, pending an unwarped plan or endpoint log. The two sheets are neither independent epochs nor evidence for a move."
+    }
+  },
+  "modern_checks": {
+    "ifao_march_2024": {
+      "source": "https://doi.org/10.4000/14fx6",
+      "fig4": "https://journals.openedition.org/baefe/pdf/13556#page=7",
+      "mission": "https://www.ifao.egnet.net/recherche/operations/op24122/",
+      "fig3": "https://journals.openedition.org/baefe/pdf/13556#page=6",
+      "method": "Use the interior edges at approx. y=351 in the 1000x424 embedded Fig. 4 JPEG from PDF p. 7 (printed p. 6). It is a preliminary CAD reconstruction from the March 2024 scan. The silhouette and small JPEG limit the readout.",
+      "image_sha256": "0c3c9a50bf79aec8c94ed5c5bcd5e17f8b9de92cda197332509a4e45f88145c8",
+      "E_W_projection": [
+        {
+          "source": "IFAO2024 Fig4 looking N",
+          "row_px": 351,
+          "wall_edges_x_px": [
+            68.0,
+            216.0
+          ],
+          "coffer_edges_x_px": [
+            88.5,
+            103.0
+          ],
+          "polarity": 1,
+          "coffer_center_E_m": -3.2754490625,
+          "coffer_width_projection_m": 1.026897543918919
+        },
+        {
+          "source": "IFAO2024 Fig4 looking S",
+          "row_px": 351,
+          "wall_edges_x_px": [
+            567.0,
+            715.5
+          ],
+          "coffer_edges_x_px": [
+            679.5,
+            694.5
+          ],
+          "polarity": -1,
+          "coffer_center_E_m": -3.2291295808080807,
+          "coffer_width_projection_m": 1.0587310101010101
+        }
+      ],
+      "E_W_mean_m": -3.2522893216540405,
+      "allowance_E_W_m": 0.18,
+      "N_S": null,
+      "limit": "The end positions collapse in both long wall projections. No coffer end ties were established from the east/west wall panels. Fig. 3 is a point-cloud screenshot with the chamber interior occluded. The millimetric photogrammetric resolution described in the report cannot be transferred to the small published panels."
+    },
+    "maier_paper_2026": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13279776/#Fig7",
+      "doi": "10.1038/s41598-026-54151-6",
+      "source_datum": "February and October 2022 surveys measured granite masonry. The article explicitly uses Dormion for the chamber layout. The data availability section requires permission for requested data.",
+      "secondary_cross_check": "Previous project digitisation of the published masonry model gives north approx. (-3.37, +1.28), south approx. (-3.37, -0.88) in m, with image-reading allowances of 0.18 m E and 0.25 m N. The authors do not give separate survey ties for the coffer. Do not combine these model coordinates with IFAO as a single dated observation."
+    },
+    "other_authoritative_surfaces_checked": [
+      {
+        "source": "https://isida-project.org/upuaut-project/cyberdrawings/cyberdrawing.html",
+        "result": "Gantenbrink's own 1999 technical report, restored by ISIDA. Public shafts and bends drawings are actual legacy DWF (75748 and 72085 bytes). The HTML and plaintext metadata do not furnish coffer-wall offsets. The DWF geometry was not rendered, so this check does not establish the coffer's absence from the CAD."
+      },
+      {
+        "source": "https://mused.com/guided/266/go-inside-the-great-pyramid-of-giza-in-3d/",
+        "result": "Official public rendered tour. The 2022 capture lead is corroborated by creator at https://news.ycombinator.com/item?id=33357197 and the NYU listing at https://nexus.sps.nyu.edu/vr-apps-list/inside-the-great-pyramid. Ordinary direct tour request returned 403. No calibrated mesh or coffer points obtained."
+      },
+      {
+        "source": "https://www.hitachi-systems.com/-/media/eng/news_eng/2020/download/20200130.pdf#page=2",
+        "result": "January 2020 primary JEPICO/Hitachi report documents an actual King's Chamber Pix4D model. The public brochure and public Pix4D project page give a fly-through and screenshots without survey data or instrument control points."
+      },
+      {
+        "source": "https://giza.fas.harvard.edu/mapsandplans/53525/full/",
+        "result": "Harvard/MFA inked drawing HUMFA_EG021344. Its IIIF manifest is public, but the ordinary image requests on the catalogue host and its advertised cache returned 403. Not used."
+      },
+      {
+        "source": "https://www.academia.edu/182137879/Reused_stone_blocks_and_temporary_access_passages_new_architectural_observations_in_the_relieving_chambers_of_the_pyramid_of_Khufu_Inside_the_Great_Pyramid_mission_PES_37_2026_p_93_115",
+        "result": "The latest mission paper, PES 37 pp. 93-115, gives new observations in the relieving chambers. A scoped review of its text and figure captions found no coffer location table or plan."
+      },
+      {
+        "source": "https://doi.org/10.1038/s41467-023-36351-0",
+        "result": "ScanPyramids reports that geometry was modelled using dedicated surveys. No coffer anchors found in published article. Its underlying data require Ministry permission."
+      }
+    ],
+    "dated_E_W_difference_m_2024_minus_1882": 0.10425717834595982,
+    "conservative_E_W_difference_allowance_m": 0.22
+  },
+  "petrie_smyth_raw_offsets_in": {
+    "order": [
+      "NE_to_N",
+      "NW_to_N",
+      "NW_to_W",
+      "SW_to_W",
+      "SW_to_S",
+      "SE_to_S"
+    ],
+    "smyth_1865": [
+      47.7,
+      48.6,
+      53.8,
+      56.3,
+      67.9,
+      68.6
+    ],
+    "petrie_pre_lift_base": [
+      48.35,
+      50.06,
+      53.32,
+      56.54,
+      67.62,
+      68.06
+    ],
+    "petrie_pre_lift_rim": [
+      47.7,
+      48.9,
+      53.34,
+      56.5,
+      67.92,
+      68.6
+    ]
+  },
+  "movement": {
+    "strongest_direct": [
+      "Smyth in 1865 saw the south end tilted on a black flint pebble about 1.5 in (0.038 m) high. He observed the coffer west of centre, askew and approximately 20 in closer to the north wall. His suggested original position is inference by analogy.",
+      "Petrie found the pebble, measured the coffer before lifting, then returned it onto its stone on the night of 9-10 April 1882. His published introduction gives a lift of about 8 in (0.203 m). The journal provides no surveyed horizontal displacement after lowering it. He saw no original placement marks on the floor or bottom."
+    ],
+    "journal_primary": "https://archive.griffith.ox.ac.uk/uploads/r/null/2/a/9/2a9d07811369c79f8cf4c28c2de9a2c99320ac847fb6c177c03784873064ba2d/Petrie_MSS_1.2_-_Petrie_Journal_1881_to_1882_p._201-232.pdf#page=7",
+    "journal_primary_reference": "Petrie MSS 1.2, p. 207. The note that Ellis wrote on the floor and Petrie's chalk inscription are contemporaneous. They do not mark the ancient placement.",
+    "petrie_intro_lift": "https://assets.cambridge.org/97811080/65726/excerpt/9781108065726_excerpt.pdf#page=8",
+    "early_20th_century": [
+      "The Edgar brothers' 1909 travel narrative identifies the coffer near the west wall without endpoint coordinates.",
+      "Pahl quotes Rutherford, Pyramidology Book III (1974) pp. 1008-1013, who recalls an askew coffer in 1925 and says the authorities subsequently reoriented it. No act date, paired measurements, or independently inspectable original volume was obtained. The proposed ancient orientation and position are Rutherford's interpretation."
+    ],
+    "edgar_reprint": "https://www.gizapyramid.com/articles/early-pyramid-visit",
+    "rutherford_quotation": "https://content.scirp.org/pdf/ad2024122_41140216.pdf#page=17",
+    "rutherford_printed_page_location": "https://www.academia.edu/101501958/Review_copy_of_Speed_of_Light_in_the_Great_Pyramid_Passages_and_Chambers",
+    "maragioglio_rinaldi_note": "Their p. 130 explains why the date of placement of the pebble is not established. They did not see it themselves. Their p. 50 states that the chamber retains no marks identifying the original position.",
+    "practical_bound": "Centimetre-scale motion in plan remains unresolved by the dated source-to-source comparison. The sources directly show mechanical mobility. Original south-headed use and burial-era pose remain unobserved."
+  },
+  "target_claim": {
+    "spoken": "https://www.youtube.com/watch?v=21I0oAjEIdk&t=4261s",
+    "location_claim": "4262-4278 s, a person's head would be at the focus if laid head south and feet north.",
+    "small_distance_claim": "4286-4309 s, remarks on why the coffer is slightly off centre and mentions less than 5 cm. The talk gives no axis, target coordinate, measurement method, or uncertainty calculation for that phrase. The captions are machine generated.",
+    "source_pdf": "https://corradomalangaexperience.com/wp-content/uploads/Napoli_2023_pyramidion.pdf#page=44",
+    "video_axis": "The right-hand section is west-looking, North on the right. The left-hand section is north-looking, East on the right. The field is drawn on the right-hand section only. Use north/south pixels there.",
+    "frame_4288": {
+      "file_sha256": "5c6a1ac498cc3d41353096b9e5a6c93536bda8e478a6bbc16243d106ea300b79",
+      "size_px": [
+        854,
+        480
+      ],
+      "floor_position_room_edges_x_px_approx": [
+        693.5,
+        769.25
+      ],
+      "coffer_exterior_edges_x_px_approx": [
+        715,
+        751
+      ],
+      "peak_x_px_with_windows_at_s": [
+        732,
+        738
+      ],
+      "comparison_frame_4302_peak_x_px": [
+        729,
+        738
+      ],
+      "comparison_frame_4302_sha256": "0aabf733c224d3c46a661ed4af89015cf13a92cc5ac61e684a38c4c9e313d6a3",
+      "pixel_method": "For each channel statistic R-B, R-G and R-(G+B)/2, take the row median at x=700:766. Smooth with weights (0.15,0.2,0.3,0.2,0.15), and find its maximum within 717<=x<=749. Test rows 356:378, 378:408 and 356:408.",
+      "scope": "Visual ranking across colour channels is a lateral check on the graphic. Both frames and several row selections place the warm line in the interior middle region. Approx. 6.9 cm per video pixel in that horizontal section."
+    },
+    "author_native_reanalysis": {
+      "reference": "release/tools/plates/zed_focus.json",
+      "fraction_south_to_north_along_outer_outline_range": [
+        0.43232245227148863,
+        0.5024740874981777
+      ],
+      "sensitivity_cases": 1008,
+      "distance_north_of_drawn_inside_south_end_m_example_range": [
+        0.938,
+        0.967
+      ],
+      "projected_display_native_cells_horiz_spacing_m_example": 0.049226,
+      "global_maximum_above_room_ceiling_px_min_typical": 42.77,
+      "coffer_thirds_peak_palette_indices_S_middle_N_example": [
+        171,
+        183,
+        162
+      ],
+      "limit": "These are palette indices in a stretched picture and conditional metric scaling. The underlying field, timing, depth slice and physical position of the focus are not defined."
+    },
+    "published_duct_calculation": {
+      "reference": "release/tools/plates/zed_mouths.json",
+      "scope": "Locates the shaft inlets along east-west chamber walls and evaluates a rigid sealed wall modal model. It gives no physical coffer coordinate, human body position, or acoustic focus. This was cross-checked for independence from the coffer reconstruction."
+    },
+    "historical_cross_check": {
+      "centre_offset_E_N_m": [
+        -3.3565465000000003,
+        0.23666450000000006
+      ],
+      "inside_south_wall_1882_N_m_approx": -0.7365365,
+      "petrie_pyramid_axis_from_west_wall_m": 2.73558,
+      "petrie_pyramid_axis_approx_allowance_m": 0.07619999999999999,
+      "pyramid_axis_E_in_chamber_frame_m": -2.5051384999999997,
+      "coffer_E_relative_pyramid_axis_m": -0.8514080000000006,
+      "inference": "An exact physical focus or head could sit elsewhere in the unobserved dimension. The shown north/south projection places the stripe far from the geometrically defined south end. The image cannot verify any 5 cm coincidence. A head assigned to the middle region would be an additional unmeasured premise."
+    }
+  },
+  "reproduction": "Use measure.py for direct geometry and page registration. build_evidence.py adds source descriptions. Both scripts are small and use only NumPy and Python."
+}

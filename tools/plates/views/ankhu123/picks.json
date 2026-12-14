@@ -1,0 +1,592 @@
+{
+  "source_check_utc": "2026-12-14",
+  "coordinate_rule": "Origin at center of top left pixel. x right, y down. J and H are rotated 90 degrees counterclockwise after rendering. C and O are unrotated.",
+  "sources": {
+    "J": {
+      "url": "https://mc.dlib.nyu.edu/files/books/ifa_egypt000182/ifa_egypt000182_lo.pdf#page=225",
+      "id": "Junker, Giza V, Lageplan, PDF page 225, 1941",
+      "sha256": "2f51e0f03e15eff6cb105e3658f5e99c5764d44483f8a97da0dd3940baed39cc",
+      "render": "PyMuPDF 1.28.0, document[224].get_pixmap() at 72 dpi. 1911 x 985 before rotation, 985 x 1911 after.",
+      "printed_30m_bar_J_xy": [
+        [
+          859,
+          1067
+        ],
+        [
+          859,
+          626
+        ]
+      ],
+      "map_border_outer_J_xy": [
+        [
+          76,
+          136
+        ],
+        [
+          76,
+          1104
+        ],
+        [
+          890,
+          1101
+        ],
+        [
+          891,
+          137
+        ]
+      ],
+      "height_datum": "1 m contours above the NW corner of Khufu. The sheet does not identify these as shaft head or rock levels.",
+      "contours_crossing_original_y_443_x_approx": {
+        "15": 1457,
+        "16": 1245
+      }
+    },
+    "H": {
+      "catalogue": "https://giza.fas.harvard.edu/mapsandplans/5611/full/",
+      "manifest": "https://giza.fas.harvard.edu/manifests/mapsandplans-5611.json",
+      "url": "https://ids.lib.harvard.edu/ids/iiif/472335961/2390,1660,3010,3160/3010,/0/default.jpg",
+      "id": "HUMFA_EG002029, general plan of Western Cemetery, N. Melnikoff",
+      "sha256": "e19385506e2c3f44444ac5ff76abfb7292ea05e208d12b036c7043ea92ed080c",
+      "render": "IIIF crop x 2390, y 1660, width 3010, height 3160. Rotate delivered image to 3160 x 3010."
+    },
+    "C": {
+      "catalogue": "https://giza.fas.harvard.edu/mapsandplans/5656/full/",
+      "manifest": "https://giza.fas.harvard.edu/manifests/mapsandplans-5656.json",
+      "url": "https://ids.lib.harvard.edu/ids/iiif/472335769/full/950,/0/default.jpg",
+      "sha256": "66022566b00fec369c7d0c55ee67fbca4a6f111a492b10c41be5eff67a9661cd",
+      "id": "Plan of Cemetery G 1400, surveyed by A. Floroff, traced by N. Melnikoff. North points right."
+    },
+    "O": {
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=31.1263%2C29.9784%2C31.1308%2C29.9814&bboxSR=4326&imageSR=4326&size=1800%2C1200&format=jpg&f=json",
+      "sha256_jpg": "6e20161df800cb88ce910a7fe76fdbf299a33c43be4882aeb05c1e7f56912036",
+      "size": [
+        1800,
+        1200
+      ],
+      "extent_WGS84": [
+        31.1263,
+        29.9784,
+        31.1308,
+        29.9814
+      ],
+      "imagery": "Esri World Imagery, Vantor WV02 Vivid Advanced, 2025-04-17, 0.5 m, stated accuracy 8.47 m, object 2785703, DYNAMIC_ESRI_Cairo_25Q2, Raster Basemaps 2025.R08",
+      "identify": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify?geometry=31.12767625%2C29.97986375&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=2&mapExtent=31.1263%2C29.9784%2C31.1308%2C29.9814&imageDisplay=1800%2C1200%2C96&returnGeometry=false&f=pjson"
+    },
+    "ridge": {
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=31.1253%2C29.97875%2C31.1279%2C29.9811&bboxSR=4326&imageSR=4326&size=1040%2C940&format=jpg&f=json",
+      "sha256_jpg": "6217bbcb0c9b3e6e7df6dd4863de457add844bb69aef84e68cbf4115074d96d2",
+      "size": [
+        1040,
+        940
+      ],
+      "extent_WGS84": [
+        31.1253,
+        29.97875,
+        31.1279,
+        29.9811
+      ],
+      "picks_xy": {
+        "main_midpoint": [
+          435,
+          387
+        ],
+        "main_east_end": [
+          621,
+          394
+        ],
+        "extended_east_foot": [
+          720,
+          413
+        ]
+      },
+      "origin": "Earlier optical ridge picks, for comparison only. Same map resolution and date as O."
+    },
+    "pin": {
+      "url": "https://www.secondsphinx.it/en/",
+      "where": "Map under Where could the second Sphinx be?",
+      "lon_lat": [
+        31.12645884070324,
+        29.980015453969678
+      ]
+    },
+    "mast": {
+      "url": "https://www.aeraweb.org/wp-content/uploads/2019/10/AG19_1.pdf#page=19",
+      "lon_lat": [
+        31.134197802777777,
+        29.979182138888888
+      ],
+      "offset_from_gpmp_origin_e_n_m": [
+        -0.377,
+        0.26
+      ],
+      "base_width_source": "https://www.dashfoundation.org/downloads/archaeology/as-published/AERAGRAM16_2_GDash.pdf#page=3",
+      "mean_casing_side_m": 230.363,
+      "west_face_model": "Half a mean casing side west of the GPMP origin. Neglects sub-metre casing rotation, grid convergence and center corrections."
+    },
+    "A": {
+      "id": "Junker, Giza V, fig. 33, printed p. 129. North points right. Same PDF as J.",
+      "url": "https://mc.dlib.nyu.edu/files/books/ifa_egypt000182/ifa_egypt000182_lo.pdf#page=139",
+      "render": "document[138].get_pixmap() at 72 dpi, 726 x 937, unrotated.",
+      "intrusive_shaft_S4450_xy": [
+        241,
+        293
+      ],
+      "account": "p. 133, 4.20 m in rock from the chapel floor. This opening is only on the detailed plan."
+    }
+  },
+  "tie_columns": [
+    "landmark",
+    "source_x",
+    "source_y",
+    "destination_x",
+    "destination_y"
+  ],
+  "J_to_H": [
+    [
+      "Seneb NW",
+      385,
+      153,
+      767,
+      1535
+    ],
+    [
+      "Seneb NE",
+      488,
+      153,
+      872,
+      1533
+    ],
+    [
+      "Seneb SW",
+      386,
+      374,
+      769,
+      1760
+    ],
+    [
+      "Ankhu NW",
+      389,
+      405,
+      780,
+      1781
+    ],
+    [
+      "Ankhu SW",
+      389,
+      620,
+      771,
+      2008
+    ],
+    [
+      "Ankh NW",
+      219,
+      190,
+      581,
+      1581
+    ],
+    [
+      "Ankh SW",
+      202,
+      295,
+      578,
+      1683
+    ],
+    [
+      "S4469 NW",
+      157,
+      528,
+      546,
+      1917
+    ],
+    [
+      "S4469 SW",
+      136,
+      639,
+      531,
+      2043
+    ],
+    [
+      "Itju NW",
+      580,
+      197,
+      963,
+      1597
+    ],
+    [
+      "Itju SW",
+      577,
+      395,
+      963,
+      1781
+    ],
+    [
+      "Dmg NW",
+      725,
+      425,
+      1126,
+      1816
+    ],
+    [
+      "S4446 NW",
+      706,
+      722,
+      1103,
+      2112
+    ],
+    [
+      "S4446 SW",
+      692,
+      855,
+      1089,
+      2250
+    ],
+    [
+      "S4448 SW",
+      361,
+      736,
+      751,
+      2140
+    ],
+    [
+      "S4445 NW",
+      230,
+      870,
+      632,
+      2275
+    ]
+  ],
+  "H_to_O": [
+    [
+      "G3030 NW",
+      1043,
+      500,
+      597,
+      286
+    ],
+    [
+      "G1412 NW",
+      1043,
+      891,
+      597,
+      379
+    ],
+    [
+      "G1457 NW",
+      908,
+      1282,
+      563,
+      474
+    ],
+    [
+      "G1407 NW",
+      1060,
+      1154,
+      602,
+      443
+    ],
+    [
+      "G1209 NW",
+      1443,
+      947,
+      706,
+      393
+    ],
+    [
+      "G1205 NW",
+      1920,
+      964,
+      836,
+      384
+    ],
+    [
+      "G1203 NW",
+      2158,
+      963,
+      906,
+      383
+    ],
+    [
+      "G1201 NW",
+      2380,
+      937,
+      972,
+      378
+    ],
+    [
+      "G1221 NW",
+      2510,
+      426,
+      1002,
+      252
+    ],
+    [
+      "G1223 NW",
+      2155,
+      465,
+      904,
+      265
+    ],
+    [
+      "G1225 NW",
+      1912,
+      462,
+      837,
+      263
+    ],
+    [
+      "G1227 NW",
+      1666,
+      466,
+      761,
+      267
+    ],
+    [
+      "G3030 SW",
+      1042,
+      863,
+      602,
+      374
+    ],
+    [
+      "G1407 SW",
+      1095,
+      1554,
+      617,
+      541
+    ],
+    [
+      "G1457 SW",
+      928,
+      1584,
+      570,
+      544
+    ],
+    [
+      "G1209 SW",
+      1451,
+      1316,
+      717,
+      481
+    ],
+    [
+      "core W1351 NW",
+      1320,
+      1366,
+      686,
+      492
+    ]
+  ],
+  "C_to_H": [
+    [
+      "G1457 NW",
+      340,
+      49,
+      908,
+      1282
+    ],
+    [
+      "G1457 SW",
+      23,
+      74,
+      928,
+      1584
+    ],
+    [
+      "G1407 NW",
+      488,
+      202,
+      1060,
+      1154
+    ],
+    [
+      "G1407 SW",
+      36,
+      246,
+      1095,
+      1554
+    ],
+    [
+      "G1412 NW",
+      763,
+      199,
+      1043,
+      891
+    ],
+    [
+      "G1209 NW",
+      679,
+      595,
+      1443,
+      947
+    ],
+    [
+      "G1209 SW",
+      307,
+      595,
+      1451,
+      1316
+    ]
+  ],
+  "C_to_O_unfitted_checks": [
+    [
+      "G1457 A",
+      182,
+      149,
+      592,
+      510
+    ],
+    [
+      "G1457 B",
+      287,
+      136,
+      589,
+      486
+    ],
+    [
+      "G1412 A",
+      584,
+      261,
+      626,
+      417
+    ],
+    [
+      "G1412 B",
+      691,
+      267,
+      624,
+      397
+    ]
+  ],
+  "J_to_O_unfitted_checks": [
+    [
+      "S4500",
+      442,
+      469,
+      550,
+      614
+    ],
+    [
+      "S4538",
+      443,
+      575,
+      551,
+      638
+    ],
+    [
+      "S4469 NW",
+      157,
+      528,
+      465,
+      631
+    ],
+    [
+      "S4446",
+      743,
+      766,
+      639,
+      689
+    ],
+    [
+      "Seneb NW",
+      385,
+      153,
+      528,
+      535
+    ],
+    [
+      "Seneb SW",
+      386,
+      374,
+      529,
+      588
+    ],
+    [
+      "Ankhu NW",
+      389,
+      405,
+      530,
+      597
+    ],
+    [
+      "S4479",
+      184,
+      556,
+      472,
+      637
+    ],
+    [
+      "tentative Sanehen north",
+      735,
+      584,
+      639,
+      614
+    ],
+    [
+      "tentative S4448 NW",
+      327,
+      634,
+      529,
+      684
+    ]
+  ],
+  "check_note": "All manual correspondences are exploratory. No J feature enters the optical fit. The last two tentative optical picks are weak and kept to expose mismatches. The first probably picks Demeg, the second may pick a more southerly ruin. Neither is reassigned.",
+  "rock_observations_J_xy_and_printed_pages": {
+    "S4500": [
+      442,
+      469,
+      "129 fig. 33, 133. Main Ankhu shaft, upper 2.75 m stone lining then 12.70 m rock."
+    ],
+    "S4538": [
+      443,
+      575,
+      "129 fig. 33, 133. Southern Ankhu shaft. Raised area left in the chamber rock floor. Relative depth comparison unclear."
+    ],
+    "S4509": [
+      329,
+      318,
+      "164, 165 fig. 49. 5.70 m in rock, upper masonry missing."
+    ],
+    "S4479": [
+      184,
+      556,
+      "167 fig. 50, 168. West of shaft 4469. Shaft narrows in rock. 2.30 m total in the section."
+    ],
+    "S4461": [
+      133,
+      867,
+      "169 fig. 51, 170. Southern of the pair in 4461/4470, brick courses above rock. Plan transfer only."
+    ]
+  },
+  "A_to_J": [
+    [
+      "S4500",
+      381,
+      217,
+      442,
+      469
+    ],
+    [
+      "S4538",
+      219,
+      217,
+      443,
+      575
+    ]
+  ],
+  "A_to_J_unfitted_checks": [
+    [
+      "Ankhu NW",
+      481,
+      120,
+      389,
+      405
+    ],
+    [
+      "Ankhu SW",
+      147,
+      131,
+      389,
+      620
+    ]
+  ]
+}

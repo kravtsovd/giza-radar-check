@@ -1,0 +1,2135 @@
+{
+  "date_utc": "2026-12-14",
+  "scope": "Historical display raster provenance. No infrastructure or physical coordinate analysis.",
+  "finding": "Three slide textures are repeated between the Spoleto and January recordings. The paper and website raster search yielded no comparable match to the checked slides. The provenance of these slide textures remains unresolved.",
+  "sources": {
+    "published_pdf": {
+      "doi": "https://doi.org/10.1109/JSTARS.2020.3030977",
+      "record": "https://strathprints.strath.ac.uk/74281/",
+      "download": "https://pure.strath.ac.uk/ws/portalfiles/portal/113031316/Biondi_etal_IEEE_JSTAEORS_Monitoring_of_critical_infrastructures_by_micro_motion_estimation.pdf",
+      "citation": "Biondi et al., IEEE JSTARS 13 (2020), pp. 6337-6351",
+      "tested_figures": [
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "control_axes": {
+        "figures_21_22": {
+          "description": "A journal panel and its annotated companion",
+          "printed_page": 6348,
+          "horizontal": "Range (pixel)",
+          "vertical": "Azimuth (pixel)"
+        },
+        "figure_27": {
+          "printed_page": 6349,
+          "horizontal": "Longitudinal distance (pixel)",
+          "vertical": "Energy (Pixel)"
+        }
+      }
+    },
+    "website": {
+      "page": "https://www.harmonicsar.com/Mosul.html",
+      "site_2": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_2.png",
+      "site_3": "https://www.harmonicsar.com/HarmonicSAR/Mosul/Mosul_3.png",
+      "axes": "No readable numeric axes in either checked PNG."
+    },
+    "video_frames": {
+      "spoleto_upper": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2874s",
+      "spoleto_lower": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2874s",
+      "spoleto_other": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2941s",
+      "january_upper": "https://www.youtube.com/watch?v=bhaz6vd4nSI&t=7357s",
+      "january_lower": "https://www.youtube.com/watch?v=bhaz6vd4nSI&t=7357s",
+      "january_other": "https://www.youtube.com/watch?v=bhaz6vd4nSI&t=7393s",
+      "january_later": "https://www.youtube.com/watch?v=bhaz6vd4nSI&t=7408s"
+    }
+  },
+  "method": {
+    "selection": "Fit only the training checkerboard pixels. Keep the highest high-pass fit for each candidate. Report the other checkerboard cells without refitting.",
+    "summary": "The table reports the highest test score among the already fit candidates for each source group. This descriptive maximum is not a formal test of significance.",
+    "search": "Coarse search across 8 orientations and independent 0.30 to 1.00 axis scale fractions at 0.05 intervals, plus translations. Retain 5 diverse seeds per source for refinements.",
+    "score": "Pearson correlation on high-pass red-green weighted tone. Also report unfiltered tone and the four spatial quadrants of the test cells.",
+    "digest": "File bytes for PDF, PNG and JPEG sources. Decoded RGB bytes for PDF embedded figures.",
+    "limitations": "Supports ordinary crop, flip and anisotropic stretch matching of the tested files. Very small excerpts, arbitrary rotations, nonlinear recoloring, severe warps, other releases and separately processed source data may escape detection."
+  },
+  "descriptive_peaks": {
+    "january_upper": {
+      "paper": {
+        "candidate": "figure_18",
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.47335,
+          -0.01189,
+          0.8172,
+          0.45368
+        ],
+        "highpass_fit": 0.2125,
+        "highpass_test": 0.1816,
+        "tone_test": -0.21306,
+        "highpass_test_quadrants": [
+          0.19086,
+          0.2488,
+          0.11811,
+          0.08396
+        ]
+      },
+      "website": {
+        "candidate": "site_2",
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.64638,
+          0.0031,
+          0.96927,
+          0.25275
+        ],
+        "highpass_fit": 0.11249,
+        "highpass_test": -0.00427,
+        "tone_test": 0.77482,
+        "highpass_test_quadrants": [
+          -0.0695,
+          -0.03941,
+          0.09655,
+          0.05562
+        ]
+      }
+    },
+    "january_lower": {
+      "paper": {
+        "candidate": "figure_09",
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.05434,
+          0.60039,
+          0.4414,
+          0.89441
+        ],
+        "highpass_fit": 0.16303,
+        "highpass_test": 0.23054,
+        "tone_test": 0.131,
+        "highpass_test_quadrants": [
+          0.31992,
+          0.01631,
+          0.27406,
+          0.12969
+        ]
+      },
+      "website": {
+        "candidate": "site_2",
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.15528,
+          0.54392,
+          0.35649,
+          0.81754
+        ],
+        "highpass_fit": 0.13718,
+        "highpass_test": 0.05967,
+        "tone_test": 0.16872,
+        "highpass_test_quadrants": [
+          0.02426,
+          -0.02475,
+          0.00639,
+          0.20412
+        ]
+      }
+    },
+    "january_other": {
+      "paper": {
+        "candidate": "figure_17",
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.06744,
+          0.09542,
+          0.41876,
+          0.38041
+        ],
+        "highpass_fit": 0.13155,
+        "highpass_test": 0.1334,
+        "tone_test": 0.14888,
+        "highpass_test_quadrants": [
+          0.19828,
+          0.12162,
+          0.08328,
+          0.16732
+        ]
+      },
+      "website": {
+        "candidate": "site_3",
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.03634,
+          0.0671,
+          0.42938,
+          0.35897
+        ],
+        "highpass_fit": 0.13434,
+        "highpass_test": -0.00881,
+        "tone_test": 0.48663,
+        "highpass_test_quadrants": [
+          -0.11732,
+          0.09853,
+          -0.04925,
+          -0.00028
+        ]
+      }
+    },
+    "january_later": {
+      "paper": {
+        "candidate": "figure_09",
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.06389,
+          0.05409,
+          0.2832,
+          0.60271
+        ],
+        "highpass_fit": 0.25526,
+        "highpass_test": 0.24508,
+        "tone_test": 0.27736,
+        "highpass_test_quadrants": [
+          0.32762,
+          0.26073,
+          0.1714,
+          0.0603
+        ]
+      },
+      "website": {
+        "candidate": "site_3",
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          -0.04523,
+          0.24859,
+          0.30981,
+          0.80539
+        ],
+        "highpass_fit": 0.15188,
+        "highpass_test": -0.00161,
+        "tone_test": 0.31251,
+        "highpass_test_quadrants": [
+          -0.07553,
+          0.03441,
+          0.10414,
+          0.01312
+        ]
+      }
+    }
+  },
+  "video_crops": {
+    "spoleto_upper": [
+      "JUdocRQ7NyQ",
+      2874,
+      [
+        1045,
+        170,
+        1446,
+        385
+      ]
+    ],
+    "spoleto_lower": [
+      "JUdocRQ7NyQ",
+      2874,
+      [
+        1047,
+        390,
+        1452,
+        603
+      ]
+    ],
+    "spoleto_other": [
+      "JUdocRQ7NyQ",
+      2941,
+      [
+        978,
+        90,
+        1619,
+        426
+      ]
+    ],
+    "january_upper": [
+      "bhaz6vd4nSI",
+      7357,
+      [
+        1502,
+        678,
+        1768,
+        819
+      ]
+    ],
+    "january_lower": [
+      "bhaz6vd4nSI",
+      7357,
+      [
+        1502,
+        824,
+        1768,
+        965
+      ]
+    ],
+    "january_other": [
+      "bhaz6vd4nSI",
+      7393,
+      [
+        1493,
+        646,
+        1764,
+        789
+      ]
+    ],
+    "january_later": [
+      "bhaz6vd4nSI",
+      7408,
+      [
+        1183,
+        684,
+        1789,
+        1002
+      ]
+    ]
+  },
+  "pdf_xrefs": {
+    "6": 67,
+    "9": 79,
+    "10": 84,
+    "11": 85,
+    "12": 89,
+    "13": 88,
+    "14": 90,
+    "15": 158,
+    "16": 160,
+    "17": 159,
+    "18": 157,
+    "19": 156,
+    "20": 164,
+    "21": 163,
+    "22": 166,
+    "23": 165,
+    "24": 171,
+    "25": 174,
+    "26": 173,
+    "27": 172
+  },
+  "sha256": {
+    "spoleto_upper": "5cb4319a3353fc9a209605ac89050d46a15cfd75a515042b1d1514d5bc150235",
+    "spoleto_lower": "5cb4319a3353fc9a209605ac89050d46a15cfd75a515042b1d1514d5bc150235",
+    "spoleto_other": "5a65665d2ea377499cb8a6694bef04a33b126c166063a3714754d48046eb30d7",
+    "january_upper": "fc2e843cffcdb684334c90c2e889724ec581341f41dc5c74cda4d90145e3286b",
+    "january_lower": "fc2e843cffcdb684334c90c2e889724ec581341f41dc5c74cda4d90145e3286b",
+    "january_other": "4bca035ba9f470a922a3c7cbcd30b29fbfb7e162a7ea68b98ab2540c85da2a4e",
+    "january_later": "cf8350c6506bfa621e2fe6e06ccec62b65a4b22b20faa5f7c69caf480f7e2c22",
+    "published_pdf": "d1f2158473ea713405eaf67324e5197bdc62a9d489658b91c58da434ffeb17da",
+    "figure_06": "6f3f43c3ccac4514e4f03682468ab0553ce965c7b99e89c4702b857e7f2598ef",
+    "figure_09": "be77aa66764716437e35b56b20722832d41163a3267b80255805dc813c41b2cf",
+    "figure_10": "ec8614e8c76f33c4c31d9e298169220a3b4c8233e7e335245ce47f1a40b12f15",
+    "figure_11": "e11128ec5c1f7d062c0a886a7a65acaf24059b6952e27209c025fc0b31dd371e",
+    "figure_12": "279d81b0f43de7c327330602f80ad67ca2d1679584bde62462ff71aeedf72300",
+    "figure_13": "6e2423c941186b7dea381a2882c898d9e0ac2a0360c53538c0ffcd87dad577d8",
+    "figure_14": "fdc70ecaa6d9263641c20add3a2e00694d5d501cba10759e5cf0c2543929e1c0",
+    "figure_15": "f57fe351d3cad7b3a090f14a94c93e275a5d63af0e51d6f0748af41a7e56b2ad",
+    "figure_16": "d5a1951494e0a2d99a7a280a9e6b28b109f3881fbf408402a91217da8f6665b2",
+    "figure_17": "fc082a53529833c02a8225e86ea1fc39ca2f55b7a116e60950e3801116c64f74",
+    "figure_18": "f724c1a3ad994b1b4e861c44bc7bd44fcb57b7ac0c43ff414305743c4483e373",
+    "figure_19": "3f3f346bb706fc5c26f0e9157e7cc0b59f11a6a0b78852bfb721ba61dd27797b",
+    "figure_20": "b32a14622addb8c8094405027772ec8b39116d3affb0fea8a54dee3dfbc9f5b1",
+    "figure_21": "655749b40d05c37daab958a136f62e7d5b5cc5c1b82cc396ecbb3534a7beabed",
+    "figure_22": "4cc74830635a084bf846b18707f02c15dd3148b7f41a5f6fbcc49c197b7092b5",
+    "figure_23": "75ea63f223ba2ba47000466b9bba532a03c6e1c385ab40da6cb2ac92a6770b5d",
+    "figure_24": "06356f85c777802b2e9c94d32dc78c283c758447101eeb5e4e8ee0e3afc3b6fa",
+    "figure_25": "67b573de96119902a8a8fa1a3e4001a85dd4bcf9c824adbdcb94b9797b543fa8",
+    "figure_26": "e6ecc0b63fb5ce699387a2da6f87b345841763afa8fc774a65fb00564c5d3eff",
+    "figure_27": "4d88376bf95e728eed81ba0b7b273cc73eebcfefcdd24a5437e23464b0c41cdc",
+    "site_2": "b57e9cf5b9b0a72f39d60577bbc4d11da4c30c286c690da595a56ff235df792a",
+    "site_3": "0ca4caa9b4f2061ac157ae71eb103d2967035e206e48f689422daa80510acbd9"
+  },
+  "controls": {
+    "january_upper__spoleto_upper": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        0.00459,
+        0.00835,
+        0.99987,
+        0.9986
+      ],
+      "highpass_fit": 0.82583,
+      "highpass_test": 0.80543,
+      "tone_test": 0.95117,
+      "highpass_test_quadrants": [
+        0.84528,
+        0.73676,
+        0.85637,
+        0.79911
+      ]
+    },
+    "january_lower__spoleto_lower": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        -0.00393,
+        0.00551,
+        0.97876,
+        1.00133
+      ],
+      "highpass_fit": 0.86414,
+      "highpass_test": 0.84416,
+      "tone_test": 0.91567,
+      "highpass_test_quadrants": [
+        0.85358,
+        0.82208,
+        0.90728,
+        0.86437
+      ]
+    },
+    "january_other__spoleto_other": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        -0.00172,
+        -0.00651,
+        1.00052,
+        1.00474
+      ],
+      "highpass_fit": 0.91455,
+      "highpass_test": 0.92273,
+      "tone_test": 0.99093,
+      "highpass_test_quadrants": [
+        0.93805,
+        0.94073,
+        0.86959,
+        0.89662
+      ]
+    },
+    "january_upper__spoleto_lower": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        -0.01585,
+        0.04463,
+        0.99953,
+        0.96216
+      ],
+      "highpass_fit": 0.06987,
+      "highpass_test": 0.01268,
+      "tone_test": 0.63158,
+      "highpass_test_quadrants": [
+        0.0299,
+        0.01819,
+        0.0224,
+        -0.06739
+      ]
+    },
+    "january_other__spoleto_upper": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        0.03329,
+        -0.03583,
+        0.9986,
+        1.01668
+      ],
+      "highpass_fit": 0.09944,
+      "highpass_test": 0.01483,
+      "tone_test": 0.42031,
+      "highpass_test_quadrants": [
+        -0.02982,
+        -0.01687,
+        0.14234,
+        -0.02628
+      ]
+    },
+    "site_2__site_3": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        -0.00013,
+        -0.00259,
+        1.00057,
+        0.99596
+      ],
+      "highpass_fit": 0.68843,
+      "highpass_test": 0.5899,
+      "tone_test": 0.9295,
+      "highpass_test_quadrants": [
+        0.96495,
+        0.96504,
+        0.22224,
+        0.2101
+      ]
+    },
+    "figure_21__figure_22_plot_interior": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        -0.00014,
+        0.00031,
+        0.99998,
+        0.99977
+      ],
+      "highpass_fit": 0.4263,
+      "highpass_test": 0.44153,
+      "tone_test": 0.62075,
+      "highpass_test_quadrants": [
+        0.5476,
+        0.45822,
+        0.38388,
+        0.42236
+      ]
+    },
+    "site_2__site_3_top_halves": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        -0.00014,
+        -0.00221,
+        1.00135,
+        0.99634
+      ],
+      "highpass_fit": 0.95951,
+      "highpass_test": 0.96231,
+      "tone_test": 0.99655,
+      "highpass_test_quadrants": [
+        0.9604,
+        0.95651,
+        0.97053,
+        0.9666
+      ]
+    },
+    "site_2_crop_flip_stretch__site_3": {
+      "orientation": "-xy",
+      "normalized_crop_xyxy": [
+        0.13375,
+        0.06384,
+        0.85029,
+        0.50784
+      ],
+      "highpass_fit": 0.97788,
+      "highpass_test": 0.97807,
+      "tone_test": 0.9983,
+      "highpass_test_quadrants": [
+        0.97386,
+        0.98206,
+        0.97577,
+        0.97735
+      ]
+    },
+    "january_upper__site_2": {
+      "orientation": "xy",
+      "normalized_crop_xyxy": [
+        0.02051,
+        -0.01268,
+        0.99787,
+        0.99333
+      ],
+      "highpass_fit": 0.02149,
+      "highpass_test": -0.0147,
+      "tone_test": 0.71731,
+      "highpass_test_quadrants": [
+        -0.01494,
+        -0.02763,
+        -0.03589,
+        0.03876
+      ]
+    }
+  },
+  "matches": {
+    "january_upper": {
+      "figure_06": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.34053,
+          0.47546,
+          0.59911,
+          0.80206
+        ],
+        "highpass_fit": 0.12439,
+        "highpass_test": -0.02994,
+        "tone_test": 0.80236,
+        "highpass_test_quadrants": [
+          -0.00786,
+          -0.06467,
+          -0.07012,
+          -0.0039
+        ]
+      },
+      "figure_09": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.0842,
+          0.02652,
+          0.39338,
+          0.25137
+        ],
+        "highpass_fit": 0.20022,
+        "highpass_test": 0.14421,
+        "tone_test": 0.76079,
+        "highpass_test_quadrants": [
+          0.18163,
+          0.13797,
+          0.0689,
+          0.10794
+        ]
+      },
+      "figure_10": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.28308,
+          0.01272,
+          0.58423,
+          0.3161
+        ],
+        "highpass_fit": 0.19236,
+        "highpass_test": 0.12879,
+        "tone_test": 0.74701,
+        "highpass_test_quadrants": [
+          0.11346,
+          0.22945,
+          -0.00891,
+          0.05479
+        ]
+      },
+      "figure_11": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.54475,
+          0.4423,
+          0.82194,
+          0.71171
+        ],
+        "highpass_fit": 0.14053,
+        "highpass_test": 0.10166,
+        "tone_test": 0.50064,
+        "highpass_test_quadrants": [
+          0.12001,
+          0.1382,
+          -0.06427,
+          0.04352
+        ]
+      },
+      "figure_12": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.51423,
+          0.26495,
+          0.729,
+          0.66229
+        ],
+        "highpass_fit": 0.12407,
+        "highpass_test": -0.02385,
+        "tone_test": 0.8514,
+        "highpass_test_quadrants": [
+          -0.05683,
+          -0.02032,
+          0.00734,
+          0.02476
+        ]
+      },
+      "figure_13": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.37709,
+          0.47332,
+          0.67594,
+          0.75253
+        ],
+        "highpass_fit": 0.10278,
+        "highpass_test": -0.01897,
+        "tone_test": 0.16172,
+        "highpass_test_quadrants": [
+          -0.00266,
+          -0.03311,
+          -0.00357,
+          -0.03348
+        ]
+      },
+      "figure_14": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.59637,
+          -0.00374,
+          0.94741,
+          0.5559
+        ],
+        "highpass_fit": 0.10104,
+        "highpass_test": 0.05378,
+        "tone_test": 0.57718,
+        "highpass_test_quadrants": [
+          0.04184,
+          0.08984,
+          -0.00995,
+          0.03963
+        ]
+      },
+      "figure_15": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.53622,
+          0.66965,
+          0.80403,
+          0.9086
+        ],
+        "highpass_fit": 0.08467,
+        "highpass_test": 0.05609,
+        "tone_test": 0.31579,
+        "highpass_test_quadrants": [
+          0.0677,
+          0.06481,
+          0.01013,
+          0.03095
+        ]
+      },
+      "figure_16": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.19151,
+          0.64888,
+          0.4174,
+          0.98207
+        ],
+        "highpass_fit": 0.08432,
+        "highpass_test": -0.00627,
+        "tone_test": -0.3698,
+        "highpass_test_quadrants": [
+          -0.00503,
+          0.04899,
+          -0.02924,
+          -0.01964
+        ]
+      },
+      "figure_17": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.08672,
+          0.31294,
+          0.39043,
+          0.58719
+        ],
+        "highpass_fit": 0.18166,
+        "highpass_test": 0.09524,
+        "tone_test": -0.02353,
+        "highpass_test_quadrants": [
+          0.17803,
+          0.13333,
+          0.07054,
+          -0.00374
+        ]
+      },
+      "figure_18": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.47335,
+          -0.01189,
+          0.8172,
+          0.45368
+        ],
+        "highpass_fit": 0.2125,
+        "highpass_test": 0.1816,
+        "tone_test": -0.21306,
+        "highpass_test_quadrants": [
+          0.19086,
+          0.2488,
+          0.11811,
+          0.08396
+        ]
+      },
+      "figure_19": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.39091,
+          0.07523,
+          0.63722,
+          0.47763
+        ],
+        "highpass_fit": 0.10794,
+        "highpass_test": 0.14401,
+        "tone_test": 0.32918,
+        "highpass_test_quadrants": [
+          0.12786,
+          0.22537,
+          0.07863,
+          0.01569
+        ]
+      },
+      "figure_20": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.12384,
+          -0.00843,
+          0.38149,
+          0.59942
+        ],
+        "highpass_fit": 0.20983,
+        "highpass_test": 0.15465,
+        "tone_test": -0.03245,
+        "highpass_test_quadrants": [
+          0.25344,
+          0.27361,
+          0.02897,
+          0.02823
+        ]
+      },
+      "figure_21": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.22785,
+          0.6558,
+          0.59839,
+          0.91118
+        ],
+        "highpass_fit": 0.08055,
+        "highpass_test": 0.00579,
+        "tone_test": -0.26052,
+        "highpass_test_quadrants": [
+          -0.00732,
+          0.01905,
+          0.0314,
+          0.0049
+        ]
+      },
+      "figure_22": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.42839,
+          0.60585,
+          0.64168,
+          0.91173
+        ],
+        "highpass_fit": 0.08593,
+        "highpass_test": -0.01185,
+        "tone_test": -0.01717,
+        "highpass_test_quadrants": [
+          0.04023,
+          -0.07015,
+          -0.00339,
+          -0.01515
+        ]
+      },
+      "figure_23": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.08966,
+          0.63805,
+          0.80749,
+          0.92029
+        ],
+        "highpass_fit": 0.08965,
+        "highpass_test": 0.01132,
+        "tone_test": -0.1389,
+        "highpass_test_quadrants": [
+          0.01161,
+          0.02291,
+          -0.0169,
+          0.06205
+        ]
+      },
+      "figure_24": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.24021,
+          0.62373,
+          0.51534,
+          0.88499
+        ],
+        "highpass_fit": 0.11468,
+        "highpass_test": -0.01518,
+        "tone_test": 0.09165,
+        "highpass_test_quadrants": [
+          0.04357,
+          -0.05384,
+          -0.00094,
+          0.02327
+        ]
+      },
+      "figure_25": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.22886,
+          0.66694,
+          0.60057,
+          0.89568
+        ],
+        "highpass_fit": 0.10154,
+        "highpass_test": 0.02653,
+        "tone_test": -0.01601,
+        "highpass_test_quadrants": [
+          0.04129,
+          -0.00255,
+          0.01966,
+          0.01923
+        ]
+      },
+      "figure_26": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.21749,
+          0.65589,
+          0.6152,
+          0.91834
+        ],
+        "highpass_fit": 0.09499,
+        "highpass_test": 0.00288,
+        "tone_test": 0.00431,
+        "highpass_test_quadrants": [
+          0.04233,
+          -0.01551,
+          -0.0354,
+          0.00313
+        ]
+      },
+      "figure_27": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.58128,
+          0.29977,
+          0.86793,
+          0.79721
+        ],
+        "highpass_fit": 0.23023,
+        "highpass_test": 0.14558,
+        "tone_test": -0.01013,
+        "highpass_test_quadrants": [
+          0.18542,
+          0.1968,
+          0.0277,
+          0.0082
+        ]
+      },
+      "site_2": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.64638,
+          0.0031,
+          0.96927,
+          0.25275
+        ],
+        "highpass_fit": 0.11249,
+        "highpass_test": -0.00427,
+        "tone_test": 0.77482,
+        "highpass_test_quadrants": [
+          -0.0695,
+          -0.03941,
+          0.09655,
+          0.05562
+        ]
+      },
+      "site_3": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.64737,
+          0.00081,
+          0.97152,
+          0.25179
+        ],
+        "highpass_fit": 0.1229,
+        "highpass_test": -0.00707,
+        "tone_test": 0.77226,
+        "highpass_test_quadrants": [
+          -0.05919,
+          -0.04146,
+          0.07418,
+          0.04293
+        ]
+      }
+    },
+    "january_lower": {
+      "figure_06": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.14868,
+          0.32311,
+          0.75426,
+          0.65728
+        ],
+        "highpass_fit": 0.13107,
+        "highpass_test": 0.04059,
+        "tone_test": 0.07511,
+        "highpass_test_quadrants": [
+          -0.02254,
+          0.16959,
+          -0.01961,
+          0.01586
+        ]
+      },
+      "figure_09": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.05434,
+          0.60039,
+          0.4414,
+          0.89441
+        ],
+        "highpass_fit": 0.16303,
+        "highpass_test": 0.23054,
+        "tone_test": 0.131,
+        "highpass_test_quadrants": [
+          0.31992,
+          0.01631,
+          0.27406,
+          0.12969
+        ]
+      },
+      "figure_10": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.1159,
+          0.25991,
+          0.72797,
+          0.65494
+        ],
+        "highpass_fit": 0.13218,
+        "highpass_test": 0.11975,
+        "tone_test": 0.21664,
+        "highpass_test_quadrants": [
+          0.12027,
+          0.11582,
+          0.15558,
+          0.12058
+        ]
+      },
+      "figure_11": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.10029,
+          0.56285,
+          0.62869,
+          0.88405
+        ],
+        "highpass_fit": 0.12098,
+        "highpass_test": 0.08398,
+        "tone_test": 0.15188,
+        "highpass_test_quadrants": [
+          0.17079,
+          0.04722,
+          0.16321,
+          -0.0081
+        ]
+      },
+      "figure_12": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.15298,
+          0.46707,
+          0.53279,
+          0.74643
+        ],
+        "highpass_fit": 0.12366,
+        "highpass_test": -0.02752,
+        "tone_test": 0.02831,
+        "highpass_test_quadrants": [
+          -0.08418,
+          0.03049,
+          0.01553,
+          -0.04514
+        ]
+      },
+      "figure_13": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.40541,
+          0.12679,
+          0.69948,
+          0.35299
+        ],
+        "highpass_fit": 0.09945,
+        "highpass_test": 0.04923,
+        "tone_test": 0.15598,
+        "highpass_test_quadrants": [
+          0.15923,
+          0.03846,
+          -0.01731,
+          -0.02713
+        ]
+      },
+      "figure_14": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.68735,
+          0.24271,
+          0.99499,
+          0.50379
+        ],
+        "highpass_fit": 0.08508,
+        "highpass_test": -0.01714,
+        "tone_test": 0.44332,
+        "highpass_test_quadrants": [
+          -0.06721,
+          0.01498,
+          -0.00641,
+          0.03036
+        ]
+      },
+      "figure_15": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.03738,
+          0.08662,
+          0.30161,
+          0.43086
+        ],
+        "highpass_fit": 0.14351,
+        "highpass_test": -0.00319,
+        "tone_test": 0.25674,
+        "highpass_test_quadrants": [
+          0.00867,
+          0.07071,
+          -0.05683,
+          -0.09262
+        ]
+      },
+      "figure_16": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.35653,
+          0.10958,
+          0.66413,
+          0.42058
+        ],
+        "highpass_fit": 0.11004,
+        "highpass_test": 0.05418,
+        "tone_test": 0.20749,
+        "highpass_test_quadrants": [
+          0.10064,
+          0.0099,
+          0.04146,
+          -0.07882
+        ]
+      },
+      "figure_17": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.01747,
+          0.22318,
+          0.33501,
+          0.54486
+        ],
+        "highpass_fit": 0.11342,
+        "highpass_test": 0.01815,
+        "tone_test": -0.04875,
+        "highpass_test_quadrants": [
+          0.05599,
+          0.01195,
+          0.01362,
+          0.05591
+        ]
+      },
+      "figure_18": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.29969,
+          0.51805,
+          0.59189,
+          0.75221
+        ],
+        "highpass_fit": 0.13358,
+        "highpass_test": 0.14695,
+        "tone_test": 0.77216,
+        "highpass_test_quadrants": [
+          0.14758,
+          0.14907,
+          0.18902,
+          0.08123
+        ]
+      },
+      "figure_19": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.68899,
+          0.62634,
+          0.96626,
+          0.93014
+        ],
+        "highpass_fit": 0.13427,
+        "highpass_test": 0.09904,
+        "tone_test": 0.49805,
+        "highpass_test_quadrants": [
+          0.13635,
+          0.10404,
+          0.04417,
+          0.08192
+        ]
+      },
+      "figure_20": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.50965,
+          0.12625,
+          0.80245,
+          0.44872
+        ],
+        "highpass_fit": 0.1271,
+        "highpass_test": 0.095,
+        "tone_test": 0.09154,
+        "highpass_test_quadrants": [
+          0.1178,
+          0.1837,
+          0.015,
+          -0.04137
+        ]
+      },
+      "figure_21": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.04076,
+          0.59934,
+          0.2666,
+          0.91906
+        ],
+        "highpass_fit": 0.13393,
+        "highpass_test": 0.15213,
+        "tone_test": 0.15322,
+        "highpass_test_quadrants": [
+          0.20912,
+          0.04926,
+          0.1592,
+          0.1342
+        ]
+      },
+      "figure_22": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.04454,
+          0.59941,
+          0.27125,
+          0.91885
+        ],
+        "highpass_fit": 0.10379,
+        "highpass_test": 0.13784,
+        "tone_test": 0.15409,
+        "highpass_test_quadrants": [
+          0.16949,
+          -0.00941,
+          0.1776,
+          0.12349
+        ]
+      },
+      "figure_23": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.03944,
+          0.60154,
+          0.49155,
+          0.89205
+        ],
+        "highpass_fit": 0.10346,
+        "highpass_test": 0.05949,
+        "tone_test": 0.02421,
+        "highpass_test_quadrants": [
+          0.12949,
+          -0.05461,
+          0.13257,
+          -0.05372
+        ]
+      },
+      "figure_24": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.05705,
+          0.68805,
+          0.36549,
+          0.95532
+        ],
+        "highpass_fit": 0.13173,
+        "highpass_test": 0.0207,
+        "tone_test": -0.22966,
+        "highpass_test_quadrants": [
+          -0.00525,
+          -0.08196,
+          0.10348,
+          0.10656
+        ]
+      },
+      "figure_25": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.06196,
+          0.62082,
+          0.38645,
+          0.82888
+        ],
+        "highpass_fit": 0.11281,
+        "highpass_test": 0.05734,
+        "tone_test": -0.03091,
+        "highpass_test_quadrants": [
+          0.10326,
+          -0.01236,
+          0.16052,
+          -0.06085
+        ]
+      },
+      "figure_26": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.07625,
+          0.62279,
+          0.56233,
+          0.86742
+        ],
+        "highpass_fit": 0.10395,
+        "highpass_test": 0.08426,
+        "tone_test": 0.20814,
+        "highpass_test_quadrants": [
+          0.19292,
+          0.00255,
+          0.14796,
+          0.03727
+        ]
+      },
+      "figure_27": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.56701,
+          0.54123,
+          0.95605,
+          0.83688
+        ],
+        "highpass_fit": 0.14105,
+        "highpass_test": 0.04014,
+        "tone_test": 0.14889,
+        "highpass_test_quadrants": [
+          0.04893,
+          0.08749,
+          -0.02673,
+          0.0764
+        ]
+      },
+      "site_2": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.15528,
+          0.54392,
+          0.35649,
+          0.81754
+        ],
+        "highpass_fit": 0.13718,
+        "highpass_test": 0.05967,
+        "tone_test": 0.16872,
+        "highpass_test_quadrants": [
+          0.02426,
+          -0.02475,
+          0.00639,
+          0.20412
+        ]
+      },
+      "site_3": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.12015,
+          0.59095,
+          0.41089,
+          1.00069
+        ],
+        "highpass_fit": 0.13519,
+        "highpass_test": -0.00241,
+        "tone_test": 0.05881,
+        "highpass_test_quadrants": [
+          0.00333,
+          -0.03349,
+          0.12037,
+          -0.01837
+        ]
+      }
+    },
+    "january_other": {
+      "figure_06": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.20528,
+          0.10031,
+          0.51109,
+          0.29167
+        ],
+        "highpass_fit": 0.15091,
+        "highpass_test": -0.0274,
+        "tone_test": 0.39606,
+        "highpass_test_quadrants": [
+          -0.07512,
+          0.0322,
+          -0.03277,
+          0.01443
+        ]
+      },
+      "figure_09": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.57402,
+          0.33058,
+          0.80242,
+          0.64431
+        ],
+        "highpass_fit": 0.11409,
+        "highpass_test": -0.00782,
+        "tone_test": -0.08985,
+        "highpass_test_quadrants": [
+          -0.08414,
+          -0.03774,
+          0.07181,
+          -0.0852
+        ]
+      },
+      "figure_10": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.55216,
+          0.20558,
+          0.85388,
+          0.4757
+        ],
+        "highpass_fit": 0.11102,
+        "highpass_test": -0.02304,
+        "tone_test": 0.12414,
+        "highpass_test_quadrants": [
+          -0.04858,
+          0.01151,
+          -0.01208,
+          -0.07893
+        ]
+      },
+      "figure_11": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.33011,
+          0.34311,
+          0.56493,
+          0.754
+        ],
+        "highpass_fit": 0.1486,
+        "highpass_test": 0.01505,
+        "tone_test": 0.13956,
+        "highpass_test_quadrants": [
+          -0.04045,
+          0.00628,
+          0.09446,
+          0.04053
+        ]
+      },
+      "figure_12": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.56595,
+          0.39631,
+          0.86673,
+          1.00906
+        ],
+        "highpass_fit": 0.14042,
+        "highpass_test": 0.12006,
+        "tone_test": 0.53846,
+        "highpass_test_quadrants": [
+          0.02738,
+          0.15408,
+          0.20933,
+          0.09263
+        ]
+      },
+      "figure_13": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.36757,
+          0.28967,
+          0.70637,
+          0.57745
+        ],
+        "highpass_fit": 0.11109,
+        "highpass_test": -0.05154,
+        "tone_test": 0.19677,
+        "highpass_test_quadrants": [
+          -0.07858,
+          -0.04339,
+          -0.08203,
+          0.00957
+        ]
+      },
+      "figure_14": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.6164,
+          0.14143,
+          0.95731,
+          0.51932
+        ],
+        "highpass_fit": 0.0918,
+        "highpass_test": 0.00501,
+        "tone_test": 0.29186,
+        "highpass_test_quadrants": [
+          -0.03789,
+          0.09433,
+          -0.06649,
+          0.00655
+        ]
+      },
+      "figure_15": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.24724,
+          0.66827,
+          0.59919,
+          0.92346
+        ],
+        "highpass_fit": 0.10853,
+        "highpass_test": -0.03592,
+        "tone_test": 0.2826,
+        "highpass_test_quadrants": [
+          -0.08172,
+          0.00055,
+          -0.02244,
+          -0.0227
+        ]
+      },
+      "figure_16": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.59445,
+          0.44049,
+          0.94259,
+          0.71535
+        ],
+        "highpass_fit": 0.10748,
+        "highpass_test": -0.00062,
+        "tone_test": 0.26116,
+        "highpass_test_quadrants": [
+          -0.02728,
+          0.02581,
+          -0.05814,
+          0.05022
+        ]
+      },
+      "figure_17": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.06744,
+          0.09542,
+          0.41876,
+          0.38041
+        ],
+        "highpass_fit": 0.13155,
+        "highpass_test": 0.1334,
+        "tone_test": 0.14888,
+        "highpass_test_quadrants": [
+          0.19828,
+          0.12162,
+          0.08328,
+          0.16732
+        ]
+      },
+      "figure_18": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.31848,
+          0.20057,
+          0.57489,
+          0.60372
+        ],
+        "highpass_fit": 0.11586,
+        "highpass_test": 0.03912,
+        "tone_test": 0.08752,
+        "highpass_test_quadrants": [
+          0.0214,
+          0.00919,
+          0.13279,
+          0.07053
+        ]
+      },
+      "figure_19": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.1934,
+          0.09025,
+          0.48287,
+          0.39958
+        ],
+        "highpass_fit": 0.22183,
+        "highpass_test": 0.07751,
+        "tone_test": 0.19604,
+        "highpass_test_quadrants": [
+          0.15857,
+          0.027,
+          0.08773,
+          -0.03117
+        ]
+      },
+      "figure_20": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.61285,
+          0.61654,
+          0.95582,
+          0.9009
+        ],
+        "highpass_fit": 0.17231,
+        "highpass_test": 0.07982,
+        "tone_test": 0.45467,
+        "highpass_test_quadrants": [
+          0.04212,
+          0.12234,
+          0.06888,
+          0.12437
+        ]
+      },
+      "figure_21": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.55346,
+          0.25746,
+          0.8589,
+          0.62505
+        ],
+        "highpass_fit": 0.09962,
+        "highpass_test": 0.01461,
+        "tone_test": 0.18474,
+        "highpass_test_quadrants": [
+          0.0063,
+          0.0584,
+          -0.02919,
+          -0.00239
+        ]
+      },
+      "figure_22": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.58017,
+          0.45168,
+          0.83816,
+          0.67743
+        ],
+        "highpass_fit": 0.13006,
+        "highpass_test": 0.0517,
+        "tone_test": 0.17976,
+        "highpass_test_quadrants": [
+          0.1286,
+          -0.06327,
+          0.05273,
+          0.0636
+        ]
+      },
+      "figure_23": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.24742,
+          0.58407,
+          0.55454,
+          0.92745
+        ],
+        "highpass_fit": 0.10788,
+        "highpass_test": -0.05296,
+        "tone_test": -0.20123,
+        "highpass_test_quadrants": [
+          -0.09576,
+          -0.1022,
+          -0.01214,
+          0.15105
+        ]
+      },
+      "figure_24": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.45926,
+          0.64321,
+          0.82516,
+          0.95617
+        ],
+        "highpass_fit": 0.0868,
+        "highpass_test": 0.10484,
+        "tone_test": 0.23341,
+        "highpass_test_quadrants": [
+          0.12268,
+          -0.01607,
+          0.15781,
+          0.14994
+        ]
+      },
+      "figure_25": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.58939,
+          0.32846,
+          0.92761,
+          0.66033
+        ],
+        "highpass_fit": 0.08381,
+        "highpass_test": 0.00226,
+        "tone_test": 0.08455,
+        "highpass_test_quadrants": [
+          0.0353,
+          0.0496,
+          -0.06134,
+          -0.03469
+        ]
+      },
+      "figure_26": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.43517,
+          0.63937,
+          0.76314,
+          0.85674
+        ],
+        "highpass_fit": 0.09524,
+        "highpass_test": 0.07931,
+        "tone_test": 0.16131,
+        "highpass_test_quadrants": [
+          -0.04242,
+          0.13548,
+          0.1076,
+          0.16141
+        ]
+      },
+      "figure_27": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.60906,
+          0.52584,
+          0.94564,
+          0.79946
+        ],
+        "highpass_fit": 0.13746,
+        "highpass_test": 0.07984,
+        "tone_test": 0.29183,
+        "highpass_test_quadrants": [
+          0.19778,
+          0.01026,
+          0.03736,
+          0.01972
+        ]
+      },
+      "site_2": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.03714,
+          0.06724,
+          0.4307,
+          0.35791
+        ],
+        "highpass_fit": 0.13804,
+        "highpass_test": -0.01206,
+        "tone_test": 0.48064,
+        "highpass_test_quadrants": [
+          -0.11608,
+          0.09455,
+          -0.04865,
+          -0.01378
+        ]
+      },
+      "site_3": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.03634,
+          0.0671,
+          0.42938,
+          0.35897
+        ],
+        "highpass_fit": 0.13434,
+        "highpass_test": -0.00881,
+        "tone_test": 0.48663,
+        "highpass_test_quadrants": [
+          -0.11732,
+          0.09853,
+          -0.04925,
+          -0.00028
+        ]
+      }
+    },
+    "january_later": {
+      "figure_06": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          -0.03446,
+          0.07602,
+          0.46708,
+          0.41898
+        ],
+        "highpass_fit": 0.17838,
+        "highpass_test": 0.03511,
+        "tone_test": 0.13335,
+        "highpass_test_quadrants": [
+          0.12481,
+          -0.05128,
+          -0.0166,
+          0.03794
+        ]
+      },
+      "figure_09": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.06389,
+          0.05409,
+          0.2832,
+          0.60271
+        ],
+        "highpass_fit": 0.25526,
+        "highpass_test": 0.24508,
+        "tone_test": 0.27736,
+        "highpass_test_quadrants": [
+          0.32762,
+          0.26073,
+          0.1714,
+          0.0603
+        ]
+      },
+      "figure_10": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.17059,
+          0.00181,
+          0.60449,
+          0.55278
+        ],
+        "highpass_fit": 0.18297,
+        "highpass_test": 0.12884,
+        "tone_test": 0.33584,
+        "highpass_test_quadrants": [
+          0.14343,
+          0.20086,
+          0.02594,
+          0.058
+        ]
+      },
+      "figure_11": {
+        "orientation": "-y-x",
+        "normalized_crop_xyxy": [
+          0.16511,
+          -0.04084,
+          0.61886,
+          0.54152
+        ],
+        "highpass_fit": 0.2259,
+        "highpass_test": 0.13894,
+        "tone_test": 0.30655,
+        "highpass_test_quadrants": [
+          0.26659,
+          0.09612,
+          0.02666,
+          0.01646
+        ]
+      },
+      "figure_12": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.14951,
+          0.03621,
+          0.47662,
+          0.48703
+        ],
+        "highpass_fit": 0.25485,
+        "highpass_test": 0.20119,
+        "tone_test": 0.35598,
+        "highpass_test_quadrants": [
+          0.32343,
+          0.19875,
+          0.06686,
+          0.06913
+        ]
+      },
+      "figure_13": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.3061,
+          0.01395,
+          0.59516,
+          0.35344
+        ],
+        "highpass_fit": 0.15843,
+        "highpass_test": 0.0983,
+        "tone_test": 0.27133,
+        "highpass_test_quadrants": [
+          0.18898,
+          0.08633,
+          0.05383,
+          0.03986
+        ]
+      },
+      "figure_14": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.07848,
+          0.52287,
+          0.41204,
+          0.79458
+        ],
+        "highpass_fit": 0.10474,
+        "highpass_test": 0.00313,
+        "tone_test": -0.01055,
+        "highpass_test_quadrants": [
+          0.0286,
+          -0.04307,
+          0.02603,
+          0.02264
+        ]
+      },
+      "figure_15": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.66446,
+          0.29775,
+          0.899,
+          0.63974
+        ],
+        "highpass_fit": 0.10521,
+        "highpass_test": 0.06324,
+        "tone_test": 0.20784,
+        "highpass_test_quadrants": [
+          0.02027,
+          0.07572,
+          -0.10471,
+          0.12815
+        ]
+      },
+      "figure_16": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.61928,
+          0.32305,
+          0.95095,
+          0.61896
+        ],
+        "highpass_fit": 0.11817,
+        "highpass_test": 0.06634,
+        "tone_test": 0.18457,
+        "highpass_test_quadrants": [
+          -0.02432,
+          0.03904,
+          0.18024,
+          0.14157
+        ]
+      },
+      "figure_17": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.64162,
+          0.12649,
+          0.90853,
+          0.40473
+        ],
+        "highpass_fit": 0.24697,
+        "highpass_test": 0.08319,
+        "tone_test": 0.00204,
+        "highpass_test_quadrants": [
+          0.11391,
+          0.08305,
+          -0.01106,
+          0.02883
+        ]
+      },
+      "figure_18": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.30208,
+          0.09184,
+          0.61187,
+          0.72852
+        ],
+        "highpass_fit": 0.17798,
+        "highpass_test": 0.15772,
+        "tone_test": 0.3637,
+        "highpass_test_quadrants": [
+          0.10155,
+          0.24226,
+          0.28985,
+          -0.10295
+        ]
+      },
+      "figure_19": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.04626,
+          -0.01197,
+          0.33853,
+          0.63648
+        ],
+        "highpass_fit": 0.24659,
+        "highpass_test": 0.23741,
+        "tone_test": 0.23919,
+        "highpass_test_quadrants": [
+          0.29169,
+          0.36044,
+          0.01197,
+          0.09788
+        ]
+      },
+      "figure_20": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.21931,
+          0.6154,
+          0.46963,
+          0.91109
+        ],
+        "highpass_fit": 0.10456,
+        "highpass_test": 0.06215,
+        "tone_test": 0.09337,
+        "highpass_test_quadrants": [
+          0.05422,
+          0.12892,
+          0.01394,
+          0.0122
+        ]
+      },
+      "figure_21": {
+        "orientation": "-yx",
+        "normalized_crop_xyxy": [
+          0.18889,
+          0.00696,
+          0.92669,
+          0.56894
+        ],
+        "highpass_fit": 0.1954,
+        "highpass_test": 0.14889,
+        "tone_test": 0.4079,
+        "highpass_test_quadrants": [
+          0.15427,
+          0.28088,
+          0.02223,
+          0.04853
+        ]
+      },
+      "figure_22": {
+        "orientation": "y-x",
+        "normalized_crop_xyxy": [
+          0.2475,
+          0.0484,
+          0.59649,
+          0.45617
+        ],
+        "highpass_fit": 0.15797,
+        "highpass_test": 0.14578,
+        "tone_test": 0.29457,
+        "highpass_test_quadrants": [
+          0.2189,
+          0.2887,
+          0.02771,
+          0.02072
+        ]
+      },
+      "figure_23": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.1698,
+          0.02094,
+          0.46409,
+          0.31189
+        ],
+        "highpass_fit": 0.1892,
+        "highpass_test": 0.12216,
+        "tone_test": 0.40154,
+        "highpass_test_quadrants": [
+          0.12545,
+          0.20565,
+          0.09473,
+          -0.04951
+        ]
+      },
+      "figure_24": {
+        "orientation": "-xy",
+        "normalized_crop_xyxy": [
+          0.34636,
+          0.0198,
+          0.60227,
+          0.32305
+        ],
+        "highpass_fit": 0.19165,
+        "highpass_test": 0.05829,
+        "tone_test": 0.25659,
+        "highpass_test_quadrants": [
+          0.14101,
+          0.05989,
+          -0.01171,
+          -0.0429
+        ]
+      },
+      "figure_25": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          0.23034,
+          0.00461,
+          0.59052,
+          0.47133
+        ],
+        "highpass_fit": 0.15683,
+        "highpass_test": 0.11745,
+        "tone_test": 0.32551,
+        "highpass_test_quadrants": [
+          0.16368,
+          0.23854,
+          -0.05469,
+          -0.12534
+        ]
+      },
+      "figure_26": {
+        "orientation": "-x-y",
+        "normalized_crop_xyxy": [
+          0.61273,
+          0.04307,
+          0.92692,
+          0.48487
+        ],
+        "highpass_fit": 0.18823,
+        "highpass_test": 0.12874,
+        "tone_test": 0.36352,
+        "highpass_test_quadrants": [
+          0.21052,
+          0.27911,
+          0.01512,
+          -0.07663
+        ]
+      },
+      "figure_27": {
+        "orientation": "yx",
+        "normalized_crop_xyxy": [
+          0.33463,
+          0.35407,
+          0.59101,
+          0.72697
+        ],
+        "highpass_fit": 0.16434,
+        "highpass_test": 0.14766,
+        "tone_test": 0.10353,
+        "highpass_test_quadrants": [
+          0.23409,
+          0.21949,
+          0.01089,
+          -0.00432
+        ]
+      },
+      "site_2": {
+        "orientation": "x-y",
+        "normalized_crop_xyxy": [
+          0.09179,
+          0.2748,
+          0.46552,
+          0.66402
+        ],
+        "highpass_fit": 0.13302,
+        "highpass_test": -0.01364,
+        "tone_test": -0.11919,
+        "highpass_test_quadrants": [
+          -0.05759,
+          0.03085,
+          -0.04228,
+          0.03051
+        ]
+      },
+      "site_3": {
+        "orientation": "xy",
+        "normalized_crop_xyxy": [
+          -0.04523,
+          0.24859,
+          0.30981,
+          0.80539
+        ],
+        "highpass_fit": 0.15188,
+        "highpass_test": -0.00161,
+        "tone_test": 0.31251,
+        "highpass_test_quadrants": [
+          -0.07553,
+          0.03441,
+          0.10414,
+          0.01312
+        ]
+      }
+    }
+  }
+}

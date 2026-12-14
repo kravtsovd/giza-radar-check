@@ -1,0 +1,2124 @@
+{
+ "plan": "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7681414432",
+ "source": [
+  "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=25",
+  "https://corradomalangaexperience.com/wp-content/uploads/Napoli_2023_pyramidion.pdf#page=41",
+  "https://www.youtube.com/watch?v=21I0oAjEIdk&t=3960s",
+  "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=123",
+  "https://pes.ff.cuni.cz/wp-content/uploads/sites/13/2026/11/PES_XXXVII_2026_web.pdf#page=106"
+ ],
+ "inputs": [
+  "29d7be57ed9522e916ca347724f1f427e74a63a8eb349d8016dd384e7977c79d",
+  "85c80c1eea46f934723063c054aa40bda733c61ce2701bcbfafdafbbcc0ca88a"
+ ],
+ "rgb": [
+  "82211767b6d18fb26f1516f143e43cb6826afad6e52e9d8a1657c2126fb7d5e0",
+  "f53e90f4e55e6c1a144e01b075061e8774fd559b7acd838a39809b8155b594b1"
+ ],
+ "native_xref": [
+  219,
+  252,
+  255
+ ],
+ "conditions": "Background is fitted on drawing detail separately from the colors. The fit region for the field is the top 60 percent. Fields use a 2 pixel blur and the difference from a 10 pixel blur, on the new display. The initial 1.50 pixel blur is at source scale during fitting. Channel order R-B, G-(R+B)/2. All uses nearest-edge extension at clipped edges. Overlap uses only coordinates in the source.",
+ "texture": [
+  {
+   "target": "Fig28a field crop; origin (247,11)",
+   "reference_origin_full_fig28_xy": [
+    930,
+    21
+   ],
+   "target_bounds_x0_x1_y0_y1": [
+    14,
+    427,
+    14,
+    543
+   ],
+   "sample_step_px": 5,
+   "training_fractional_target_y": [
+    [
+     0,
+     0.32
+    ],
+    [
+     0.76,
+     1
+    ]
+   ],
+   "coordinates": "Reference xy = (sx * target_x + dx, sy * target_y + dy), with origin at the field crop. Pixel-centre coordinates.",
+   "scale_translation_xy": [
+    1.0183358741797237,
+    1.0023149921173748,
+    -3.8630304915683458,
+    -1.5074394348995572
+   ],
+   "initial": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "color_gain": [
+    0.45763272281503753,
+    0.5464617553874856
+   ],
+   "offset": [
+    0.0314362978460567,
+    -0.010167944721355529
+   ],
+   "train": {
+    "pearson_channels": [
+     0.9885406458108538,
+     0.9620036841576673
+    ],
+    "rmse_in_input_8bit_levels": [
+     13.791543849496659,
+     13.077591538848615
+    ],
+    "n_sampled_points": 4897
+   },
+   "heldout": {
+    "pearson_channels": [
+     0.9910970227605062,
+     0.9474193586104664
+    ],
+    "rmse_in_input_8bit_levels": [
+     15.46029547860148,
+     14.062030486584622
+    ],
+    "n_sampled_points": 3901,
+    "horizontal_texture_pearson_after_row_demeaning": [
+     0.9915808033463078,
+     0.9509380955552973
+    ],
+    "adjacent_5px_row_difference_pearson": [
+     0.8703932842605694,
+     0.9028212499491262
+    ]
+   },
+   "fixed_translated_controls": [
+    {
+     "reference_shift_xy_px": [
+      -60,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.5015513012122907,
+       0.5837988781109612
+      ],
+      "rmse_in_input_8bit_levels": [
+       90.69242003277711,
+       33.013721519134876
+      ],
+      "n_sampled_points": 3431
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9914960701326504,
+       0.9553541096527257
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.631403305433542,
+       13.573361178159837
+      ],
+      "n_sampled_points": 3431
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      -30,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.7918721703517778,
+       0.8153054348670574
+      ],
+      "rmse_in_input_8bit_levels": [
+       61.015713725992924,
+       24.661289389104688
+      ],
+      "n_sampled_points": 3713
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9913745372704738,
+       0.946568438823231
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.470609757798961,
+       13.940954061587561
+      ],
+      "n_sampled_points": 3713
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      -15,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9269219652875004,
+       0.8997433480770423
+      ],
+      "rmse_in_input_8bit_levels": [
+       37.39256100911525,
+       18.93189259417588
+      ],
+      "n_sampled_points": 3854
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9911616095415915,
+       0.9468700779591447
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.465042638352076,
+       14.06726232356274
+      ],
+      "n_sampled_points": 3854
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      15,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9171588829055836,
+       0.8681405072369649
+      ],
+      "rmse_in_input_8bit_levels": [
+       39.36962915069205,
+       21.595356599588232
+      ],
+      "n_sampled_points": 3854
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9909763695534897,
+       0.9480418942860712
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.54418125539222,
+       14.045558698019248
+      ],
+      "n_sampled_points": 3854
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      30,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.780093941930079,
+       0.7382424456357544
+      ],
+      "rmse_in_input_8bit_levels": [
+       61.76642846613917,
+       29.636912542610737
+      ],
+      "n_sampled_points": 3713
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9906456541185289,
+       0.9488455914245729
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.770268291115709,
+       14.172242526138975
+      ],
+      "n_sampled_points": 3713
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      60,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.48276393983003274,
+       0.43429617610862087
+      ],
+      "rmse_in_input_8bit_levels": [
+       89.9879388185777,
+       40.58341607838396
+      ],
+      "n_sampled_points": 3431
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9903168582953557,
+       0.9488804930770934
+      ],
+      "rmse_in_input_8bit_levels": [
+       16.269345958145887,
+       14.544468381442975
+      ],
+      "n_sampled_points": 3431
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      -50
+     ],
+     "score": {
+      "pearson_channels": [
+       0.7529756044583424,
+       0.6778875588201413
+      ],
+      "rmse_in_input_8bit_levels": [
+       68.25286723937381,
+       34.94918455661762
+      ],
+      "n_sampled_points": 3901
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9910970227605062,
+       0.9474193586104664
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.46029547860148,
+       14.062030486584622
+      ],
+      "n_sampled_points": 3901
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      -25
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9033605241248159,
+       0.731060571324429
+      ],
+      "rmse_in_input_8bit_levels": [
+       46.928537482193576,
+       30.363235544335776
+      ],
+      "n_sampled_points": 3901
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9910970227605062,
+       0.9474193586104664
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.46029547860148,
+       14.062030486584622
+      ],
+      "n_sampled_points": 3901
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      -10
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9597645041358691,
+       0.8578006833914656
+      ],
+      "rmse_in_input_8bit_levels": [
+       30.605283024800535,
+       22.678808629259567
+      ],
+      "n_sampled_points": 3901
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9910970227605062,
+       0.9474193586104664
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.46029547860148,
+       14.062030486584622
+      ],
+      "n_sampled_points": 3901
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      10
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9480960707013477,
+       0.8327288655418987
+      ],
+      "rmse_in_input_8bit_levels": [
+       32.02563725515432,
+       24.10072573850714
+      ],
+      "n_sampled_points": 3901
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9910970227605062,
+       0.9474193586104664
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.46029547860148,
+       14.062030486584622
+      ],
+      "n_sampled_points": 3901
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      25
+     ],
+     "score": {
+      "pearson_channels": [
+       0.8911139225666224,
+       0.6664791719068637
+      ],
+      "rmse_in_input_8bit_levels": [
+       46.31036178724264,
+       32.60862160799933
+      ],
+      "n_sampled_points": 3901
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9910970227605062,
+       0.9474193586104664
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.46029547860148,
+       14.062030486584622
+      ],
+      "n_sampled_points": 3901
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      50
+     ],
+     "score": {
+      "pearson_channels": [
+       0.8071419523300755,
+       0.6264625067423374
+      ],
+      "rmse_in_input_8bit_levels": [
+       66.28302676264877,
+       37.47127864987795
+      ],
+      "n_sampled_points": 3901
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9910970227605062,
+       0.9474193586104664
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.46029547860148,
+       14.062030486584622
+      ],
+      "n_sampled_points": 3901
+     }
+    }
+   ],
+   "fixed_mirror": {
+    "pearson_channels": [
+     0.2856905336109278,
+     -0.08430712532235708
+    ],
+    "rmse_in_input_8bit_levels": [
+     99.5688795443525,
+     48.32893927168145
+    ],
+    "n_sampled_points": 3901
+   },
+   "fixed_transposed_rot90_control_normalized_box": {
+    "pearson_channels": [
+     0.1914844078539347,
+     0.3357797347230272
+    ],
+    "rmse_in_input_8bit_levels": [
+     104.54358810604315,
+     42.071514461466876
+    ],
+    "n_sampled_points": 3901
+   },
+   "with_shear_sx_sy_dx_dy_hx_vy": {
+    "fit": [
+     1.0177485862355715,
+     1.0022092587162483,
+     -3.9076866820828644,
+     -1.278214041801839,
+     0.0007258446500392877,
+     -0.0009816935341110512
+    ],
+    "heldout": {
+     "pearson_channels": [
+      0.9910705595859564,
+      0.9471817997271548
+     ],
+     "rmse_in_input_8bit_levels": [
+      15.449699723753923,
+      14.092355415509642
+     ],
+     "n_sampled_points": 3901
+    }
+   },
+   "individual_holdout_tiles": [
+    {
+     "target_bounds_xy_px": [
+      14.0,
+      102.16666666666667,
+      117.25,
+      190.33333333333334
+     ],
+     "pearson_channels": [
+      0.9723688239787706,
+      0.6798952858658022
+     ],
+     "rmse_in_input_8bit_levels": [
+      10.079030360655727,
+      14.85674154504204
+     ],
+     "n_sampled_points": 42
+    },
+    {
+     "target_bounds_xy_px": [
+      14.0,
+      190.33333333333334,
+      117.25,
+      278.5
+     ],
+     "pearson_channels": [
+      0.9552051027952452,
+      0.6838072542835955
+     ],
+     "rmse_in_input_8bit_levels": [
+      12.403403830035732,
+      16.34806627379804
+     ],
+     "n_sampled_points": 357
+    },
+    {
+     "target_bounds_xy_px": [
+      14.0,
+      278.5,
+      117.25,
+      366.6666666666667
+     ],
+     "pearson_channels": [
+      0.9376581146215022,
+      0.9333531633885561
+     ],
+     "rmse_in_input_8bit_levels": [
+      11.03039042049042,
+      15.132457324695194
+     ],
+     "n_sampled_points": 378
+    },
+    {
+     "target_bounds_xy_px": [
+      14.0,
+      366.6666666666667,
+      117.25,
+      454.83333333333337
+     ],
+     "pearson_channels": [
+      0.9890219358235226,
+      0.9689988678062456
+     ],
+     "rmse_in_input_8bit_levels": [
+      11.434364344161475,
+      11.892818899011909
+     ],
+     "n_sampled_points": 210
+    },
+    {
+     "target_bounds_xy_px": [
+      117.25,
+      102.16666666666667,
+      220.5,
+      190.33333333333334
+     ],
+     "pearson_channels": [
+      0.9989080331614363,
+      0.8071493025292972
+     ],
+     "rmse_in_input_8bit_levels": [
+      5.084790523255898,
+      17.355730406439694
+     ],
+     "n_sampled_points": 42
+    },
+    {
+     "target_bounds_xy_px": [
+      117.25,
+      190.33333333333334,
+      220.5,
+      278.5
+     ],
+     "pearson_channels": [
+      0.9972883159614188,
+      0.8500887222273037
+     ],
+     "rmse_in_input_8bit_levels": [
+      11.040887007486512,
+      15.208202456733133
+     ],
+     "n_sampled_points": 357
+    },
+    {
+     "target_bounds_xy_px": [
+      117.25,
+      278.5,
+      220.5,
+      366.6666666666667
+     ],
+     "pearson_channels": [
+      0.9933912717852681,
+      0.9385227523801885
+     ],
+     "rmse_in_input_8bit_levels": [
+      16.81731637702269,
+      14.36341577312907
+     ],
+     "n_sampled_points": 378
+    },
+    {
+     "target_bounds_xy_px": [
+      117.25,
+      366.6666666666667,
+      220.5,
+      454.83333333333337
+     ],
+     "pearson_channels": [
+      0.9825088875262994,
+      0.989027784035516
+     ],
+     "rmse_in_input_8bit_levels": [
+      14.090859758446902,
+      10.357904953033549
+     ],
+     "n_sampled_points": 210
+    },
+    {
+     "target_bounds_xy_px": [
+      220.5,
+      102.16666666666667,
+      323.75,
+      190.33333333333334
+     ],
+     "pearson_channels": [
+      0.9928137115842576,
+      0.4955427922325813
+     ],
+     "rmse_in_input_8bit_levels": [
+      24.395987441637054,
+      22.22281391304878
+     ],
+     "n_sampled_points": 40
+    },
+    {
+     "target_bounds_xy_px": [
+      220.5,
+      190.33333333333334,
+      323.75,
+      278.5
+     ],
+     "pearson_channels": [
+      0.9950117990046021,
+      0.6484958364804604
+     ],
+     "rmse_in_input_8bit_levels": [
+      18.28630310784056,
+      18.91490632251328
+     ],
+     "n_sampled_points": 340
+    },
+    {
+     "target_bounds_xy_px": [
+      220.5,
+      278.5,
+      323.75,
+      366.6666666666667
+     ],
+     "pearson_channels": [
+      0.2159743002799692,
+      0.9691278770617568
+     ],
+     "rmse_in_input_8bit_levels": [
+      23.68572420683972,
+      13.110826747770329
+     ],
+     "n_sampled_points": 360
+    },
+    {
+     "target_bounds_xy_px": [
+      220.5,
+      366.6666666666667,
+      323.75,
+      454.83333333333337
+     ],
+     "pearson_channels": [
+      0.31944441592771344,
+      0.9706747469680375
+     ],
+     "rmse_in_input_8bit_levels": [
+      21.156735036410254,
+      13.804736329674894
+     ],
+     "n_sampled_points": 200
+    },
+    {
+     "target_bounds_xy_px": [
+      323.75,
+      102.16666666666667,
+      427.0,
+      190.33333333333334
+     ],
+     "pearson_channels": [
+      0.896977523673759,
+      0.9701292185999231
+     ],
+     "rmse_in_input_8bit_levels": [
+      7.980310011998411,
+      13.62400137080249
+     ],
+     "n_sampled_points": 42
+    },
+    {
+     "target_bounds_xy_px": [
+      323.75,
+      190.33333333333334,
+      427.0,
+      278.5
+     ],
+     "pearson_channels": [
+      0.9937434273338048,
+      0.9350056849270898
+     ],
+     "rmse_in_input_8bit_levels": [
+      8.797641425813373,
+      11.550796990514302
+     ],
+     "n_sampled_points": 357
+    },
+    {
+     "target_bounds_xy_px": [
+      323.75,
+      278.5,
+      427.0,
+      366.6666666666667
+     ],
+     "pearson_channels": [
+      0.9940038436102389,
+      0.9176809742769303
+     ],
+     "rmse_in_input_8bit_levels": [
+      16.567021052988988,
+      9.980057186092052
+     ],
+     "n_sampled_points": 378
+    },
+    {
+     "target_bounds_xy_px": [
+      323.75,
+      366.6666666666667,
+      427.0,
+      454.83333333333337
+     ],
+     "pearson_channels": [
+      0.9970530457482257,
+      0.9072770659086512
+     ],
+     "rmse_in_input_8bit_levels": [
+      14.39849860239157,
+      9.8169179121401
+     ],
+     "n_sampled_points": 210
+    }
+   ]
+  },
+  {
+   "target": "Napoli raster xref 252",
+   "reference_origin_full_fig28_xy": [
+    930,
+    21
+   ],
+   "target_bounds_x0_x1_y0_y1": [
+    42,
+    445,
+    18,
+    697
+   ],
+   "sample_step_px": 5,
+   "training_fractional_target_y": [
+    [
+     0,
+     0.32
+    ],
+    [
+     0.76,
+     1
+    ]
+   ],
+   "coordinates": "Reference xy = (sx * target_x + dx, sy * target_y + dy), with origin at the field crop. Pixel-centre coordinates.",
+   "scale_translation_xy": [
+    0.7040310470632188,
+    0.7413527738551419,
+    119.87023198125956,
+    0.013233139731716845
+   ],
+   "initial": [
+    0.6,
+    0.74,
+    120,
+    0
+   ],
+   "color_gain": [
+    0.7033440009546013,
+    0.9101738187183539
+   ],
+   "offset": [
+    0.016777804702072803,
+    -0.06282863778991021
+   ],
+   "train": {
+    "pearson_channels": [
+     0.9977868097335134,
+     0.9800567198847701
+    ],
+    "rmse_in_input_8bit_levels": [
+     9.440344130844114,
+     10.382338347411345
+    ],
+    "n_sampled_points": 6156
+   },
+   "heldout": {
+    "pearson_channels": [
+     0.9976915861211187,
+     0.9783299675527747
+    ],
+    "rmse_in_input_8bit_levels": [
+     14.443798501601638,
+     9.380096755882763
+    ],
+    "n_sampled_points": 4860,
+    "horizontal_texture_pearson_after_row_demeaning": [
+     0.9980701478299808,
+     0.9756643465778563
+    ],
+    "adjacent_5px_row_difference_pearson": [
+     0.9364178380018762,
+     0.9620440674512163
+    ]
+   },
+   "fixed_translated_controls": [
+    {
+     "reference_shift_xy_px": [
+      -60,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.35034941033114664,
+       0.26808690821698417
+      ],
+      "rmse_in_input_8bit_levels": [
+       152.74411627179143,
+       42.31496337107347
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      -30,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.7163593640848616,
+       0.6476080255127941
+      ],
+      "rmse_in_input_8bit_levels": [
+       106.29224295252472,
+       30.758178055789873
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      -15,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9058136258963159,
+       0.8420461625346348
+      ],
+      "rmse_in_input_8bit_levels": [
+       63.431679846016905,
+       21.55493211471046
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      15,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.8922348435580296,
+       0.8510802090325476
+      ],
+      "rmse_in_input_8bit_levels": [
+       65.64147768763188,
+       20.675130659742745
+      ],
+      "n_sampled_points": 4740
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9975819524367399,
+       0.9776718441624282
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.5086910948214,
+       9.450495836499277
+      ],
+      "n_sampled_points": 4740
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      30,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.6970487831769606,
+       0.6611893402563359
+      ],
+      "rmse_in_input_8bit_levels": [
+       103.74667404826323,
+       29.44092641678179
+      ],
+      "n_sampled_points": 4500
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9972906498813575,
+       0.9765959283336636
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.826663848560584,
+       9.651328768447858
+      ],
+      "n_sampled_points": 4500
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      60,
+      0
+     ],
+     "score": {
+      "pearson_channels": [
+       0.4369971467206559,
+       0.3986823201496299
+      ],
+      "rmse_in_input_8bit_levels": [
+       132.05893572705403,
+       37.2517774087201
+      ],
+      "n_sampled_points": 3960
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9966191994226559,
+       0.9775177162857577
+      ],
+      "rmse_in_input_8bit_levels": [
+       15.543526782503363,
+       9.900634851359063
+      ],
+      "n_sampled_points": 3960
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      -50
+     ],
+     "score": {
+      "pearson_channels": [
+       0.6955506411766244,
+       0.4890426987015045
+      ],
+      "rmse_in_input_8bit_levels": [
+       108.44545955887624,
+       36.589250659782785
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      -25
+     ],
+     "score": {
+      "pearson_channels": [
+       0.880828766612789,
+       0.32278646298997293
+      ],
+      "rmse_in_input_8bit_levels": [
+       74.72496482270614,
+       37.17034358334398
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      -10
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9639870499810966,
+       0.6743588264003346
+      ],
+      "rmse_in_input_8bit_levels": [
+       44.34831158564103,
+       28.96736012383598
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      10
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9635664270509062,
+       0.6712380999561076
+      ],
+      "rmse_in_input_8bit_levels": [
+       41.978709071385865,
+       30.005774613090164
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      25
+     ],
+     "score": {
+      "pearson_channels": [
+       0.9151754392806956,
+       0.3125460036355959
+      ],
+      "rmse_in_input_8bit_levels": [
+       67.26540040621339,
+       38.62510027873062
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    },
+    {
+     "reference_shift_xy_px": [
+      0,
+      50
+     ],
+     "score": {
+      "pearson_channels": [
+       0.8447761983608003,
+       0.4727184708893147
+      ],
+      "rmse_in_input_8bit_levels": [
+       106.06333393735524,
+       41.4113757024913
+      ],
+      "n_sampled_points": 4860
+     },
+     "same_support_unshifted": {
+      "pearson_channels": [
+       0.9976915861211187,
+       0.9783299675527747
+      ],
+      "rmse_in_input_8bit_levels": [
+       14.443798501601638,
+       9.380096755882763
+      ],
+      "n_sampled_points": 4860
+     }
+    }
+   ],
+   "fixed_mirror": {
+    "pearson_channels": [
+     0.3767855983592943,
+     0.1490930580318302
+    ],
+    "rmse_in_input_8bit_levels": [
+     143.15576318957113,
+     43.67336790755367
+    ],
+    "n_sampled_points": 4860
+   },
+   "fixed_transposed_rot90_control_normalized_box": {
+    "pearson_channels": [
+     0.30063577818412096,
+     0.043877260449413556
+    ],
+    "rmse_in_input_8bit_levels": [
+     153.637656324534,
+     42.67769258760942
+    ],
+    "n_sampled_points": 4860
+   },
+   "with_shear_sx_sy_dx_dy_hx_vy": {
+    "fit": [
+     0.704029547894751,
+     0.7413613189308804,
+     119.86701351885591,
+     0.032325700803155125,
+     1.2583357196595083e-05,
+     -0.00010686585465970545
+    ],
+    "heldout": {
+     "pearson_channels": [
+      0.997690321535018,
+      0.9783346360873407
+     ],
+     "rmse_in_input_8bit_levels": [
+      14.442453718072647,
+      9.37968750828316
+     ],
+     "n_sampled_points": 4860
+    }
+   },
+   "individual_holdout_tiles": [
+    {
+     "target_bounds_xy_px": [
+      42.0,
+      131.16666666666669,
+      142.75,
+      244.33333333333334
+     ],
+     "pearson_channels": [
+      0.9973309242788745,
+      0.9248300790146289
+     ],
+     "rmse_in_input_8bit_levels": [
+      6.875829959546742,
+      11.578886753657331
+     ],
+     "n_sampled_points": 42
+    },
+    {
+     "target_bounds_xy_px": [
+      42.0,
+      244.33333333333334,
+      142.75,
+      357.5
+     ],
+     "pearson_channels": [
+      0.9973328925783426,
+      0.848196449737956
+     ],
+     "rmse_in_input_8bit_levels": [
+      11.316078182612682,
+      12.464420396777228
+     ],
+     "n_sampled_points": 462
+    },
+    {
+     "target_bounds_xy_px": [
+      42.0,
+      357.5,
+      142.75,
+      470.6666666666667
+     ],
+     "pearson_channels": [
+      0.9980833513592359,
+      0.9728883987742439
+     ],
+     "rmse_in_input_8bit_levels": [
+      11.287278072933287,
+      8.768307009092787
+     ],
+     "n_sampled_points": 483
+    },
+    {
+     "target_bounds_xy_px": [
+      42.0,
+      470.6666666666667,
+      142.75,
+      583.8333333333334
+     ],
+     "pearson_channels": [
+      0.9964692495997179,
+      0.9946021284224361
+     ],
+     "rmse_in_input_8bit_levels": [
+      13.134436453037694,
+      6.625540836030739
+     ],
+     "n_sampled_points": 273
+    },
+    {
+     "target_bounds_xy_px": [
+      142.75,
+      131.16666666666669,
+      243.5,
+      244.33333333333334
+     ],
+     "pearson_channels": [
+      0.9918922509572469,
+      -0.30486491787165293
+     ],
+     "rmse_in_input_8bit_levels": [
+      10.356599827087289,
+      12.570661941690847
+     ],
+     "n_sampled_points": 40
+    },
+    {
+     "target_bounds_xy_px": [
+      142.75,
+      244.33333333333334,
+      243.5,
+      357.5
+     ],
+     "pearson_channels": [
+      0.9967023429883681,
+      0.8117116979807508
+     ],
+     "rmse_in_input_8bit_levels": [
+      17.40353712651079,
+      14.732294343299374
+     ],
+     "n_sampled_points": 440
+    },
+    {
+     "target_bounds_xy_px": [
+      142.75,
+      357.5,
+      243.5,
+      470.6666666666667
+     ],
+     "pearson_channels": [
+      0.6814984007498711,
+      0.9934098874796778
+     ],
+     "rmse_in_input_8bit_levels": [
+      18.1761762679466,
+      5.159480425231695
+     ],
+     "n_sampled_points": 460
+    },
+    {
+     "target_bounds_xy_px": [
+      142.75,
+      470.6666666666667,
+      243.5,
+      583.8333333333334
+     ],
+     "pearson_channels": [
+      0.09503993437851731,
+      0.997359325859484
+     ],
+     "rmse_in_input_8bit_levels": [
+      20.065671592787595,
+      3.6566068709534303
+     ],
+     "n_sampled_points": 260
+    },
+    {
+     "target_bounds_xy_px": [
+      243.5,
+      131.16666666666669,
+      344.25,
+      244.33333333333334
+     ],
+     "pearson_channels": [
+      0.9858363942320223,
+      0.9088887692523938
+     ],
+     "rmse_in_input_8bit_levels": [
+      11.6978978846662,
+      8.252911217720726
+     ],
+     "n_sampled_points": 40
+    },
+    {
+     "target_bounds_xy_px": [
+      243.5,
+      244.33333333333334,
+      344.25,
+      357.5
+     ],
+     "pearson_channels": [
+      0.9954783867356524,
+      0.8320307969650417
+     ],
+     "rmse_in_input_8bit_levels": [
+      14.404659258879894,
+      13.064188690861807
+     ],
+     "n_sampled_points": 440
+    },
+    {
+     "target_bounds_xy_px": [
+      243.5,
+      357.5,
+      344.25,
+      470.6666666666667
+     ],
+     "pearson_channels": [
+      0.991311360000168,
+      0.9723172066621397
+     ],
+     "rmse_in_input_8bit_levels": [
+      18.063768020872274,
+      6.453162105699069
+     ],
+     "n_sampled_points": 460
+    },
+    {
+     "target_bounds_xy_px": [
+      243.5,
+      470.6666666666667,
+      344.25,
+      583.8333333333334
+     ],
+     "pearson_channels": [
+      0.9930920972887627,
+      0.9780720872448455
+     ],
+     "rmse_in_input_8bit_levels": [
+      20.344414853063885,
+      9.93365908796408
+     ],
+     "n_sampled_points": 260
+    },
+    {
+     "target_bounds_xy_px": [
+      344.25,
+      131.16666666666669,
+      445.0,
+      244.33333333333334
+     ],
+     "pearson_channels": [
+      0.16979630519113004,
+      0.9969925685641263
+     ],
+     "rmse_in_input_8bit_levels": [
+      9.683345411370253,
+      5.182519577448774
+     ],
+     "n_sampled_points": 40
+    },
+    {
+     "target_bounds_xy_px": [
+      344.25,
+      244.33333333333334,
+      445.0,
+      357.5
+     ],
+     "pearson_channels": [
+      0.9969429142805548,
+      0.988909314465766
+     ],
+     "rmse_in_input_8bit_levels": [
+      8.73771908570272,
+      6.690205013260344
+     ],
+     "n_sampled_points": 440
+    },
+    {
+     "target_bounds_xy_px": [
+      344.25,
+      357.5,
+      445.0,
+      470.6666666666667
+     ],
+     "pearson_channels": [
+      0.9970837405838667,
+      0.97294757312636
+     ],
+     "rmse_in_input_8bit_levels": [
+      8.31595119224523,
+      8.098876051265899
+     ],
+     "n_sampled_points": 460
+    },
+    {
+     "target_bounds_xy_px": [
+      344.25,
+      470.6666666666667,
+      445.0,
+      583.8333333333334
+     ],
+     "pearson_channels": [
+      0.9852795546947734,
+      0.9784864709622917
+     ],
+     "rmse_in_input_8bit_levels": [
+      10.053653019167633,
+      6.193272483193829
+     ],
+     "n_sampled_points": 260
+    }
+   ]
+  }
+ ],
+ "graphics": [
+  {
+   "box": [
+    40,
+    243,
+    40,
+    390
+   ],
+   "dx_dy_sx_sy": [
+    28.97665414129827,
+    128.8613838708798,
+    0.9998077443078741,
+    0.9996287930582342
+   ],
+   "r": 0.7756661523887199,
+   "nearby": {
+    "-3": 0.14645025518546667,
+    "3": 0.15495848771151044
+   },
+   "same_integer": 0.7717845841189707
+  },
+  {
+   "box": [
+    42,
+    242,
+    396,
+    533
+   ],
+   "dx_dy_sx_sy": [
+    28.961863168674633,
+    128.94113735015893,
+    0.9996027413113878,
+    0.9995279265411355
+   ],
+   "r": 0.5863853506210468,
+   "nearby": {
+    "-3": 0.1805442843550847,
+    "3": 0.16872341952636355
+   },
+   "same_integer": 0.581878830074686
+  },
+  {
+   "box": [
+    65,
+    236,
+    402,
+    455
+   ],
+   "dx_dy_sx_sy": [
+    28.81671887975909,
+    130.1530383594726,
+    1.001028986435955,
+    0.9886956907240882
+   ],
+   "r": 0.688426957974982,
+   "nearby": {
+    "-3": 0.18765549217707558,
+    "3": 0.17512186129035565
+   },
+   "same_integer": 0.6538456169754743
+  },
+  {
+   "box": [
+    355,
+    515,
+    30,
+    192
+   ],
+   "dx_dy_sx_sy": [
+    29.04023525908755,
+    128.92233031506348,
+    0.9999690861364906,
+    1.0000374102955367
+   ],
+   "r": 0.9433419609918019,
+   "nearby": {
+    "-3": 0.4059786868077884,
+    "3": 0.40290691173644294
+   },
+   "same_integer": 0.9415551022064549
+  },
+  {
+   "box": [
+    353,
+    515,
+    200,
+    396
+   ],
+   "dx_dy_sx_sy": [
+    28.93806923935437,
+    128.93241135880018,
+    1.0002990930190334,
+    1.000024285664299
+   ],
+   "r": 0.9000526107236193,
+   "nearby": {
+    "-3": 0.29833769440290026,
+    "3": 0.29607945383909423
+   },
+   "same_integer": 0.8977711316867003
+  },
+  {
+   "box": [
+    350,
+    507,
+    400,
+    535
+   ],
+   "dx_dy_sx_sy": [
+    28.900470386529445,
+    128.90199312637316,
+    1.0004327296597022,
+    1.000075012736071
+   ],
+   "r": 0.8376728888858818,
+   "nearby": {
+    "-3": 0.24816568757232335,
+    "3": 0.2316799965809255
+   },
+   "same_integer": 0.8348612220469576
+  }
+ ],
+ "field": [
+  {
+   "sign_x": 1,
+   "sign_y": 1,
+   "center_scale": [
+    143.6032559856957,
+    376.4931069513565,
+    1.4204639001351138,
+    1.3466167825544069
+   ],
+   "fit": {
+    "n": 237906,
+    "inside": 199118,
+    "colors": {
+     "all": [
+      0.9965676253040578,
+      0.9169154676434044
+     ],
+     "overlap": [
+      0.9977276592623966,
+      0.9797385091667488
+     ]
+    },
+    "detail": {
+     "all": [
+      0.9288863938485811,
+      0.925043562206832
+     ],
+     "overlap": [
+      0.971998305045193,
+      0.944515549913562
+     ]
+    },
+    "passed": true
+   },
+   "withheld": {
+    "n": 151018,
+    "inside": 125616,
+    "colors": {
+     "all": [
+      0.99474461042134,
+      0.9569646237606216
+     ],
+     "overlap": [
+      0.9940450124434299,
+      0.9779358002907189
+     ]
+    },
+    "detail": {
+     "all": [
+      0.8997223459519762,
+      0.9418699825953043
+     ],
+     "overlap": [
+      0.9400755152231264,
+      0.9507591359945811
+     ]
+    },
+    "passed": true
+   },
+   "perturbations": [
+    {
+     "dx": -30,
+     "dy": 0,
+     "n": 151018,
+     "inside": 134422,
+     "colors": {
+      "all": [
+       0.9294212616225382,
+       0.8969994220235445
+      ],
+      "overlap": [
+       0.9128107484641683,
+       0.9118989606030252
+      ]
+     },
+     "detail": {
+      "all": [
+       0.6126656901222196,
+       0.7868216966828441
+      ],
+      "overlap": [
+       0.6273193947854533,
+       0.77509324098456
+      ]
+     },
+     "passed": false
+    },
+    {
+     "dx": 30,
+     "dy": 0,
+     "n": 151018,
+     "inside": 116825,
+     "colors": {
+      "all": [
+       0.9287498276079392,
+       0.8855192960791809
+      ],
+      "overlap": [
+       0.8864855666364354,
+       0.8901688025158087
+      ]
+     },
+     "detail": {
+      "all": [
+       0.593875889130409,
+       0.7814623204285764
+      ],
+      "overlap": [
+       0.599442344044061,
+       0.739852055750177
+      ]
+     },
+     "passed": false
+    },
+    {
+     "dx": 0,
+     "dy": -30,
+     "n": 151018,
+     "inside": 125616,
+     "colors": {
+      "all": [
+       0.844876634992746,
+       0.309954004269533
+      ],
+      "overlap": [
+       0.8154157097379048,
+       0.367353371332536
+      ]
+     },
+     "detail": {
+      "all": [
+       -0.16372026560711067,
+       -0.12315879145053119
+      ],
+      "overlap": [
+       -0.1646539427203857,
+       -0.13574425754491598
+      ]
+     },
+     "passed": false
+    },
+    {
+     "dx": 0,
+     "dy": 30,
+     "n": 151018,
+     "inside": 116886,
+     "colors": {
+      "all": [
+       0.837255971042356,
+       0.5116485110934054
+      ],
+      "overlap": [
+       0.8019250963282795,
+       0.4593518970905258
+      ]
+     },
+     "detail": {
+      "all": [
+       -0.1285153558643916,
+       -0.16982280583394838
+      ],
+      "overlap": [
+       -0.12960342460147686,
+       -0.1924866549475899
+      ]
+     },
+     "passed": false
+    }
+   ]
+  },
+  {
+   "sign_x": -1,
+   "sign_y": 1,
+   "center_scale": [
+    263.6576225191253,
+    373.3699738142815,
+    1.449515812113031,
+    1.3262761536600374
+   ],
+   "fit": {
+    "n": 237906,
+    "inside": 237906,
+    "colors": {
+     "all": [
+      0.8794804590264823,
+      0.6983304999083249
+     ],
+     "overlap": [
+      0.8794804590264859,
+      0.6983304999083485
+     ]
+    },
+    "detail": {
+     "all": [
+      0.6020848506481259,
+      0.4248281755223721
+     ],
+     "overlap": [
+      0.6020848506480981,
+      0.4248281755223681
+     ]
+    },
+    "passed": false
+   },
+   "withheld": {
+    "n": 151018,
+    "inside": 149427,
+    "colors": {
+     "all": [
+      0.34660113828879346,
+      0.3478157133634834
+     ],
+     "overlap": [
+      0.34658388003960655,
+      0.3319729692880751
+     ]
+    },
+    "detail": {
+     "all": [
+      0.20168095031762892,
+      0.06826050481210039
+     ],
+     "overlap": [
+      0.20291830171207206,
+      0.06883599887780081
+     ]
+    },
+    "passed": false
+   },
+   "perturbations": []
+  },
+  {
+   "sign_x": 1,
+   "sign_y": -1,
+   "center_scale": [
+    140.4882694733536,
+    405.5500191584836,
+    1.4432697317435697,
+    1.8999999991822416
+   ],
+   "fit": {
+    "n": 237906,
+    "inside": 200008,
+    "colors": {
+     "all": [
+      0.7576789600795023,
+      0.29300371190559393
+     ],
+     "overlap": [
+      0.705359569272334,
+      0.23723339297871024
+     ]
+    },
+    "detail": {
+     "all": [
+      0.2789041690199128,
+      0.11621536031299329
+     ],
+     "overlap": [
+      0.2947298763163387,
+      0.11422653827412317
+     ]
+    },
+    "passed": false
+   },
+   "withheld": {
+    "n": 151018,
+    "inside": 126204,
+    "colors": {
+     "all": [
+      0.649860495604148,
+      0.2403804553097928
+     ],
+     "overlap": [
+      0.6302498334816216,
+      0.1409132465092168
+     ]
+    },
+    "detail": {
+     "all": [
+      0.03189791567862257,
+      0.019701148678213487
+     ],
+     "overlap": [
+      0.04562803049205774,
+      0.010061290691140388
+     ]
+    },
+    "passed": false
+   },
+   "perturbations": []
+  },
+  {
+   "sign_x": -1,
+   "sign_y": -1,
+   "center_scale": [
+    265.40336308818894,
+    398.5970434608704,
+    1.52777983346695,
+    1.8999999999999997
+   ],
+   "fit": {
+    "n": 237906,
+    "inside": 237906,
+    "colors": {
+     "all": [
+      0.5605796435261875,
+      0.04021579548783009
+     ],
+     "overlap": [
+      0.5605796435261772,
+      0.040215795487829956
+     ]
+    },
+    "detail": {
+     "all": [
+      0.14168687339189992,
+      0.005294912552036274
+     ],
+     "overlap": [
+      0.14168687339189984,
+      0.005294912552035778
+     ]
+    },
+    "passed": false
+   },
+   "withheld": {
+    "n": 151018,
+    "inside": 151018,
+    "colors": {
+     "all": [
+      0.5151478192714343,
+      0.18224420259944454
+     ],
+     "overlap": [
+      0.5151478192714402,
+      0.18224420259944832
+     ]
+    },
+    "detail": {
+     "all": [
+      -0.11517835321567547,
+      -0.01150159422956952
+     ],
+     "overlap": [
+      -0.11517835321567567,
+      -0.011501594229569433
+     ]
+    },
+    "passed": false
+   },
+   "perturbations": []
+  }
+ ],
+ "geometry": {
+  "picks": "Figure 28a shows N to the right in the main colored strip. Add 683,9 to use 28b. The lecture places that strip over the W-E drawing. Both have the same floor-to-ceiling ruler. Outer edges of other panels may extend beyond the slide.",
+  "paper_SN": [
+   446,
+   554,
+   406,
+   527
+  ],
+  "slide_WE": [
+   91,
+   300,
+   529,
+   649
+  ],
+  "paper_to_clean_panel": [
+   683,
+   9
+  ],
+  "room_m": [
+   5.239893,
+   10.481437,
+   5.838
+  ],
+  "heights_source": "zed_paper.json central 60 percent. Keep exactly its extrema in 28b for the new plot. No resmoothing. Column 0 is paper. Column 1 is slide.",
+  "common_peak_rows_28b": [
+   138,
+   167,
+   256,
+   316,
+   369,
+   413
+  ],
+  "common_dip_rows_28b": [
+   150,
+   206,
+   266,
+   334,
+   390
+  ],
+  "old_wall_pixels_on_new": [
+   113.06328213279076,
+   266.47338334738305
+  ],
+  "meters_sn_on_paper": 5.239893,
+  "meters_ew_on_slide": 7.693580435619007,
+  "horizontal_ratio": 1.468270523008582,
+  "vertical": {
+   "peaks_z_m": [
+    [
+     19.202677685950412,
+     23.90330764839819
+    ],
+    [
+     17.803487603305786,
+     22.003433360731304
+    ],
+    [
+     13.509421487603307,
+     16.17278468478811
+    ],
+    [
+     10.614545454545455,
+     12.242010296511795
+    ],
+    [
+     8.057404958677687,
+     8.769826253534381
+    ],
+    [
+     5.934495867768595,
+     5.887258368798419
+    ]
+   ],
+   "dips_z_m": [
+    [
+     18.623702479338842,
+     23.117152770742926
+    ],
+    [
+     15.921818181818182,
+     19.4484300083517
+    ],
+    [
+     13.02694214876033,
+     15.517655620075386
+    ],
+    [
+     9.7460826446281,
+     11.062777980028898
+    ],
+    [
+     7.044198347107438,
+     7.394055217637673
+    ]
+   ],
+   "hits_stone_then_gap": [
+    {
+     "east": [
+      3,
+      3
+     ],
+     "west": [
+      2,
+      1
+     ]
+    },
+    {
+     "east": [
+      3,
+      2
+     ],
+     "west": [
+      3,
+      2
+     ]
+    }
+   ],
+   "one_meter_z_ratio": 1.3578385890756937,
+   "same_patch_old_floor_height_on_new_m": -2.1708291271680245,
+   "same_patch_old_ceiling_height_on_new_m": 5.756232555855875
+  },
+  "stress": {
+   "description": "All ends of a two-pixel error at each wall and height mark plus one pixel on the published vertical panel offset. Keep the color fit fixed. Envelopes only.",
+   "x_ratio": [
+    1.387338205882218,
+    1.5523611744618284
+   ],
+   "z_ratio": [
+    1.270598093216658,
+    1.4510956708560419
+   ],
+   "peak_shift_m": [
+    [
+     3.4171124471678063,
+     5.992008463860195
+    ],
+    [
+     3.0255500678706575,
+     5.381037269722036
+    ],
+    [
+     1.823858627958714,
+     3.5059877428842494
+    ],
+    [
+     1.0137295673439208,
+     2.2419094101846113
+    ],
+    [
+     0.2981155638008506,
+     1.1253068829666022
+    ],
+    [
+     -0.29752881068876036,
+     0.1998600395378336
+    ]
+   ]
+  },
+  "limit": "The 2026 drawings give vertical boundaries near the east and west faces. They are two separate readings, not a full along-room model. The transferred strip is not a new spatial observation."
+ },
+ "limit": "The slide is described as a SAR view. It does not give a new pass ID. The placements cannot both be independent calibrated cuts of the two walls. They could be intended as illustrations of a single general location. They do not establish how the field was originally generated."
+}

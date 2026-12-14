@@ -1,0 +1,590 @@
+{
+ "zip": "7e8eaa1b7c83f761e30b10bd56787f762c1a63afaadd0d61a5c3974a22e5aec2",
+ "journal": "29d7be57ed9522e916ca347724f1f427e74a63a8eb349d8016dd384e7977c79d",
+ "code": "1f0c043ecd047a6442f5ad812920abebed18e14caf1589a03124f9a859690d9f",
+ "scipy": "1.18.1",
+ "numpy": "2.0.2",
+ "notes": "Per field, lag order is vertical global, vertical per row, horizontal global, horizontal per column. Crop order follows palette_ties.evaluate. Padded reproduces the earlier local code. Raw in 25-27 follows the Lab. Leaf tests change one tree setting without changing any nearest RGB distance.",
+ "figures": {
+  "24": {
+   "journal_rgb": "c01bf700e50c2ea3d3fedeb3df019c458bfe93c7111ecde7b059eddb4db7e8f4",
+   "raw_value_f32le": "3661f7d80626bfb3268cf562eff0d154d37ce998fec7722576db526d32add328",
+   "mask_uint8": "aee267187fbe004790912fd9c5f9fc8d5a76a0d51750769513a83d28c04585c1",
+   "decoded_f32le": "35bc9da9d07ba1049610b8a2abb9a7e510f51d3586e21d5837f66e421af1562f",
+   "rows": [
+    901,
+    1009
+   ],
+   "all": 909109,
+   "valid": 831025,
+   "changed_all": 148490,
+   "changed_valid": 130678,
+   "mask_difference": 0,
+   "saved_cost_exact": true,
+   "crossed_padding": {
+    "masks": 0,
+    "old_f32le": "35bc9da9d07ba1049610b8a2abb9a7e510f51d3586e21d5837f66e421af1562f",
+    "changed_all": 0,
+    "changed_valid": 0,
+    "changed_distances_all": 0,
+    "changed_distances_valid": 0,
+    "changed_tie_only_valid": 0
+   },
+   "crop_lags": {
+    "published": [
+     21,
+     21,
+     18,
+     21,
+     21,
+     21,
+     18,
+     21
+    ],
+    "decoded": [
+     18,
+     21,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18
+    ],
+    "t": [
+     18,
+     21,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18
+    ],
+    "lo": [
+     18,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18
+    ],
+    "hi": [
+     21,
+     21,
+     18,
+     21,
+     18,
+     21,
+     18,
+     18
+    ],
+    "avg": [
+     18,
+     21,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18
+    ]
+   },
+   "tied_valid": 264137,
+   "lowest_in_published": 121939,
+   "highest_in_published": 107555,
+   "leaf_tests": {
+    "1": 143876,
+    "4": 142382,
+    "8": 143758,
+    "10": 143530,
+    "12": 138065,
+    "16": 130678,
+    "24": 135031,
+    "32": 134244,
+    "48": 130280,
+    "64": 128514,
+    "128": 141168,
+    "256": 136365,
+    "512": 141570,
+    "1024": 142198
+   },
+   "lags": {
+    "published": [
+     22,
+     18,
+     52,
+     52
+    ],
+    "t": [
+     22,
+     18,
+     52,
+     52
+    ],
+    "lo": [
+     22,
+     18,
+     52,
+     52
+    ],
+    "hi": [
+     22,
+     18,
+     52,
+     52
+    ],
+    "avg": [
+     22,
+     18,
+     52,
+     52
+    ]
+   }
+  },
+  "25": {
+   "journal_rgb": "3197abfbefb9812176af3317c531a34165640be9a3cb6f712b114cd44f8f7a25",
+   "raw_value_f32le": "e3a4e440db5aa8d9a1226315c26ef2f7dfa11674add9eb030bcba03511ccb5fa",
+   "mask_uint8": "bc8be6b19d13144dff985d60db5cdf256b4752eb43a1df35d41a8044f8ab7a0d",
+   "decoded_f32le": "f9e9cda830fc29bcef1669563d98d0cdc5a8611b9c41179b2badb74fdb75d212",
+   "rows": [
+    668,
+    736
+   ],
+   "all": 491648,
+   "valid": 477708,
+   "changed_all": 79572,
+   "changed_valid": 77020,
+   "mask_difference": 0,
+   "saved_cost_exact": true,
+   "crossed_padding": {
+    "masks": 0,
+    "old_f32le": "9b24f604bb9695e6c5f40e7ee94defce2503193717790abd8c77b778711e1e17",
+    "changed_all": 66705,
+    "changed_valid": 65059,
+    "changed_distances_all": 0,
+    "changed_distances_valid": 0,
+    "changed_tie_only_valid": 65059
+   },
+   "tied_valid": 148193,
+   "lowest_in_published": 71050,
+   "highest_in_published": 62140,
+   "leaf_tests": {
+    "1": 87922,
+    "4": 81398,
+    "8": 82680,
+    "10": 80712,
+    "12": 80680,
+    "16": 77020,
+    "24": 77143,
+    "32": 79204,
+    "48": 79398,
+    "64": 80274,
+    "128": 76391,
+    "256": 69339,
+    "512": 77311,
+    "1024": 77143
+   },
+   "lags": {
+    "published": [
+     85,
+     85,
+     176,
+     176
+    ],
+    "t": [
+     85,
+     85,
+     176,
+     176
+    ],
+    "lo": [
+     85,
+     85,
+     176,
+     176
+    ],
+    "hi": [
+     85,
+     85,
+     176,
+     176
+    ],
+    "avg": [
+     85,
+     85,
+     176,
+     176
+    ]
+   }
+  },
+  "26": {
+   "journal_rgb": "c9d466120a0867e59741e8fa685fefc25d98ffcb5994bcca7d07b36dfad703ad",
+   "raw_value_f32le": "7300d271c2e52172193037cdeb1a80936fb65ad7b0dbf6dde001bfc0898dfd97",
+   "mask_uint8": "36698e0d0c6e8278ab78879f01188481caf9e0927e04d259720596a6cb55cefa",
+   "decoded_f32le": "14af169e06239a5bd11873a254fd500e20d88a839b943f9d92ddd083722c56ed",
+   "rows": [
+    564,
+    1064
+   ],
+   "all": 600096,
+   "valid": 583916,
+   "changed_all": 98956,
+   "changed_valid": 95918,
+   "mask_difference": 0,
+   "saved_cost_exact": true,
+   "crossed_padding": {
+    "masks": 0,
+    "old_f32le": "24b40be880f34bb74bf5a2e0df67eac0d1d277ea5ff3a9885dc03dbb73394fb0",
+    "changed_all": 84086,
+    "changed_valid": 82657,
+    "changed_distances_all": 1,
+    "changed_distances_valid": 0,
+    "changed_tie_only_valid": 82657,
+    "path": [
+     {
+      "start": 0.0,
+      "end": 0.06991808710994307,
+      "row": 135,
+      "mapped": 25.256038273071123,
+      "direct_error": 1.3877787807814457e-17
+     },
+     {
+      "start": 0.06991808710994307,
+      "end": 0.24919325319757338,
+      "row": 171,
+      "mapped": 31.990981812556758,
+      "direct_error": 4.163336342344337e-17
+     },
+     {
+      "start": 0.24919325319757338,
+      "end": 0.27964078157385314,
+      "row": 96,
+      "mapped": 17.959849438628353,
+      "direct_error": 1.3877787807814457e-17
+     },
+     {
+      "start": 0.27964078157385314,
+      "end": 1.0,
+      "row": 95,
+      "mapped": 17.772767673642644,
+      "direct_error": 1.3877787807814457e-17
+     }
+    ]
+   },
+   "paths": {
+    "published": [
+     {
+      "start": 0.0,
+      "end": 0.10325121233458168,
+      "row": 135,
+      "mapped": 25.256038273071123,
+      "direct_error": 1.3877787807814457e-17
+     },
+     {
+      "start": 0.10325121233458168,
+      "end": 0.2361568879450964,
+      "row": 171,
+      "mapped": 31.990981812556758,
+      "direct_error": 4.163336342344337e-17
+     },
+     {
+      "start": 0.2361568879450964,
+      "end": 0.28926220498396377,
+      "row": 96,
+      "mapped": 17.959849438628353,
+      "direct_error": 6.938893903907228e-17
+     },
+     {
+      "start": 0.28926220498396377,
+      "end": 1.0,
+      "row": 95,
+      "mapped": 17.772767673642644,
+      "direct_error": 1.3877787807814457e-17
+     }
+    ],
+    "decoded": [
+     {
+      "start": 0.0,
+      "end": 0.06125035142624274,
+      "row": 135,
+      "mapped": 25.256038273071123,
+      "direct_error": 4.163336342344337e-17
+     },
+     {
+      "start": 0.06125035142624274,
+      "end": 0.23892819994972297,
+      "row": 171,
+      "mapped": 31.990981812556758,
+      "direct_error": 1.3877787807814457e-17
+     },
+     {
+      "start": 0.23892819994972297,
+      "end": 0.316495306828916,
+      "row": 96,
+      "mapped": 17.959849438628353,
+      "direct_error": 0.0
+     },
+     {
+      "start": 0.316495306828916,
+      "end": 1.0,
+      "row": 95,
+      "mapped": 17.772767673642644,
+      "direct_error": 4.163336342344337e-17
+     }
+    ],
+    "t": [
+     {
+      "start": 0.0,
+      "end": 0.06125035142624274,
+      "row": 135,
+      "mapped": 25.256038273071123,
+      "direct_error": 4.163336342344337e-17
+     },
+     {
+      "start": 0.06125035142624274,
+      "end": 0.23892819994972297,
+      "row": 171,
+      "mapped": 31.990981812556758,
+      "direct_error": 1.3877787807814457e-17
+     },
+     {
+      "start": 0.23892819994972297,
+      "end": 0.316495306828916,
+      "row": 96,
+      "mapped": 17.959849438628353,
+      "direct_error": 0.0
+     },
+     {
+      "start": 0.316495306828916,
+      "end": 1.0,
+      "row": 95,
+      "mapped": 17.772767673642644,
+      "direct_error": 4.163336342344337e-17
+     }
+    ],
+    "lo": [
+     {
+      "start": 0.0,
+      "end": 0.04318389567374222,
+      "row": 135,
+      "mapped": 25.256038273071123,
+      "direct_error": 2.7755575615628914e-17
+     },
+     {
+      "start": 0.04318389567374222,
+      "end": 0.24300814497131587,
+      "row": 171,
+      "mapped": 31.990981812556758,
+      "direct_error": 2.7755575615628914e-17
+     },
+     {
+      "start": 0.24300814497131587,
+      "end": 1.0,
+      "row": 95,
+      "mapped": 17.772767673642644,
+      "direct_error": 0.0
+     }
+    ],
+    "hi": [
+     {
+      "start": 0.0,
+      "end": 0.13411434354628832,
+      "row": 135,
+      "mapped": 25.256038273071123,
+      "direct_error": 2.7755575615628914e-17
+     },
+     {
+      "start": 0.13411434354628832,
+      "end": 0.22295783760852295,
+      "row": 171,
+      "mapped": 31.990981812556758,
+      "direct_error": 5.551115123125783e-17
+     },
+     {
+      "start": 0.22295783760852295,
+      "end": 1.0,
+      "row": 95,
+      "mapped": 17.772767673642644,
+      "direct_error": 1.3877787807814457e-17
+     }
+    ],
+    "avg": [
+     {
+      "start": 0.0,
+      "end": 0.08597044965231737,
+      "row": 135,
+      "mapped": 25.256038273071123,
+      "direct_error": 1.3877787807814457e-17
+     },
+     {
+      "start": 0.08597044965231737,
+      "end": 0.233313161829796,
+      "row": 171,
+      "mapped": 31.990981812556758,
+      "direct_error": 5.551115123125783e-17
+     },
+     {
+      "start": 0.233313161829796,
+      "end": 0.2384748893291834,
+      "row": 96,
+      "mapped": 17.959849438628353,
+      "direct_error": 6.938893903907228e-17
+     },
+     {
+      "start": 0.2384748893291834,
+      "end": 1.0,
+      "row": 95,
+      "mapped": 17.772767673642644,
+      "direct_error": 1.3877787807814457e-17
+     }
+    ]
+   },
+   "tied_valid": 185660,
+   "lowest_in_published": 86231,
+   "highest_in_published": 79945,
+   "leaf_tests": {
+    "1": 110946,
+    "4": 103343,
+    "8": 103342,
+    "10": 101676,
+    "12": 101411,
+    "16": 95918,
+    "24": 96277,
+    "32": 108814,
+    "48": 108526,
+    "64": 109000,
+    "128": 103765,
+    "256": 98509,
+    "512": 100000,
+    "1024": 99429
+   },
+   "leaf_first_switch_26": {
+    "1": 0.05695236027742387,
+    "4": 0.051850719190389694,
+    "8": 0.07718082128564147,
+    "10": 0.07942848021768513,
+    "12": 0.07946110531240803,
+    "16": 0.06125035142624274,
+    "24": 0.06228183041131255,
+    "32": 0.06201537683995501,
+    "48": 0.0614714520190014,
+    "64": 0.05680600916875297,
+    "128": 0.05691580606802135,
+    "256": 0.05970046795431703,
+    "512": 0.04406728692717011,
+    "1024": 0.04318389567374222
+   },
+   "lags": {
+    "published": [
+     135,
+     95,
+     252,
+     252
+    ],
+    "t": [
+     135,
+     95,
+     252,
+     252
+    ],
+    "lo": [
+     135,
+     95,
+     252,
+     252
+    ],
+    "hi": [
+     135,
+     95,
+     252,
+     252
+    ],
+    "avg": [
+     135,
+     95,
+     252,
+     252
+    ]
+   }
+  },
+  "27": {
+   "journal_rgb": "034243b668b7d6992d9fd6c4a98422cad5173d5a0b2faae8172289818e4a6b65",
+   "raw_value_f32le": "7a908d1c7a266876be7b95c9725096ced2e665428fb529f756d5f2d5de70a556",
+   "mask_uint8": "4d1812a3a91feea248de6bbe63260ffebafaa354fb2dc8abf19933507e575f08",
+   "decoded_f32le": "2e6a8cb0cd32c472e1a62c0ca5ec5c1a52fca164a17147196627d97e8ae60b04",
+   "rows": [
+    682,
+    965
+   ],
+   "all": 658130,
+   "valid": 620160,
+   "changed_all": 120839,
+   "changed_valid": 114107,
+   "mask_difference": 0,
+   "saved_cost_exact": true,
+   "crossed_padding": {
+    "masks": 10,
+    "old_f32le": "73d8d788216b3325df27b26fed845ae0d947de9935b4fb518513ed0348382bd7",
+    "changed_all": 122624,
+    "changed_valid": 117670,
+    "changed_distances_all": 713,
+    "changed_distances_valid": 168,
+    "changed_tie_only_valid": 117502
+   },
+   "tied_valid": 228756,
+   "lowest_in_published": 128688,
+   "highest_in_published": 79171,
+   "leaf_tests": {
+    "1": 139358,
+    "4": 131484,
+    "8": 128884,
+    "10": 126645,
+    "12": 126482,
+    "16": 114107,
+    "24": 114197,
+    "32": 117027,
+    "48": 117147,
+    "64": 110742,
+    "128": 109303,
+    "256": 97116,
+    "512": 100463,
+    "1024": 100068
+   },
+   "lags": {
+    "published": [
+     47,
+     39,
+     99,
+     99
+    ],
+    "t": [
+     47,
+     39,
+     99,
+     99
+    ],
+    "lo": [
+     47,
+     39,
+     99,
+     99
+    ],
+    "hi": [
+     47,
+     39,
+     99,
+     99
+    ],
+    "avg": [
+     47,
+     39,
+     99,
+     99
+    ]
+   }
+  }
+ }
+}

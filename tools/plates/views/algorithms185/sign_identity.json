@@ -1,0 +1,34 @@
+{
+  "scope": "Independent demonstration with a scalar steering model. No radar data or third-party executable.",
+  "formula": "A[p,j]=exp(i*k[p]*z[j]); weighted ridge with positive common damping",
+  "generator": "NumPy default_rng seed 404",
+  "weights": "uniform(0.2,1), 64 wavenumbers uniform(-0.3,0.3) rad/m, ridge 0.2",
+  "arbitrary_complex_noise_symmetric_grid": {
+    "depth_grid_m": [
+      -100,
+      100,
+      1
+    ],
+    "original_peak_m": -100.0,
+    "reversed_k_peak_m": 100.0,
+    "max_complex_reversal_delta": 1.3565594664846978e-13
+  },
+  "planted_signed_phase": {
+    "planted_depth_m": -86,
+    "asymmetric_grid_m": [
+      -180,
+      32,
+      1
+    ],
+    "original_peak_m": -86.0,
+    "reversed_k_on_same_grid_peak_m": 32.0,
+    "expected_reflection_outside_grid": true,
+    "reflected_grid_m": [
+      -32,
+      180,
+      1
+    ],
+    "reversed_k_on_reflected_grid_peak_m": 86.0,
+    "max_complex_reversal_delta": 1.3024020358803368e-13
+  }
+}

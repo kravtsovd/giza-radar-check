@@ -1,0 +1,247 @@
+{
+ "product": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2023/3/8/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831.cphd",
+ "phase_origin": "2023-03-08T21:28:31.000000Z",
+ "time_variable": "PVP RefTime, relative only",
+ "dwell_s": 24.545222326399315,
+ "n_rows": 249857,
+ "bands_hz": [
+  9399992059.5,
+  9899984247.0
+ ],
+ "valid": 249857,
+ "group_size": 128,
+ "complete_groups": 1952,
+ "unused_end_rows": 1,
+ "seconds": [
+  0.008569751952786826,
+  24.541095843561756
+ ],
+ "max_within_group_clock_deviation_s": 0.0007523331002335905,
+ "direct_groups": 89,
+ "fft_bins_hz": [
+  64.50286986009594,
+  79.83668414680717
+ ],
+ "interval_m": 0.49965409666666666,
+ "frequency_origin_hz": 9649999872.0,
+ "bases": [
+  {
+   "label": "WT1",
+   "rivm": 1106,
+   "lat": 51.86633234608552,
+   "lon": 4.275030468218315
+  },
+  {
+   "label": "WT2",
+   "rivm": 1105,
+   "lat": 51.86612471149301,
+   "lon": 4.270440302218842
+  },
+  {
+   "label": "WT3",
+   "rivm": 1108,
+   "lat": 51.86696420588157,
+   "lon": 4.2620262919345
+  },
+  {
+   "label": "WT4",
+   "rivm": 1110,
+   "lat": 51.86859249830391,
+   "lon": 4.2569559915556185
+  },
+  {
+   "label": "WT5",
+   "rivm": 1115,
+   "lat": 51.87085159835233,
+   "lon": 4.250543348127282
+  },
+  {
+   "label": "WT6",
+   "rivm": 1116,
+   "lat": 51.87285812559355,
+   "lon": 4.244800549254168
+  },
+  {
+   "label": "WT7",
+   "rivm": 1117,
+   "lat": 51.875263330934565,
+   "lon": 4.239567261171818
+  },
+  {
+   "label": "WT8",
+   "rivm": 1119,
+   "lat": 51.87888572037463,
+   "lon": 4.2366791381628275
+  }
+ ],
+ "hub_hae": 145.68,
+ "design_sha256": "caa63840153ae9108beb49086f33f27e405d58a66fc76f7401624b209bb03b33",
+ "code_sha256": "43ec0cf7ccb014f78903a61e7b4c932a4b635164f8450b181ecfabe23104bf6f",
+ "applied_grid": {
+  "header_interval_hz": 23437.5,
+  "interval_hz": 19531.25,
+  "first_hz": 9399999872.0,
+  "last_hz": 9899999872.0,
+  "transform_length": 61440,
+  "alignment": "d7a71f9ba7465e155a705fb36c9d104d643aa7fc2ee92d387e35cac3a9bcf192",
+  "driver": "65c71eaff22f61d9cff5c59cae09049adfbdca821cfa6cbd91318587c9ea7819"
+ },
+ "envelope_check": [
+  1.4103431014326106e-05,
+  3.6946835387697415e-05,
+  5.2658689900256873e-05,
+  6.0257562953092e-05
+ ],
+ "self_test": {
+  "harmonic": 3,
+  "passed": 1,
+  "rows": [
+   {
+    "name": "ideal 9.35 rpm",
+    "target": {
+     "center_m": 0.0,
+     "delta_m": 0.0,
+     "rpm": 9.35,
+     "train": 0.991144609099871,
+     "phase_train_deg": 82.49782068626527,
+     "test": 0.9907485262496663,
+     "test_correlation": 0.9907486013476192,
+     "phase_error_deg": 0.022308478356426933
+    },
+    "controls": [
+     {
+      "center_m": -160.0,
+      "delta_m": -12.0,
+      "rpm": 4.800000000000001,
+      "train": 0.0,
+      "phase_train_deg": 0.0,
+      "test": 0.0,
+      "test_correlation": 0.0,
+      "phase_error_deg": 0.0
+     },
+     {
+      "center_m": -80.0,
+      "delta_m": 0.0,
+      "rpm": 9.35,
+      "train": 0.2527526362870243,
+      "phase_train_deg": -94.56953587755804,
+      "test": 0.2574491789624468,
+      "test_correlation": 0.2589561213563684,
+      "phase_error_deg": -6.1842024325354785
+     },
+     {
+      "center_m": 80.0,
+      "delta_m": 0.0,
+      "rpm": 9.4,
+      "train": 0.2726554975343022,
+      "phase_train_deg": -97.92646369751282,
+      "test": 0.24710467074301004,
+      "test_correlation": 0.26303853236449054,
+      "phase_error_deg": -20.044976448218176
+     },
+     {
+      "center_m": 160.0,
+      "delta_m": -12.0,
+      "rpm": 4.800000000000001,
+      "train": 0.0,
+      "phase_train_deg": 0.0,
+      "test": 0.0,
+      "test_correlation": 0.0,
+      "phase_error_deg": 0.0
+     }
+    ],
+    "reverse": {
+     "center_m": 0.0,
+     "delta_m": 12.0,
+     "rpm": 9.35,
+     "train": 0.2715645005796292,
+     "phase_train_deg": 103.5519657431469,
+     "test": 0.24814133892311027,
+     "test_correlation": 0.25317593629222995,
+     "phase_error_deg": -11.445403769189339
+    },
+    "gates": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "passed": true
+   },
+   {
+    "name": "fixed pattern",
+    "target": {
+     "center_m": 0.0,
+     "delta_m": -12.0,
+     "rpm": 4.800000000000001,
+     "train": 0.35337337798166074,
+     "phase_train_deg": 69.32781776137763,
+     "test": -0.06248741989354374,
+     "test_correlation": 0.06738876124473801,
+     "phase_error_deg": -158.012823668334
+    },
+    "controls": [
+     {
+      "center_m": -160.0,
+      "delta_m": -12.0,
+      "rpm": 4.800000000000001,
+      "train": 0.0,
+      "phase_train_deg": 0.0,
+      "test": 0.0,
+      "test_correlation": 0.0,
+      "phase_error_deg": 0.0
+     },
+     {
+      "center_m": -80.0,
+      "delta_m": 12.0,
+      "rpm": 6.3500000000000005,
+      "train": 0.16418817835102092,
+      "phase_train_deg": -168.24185233361968,
+      "test": -0.08584939441381606,
+      "test_correlation": 0.14518816587590794,
+      "phase_error_deg": -126.24913440055582
+     },
+     {
+      "center_m": 80.0,
+      "delta_m": -12.0,
+      "rpm": 4.9,
+      "train": 0.2190642025289915,
+      "phase_train_deg": -137.91425943951842,
+      "test": -0.10761552794967043,
+      "test_correlation": 0.11336869193965707,
+      "phase_error_deg": 161.66848416653133
+     },
+     {
+      "center_m": 160.0,
+      "delta_m": -12.0,
+      "rpm": 4.800000000000001,
+      "train": 0.0,
+      "phase_train_deg": 0.0,
+      "test": 0.0,
+      "test_correlation": 0.0,
+      "phase_error_deg": 0.0
+     }
+    ],
+    "reverse": {
+     "center_m": 0.0,
+     "delta_m": -12.0,
+     "rpm": 4.800000000000001,
+     "train": 0.36137957080689104,
+     "phase_train_deg": -147.155581069161,
+     "test": -0.09378680337864567,
+     "test_correlation": 0.18746143373290639,
+     "phase_error_deg": -120.01979619975486
+    },
+    "gates": [
+     true,
+     false,
+     false,
+     false,
+     true
+    ],
+    "passed": false
+   }
+  ]
+ }
+}

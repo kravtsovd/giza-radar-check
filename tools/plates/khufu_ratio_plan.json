@@ -1,0 +1,23 @@
+{
+  "question": "Can one correction to the vertical scale explain both ramps on one graphic?",
+  "context": "The primary ascending lines have already been read in plots 31 and 32. Their apparent inclinations depend strongly on scale. In each picture the lower line appears to have a gentler index slope than the upper one. The dark field in Figure 40 might be unreadable. The unadjusted model lower ramps are near 30 degrees, steeper than the upper ones. Test this relative order. Previous view, tip positions and movie known. No fits to these lower lines yet.",
+  "source": "https://www.mdpi.com/2072-4292/14/20/5231. Section 5.6 says the descending corridor can have varying slope. Figures 39 and 40 visibly label 4 and 5. Figure 39 is absent from the Table 4 row for 4. Accept a comparison only for straight portions and only for the stated tags. No proof of what the plotted streaks physically represent.",
+  "method": "Use the normalized bar and axis ticks as in the preceding study. Lock the upper result. Native lower arrow tips from the printed yellow strokes are (2825,1418) in 39 and (4729,1597) in 40. Repeat the preceding arrow fit around each tip on the same columns and windows. To retain the bottom of the image, extend the sampled y range through 1570 for 31 and 1980 for 32. Use the same test contrast over y plus and minus 65 and the same displaced lines. Require .05 and superiority to every displacement with coverage of at least half of the test set. Include both signs of slope and report an opposite-sign requirement for the two ramps on each plot. Also report red minus blue and both narrower and wider anchor intervals as sensitivities.",
+  "invariant": "For each qualifying pair of straight projected lines, the ratio of absolute slopes (lower divided by upper) is invariant to any shared, separate, nonzero linear scaling and translation along each axis, including reflection. Compare with both nominal descending inclinations from the movie and both ascending ones regardless of pairing. Allow anywhere from 28 to 32 degrees for lower, 16 to 21 for upper as an explicit sensitivity band. Also compare with the same 28 to 32 degrees and an upper line between 39 and 45. If a common scale fails, report the shear in y per unit x and relative scale that would be needed to reproduce representative inclinations -30 and 19.4, reflecting as needed, and the change from a projection onto an oblique line in plan. A shear, separate resampling, nonparallel sections or variable slopes are real alternatives. The invariant is not preserved for arbitrary projections.",
+  "prior": "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7676187594",
+  "tips": {
+    "31": [
+      2825,
+      1418
+    ],
+    "32": [
+      4729,
+      1597
+    ]
+  },
+  "limit": {
+    "31": 1570,
+    "32": 1980
+  },
+  "locked": "cfadc70f905baba18c474897ddc9d1f063ccbb01451b6446a52c6400af12fb8b"
+}

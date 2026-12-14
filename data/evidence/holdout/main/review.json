@@ -1,0 +1,3000 @@
+{
+  "sources": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/25",
+    "https://giza.fas.harvard.edu/pubdocs/189/full/",
+    "https://giza.fas.harvard.edu/pubdocs/238/full/"
+  ],
+  "notes": [
+    "Post-reveal checks only. One frozen read remains on file.",
+    "A and B use physical shaft depth into rock. S uses historical upper apertures. Do not add their scores.",
+    "Midpoints on four B sections are diagnostics. They do not supersede written values.",
+    "All geographic tests condition on published coordinates, without new radar extraction.",
+    "Same or overlapping radius does not identify the same shaft. Multiple shafts share a building.",
+    "The absolute bound admits independent label changes, a different median for every building and perfect new hits."
+  ],
+  "crosscheck": {
+    "12": {
+      "pairs": 2400,
+      "closest_m": 32.70960185053293,
+      "closest": [
+        "G 2155 A",
+        "G 4860 A"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "1A": {
+      "pairs": 450,
+      "closest_m": 20.796961680570256,
+      "closest": [
+        "G 1209 A",
+        "G 3000 B"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "1B": {
+      "pairs": 1200,
+      "closest_m": 759.0706903276099,
+      "closest": [
+        "G 2155 A",
+        "G 8853 Shaft C (north)"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "1S": {
+      "pairs": 840,
+      "closest_m": 19.108402770822778,
+      "closest": [
+        "G 1209 A",
+        "G 3000 A"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "2A": {
+      "pairs": 1200,
+      "closest_m": 189.05716410649046,
+      "closest": [
+        "G 6023 A",
+        "G 3000 B"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "2B": {
+      "pairs": 3200,
+      "closest_m": 649.3172885011745,
+      "closest": [
+        "G 4820 A",
+        "G 8853 Shaft C (north)"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "2S": {
+      "pairs": 2240,
+      "closest_m": 187.37752599491031,
+      "closest": [
+        "G 6023 A",
+        "G 3000 A"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "AB": {
+      "pairs": 600,
+      "closest_m": 1025.5534720100552,
+      "closest": [
+        "G 3000 B",
+        "G 8410 S 1086"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    },
+    "AS": {
+      "pairs": 420,
+      "closest_m": 1.4976233383185538,
+      "closest": [
+        "G 3011 F",
+        "G 3011 E"
+      ],
+      "shared_names": [],
+      "shared_buildings": [
+        "G 3000",
+        "G 3001",
+        "G 3005",
+        "G 3008",
+        "G 3011"
+      ],
+      "touching": 68
+    },
+    "BS": {
+      "pairs": 1120,
+      "closest_m": 1023.9462765580201,
+      "closest": [
+        "G 8410 S 1086",
+        "G 3000 A"
+      ],
+      "shared_names": [],
+      "shared_buildings": [],
+      "touching": 0
+    }
+  },
+  "scenarios": {
+    "original": {
+      "buildings": 31,
+      "forecast": {
+        "n": 55,
+        "within_3m": 20,
+        "mae_m": 12.331272727272724,
+        "weighted_mae_m": 12.92997311827957,
+        "spearman": -0.041491083557359504
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 50,
+        "mae_m": 1.8057272727272726,
+        "weighted_mae_m": 2.032983870967742,
+        "spearman": -0.6130603137226641
+      },
+      "shifted_weighted_mae_m": 10.417163978494624,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 36,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.863999999999997,
+          "max_hits": 30,
+          "n_moved_for_min_error": 54
+        },
+        "overlap": {
+          "min_mae_m": 11.48581818181818,
+          "max_hits": 25,
+          "n_moved_for_min_error": 35
+        },
+        "same_building": {
+          "min_mae_m": 11.62581818181818,
+          "max_hits": 24,
+          "n_moved_for_min_error": 25
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.9341818181818184,
+          "weighted_mae_m": 2.214677419354839,
+          "spearman": -0.15994615850107444
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 46,
+          "mae_m": 1.9523636363636365,
+          "weighted_mae_m": 2.22744623655914,
+          "spearman": -0.21433138263208223
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 41,
+          "mae_m": 2.1746363636363637,
+          "weighted_mae_m": 2.383252688172043,
+          "spearman": -0.4640782493247035
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 39,
+          "mae_m": 2.1869090909090905,
+          "weighted_mae_m": 2.3500268817204297,
+          "spearman": -0.3866743897586875
+        }
+      },
+      "exact": {
+        "n": 55,
+        "buildings": 31,
+        "weighted_loss_m": 12.92997311827957,
+        "distinct_losses": 21661,
+        "best_m": 11.502016129032258,
+        "worst_m": 14.516639784946237,
+        "mean_m": 12.951618876941458,
+        "sd_m": 0.45147155664430916,
+        "all_indexed": "144949258973708550144000",
+        "strictly_better": "71400651814670067302400",
+        "tied": "40565414707671859200",
+        "fraction_equal_or_better": 0.49287052403859494,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.006000000000002,
+            "max_m": 18.126
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 7,
+            "min_m": 3.8875,
+            "max_m": 7.0125
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 19.883333333333333,
+            "max_m": 19.883333333333333
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 9,
+            "indexed": "362880",
+            "losses": 187,
+            "min_m": 11.305555555555554,
+            "max_m": 15.661111111111111
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 434,
+            "min_m": 13.59388888888889,
+            "max_m": 14.92388888888889
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      },
+      "dropped": [],
+      "modified": []
+    },
+    "correct_literal": {
+      "buildings": 31,
+      "forecast": {
+        "n": 55,
+        "within_3m": 20,
+        "mae_m": 12.333090909090906,
+        "weighted_mae_m": 12.931586021505375,
+        "spearman": -0.041491083557359504
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 50,
+        "mae_m": 1.8075454545454546,
+        "weighted_mae_m": 2.0345967741935485,
+        "spearman": -0.6130603137226641
+      },
+      "shifted_weighted_mae_m": 10.41877688172043,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 36,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.862181818181817,
+          "max_hits": 30,
+          "n_moved_for_min_error": 54
+        },
+        "overlap": {
+          "min_mae_m": 11.484,
+          "max_hits": 25,
+          "n_moved_for_min_error": 35
+        },
+        "same_building": {
+          "min_mae_m": 11.627636363636363,
+          "max_hits": 24,
+          "n_moved_for_min_error": 25
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.9387272727272726,
+          "weighted_mae_m": 2.2195161290322583,
+          "spearman": -0.15994615850107444
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 46,
+          "mae_m": 1.9569090909090914,
+          "weighted_mae_m": 2.2322849462365593,
+          "spearman": -0.21433138263208223
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 41,
+          "mae_m": 2.1764545454545456,
+          "weighted_mae_m": 2.3848655913978494,
+          "spearman": -0.4640782493247035
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 39,
+          "mae_m": 2.1905454545454544,
+          "weighted_mae_m": 2.353252688172043,
+          "spearman": -0.3866743897586875
+        }
+      },
+      "dropped": [],
+      "modified": [
+        "Bf57e826e749a768a10a5e3a0"
+      ]
+    },
+    "field_and_literal": {
+      "buildings": 31,
+      "forecast": {
+        "n": 55,
+        "within_3m": 21,
+        "mae_m": 12.379090909090905,
+        "weighted_mae_m": 12.974112903225805,
+        "spearman": -0.02031106730443386
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 50,
+        "mae_m": 1.722,
+        "weighted_mae_m": 1.9596505376344084,
+        "spearman": -0.6607784195472624
+      },
+      "shifted_weighted_mae_m": 10.432486559139784,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 36,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.949999999999998,
+          "max_hits": 29,
+          "n_moved_for_min_error": 54
+        },
+        "overlap": {
+          "min_mae_m": 11.57181818181818,
+          "max_hits": 25,
+          "n_moved_for_min_error": 35
+        },
+        "same_building": {
+          "min_mae_m": 11.715454545454543,
+          "max_hits": 24,
+          "n_moved_for_min_error": 25
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.8534545454545455,
+          "weighted_mae_m": 2.153010752688172,
+          "spearman": -0.120961057670277
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 46,
+          "mae_m": 1.819,
+          "weighted_mae_m": 2.1117473118279566,
+          "spearman": -0.15694769002584796
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 42,
+          "mae_m": 2.078090909090909,
+          "weighted_mae_m": 2.308252688172043,
+          "spearman": -0.4892043979359552
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 40,
+          "mae_m": 2.100909090909091,
+          "weighted_mae_m": 2.2659408602150535,
+          "spearman": -0.3646389570118206
+        }
+      },
+      "exact": {
+        "n": 55,
+        "buildings": 31,
+        "weighted_loss_m": 12.974112903225807,
+        "distinct_losses": 21210,
+        "best_m": 11.58002688172043,
+        "worst_m": 14.531747311827957,
+        "mean_m": 12.995059737156511,
+        "sd_m": 0.44127494020904057,
+        "all_indexed": "144949258973708550144000",
+        "strictly_better": "71469296958495286886400",
+        "tied": "41746169116282060800",
+        "fraction_equal_or_better": 0.4933522505319087,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 9,
+            "min_m": 13.206000000000001,
+            "max_m": 18.146
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 2,
+            "indexed": "8",
+            "losses": 6,
+            "min_m": 4.175,
+            "max_m": 6.725
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 2,
+            "indexed": "72",
+            "losses": 1,
+            "min_m": 20.33,
+            "max_m": 20.33
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 9,
+            "indexed": "362880",
+            "losses": 187,
+            "min_m": 11.305555555555554,
+            "max_m": 15.661111111111111
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 9,
+            "indexed": "185794560",
+            "losses": 440,
+            "min_m": 13.588333333333333,
+            "max_m": 14.929444444444444
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 3,
+            "indexed": "1296",
+            "losses": 198,
+            "min_m": 6.1611111111111105,
+            "max_m": 9.638888888888888
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      },
+      "dropped": [],
+      "modified": [
+        "As_5a1711a4f10429",
+        "As_5b5acbd5611306",
+        "As_682b82aa9d952e",
+        "As_6f5b7541e4a470",
+        "As_ea61033d0fa320",
+        "Bf57e826e749a768a10a5e3a0"
+      ]
+    },
+    "include_section_midpoints": {
+      "buildings": 31,
+      "forecast": {
+        "n": 55,
+        "within_3m": 21,
+        "mae_m": 12.305454545454543,
+        "weighted_mae_m": 12.903548387096773,
+        "spearman": 0.006975575183224196
+      },
+      "evaluation": {
+        "n": 55,
+        "within_3m": 49,
+        "mae_m": 1.7674545454545454,
+        "weighted_mae_m": 2.013548387096774,
+        "spearman": -0.6600306736045233
+      },
+      "shifted_weighted_mae_m": 10.476303763440859,
+      "nearest_m": 1.272142271032655,
+      "inside_own_radius": 36,
+      "overlapping": 46,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.904545454545453,
+          "max_hits": 29,
+          "n_moved_for_min_error": 54
+        },
+        "overlap": {
+          "min_mae_m": 11.526363636363635,
+          "max_hits": 25,
+          "n_moved_for_min_error": 33
+        },
+        "same_building": {
+          "min_mae_m": 11.669999999999998,
+          "max_hits": 24,
+          "n_moved_for_min_error": 23
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 55,
+          "within_3m": 44,
+          "mae_m": 1.9067272727272726,
+          "weighted_mae_m": 2.22497311827957,
+          "spearman": -0.1140977619210107
+        },
+        "8": {
+          "n": 55,
+          "within_3m": 46,
+          "mae_m": 1.8631818181818183,
+          "weighted_mae_m": 2.1756451612903227,
+          "spearman": -0.1460378431599099
+        },
+        "16": {
+          "n": 55,
+          "within_3m": 41,
+          "mae_m": 2.1680909090909095,
+          "weighted_mae_m": 2.4254569892473112,
+          "spearman": -0.49714522463320954
+        },
+        "32": {
+          "n": 55,
+          "within_3m": 40,
+          "mae_m": 2.2004545454545457,
+          "weighted_mae_m": 2.368024193548387,
+          "spearman": -0.3723694460992504
+        }
+      },
+      "dropped": [],
+      "modified": [
+        "As_5a1711a4f10429",
+        "As_5b5acbd5611306",
+        "As_682b82aa9d952e",
+        "As_6f5b7541e4a470",
+        "As_ea61033d0fa320",
+        "B09ad2398439cf0f8c197d5b7",
+        "B335f07a5de9063986bf0844f",
+        "B5f64ecc7c4c2d61e76dc8098",
+        "B9d43e916c1872fb9a3c6f2fd",
+        "Bf57e826e749a768a10a5e3a0"
+      ]
+    },
+    "exclude_endpoint_and_incomplete_group": {
+      "buildings": 27,
+      "forecast": {
+        "n": 45,
+        "within_3m": 18,
+        "mae_m": 12.160444444444442,
+        "weighted_mae_m": 12.679166666666667,
+        "spearman": -0.03009455015354863
+      },
+      "evaluation": {
+        "n": 45,
+        "within_3m": 39,
+        "mae_m": 1.599777777777778,
+        "weighted_mae_m": 1.7239814814814813,
+        "spearman": -0.6806305698042087
+      },
+      "shifted_weighted_mae_m": 10.545015432098765,
+      "nearest_m": 1.3519288395281197,
+      "inside_own_radius": 27,
+      "overlapping": 36,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 10.664888888888887,
+          "max_hits": 24,
+          "n_moved_for_min_error": 43
+        },
+        "overlap": {
+          "min_mae_m": 11.475999999999999,
+          "max_hits": 20,
+          "n_moved_for_min_error": 28
+        },
+        "same_building": {
+          "min_mae_m": 11.651555555555554,
+          "max_hits": 19,
+          "n_moved_for_min_error": 18
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 45,
+          "within_3m": 38,
+          "mae_m": 1.7774444444444444,
+          "weighted_mae_m": 1.8946604938271605,
+          "spearman": 0.022947329320141263
+        },
+        "8": {
+          "n": 45,
+          "within_3m": 38,
+          "mae_m": 1.7152222222222222,
+          "weighted_mae_m": 1.8428086419753082,
+          "spearman": 0.09527941838601199
+        },
+        "16": {
+          "n": 45,
+          "within_3m": 36,
+          "mae_m": 2.0015555555555555,
+          "weighted_mae_m": 1.994969135802469,
+          "spearman": -0.403714087535296
+        },
+        "32": {
+          "n": 45,
+          "within_3m": 34,
+          "mae_m": 1.9909999999999999,
+          "weighted_mae_m": 2.00108024691358,
+          "spearman": -0.4427783088505917
+        }
+      },
+      "exact": {
+        "n": 45,
+        "buildings": 27,
+        "weighted_loss_m": 12.679166666666667,
+        "distinct_losses": 14871,
+        "best_m": 11.282253086419754,
+        "worst_m": 13.815092592592592,
+        "mean_m": 12.532895061728395,
+        "sd_m": 0.3911185234123088,
+        "all_indexed": "31067656673034240000",
+        "strictly_better": "19781655167187025920",
+        "tied": "15209717752922112",
+        "fraction_equal_or_better": 0.6372178337519422,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 5,
+            "indexed": "120",
+            "losses": 5,
+            "min_m": 18.686,
+            "max_m": 19.986
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 1,
+            "indexed": "2",
+            "losses": 2,
+            "min_m": 7.625,
+            "max_m": 10.425
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 1,
+            "indexed": "6",
+            "losses": 1,
+            "min_m": 27.633333333333336,
+            "max_m": 27.633333333333336
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 8,
+            "indexed": "40320",
+            "losses": 167,
+            "min_m": 7.48125,
+            "max_m": 11.90625
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 10,
+            "indexed": "3715891200",
+            "losses": 1222,
+            "min_m": 10.977,
+            "max_m": 12.768999999999998
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 1,
+            "indexed": "6",
+            "losses": 5,
+            "min_m": 4.9,
+            "max_m": 10.666666666666668
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      },
+      "dropped": [
+        "As_5a1711a4f10429",
+        "As_5b5acbd5611306",
+        "As_682b82aa9d952e",
+        "As_6f5b7541e4a470",
+        "As_ea61033d0fa320",
+        "B09ad2398439cf0f8c197d5b7",
+        "B335f07a5de9063986bf0844f",
+        "B47188e186b6bacffcab07389",
+        "B5f64ecc7c4c2d61e76dc8098",
+        "B9d43e916c1872fb9a3c6f2fd"
+      ],
+      "modified": [
+        "Bf57e826e749a768a10a5e3a0"
+      ]
+    },
+    "exclude_their_buildings": {
+      "buildings": 22,
+      "forecast": {
+        "n": 38,
+        "within_3m": 15,
+        "mae_m": 12.800526315789474,
+        "weighted_mae_m": 13.251704545454546,
+        "spearman": -0.024416808324430682
+      },
+      "evaluation": {
+        "n": 38,
+        "within_3m": 32,
+        "mae_m": 1.8023684210526314,
+        "weighted_mae_m": 1.8960984848484848,
+        "spearman": -0.6820145052496468
+      },
+      "shifted_weighted_mae_m": 10.529678030303032,
+      "nearest_m": 1.3519288395281197,
+      "inside_own_radius": 25,
+      "overlapping": 32,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 11.200526315789475,
+          "max_hits": 19,
+          "n_moved_for_min_error": 36
+        },
+        "overlap": {
+          "min_mae_m": 11.99,
+          "max_hits": 17,
+          "n_moved_for_min_error": 26
+        },
+        "same_building": {
+          "min_mae_m": 12.197894736842105,
+          "max_hits": 16,
+          "n_moved_for_min_error": 16
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 38,
+          "within_3m": 31,
+          "mae_m": 1.7811842105263163,
+          "weighted_mae_m": 1.9451136363636363,
+          "spearman": -0.18319183973737468
+        },
+        "8": {
+          "n": 38,
+          "within_3m": 31,
+          "mae_m": 1.7376315789473684,
+          "weighted_mae_m": 1.8794318181818181,
+          "spearman": -0.16131687105322542
+        },
+        "16": {
+          "n": 38,
+          "within_3m": 27,
+          "mae_m": 2.062368421052632,
+          "weighted_mae_m": 2.0467045454545456,
+          "spearman": -0.5046820435362672
+        },
+        "32": {
+          "n": 38,
+          "within_3m": 27,
+          "mae_m": 2.0581578947368424,
+          "weighted_mae_m": 2.048598484848485,
+          "spearman": -0.4548028530651143
+        }
+      },
+      "exact": {
+        "n": 38,
+        "buildings": 22,
+        "weighted_loss_m": 13.251704545454546,
+        "distinct_losses": 12696,
+        "best_m": 11.58276515151515,
+        "worst_m": 14.375340909090909,
+        "mean_m": 13.084787608225108,
+        "sd_m": 0.476568997293463,
+        "all_indexed": "539369039462400",
+        "strictly_better": "335777521139712",
+        "tied": "344346329088",
+        "fraction_equal_or_better": 0.6231760499338624,
+        "strata": [
+          {
+            "pool": "A",
+            "size": 1,
+            "groups": 3,
+            "indexed": "6",
+            "losses": 3,
+            "min_m": 19.94333333333333,
+            "max_m": 22.11
+          },
+          {
+            "pool": "A",
+            "size": 2,
+            "groups": 1,
+            "indexed": "2",
+            "losses": 2,
+            "min_m": 7.625,
+            "max_m": 10.425
+          },
+          {
+            "pool": "A",
+            "size": 3,
+            "groups": 1,
+            "indexed": "6",
+            "losses": 1,
+            "min_m": 27.633333333333336,
+            "max_m": 27.633333333333336
+          },
+          {
+            "pool": "B",
+            "size": 1,
+            "groups": 7,
+            "indexed": "5040",
+            "losses": 86,
+            "min_m": 7.521428571428572,
+            "max_m": 12.42142857142857
+          },
+          {
+            "pool": "B",
+            "size": 2,
+            "groups": 8,
+            "indexed": "10321920",
+            "losses": 371,
+            "min_m": 12.59625,
+            "max_m": 14.105
+          },
+          {
+            "pool": "B",
+            "size": 3,
+            "groups": 1,
+            "indexed": "6",
+            "losses": 5,
+            "min_m": 4.9,
+            "max_m": 10.666666666666668
+          },
+          {
+            "pool": "B",
+            "size": 4,
+            "groups": 1,
+            "indexed": "24",
+            "losses": 1,
+            "min_m": 1.4125,
+            "max_m": 1.4125
+          }
+        ]
+      },
+      "dropped": [
+        "As_412f26210975e6",
+        "As_5a1711a4f10429",
+        "As_5b5acbd5611306",
+        "As_682b82aa9d952e",
+        "As_6f5b7541e4a470",
+        "As_bdadb377882e69",
+        "As_ea61033d0fa320",
+        "B09ad2398439cf0f8c197d5b7",
+        "B28bc2199cc8c36abe229426a",
+        "B30b26191a8005612c5bbf6de",
+        "B335f07a5de9063986bf0844f",
+        "B47188e186b6bacffcab07389",
+        "B5f64ecc7c4c2d61e76dc8098",
+        "B9d43e916c1872fb9a3c6f2fd",
+        "Bb183085b63d50c311cc3f0be",
+        "Bca3eb547f64f2f7a4be865b9",
+        "Beb30d5e8ee6fe8cbd5c900eb"
+      ],
+      "modified": [
+        "Bf57e826e749a768a10a5e3a0"
+      ]
+    },
+    "supplement": {
+      "buildings": 11,
+      "forecast": {
+        "n": 28,
+        "within_3m": 7,
+        "mae_m": 13.648928571428572,
+        "weighted_mae_m": 13.834393939393939,
+        "spearman": 0.14301395779452364
+      },
+      "evaluation": {
+        "n": 28,
+        "within_3m": 27,
+        "mae_m": 0.9960714285714286,
+        "weighted_mae_m": 0.9481060606060606,
+        "spearman": -0.4371383313346084
+      },
+      "shifted_weighted_mae_m": 10.538939393939394,
+      "nearest_m": 1.4710560816943694,
+      "inside_own_radius": 23,
+      "overlapping": 27,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 12.886785714285717,
+          "max_hits": 12,
+          "n_moved_for_min_error": 27
+        },
+        "overlap": {
+          "min_mae_m": 12.995357142857143,
+          "max_hits": 9,
+          "n_moved_for_min_error": 18
+        },
+        "same_building": {
+          "min_mae_m": 13.306071428571428,
+          "max_hits": 7,
+          "n_moved_for_min_error": 15
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 28,
+          "within_3m": 27,
+          "mae_m": 1.0253571428571429,
+          "weighted_mae_m": 0.9882575757575759,
+          "spearman": -0.3063716010108927
+        },
+        "8": {
+          "n": 28,
+          "within_3m": 26,
+          "mae_m": 1.1389285714285715,
+          "weighted_mae_m": 1.1169696969696972,
+          "spearman": -0.3143440465566205
+        }
+      },
+      "dropped": [],
+      "modified": []
+    },
+    "exclude_their_buildings_A": {
+      "buildings": 5,
+      "forecast": {
+        "n": 8,
+        "within_3m": 3,
+        "mae_m": 21.134999999999998,
+        "weighted_mae_m": 20.677666666666667,
+        "spearman": -0.5149792926227014
+      },
+      "evaluation": {
+        "n": 8,
+        "within_3m": 8,
+        "mae_m": 1.42875,
+        "weighted_mae_m": 1.5476666666666667,
+        "spearman": -0.5065203663850859
+      },
+      "shifted_weighted_mae_m": 9.326833333333333,
+      "nearest_m": 1.959045749118785,
+      "inside_own_radius": 4,
+      "overlapping": 7,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 19.747500000000002,
+          "max_hits": 3,
+          "n_moved_for_min_error": 7
+        },
+        "overlap": {
+          "min_mae_m": 20.435,
+          "max_hits": 3,
+          "n_moved_for_min_error": 7
+        },
+        "same_building": {
+          "min_mae_m": 20.435,
+          "max_hits": 3,
+          "n_moved_for_min_error": 4
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {},
+      "dropped": [
+        "As_412f26210975e6",
+        "As_5a1711a4f10429",
+        "As_5b5acbd5611306",
+        "As_682b82aa9d952e",
+        "As_6f5b7541e4a470",
+        "As_bdadb377882e69",
+        "As_ea61033d0fa320"
+      ],
+      "modified": []
+    },
+    "exclude_their_buildings_B": {
+      "buildings": 17,
+      "forecast": {
+        "n": 30,
+        "within_3m": 12,
+        "mae_m": 10.578,
+        "weighted_mae_m": 11.067598039215687,
+        "spearman": 0.19816489477724542
+      },
+      "evaluation": {
+        "n": 30,
+        "within_3m": 24,
+        "mae_m": 1.9803333333333335,
+        "weighted_mae_m": 2.0814215686274506,
+        "spearman": -0.6904153834690213
+      },
+      "shifted_weighted_mae_m": 10.88345588235294,
+      "nearest_m": 1.3519288395281197,
+      "inside_own_radius": 21,
+      "overlapping": 25,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 9.011333333333333,
+          "max_hits": 16,
+          "n_moved_for_min_error": 30
+        },
+        "overlap": {
+          "min_mae_m": 9.738,
+          "max_hits": 14,
+          "n_moved_for_min_error": 19
+        },
+        "same_building": {
+          "min_mae_m": 10.001333333333333,
+          "max_hits": 13,
+          "n_moved_for_min_error": 12
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 30,
+          "within_3m": 23,
+          "mae_m": 1.8735000000000002,
+          "weighted_mae_m": 2.0590686274509804,
+          "spearman": -0.12580505738065115
+        },
+        "8": {
+          "n": 30,
+          "within_3m": 23,
+          "mae_m": 1.8595000000000004,
+          "weighted_mae_m": 2.04671568627451,
+          "spearman": -0.06352031701154338
+        },
+        "16": {
+          "n": 30,
+          "within_3m": 21,
+          "mae_m": 2.2194999999999996,
+          "weighted_mae_m": 2.219019607843137,
+          "spearman": -0.4929276512764196
+        },
+        "32": {
+          "n": 30,
+          "within_3m": 21,
+          "mae_m": 2.211,
+          "weighted_mae_m": 2.237107843137255,
+          "spearman": -0.44758514520873005
+        }
+      },
+      "dropped": [
+        "B09ad2398439cf0f8c197d5b7",
+        "B28bc2199cc8c36abe229426a",
+        "B30b26191a8005612c5bbf6de",
+        "B335f07a5de9063986bf0844f",
+        "B47188e186b6bacffcab07389",
+        "B5f64ecc7c4c2d61e76dc8098",
+        "B9d43e916c1872fb9a3c6f2fd",
+        "Bb183085b63d50c311cc3f0be",
+        "Bca3eb547f64f2f7a4be865b9",
+        "Beb30d5e8ee6fe8cbd5c900eb"
+      ],
+      "modified": [
+        "Bf57e826e749a768a10a5e3a0"
+      ]
+    },
+    "supplement_derived_rock": {
+      "buildings": 10,
+      "forecast": {
+        "n": 23,
+        "within_3m": 9,
+        "mae_m": 15.162173913043477,
+        "weighted_mae_m": 15.734416666666666,
+        "spearman": 0.24640603734155486
+      },
+      "evaluation": {
+        "n": 23,
+        "within_3m": 22,
+        "mae_m": 0.8291304347826088,
+        "weighted_mae_m": 0.7068333333333334,
+        "spearman": -0.47222227997251665
+      },
+      "shifted_weighted_mae_m": 8.999833333333335,
+      "nearest_m": 1.4710560816943694,
+      "inside_own_radius": 16,
+      "overlapping": 23,
+      "reassignment": {
+        "any": {
+          "min_mae_m": 14.79695652173913,
+          "max_hits": 10,
+          "n_moved_for_min_error": 22
+        },
+        "overlap": {
+          "min_mae_m": 14.827391304347826,
+          "max_hits": 9,
+          "n_moved_for_min_error": 19
+        },
+        "same_building": {
+          "min_mae_m": 15.049130434782608,
+          "max_hits": 9,
+          "n_moved_for_min_error": 15
+        }
+      },
+      "median_of_five_other_building_medians_beyond_m": {
+        "0": {
+          "n": 23,
+          "within_3m": 22,
+          "mae_m": 0.9171739130434784,
+          "weighted_mae_m": 0.7901666666666667,
+          "spearman": -0.4062073896508878
+        },
+        "8": {
+          "n": 23,
+          "within_3m": 22,
+          "mae_m": 0.882391304347826,
+          "weighted_mae_m": 0.7480833333333334,
+          "spearman": -0.27004845862966403
+        }
+      },
+      "dropped": [
+        "Ss_29351bcd78bd42",
+        "Ss_43d09799065e37",
+        "Ss_49953754b622ac",
+        "Ss_8ef6f8254783aa",
+        "Ss_ff083fc59b2cf7"
+      ],
+      "modified": [
+        "Ss_0c8ecbe29bc337",
+        "Ss_13dc36864af262",
+        "Ss_20a9d8874c7885",
+        "Ss_23c812693680e2",
+        "Ss_361809071c82ce",
+        "Ss_3814b7ac8dd211",
+        "Ss_50b30e8a541327",
+        "Ss_51931fae0c2a3a",
+        "Ss_5e8c8bde50cdff",
+        "Ss_6d7fa6baa18f9d",
+        "Ss_7ed2802ce8854d",
+        "Ss_87900fe61f70f8",
+        "Ss_87bfba9bf7a447",
+        "Ss_97cc7a2df23269",
+        "Ss_a016e4b2b5ebd2",
+        "Ss_ac528d99af7abb",
+        "Ss_b3101f98a92525",
+        "Ss_cb16507ba86faf",
+        "Ss_d35cf3822a9fd2",
+        "Ss_ddad3ab33eb1ab",
+        "Ss_e1b976d255ed69",
+        "Ss_e32f607af5b1c6",
+        "Ss_fb622e61794b10"
+      ]
+    }
+  },
+  "interval_sensitivity": [
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 0.0,
+      "n": 55,
+      "max_hits": 21,
+      "radar_lower_mae_m": 12.230363636363634,
+      "benchmark_upper_mae_m": 1.9053636363636366,
+      "scale_shortfall_lower_m": 10.736618181818184,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 0.25,
+      "n": 55,
+      "max_hits": 21,
+      "radar_lower_mae_m": 11.981272727272724,
+      "benchmark_upper_mae_m": 2.403,
+      "scale_shortfall_lower_m": 10.268618181818182,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 0.5,
+      "n": 55,
+      "max_hits": 21,
+      "radar_lower_mae_m": 11.736727272727268,
+      "benchmark_upper_mae_m": 2.8939090909090903,
+      "scale_shortfall_lower_m": 9.788436363636363,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 1.0,
+      "n": 55,
+      "max_hits": 24,
+      "radar_lower_mae_m": 11.254909090909086,
+      "benchmark_upper_mae_m": 3.8575454545454537,
+      "scale_shortfall_lower_m": 8.80930909090909,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 2.0,
+      "n": 55,
+      "max_hits": 25,
+      "radar_lower_mae_m": 10.38763636363636,
+      "benchmark_upper_mae_m": 5.662090909090908,
+      "scale_shortfall_lower_m": 6.776654545454545,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 3.0,
+      "n": 55,
+      "max_hits": 25,
+      "radar_lower_mae_m": 9.708363636363638,
+      "benchmark_upper_mae_m": 7.080181818181816,
+      "scale_shortfall_lower_m": 4.993236363636364,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 4.0,
+      "n": 55,
+      "max_hits": 27,
+      "radar_lower_mae_m": 9.104727272727274,
+      "benchmark_upper_mae_m": 8.080181818181817,
+      "scale_shortfall_lower_m": 3.735054545454545,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [],
+      "uniform_extra_allowance_m": 5.0,
+      "n": 55,
+      "max_hits": 28,
+      "radar_lower_mae_m": 8.552,
+      "benchmark_upper_mae_m": 9.080181818181817,
+      "scale_shortfall_lower_m": 2.5463272727272726,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 0.0,
+      "n": 54,
+      "max_hits": 21,
+      "radar_lower_mae_m": 12.212407407407404,
+      "benchmark_upper_mae_m": 1.9006481481481485,
+      "scale_shortfall_lower_m": 10.722999999999999,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 0.25,
+      "n": 54,
+      "max_hits": 21,
+      "radar_lower_mae_m": 11.967962962962961,
+      "benchmark_upper_mae_m": 2.3982407407407407,
+      "scale_shortfall_lower_m": 10.254111111111108,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 0.5,
+      "n": 54,
+      "max_hits": 21,
+      "radar_lower_mae_m": 11.728148148148147,
+      "benchmark_upper_mae_m": 2.8889814814814816,
+      "scale_shortfall_lower_m": 9.774296296296297,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 1.0,
+      "n": 54,
+      "max_hits": 24,
+      "radar_lower_mae_m": 11.255925925925924,
+      "benchmark_upper_mae_m": 3.8519444444444444,
+      "scale_shortfall_lower_m": 8.801333333333334,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 2.0,
+      "n": 54,
+      "max_hits": 25,
+      "radar_lower_mae_m": 10.40962962962963,
+      "benchmark_upper_mae_m": 5.656574074074073,
+      "scale_shortfall_lower_m": 6.800074074074075,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 3.0,
+      "n": 54,
+      "max_hits": 25,
+      "radar_lower_mae_m": 9.74462962962963,
+      "benchmark_upper_mae_m": 7.102499999999999,
+      "scale_shortfall_lower_m": 5.014037037037036,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 4.0,
+      "n": 54,
+      "max_hits": 27,
+      "radar_lower_mae_m": 9.148333333333333,
+      "benchmark_upper_mae_m": 8.102500000000001,
+      "scale_shortfall_lower_m": 3.7495925925925926,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        3.85
+      ],
+      "uniform_extra_allowance_m": 5.0,
+      "n": 54,
+      "max_hits": 28,
+      "radar_lower_mae_m": 8.60388888888889,
+      "benchmark_upper_mae_m": 9.102500000000001,
+      "scale_shortfall_lower_m": 2.5569999999999995,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 0.0,
+      "n": 55,
+      "max_hits": 22,
+      "radar_lower_mae_m": 11.990363636363632,
+      "benchmark_upper_mae_m": 1.9043636363636365,
+      "scale_shortfall_lower_m": 10.497418181818178,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 0.25,
+      "n": 55,
+      "max_hits": 22,
+      "radar_lower_mae_m": 11.750363636363634,
+      "benchmark_upper_mae_m": 2.402,
+      "scale_shortfall_lower_m": 10.029054545454544,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 0.5,
+      "n": 55,
+      "max_hits": 22,
+      "radar_lower_mae_m": 11.51490909090909,
+      "benchmark_upper_mae_m": 2.8929090909090918,
+      "scale_shortfall_lower_m": 9.550690909090909,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 1.0,
+      "n": 55,
+      "max_hits": 25,
+      "radar_lower_mae_m": 11.051272727272726,
+      "benchmark_upper_mae_m": 3.856545454545455,
+      "scale_shortfall_lower_m": 8.586327272727273,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 2.0,
+      "n": 55,
+      "max_hits": 26,
+      "radar_lower_mae_m": 10.220363636363636,
+      "benchmark_upper_mae_m": 5.664727272727273,
+      "scale_shortfall_lower_m": 6.596509090909091,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 3.0,
+      "n": 55,
+      "max_hits": 26,
+      "radar_lower_mae_m": 9.567454545454547,
+      "benchmark_upper_mae_m": 7.134727272727274,
+      "scale_shortfall_lower_m": 4.7999636363636355,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 4.0,
+      "n": 55,
+      "max_hits": 28,
+      "radar_lower_mae_m": 8.982,
+      "benchmark_upper_mae_m": 8.134727272727273,
+      "scale_shortfall_lower_m": 3.543236363636363,
+      "rules_out_scale": true
+    },
+    {
+      "unpredicted_depths_m": [
+        5.0,
+        3.85
+      ],
+      "uniform_extra_allowance_m": 5.0,
+      "n": 55,
+      "max_hits": 29,
+      "radar_lower_mae_m": 8.447454545454546,
+      "benchmark_upper_mae_m": 9.134727272727273,
+      "scale_shortfall_lower_m": 2.3570545454545444,
+      "rules_out_scale": true
+    }
+  ],
+  "rows": {
+    "As_44a99f6876c9e0": {
+      "shaft": "G 3013 A",
+      "building": "G 3013+3014",
+      "pool": "A",
+      "lat": 29.9806804,
+      "lon": 31.1280034,
+      "radius": 4.0,
+      "measured_m": 2.95,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=111",
+      "estimate_m": 5.25,
+      "group": "Ag_d8c8e2187e",
+      "review": "keep_with_logged_conflict",
+      "alternative": 2.95,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68177/full/"
+      ]
+    },
+    "As_338385aa99cd02": {
+      "shaft": "G 3011 F",
+      "building": "G 3011",
+      "pool": "A",
+      "lat": 29.9805953,
+      "lon": 31.1280033,
+      "radius": 3.75,
+      "measured_m": 0.17,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=107",
+      "estimate_m": 38.25,
+      "group": "Ag_b4ea3c58c9",
+      "review": "keep",
+      "alternative": 0.17,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68166/full/"
+      ]
+    },
+    "As_e93ca8b6742f99": {
+      "shaft": "G 3005 B",
+      "building": "G 3005",
+      "pool": "A",
+      "lat": 29.9808704,
+      "lon": 31.1280384,
+      "radius": 3.75,
+      "measured_m": 3.05,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=96",
+      "estimate_m": 0.25,
+      "group": "Ag_85226540f0",
+      "review": "keep",
+      "alternative": 3.05,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68138/full/"
+      ]
+    },
+    "As_6f5b7541e4a470": {
+      "shaft": "G 3030 B",
+      "building": "G 3030",
+      "pool": "A",
+      "lat": 29.9805765,
+      "lon": 31.1278368,
+      "radius": 3.75,
+      "measured_m": 13.05,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=129",
+      "estimate_m": 16.75,
+      "group": "Ag_c7147df791",
+      "review": "physical_datum_correction",
+      "alternative": 12.6,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68391/full/"
+      ]
+    },
+    "As_bdadb377882e69": {
+      "shaft": "G 3008 B",
+      "building": "G 3008",
+      "pool": "A",
+      "lat": 29.9809376,
+      "lon": 31.1280292,
+      "radius": 3.75,
+      "measured_m": 0.5,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=102",
+      "estimate_m": 4.25,
+      "group": "Ag_21b0af2098",
+      "review": "keep",
+      "alternative": 0.5,
+      "links": []
+    },
+    "As_26bc4a6b4062ef": {
+      "shaft": "G 3013 B",
+      "building": "G 3013+3014",
+      "pool": "A",
+      "lat": 29.9807104,
+      "lon": 31.1280038,
+      "radius": 4.0,
+      "measured_m": 2.05,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=112",
+      "estimate_m": 41.25,
+      "group": "Ag_d8c8e2187e",
+      "review": "keep",
+      "alternative": 2.05,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68179/full/"
+      ]
+    },
+    "As_ea61033d0fa320": {
+      "shaft": "G 3000 C",
+      "building": "G 3000",
+      "pool": "A",
+      "lat": 29.9805189,
+      "lon": 31.1280512,
+      "radius": 3.75,
+      "measured_m": 5.05,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=88",
+      "estimate_m": 5.25,
+      "group": "Ag_93e4125e36",
+      "review": "physical_datum_correction",
+      "alternative": 3.55,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68071/full/"
+      ]
+    },
+    "As_21000a4eeb0b85": {
+      "shaft": "G 3012 D",
+      "building": "G 3012",
+      "pool": "A",
+      "lat": 29.9806597,
+      "lon": 31.1280008,
+      "radius": 3.75,
+      "measured_m": 3.5,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=110",
+      "estimate_m": 28.0,
+      "group": "Ag_02854803ef",
+      "review": "keep",
+      "alternative": 3.5,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68175/full/"
+      ]
+    },
+    "As_5b5acbd5611306": {
+      "shaft": "G 3001 B",
+      "building": "G 3001",
+      "pool": "A",
+      "lat": 29.9805892,
+      "lon": 31.1280537,
+      "radius": 3.75,
+      "measured_m": 4.25,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=91",
+      "estimate_m": 5.75,
+      "group": "Ag_fe37c68b15",
+      "review": "physical_datum_correction",
+      "alternative": 3.7,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68076/full/"
+      ]
+    },
+    "As_f8a0d969c48100": {
+      "shaft": "G 3014 A",
+      "building": "G 3013+3014",
+      "pool": "A",
+      "lat": 29.9807272,
+      "lon": 31.1279975,
+      "radius": 3.75,
+      "measured_m": 0.6,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=113",
+      "estimate_m": 42.0,
+      "group": "Ag_d8c8e2187e",
+      "review": "keep",
+      "alternative": 0.6,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68181/full/"
+      ]
+    },
+    "As_5a1711a4f10429": {
+      "shaft": "G 3008 A",
+      "building": "G 3008",
+      "pool": "A",
+      "lat": 29.9809263,
+      "lon": 31.1280269,
+      "radius": 3.75,
+      "measured_m": 4.2,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=103",
+      "estimate_m": 0.75,
+      "group": "Ag_21b0af2098",
+      "review": "physical_datum_correction",
+      "alternative": 3.05,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68276/full/",
+        "https://giza.fas.harvard.edu/mapsandplans/68278/full/"
+      ]
+    },
+    "As_412f26210975e6": {
+      "shaft": "G 3000 B",
+      "building": "G 3000",
+      "pool": "A",
+      "lat": 29.9805041,
+      "lon": 31.1280519,
+      "radius": 3.75,
+      "measured_m": 0.9,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=88",
+      "estimate_m": 30.75,
+      "group": "Ag_93e4125e36",
+      "review": "keep",
+      "alternative": 0.9,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68079/full/"
+      ]
+    },
+    "As_314f5c00e125ff": {
+      "shaft": "G 3005 X",
+      "building": "G 3005",
+      "pool": "A",
+      "lat": 29.9808496,
+      "lon": 31.1280807,
+      "radius": 3.75,
+      "measured_m": 0.2,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=98",
+      "estimate_m": 18.25,
+      "group": "Ag_85226540f0",
+      "review": "keep",
+      "alternative": 0.2,
+      "links": []
+    },
+    "As_682b82aa9d952e": {
+      "shaft": "G 3000 E",
+      "building": "G 3000",
+      "pool": "A",
+      "lat": 29.9805598,
+      "lon": 31.1280556,
+      "radius": 4.0,
+      "measured_m": 3.9,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=88",
+      "estimate_m": 10.25,
+      "group": "Ag_93e4125e36",
+      "review": "physical_datum_correction",
+      "alternative": 2.72,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68073/full/"
+      ]
+    },
+    "As_3dea7444681934": {
+      "shaft": "G 3041 A",
+      "building": "G 3041",
+      "pool": "A",
+      "lat": 29.9805352,
+      "lon": 31.1277568,
+      "radius": 3.75,
+      "measured_m": 3.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=145",
+      "estimate_m": 0.25,
+      "group": "Ag_edb88773d5",
+      "review": "keep",
+      "alternative": 3.0,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68455/full/"
+      ]
+    },
+    "Bd143f35ecc17d329fce6ae03": {
+      "shaft": "G 8406 S 625",
+      "building": "G 8406",
+      "pool": "B",
+      "lat": 29.9736602,
+      "lon": 31.1355278,
+      "radius": 6.0,
+      "measured_m": 2.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=240",
+      "estimate_m": 0.25,
+      "group": "B6e8be02dce1b09c8",
+      "review": "confirmed",
+      "alternative": 2.0,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=240",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=238"
+      ]
+    },
+    "B5d932cd8a54a998ac0fb73f0": {
+      "shaft": "G 8662 S 579",
+      "building": "G 8662",
+      "pool": "B",
+      "lat": 29.9739539,
+      "lon": 31.1358632,
+      "radius": 6.0,
+      "measured_m": 2.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=131",
+      "estimate_m": 22.25,
+      "group": "B5e3541859c4cb83a",
+      "review": "confirmed",
+      "alternative": 2.0,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=131",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B87d07f5f6e95c6b9e93dc366": {
+      "shaft": "G 8648 S 628",
+      "building": "G 8648",
+      "pool": "B",
+      "lat": 29.9736872,
+      "lon": 31.1360135,
+      "radius": 6.0,
+      "measured_m": 2.85,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=147",
+      "estimate_m": 16.25,
+      "group": "Bd98d92c91d4920ef",
+      "review": "confirmed",
+      "alternative": 2.85,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=147",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B09ad2398439cf0f8c197d5b7": {
+      "shaft": "G 8983 Shaft J",
+      "building": "G 8983",
+      "pool": "B",
+      "lat": 29.9747972,
+      "lon": 31.1372679,
+      "radius": 4.0,
+      "measured_m": 5.5,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=48",
+      "estimate_m": 0.25,
+      "group": "Be204643ce143a817",
+      "review": "endpoint_conflict",
+      "alternative": 4.725,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=48",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=37"
+      ],
+      "section": [
+        4.65,
+        4.8
+      ]
+    },
+    "B0cb89b932325b78d7d0cf35b": {
+      "shaft": "G 8860 S 565",
+      "building": "G 8860",
+      "pool": "B",
+      "lat": 29.9736696,
+      "lon": 31.1367222,
+      "radius": 6.0,
+      "measured_m": 7.75,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=23",
+      "estimate_m": 21.75,
+      "group": "B376df40edc65f8ad",
+      "review": "confirmed",
+      "alternative": 7.75,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=23",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "Bcc81c3ec8abb5ffde08cd998": {
+      "shaft": "G 8664 S 580",
+      "building": "G 8664",
+      "pool": "B",
+      "lat": 29.9739216,
+      "lon": 31.1359406,
+      "radius": 6.0,
+      "measured_m": 10.5,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=125",
+      "estimate_m": 0.5,
+      "group": "B9a6a84b6edbebda5",
+      "review": "confirmed",
+      "alternative": 10.5,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=125",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=117"
+      ]
+    },
+    "B7bab90f5f2a38469f1e83b5b": {
+      "shaft": "G 8894 Shaft A (north)",
+      "building": "G 8893/8894 connected rock-cut mastabas",
+      "pool": "B",
+      "lat": 29.9747909,
+      "lon": 31.1365231,
+      "radius": 4.5,
+      "measured_m": 4.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=174",
+      "estimate_m": 0.25,
+      "group": "B372ca0fa3ec4788f",
+      "review": "confirmed",
+      "alternative": 4.0,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=174",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=175"
+      ]
+    },
+    "Beac9a4463a11031cad92c48f": {
+      "shaft": "G 8950 S 365",
+      "building": "G 8950",
+      "pool": "B",
+      "lat": 29.9742716,
+      "lon": 31.1374522,
+      "radius": 3.5,
+      "measured_m": 3.7,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=120",
+      "estimate_m": 16.75,
+      "group": "B85be9f52ce7c8144",
+      "review": "confirmed_with_section_tolerance",
+      "alternative": 3.7,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=120",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=115"
+      ]
+    },
+    "B9877f884efe66b04a9b25bdf": {
+      "shaft": "G 8602 S 620",
+      "building": "G 8602",
+      "pool": "B",
+      "lat": 29.97368,
+      "lon": 31.1357416,
+      "radius": 6.0,
+      "measured_m": 2.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=183",
+      "estimate_m": 0.25,
+      "group": "B4038822ad6b5cb81",
+      "review": "confirmed",
+      "alternative": 2.0,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=183",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=179"
+      ]
+    },
+    "Bced6fba12b256ea7fdf52ac8": {
+      "shaft": "G 8870 S 520",
+      "building": "G 8870",
+      "pool": "B",
+      "lat": 29.9740796,
+      "lon": 31.1367498,
+      "radius": 6.0,
+      "measured_m": 1.05,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=39",
+      "estimate_m": 3.25,
+      "group": "Bb937b9fbaa9df094",
+      "review": "confirmed",
+      "alternative": 1.05,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=39",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B9f9b0c6da08f2a9c0e53f946": {
+      "shaft": "G 8853 Shaft H (south)",
+      "building": "G 8853",
+      "pool": "B",
+      "lat": 29.9747232,
+      "lon": 31.1364531,
+      "radius": 4.5,
+      "measured_m": 4.32,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=179",
+      "estimate_m": 22.25,
+      "group": "Ba584a5b517e4c934",
+      "review": "confirmed",
+      "alternative": 4.32,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=179",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=177"
+      ]
+    },
+    "Beb30d5e8ee6fe8cbd5c900eb": {
+      "shaft": "G 8983 Shaft I",
+      "building": "G 8983",
+      "pool": "B",
+      "lat": 29.9748125,
+      "lon": 31.1372687,
+      "radius": 4.0,
+      "measured_m": 2.2,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=49",
+      "estimate_m": 19.0,
+      "group": "Be204643ce143a817",
+      "review": "confirmed",
+      "alternative": 2.2,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=49",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=37"
+      ]
+    },
+    "B646bc3070cd81550fe3fd9c4": {
+      "shaft": "G 8664 S 574",
+      "building": "G 8664",
+      "pool": "B",
+      "lat": 29.9739491,
+      "lon": 31.1358994,
+      "radius": 6.0,
+      "measured_m": 1.85,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=124",
+      "estimate_m": 22.0,
+      "group": "B9a6a84b6edbebda5",
+      "review": "confirmed_with_section_tolerance",
+      "alternative": 1.85,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=124",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=117"
+      ]
+    },
+    "Bf57e826e749a768a10a5e3a0": {
+      "shaft": "G 8662 S 578",
+      "building": "G 8662",
+      "pool": "B",
+      "lat": 29.9739693,
+      "lon": 31.1358575,
+      "radius": 6.0,
+      "measured_m": 1.6,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=131",
+      "estimate_m": 21.5,
+      "group": "B5e3541859c4cb83a",
+      "review": "transcription_correction",
+      "alternative": 1.5,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=131",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B5f64ecc7c4c2d61e76dc8098": {
+      "shaft": "G 8993 S 7",
+      "building": "G 8993",
+      "pool": "B",
+      "lat": 29.9747573,
+      "lon": 31.1366304,
+      "radius": 4.5,
+      "measured_m": 3.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=158",
+      "estimate_m": 27.5,
+      "group": "B6f1fb19bc40b1706",
+      "review": "endpoint_conflict",
+      "alternative": 4.550000000000001,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=158",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=1"
+      ],
+      "section": [
+        4.45,
+        4.65
+      ]
+    },
+    "B267579c429c77b12c90603a0": {
+      "shaft": "G 8894 Shaft B (south)",
+      "building": "G 8893/8894 connected rock-cut mastabas",
+      "pool": "B",
+      "lat": 29.9747727,
+      "lon": 31.1365218,
+      "radius": 4.5,
+      "measured_m": 4.1,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=174",
+      "estimate_m": 32.75,
+      "group": "B372ca0fa3ec4788f",
+      "review": "confirmed",
+      "alternative": 4.1,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=174",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=175"
+      ]
+    },
+    "B47188e186b6bacffcab07389": {
+      "shaft": "G 8746 S 1002",
+      "building": "G 8746",
+      "pool": "B",
+      "lat": 29.9742431,
+      "lon": 31.1360868,
+      "radius": 5.0,
+      "measured_m": 1.1,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_5.pdf#page=231",
+      "estimate_m": 31.25,
+      "group": "Bd6de596e4b2e7b95",
+      "review": "confirmed",
+      "alternative": 1.1,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_5.pdf#page=231",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_5.pdf#page=228"
+      ]
+    },
+    "Bb183085b63d50c311cc3f0be": {
+      "shaft": "G 8983 Shaft K",
+      "building": "G 8983",
+      "pool": "B",
+      "lat": 29.9748292,
+      "lon": 31.1372708,
+      "radius": 4.0,
+      "measured_m": 1.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=49",
+      "estimate_m": 2.25,
+      "group": "Be204643ce143a817",
+      "review": "confirmed",
+      "alternative": 1.0,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=49",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=37"
+      ]
+    },
+    "Ba52402d1dc7a6bf6b9625731": {
+      "shaft": "G 8648 S 627",
+      "building": "G 8648",
+      "pool": "B",
+      "lat": 29.9737094,
+      "lon": 31.1360079,
+      "radius": 6.0,
+      "measured_m": 3.2,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=147",
+      "estimate_m": 19.75,
+      "group": "Bd98d92c91d4920ef",
+      "review": "confirmed",
+      "alternative": 3.2,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=147",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B9d43e916c1872fb9a3c6f2fd": {
+      "shaft": "G 8410 S 1086",
+      "building": "G 8410",
+      "pool": "B",
+      "lat": 29.9739345,
+      "lon": 31.135534,
+      "radius": 5.5,
+      "measured_m": 5.1,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_5.pdf#page=310",
+      "estimate_m": 25.25,
+      "group": "B51678af6f17c72c0",
+      "review": "endpoint_conflict",
+      "alternative": 6.2,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_5.pdf#page=310",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_5.pdf#page=294"
+      ],
+      "section": [
+        6.15,
+        6.25
+      ]
+    },
+    "Bfed8b4d952ec66020202c963": {
+      "shaft": "G 8602 S 619",
+      "building": "G 8602",
+      "pool": "B",
+      "lat": 29.9736675,
+      "lon": 31.1357473,
+      "radius": 6.0,
+      "measured_m": 1.65,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=182",
+      "estimate_m": 0.25,
+      "group": "B4038822ad6b5cb81",
+      "review": "confirmed",
+      "alternative": 1.65,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=182",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=179"
+      ]
+    },
+    "B40cb899fcb5847c7e19467ed": {
+      "shaft": "G 8853 Shaft C (north)",
+      "building": "G 8853",
+      "pool": "B",
+      "lat": 29.9747675,
+      "lon": 31.1364527,
+      "radius": 4.5,
+      "measured_m": 2.25,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=179",
+      "estimate_m": 22.75,
+      "group": "Ba584a5b517e4c934",
+      "review": "confirmed_with_section_tolerance",
+      "alternative": 2.25,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=179",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=177"
+      ]
+    },
+    "B7f681566ccfcd8eb1577f336": {
+      "shaft": "G 8602 S 621",
+      "building": "G 8602",
+      "pool": "B",
+      "lat": 29.9736892,
+      "lon": 31.1357527,
+      "radius": 6.0,
+      "measured_m": 1.7,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=183",
+      "estimate_m": 0.25,
+      "group": "B4038822ad6b5cb81",
+      "review": "confirmed",
+      "alternative": 1.7,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=183",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=179"
+      ]
+    },
+    "B9752f425647d0038f5a0b570": {
+      "shaft": "G 8862 S 537",
+      "building": "G 8862",
+      "pool": "B",
+      "lat": 29.9739189,
+      "lon": 31.1367212,
+      "radius": 6.0,
+      "measured_m": 1.65,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=27",
+      "estimate_m": 19.0,
+      "group": "B9f5f449f4ed18df3",
+      "review": "confirmed",
+      "alternative": 1.65,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=27",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "Bca3eb547f64f2f7a4be865b9": {
+      "shaft": "G 8991 Mortuary Chamber Shaft 2 (north)",
+      "building": "G 8991",
+      "pool": "B",
+      "lat": 29.9747657,
+      "lon": 31.1367818,
+      "radius": 5.0,
+      "measured_m": 3.8,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_1.pdf#page=80",
+      "estimate_m": 11.0,
+      "group": "Bc9277f2e77dd38d0",
+      "review": "confirmed_with_ruler_origin_caution",
+      "alternative": 3.8,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_1.pdf#page=80",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_1.pdf#page=79"
+      ]
+    },
+    "Ba0cdd9558f323bf8d59db524": {
+      "shaft": "G 8408 S 631",
+      "building": "G 8408",
+      "pool": "B",
+      "lat": 29.9736551,
+      "lon": 31.1356501,
+      "radius": 6.0,
+      "measured_m": 2.05,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=216",
+      "estimate_m": 0.25,
+      "group": "B06c941db3ac88d97",
+      "review": "confirmed",
+      "alternative": 2.05,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=216",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B175a44f4bf051866d2a6df3b": {
+      "shaft": "G 8404 S 623",
+      "building": "G 8404",
+      "pool": "B",
+      "lat": 29.9737246,
+      "lon": 31.1354048,
+      "radius": 6.0,
+      "measured_m": 5.55,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=245",
+      "estimate_m": 11.75,
+      "group": "B74f47b445ef4df97",
+      "review": "confirmed_rock_lip_below_site_surface",
+      "alternative": 5.55,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=245",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=242"
+      ]
+    },
+    "B33a638b5feae2c35eff61a0f": {
+      "shaft": "G 8418 S 622",
+      "building": "G 8418",
+      "pool": "B",
+      "lat": 29.9737432,
+      "lon": 31.1356749,
+      "radius": 6.0,
+      "measured_m": 2.2,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=193",
+      "estimate_m": 0.25,
+      "group": "B1c7635e556ca8f9e",
+      "review": "confirmed_with_uneven_floor_caution",
+      "alternative": 2.2,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=193",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "Ba630d9a1057746011e1690ba": {
+      "shaft": "G 8664 S 575",
+      "building": "G 8664",
+      "pool": "B",
+      "lat": 29.9739286,
+      "lon": 31.1359011,
+      "radius": 6.0,
+      "measured_m": 5.6,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=124",
+      "estimate_m": 3.75,
+      "group": "B9a6a84b6edbebda5",
+      "review": "confirmed",
+      "alternative": 5.6,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=124",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=117"
+      ]
+    },
+    "B28bc2199cc8c36abe229426a": {
+      "shaft": "G 8993 S 8",
+      "building": "G 8993",
+      "pool": "B",
+      "lat": 29.9748053,
+      "lon": 31.1366429,
+      "radius": 4.5,
+      "measured_m": 2.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=159",
+      "estimate_m": 0.5,
+      "group": "B6f1fb19bc40b1706",
+      "review": "confirmed",
+      "alternative": 2.0,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=159",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=1"
+      ]
+    },
+    "B3cba75b5246ea2723e7815a1": {
+      "shaft": "G 8402 S 649",
+      "building": "G 8402",
+      "pool": "B",
+      "lat": 29.9736491,
+      "lon": 31.1353264,
+      "radius": 6.0,
+      "measured_m": 1.8,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=253",
+      "estimate_m": 4.25,
+      "group": "B6f4d021dc2c38b80",
+      "review": "confirmed",
+      "alternative": 1.8,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=253",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=248"
+      ]
+    },
+    "B10f5591f5cb473b94fc9e218": {
+      "shaft": "G 8408 S 647",
+      "building": "G 8408",
+      "pool": "B",
+      "lat": 29.9736662,
+      "lon": 31.1355622,
+      "radius": 6.0,
+      "measured_m": 1.95,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=216",
+      "estimate_m": 0.5,
+      "group": "B06c941db3ac88d97",
+      "review": "confirmed_rock_lip_below_site_surface",
+      "alternative": 1.95,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=216",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "Ba1dc0e19ed167001a743ff4c": {
+      "shaft": "G 8620 S 682",
+      "building": "G 8620",
+      "pool": "B",
+      "lat": 29.9736295,
+      "lon": 31.1358939,
+      "radius": 6.0,
+      "measured_m": 1.7,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=174",
+      "estimate_m": 32.75,
+      "group": "Bb2b9928335bfc941",
+      "review": "confirmed",
+      "alternative": 1.7,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=174",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B30b26191a8005612c5bbf6de": {
+      "shaft": "G 8993 S 27",
+      "building": "G 8993",
+      "pool": "B",
+      "lat": 29.9748173,
+      "lon": 31.1366891,
+      "radius": 4.5,
+      "measured_m": 2.8,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=158",
+      "estimate_m": 3.25,
+      "group": "B6f1fb19bc40b1706",
+      "review": "confirmed",
+      "alternative": 2.8,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=158",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_2.pdf#page=1"
+      ]
+    },
+    "B84c6da23a10866f74c27ee12": {
+      "shaft": "G 8658 S 563",
+      "building": "G 8658",
+      "pool": "B",
+      "lat": 29.973815,
+      "lon": 31.1358969,
+      "radius": 6.0,
+      "measured_m": 11.2,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=136",
+      "estimate_m": 2.75,
+      "group": "Bd0d9ed40d9e5827f",
+      "review": "confirmed",
+      "alternative": 11.2,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=136",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=134"
+      ]
+    },
+    "B1029c0f70b89c6b04fe2f3b4": {
+      "shaft": "G 8404 S 624",
+      "building": "G 8404",
+      "pool": "B",
+      "lat": 29.9736953,
+      "lon": 31.1353896,
+      "radius": 6.0,
+      "measured_m": 6.6,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=246",
+      "estimate_m": 30.25,
+      "group": "B74f47b445ef4df97",
+      "review": "confirmed_rock_lip_below_site_surface",
+      "alternative": 6.6,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=246",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=242"
+      ]
+    },
+    "Bd8bc0290185a05bbf35606a2": {
+      "shaft": "G 8862 S 538",
+      "building": "G 8862",
+      "pool": "B",
+      "lat": 29.9739333,
+      "lon": 31.136733,
+      "radius": 6.0,
+      "measured_m": 3.69,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=27",
+      "estimate_m": 6.25,
+      "group": "B9f5f449f4ed18df3",
+      "review": "confirmed",
+      "alternative": 3.69,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=27",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=17"
+      ]
+    },
+    "B01ef10d01fec92be3033ccd8": {
+      "shaft": "G 8402 S 648",
+      "building": "G 8402",
+      "pool": "B",
+      "lat": 29.9736668,
+      "lon": 31.1353259,
+      "radius": 6.0,
+      "measured_m": 5.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=247",
+      "estimate_m": 15.75,
+      "group": "B6f4d021dc2c38b80",
+      "review": "confirmed",
+      "alternative": 5.0,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=249",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=248"
+      ]
+    },
+    "Be4d8a82396934e175cb70d0f": {
+      "shaft": "G 8602 S 618",
+      "building": "G 8602",
+      "pool": "B",
+      "lat": 29.9736555,
+      "lon": 31.1357498,
+      "radius": 6.0,
+      "measured_m": 1.3,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=182",
+      "estimate_m": 0.25,
+      "group": "B4038822ad6b5cb81",
+      "review": "confirmed",
+      "alternative": 1.3,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=182",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_3.pdf#page=179"
+      ]
+    },
+    "B335f07a5de9063986bf0844f": {
+      "shaft": "G 8991 Mortuary Chamber Shaft 1 (south)",
+      "building": "G 8991",
+      "pool": "B",
+      "lat": 29.9747334,
+      "lon": 31.1367814,
+      "radius": 5.0,
+      "measured_m": 3.9,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_1.pdf#page=80",
+      "estimate_m": 39.75,
+      "group": "Bc9277f2e77dd38d0",
+      "review": "endpoint_conflict",
+      "alternative": 4.525,
+      "links": [
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_1.pdf#page=80",
+        "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_1.pdf#page=79"
+      ],
+      "section": [
+        4.4,
+        4.65
+      ]
+    },
+    "Ss_87bfba9bf7a447": {
+      "shaft": "G 3002 C",
+      "building": "G 3002",
+      "pool": "S",
+      "lat": 29.9807155,
+      "lon": 31.128045,
+      "radius": 3.75,
+      "measured_m": 2.7,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=92",
+      "estimate_m": 0.25,
+      "group": "Sg_0f9fb5de67",
+      "review": "keep_upper_depth",
+      "alternative": 2.7,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68085/full/"
+      ],
+      "rock_candidate": 1.5,
+      "rock_status": "confirmed"
+    },
+    "Ss_ff083fc59b2cf7": {
+      "shaft": "G 3011 X",
+      "building": "G 3011",
+      "pool": "S",
+      "lat": 29.9806077,
+      "lon": 31.1279818,
+      "radius": 4.0,
+      "measured_m": 2.18,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=109",
+      "estimate_m": 30.75,
+      "group": "Sg_cc84d72f2e",
+      "review": "keep_upper_depth",
+      "alternative": 2.18,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68170/full/"
+      ],
+      "rock_candidate": null,
+      "rock_status": "unclear"
+    },
+    "Ss_49953754b622ac": {
+      "shaft": "G 3010 C",
+      "building": "G 3010",
+      "pool": "S",
+      "lat": 29.9805277,
+      "lon": 31.1280006,
+      "radius": 3.75,
+      "measured_m": 4.3,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=105",
+      "estimate_m": 11.5,
+      "group": "Sg_d7c7948231",
+      "review": "keep_upper_depth",
+      "alternative": 4.3,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68210/full/"
+      ],
+      "rock_candidate": null,
+      "rock_status": "candidate_added"
+    },
+    "Ss_fb622e61794b10": {
+      "shaft": "G 3001 D",
+      "building": "G 3001",
+      "pool": "S",
+      "lat": 29.9806445,
+      "lon": 31.1280532,
+      "radius": 3.75,
+      "measured_m": 3.0,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=90",
+      "estimate_m": 4.75,
+      "group": "Sg_e8821c1f82",
+      "review": "keep_upper_depth",
+      "alternative": 3.0,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68078/full/"
+      ],
+      "rock_candidate": 1.8,
+      "rock_status": "confirmed"
+    },
+    "Ss_50b30e8a541327": {
+      "shaft": "G 3003 B",
+      "building": "G 3003",
+      "pool": "S",
+      "lat": 29.980767,
+      "lon": 31.1280396,
+      "radius": 3.75,
+      "measured_m": 5.75,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "estimate_m": 2.25,
+      "group": "Sg_6014be2bbf",
+      "review": "keep_upper_depth",
+      "alternative": 5.75,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68090/full/"
+      ],
+      "rock_candidate": 3.75,
+      "rock_status": "confirmed"
+    },
+    "Ss_8ef6f8254783aa": {
+      "shaft": "G 3001 X",
+      "building": "G 3001",
+      "pool": "S",
+      "lat": 29.980653,
+      "lon": 31.1280202,
+      "radius": 3.75,
+      "measured_m": 4.58,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=91",
+      "estimate_m": 5.25,
+      "group": "Sg_e8821c1f82",
+      "review": "keep_upper_depth",
+      "alternative": 4.58,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68081/full/"
+      ],
+      "rock_candidate": null,
+      "rock_status": "unclear"
+    },
+    "Ss_ddad3ab33eb1ab": {
+      "shaft": "G 3011 E",
+      "building": "G 3011",
+      "pool": "S",
+      "lat": 29.9805818,
+      "lon": 31.1280039,
+      "radius": 3.75,
+      "measured_m": 4.4,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=107",
+      "estimate_m": 41.25,
+      "group": "Sg_cc84d72f2e",
+      "review": "keep_upper_depth",
+      "alternative": 4.4,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68165/full/"
+      ],
+      "rock_candidate": 2.4,
+      "rock_status": "added"
+    },
+    "Ss_a016e4b2b5ebd2": {
+      "shaft": "G 3000 A",
+      "building": "G 3000",
+      "pool": "S",
+      "lat": 29.9804905,
+      "lon": 31.1280598,
+      "radius": 3.75,
+      "measured_m": 4.55,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=87",
+      "estimate_m": 11.75,
+      "group": "Sg_e50a21e70c",
+      "review": "keep_upper_depth",
+      "alternative": 4.55,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68294/full/"
+      ],
+      "rock_candidate": 3.35,
+      "rock_status": "added"
+    },
+    "Ss_7ed2802ce8854d": {
+      "shaft": "G 3000 D",
+      "building": "G 3000",
+      "pool": "S",
+      "lat": 29.9805467,
+      "lon": 31.1280507,
+      "radius": 3.75,
+      "measured_m": 4.22,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=89",
+      "estimate_m": 8.0,
+      "group": "Sg_e50a21e70c",
+      "review": "keep_upper_depth",
+      "alternative": 4.22,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68072/full/"
+      ],
+      "rock_candidate": 2.92,
+      "rock_status": "added"
+    },
+    "Ss_51931fae0c2a3a": {
+      "shaft": "G 3003 A",
+      "building": "G 3003",
+      "pool": "S",
+      "lat": 29.9807476,
+      "lon": 31.128039,
+      "radius": 3.75,
+      "measured_m": 5.9,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "estimate_m": 50.0,
+      "group": "Sg_6014be2bbf",
+      "review": "keep_upper_depth",
+      "alternative": 5.9,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68088/full/"
+      ],
+      "rock_candidate": 3.85,
+      "rock_status": "confirmed"
+    },
+    "Ss_6d7fa6baa18f9d": {
+      "shaft": "G 3005 C",
+      "building": "G 3005",
+      "pool": "S",
+      "lat": 29.9808522,
+      "lon": 31.1280371,
+      "radius": 3.75,
+      "measured_m": 3.9,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=97",
+      "estimate_m": 0.25,
+      "group": "Sg_e620d396a6",
+      "review": "keep_upper_depth",
+      "alternative": 3.9,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68185/full/"
+      ],
+      "rock_candidate": 1.55,
+      "rock_status": "confirmed"
+    },
+    "Ss_0c8ecbe29bc337": {
+      "shaft": "G 3005 A",
+      "building": "G 3005",
+      "pool": "S",
+      "lat": 29.9808902,
+      "lon": 31.1280443,
+      "radius": 3.75,
+      "measured_m": 5.55,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=96",
+      "estimate_m": 23.0,
+      "group": "Sg_e620d396a6",
+      "review": "keep_upper_depth",
+      "alternative": 5.55,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68136/full/"
+      ],
+      "rock_candidate": 3.05,
+      "rock_status": "confirmed"
+    },
+    "Ss_3814b7ac8dd211": {
+      "shaft": "G 3005 D",
+      "building": "G 3005",
+      "pool": "S",
+      "lat": 29.9808325,
+      "lon": 31.128031,
+      "radius": 4.0,
+      "measured_m": 6.6,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=97",
+      "estimate_m": 23.75,
+      "group": "Sg_e620d396a6",
+      "review": "keep_upper_depth",
+      "alternative": 6.6,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68186/full/"
+      ],
+      "rock_candidate": 4.75,
+      "rock_status": "confirmed"
+    },
+    "Ss_b3101f98a92525": {
+      "shaft": "G 3007 C",
+      "building": "G 3007",
+      "pool": "S",
+      "lat": 29.9809654,
+      "lon": 31.1280943,
+      "radius": 3.75,
+      "measured_m": 3.7,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=99",
+      "estimate_m": 3.25,
+      "group": "Sg_064ff93554",
+      "review": "keep_upper_depth",
+      "alternative": 3.7,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68272/full/"
+      ],
+      "rock_candidate": 1.9,
+      "rock_status": "confirmed"
+    },
+    "Ss_e1b976d255ed69": {
+      "shaft": "G 3004 B",
+      "building": "G 3004",
+      "pool": "S",
+      "lat": 29.9808018,
+      "lon": 31.1280284,
+      "radius": 3.75,
+      "measured_m": 1.7,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "estimate_m": 34.0,
+      "group": "Sg_2b97eb5005",
+      "review": "keep_upper_depth",
+      "alternative": 1.7,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68109/full/"
+      ],
+      "rock_candidate": 0.5,
+      "rock_status": "confirmed"
+    },
+    "Ss_cb16507ba86faf": {
+      "shaft": "G 3002 D",
+      "building": "G 3002",
+      "pool": "S",
+      "lat": 29.9807302,
+      "lon": 31.1280431,
+      "radius": 3.75,
+      "measured_m": 3.8,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=92",
+      "estimate_m": 19.25,
+      "group": "Sg_0f9fb5de67",
+      "review": "keep_upper_depth",
+      "alternative": 3.8,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68086/full/"
+      ],
+      "rock_candidate": 2.15,
+      "rock_status": "confirmed"
+    },
+    "Ss_87900fe61f70f8": {
+      "shaft": "G 3010 B",
+      "building": "G 3010",
+      "pool": "S",
+      "lat": 29.9805137,
+      "lon": 31.128,
+      "radius": 3.75,
+      "measured_m": 4.4,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=105",
+      "estimate_m": 15.0,
+      "group": "Sg_d7c7948231",
+      "review": "keep_upper_depth",
+      "alternative": 4.4,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68209/full/"
+      ],
+      "rock_candidate": 2.4,
+      "rock_status": "confirmed"
+    },
+    "Ss_5e8c8bde50cdff": {
+      "shaft": "G 3004 A",
+      "building": "G 3004",
+      "pool": "S",
+      "lat": 29.9807938,
+      "lon": 31.1280443,
+      "radius": 3.75,
+      "measured_m": 7.45,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "estimate_m": 34.0,
+      "group": "Sg_2b97eb5005",
+      "review": "keep_upper_depth",
+      "alternative": 7.45,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68093/full/"
+      ],
+      "rock_candidate": 5.95,
+      "rock_status": "confirmed"
+    },
+    "Ss_d35cf3822a9fd2": {
+      "shaft": "G 3007 D",
+      "building": "G 3007",
+      "pool": "S",
+      "lat": 29.9809801,
+      "lon": 31.1280977,
+      "radius": 3.75,
+      "measured_m": 3.35,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=100",
+      "estimate_m": 26.75,
+      "group": "Sg_064ff93554",
+      "review": "keep_upper_depth",
+      "alternative": 3.35,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68273/full/"
+      ],
+      "rock_candidate": 1.55,
+      "rock_status": "confirmed"
+    },
+    "Ss_23c812693680e2": {
+      "shaft": "G 3004 C",
+      "building": "G 3004",
+      "pool": "S",
+      "lat": 29.9808152,
+      "lon": 31.128032,
+      "radius": 3.75,
+      "measured_m": 3.6,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=95",
+      "estimate_m": 17.5,
+      "group": "Sg_2b97eb5005",
+      "review": "keep_upper_depth",
+      "alternative": 3.6,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68129/full/"
+      ],
+      "rock_candidate": 2.45,
+      "rock_status": "correct_key_above_rock"
+    },
+    "Ss_29351bcd78bd42": {
+      "shaft": "G 3033 E",
+      "building": "G 3033",
+      "pool": "S",
+      "lat": 29.9807823,
+      "lon": 31.1278832,
+      "radius": 3.75,
+      "measured_m": 3.1,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=136",
+      "estimate_m": 4.75,
+      "group": "Sg_08f3112482",
+      "review": "keep_upper_depth",
+      "alternative": 3.1,
+      "links": [],
+      "rock_candidate": null,
+      "rock_status": "not_dimensioned"
+    },
+    "Ss_13dc36864af262": {
+      "shaft": "G 3004 D",
+      "building": "G 3004",
+      "pool": "S",
+      "lat": 29.9808142,
+      "lon": 31.1280472,
+      "radius": 3.75,
+      "measured_m": 4.1,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=95",
+      "estimate_m": 33.25,
+      "group": "Sg_2b97eb5005",
+      "review": "keep_upper_depth",
+      "alternative": 4.1,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68130/full/"
+      ],
+      "rock_candidate": 2.7,
+      "rock_status": "added"
+    },
+    "Ss_43d09799065e37": {
+      "shaft": "G 3010 A",
+      "building": "G 3010",
+      "pool": "S",
+      "lat": 29.9804978,
+      "lon": 31.1279998,
+      "radius": 3.75,
+      "measured_m": 4.9,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=105",
+      "estimate_m": 14.5,
+      "group": "Sg_d7c7948231",
+      "review": "keep_upper_depth",
+      "alternative": 4.9,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68206/full/"
+      ],
+      "rock_candidate": null,
+      "rock_status": "multiple_wall_transitions"
+    },
+    "Ss_ac528d99af7abb": {
+      "shaft": "G 3011 C",
+      "building": "G 3011",
+      "pool": "S",
+      "lat": 29.9805936,
+      "lon": 31.1279474,
+      "radius": 3.75,
+      "measured_m": 4.8,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=107",
+      "estimate_m": 2.75,
+      "group": "Sg_cc84d72f2e",
+      "review": "keep_upper_depth",
+      "alternative": 4.8,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68163/full/"
+      ],
+      "rock_candidate": 2.25,
+      "rock_status": "correct_key_above_rock"
+    },
+    "Ss_361809071c82ce": {
+      "shaft": "G 3007 A",
+      "building": "G 3007",
+      "pool": "S",
+      "lat": 29.9809302,
+      "lon": 31.1280865,
+      "radius": 3.75,
+      "measured_m": 5.55,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=99",
+      "estimate_m": 0.25,
+      "group": "Sg_064ff93554",
+      "review": "keep_upper_depth",
+      "alternative": 5.55,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68269/full/"
+      ],
+      "rock_candidate": 2.85,
+      "rock_status": "confirmed"
+    },
+    "Ss_e32f607af5b1c6": {
+      "shaft": "G 3001 C",
+      "building": "G 3001",
+      "pool": "S",
+      "lat": 29.9806241,
+      "lon": 31.1280493,
+      "radius": 4.0,
+      "measured_m": 3.55,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=90",
+      "estimate_m": 3.0,
+      "group": "Sg_e8821c1f82",
+      "review": "keep_upper_depth",
+      "alternative": 3.55,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68077/full/"
+      ],
+      "rock_candidate": 2.6,
+      "rock_status": "added_with_collar_caveat"
+    },
+    "Ss_20a9d8874c7885": {
+      "shaft": "G 3007 B",
+      "building": "G 3007",
+      "pool": "S",
+      "lat": 29.9809478,
+      "lon": 31.1280908,
+      "radius": 3.75,
+      "measured_m": 3.9,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=99",
+      "estimate_m": 0.25,
+      "group": "Sg_064ff93554",
+      "review": "keep_upper_depth",
+      "alternative": 3.9,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68271/full/"
+      ],
+      "rock_candidate": 1.9,
+      "rock_status": "confirmed"
+    },
+    "Ss_97cc7a2df23269": {
+      "shaft": "G 3008 C",
+      "building": "G 3008",
+      "pool": "S",
+      "lat": 29.9809536,
+      "lon": 31.1280334,
+      "radius": 3.75,
+      "measured_m": 4.5,
+      "page": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=102",
+      "estimate_m": 37.75,
+      "group": "Sg_2e7dab7006",
+      "review": "keep_upper_depth",
+      "alternative": 4.5,
+      "links": [
+        "https://giza.fas.harvard.edu/mapsandplans/68280/full/"
+      ],
+      "rock_candidate": 2.0,
+      "rock_status": "confirmed"
+    }
+  }
+}

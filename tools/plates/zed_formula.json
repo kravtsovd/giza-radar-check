@@ -1,0 +1,317 @@
+{
+  "sources": {
+    "first": "https://www.youtube.com/watch?v=ZIot1T-RaA0&t=7840s",
+    "second": "https://www.youtube.com/watch?v=21I0oAjEIdk&t=4434s",
+    "first_chain": "https://www.youtube.com/watch?v=ZIot1T-RaA0&t=7880s",
+    "numbers": "https://corradomalangaexperience.com/wp-content/uploads/Evideon-a-432-hz.pdf#page=19",
+    "mapping": "https://corradomalangaexperience.com/wp-content/uploads/Evideon-a-432-hz.pdf#page=22",
+    "product": "https://corradomalangaexperience.com/wp-content/uploads/Evideon-a-432-hz.pdf#page=23",
+    "livorno": "https://corradomalangaexperience.com/wp-content/uploads/KHUFU-LIVORNO-2022-low.pdf#page=4",
+    "cirie": "https://corradomalangaexperience.com/wp-content/uploads/Cirie%CC%80-2023-low.pdf#page=13",
+    "coffer": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=125",
+    "bulk": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=235",
+    "menkaure": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=150",
+    "mixture": "https://musicweb.ucsd.edu/~trsmyth/modulation/Multiplication_Sinusoids.html",
+    "neck": "https://www.phys.unsw.edu.au/jw/Helmholtz.html"
+  },
+  "coordinates": {
+    "squared_lengths": [
+      66,
+      93,
+      126
+    ],
+    "f": [
+      3.896004117378981,
+      4.114563671917172,
+      4.318315312496131
+    ],
+    "page22_product": 69.2239160326656,
+    "page23_product": 69.12070453199999,
+    "no_rounding": 69.22413612813918,
+    "stated": 69.11503837,
+    "pi_times_22": 69.11503837897544,
+    "page23_max_rounding_range": [
+      69.095421030625,
+      69.14599419487499
+    ],
+    "third_factor_needed_with_others_fixed": 3.890681035711495,
+    "first_f_to_two_places": 3.9,
+    "truncated_to_two": 3.89
+  },
+  "tones": {
+    "spoken_product_hz_squared": 127.981,
+    "dimensionless_factor_for_exact_128": 3.8905775075987843,
+    "rounded_inputs_product_range": [
+      127.62225000000001,
+      128.34025
+    ],
+    "interpretation": "Multiplying frequencies is not a frequency. If one number is a ratio, the product is a frequency. For two pure sine inputs, the product signal has half-amplitude terms at the difference and sum. A modulated carrier can also remain present. A time-invariant linear response adds no new steady tone.",
+    "sensitivity": [
+      {
+        "factor": 3.89,
+        "product": 127.981,
+        "water_m_if_h_is_ratio": 11.015697642618827,
+        "sidebands_hz_if_both_are_tones": [
+          29.009999999999998,
+          36.79
+        ]
+      },
+      {
+        "factor": 3.896004117378981,
+        "product": 128.17853546176846,
+        "water_m_if_h_is_ratio": 10.998721392167084,
+        "sidebands_hz_if_both_are_tones": [
+          29.00399588262102,
+          36.79600411737898
+        ]
+      },
+      {
+        "factor": 3.9,
+        "product": 128.31,
+        "water_m_if_h_is_ratio": 10.987452264048008,
+        "sidebands_hz_if_both_are_tones": [
+          29.0,
+          36.8
+        ]
+      },
+      {
+        "factor": 3.8905775075987843,
+        "product": 128.0,
+        "water_m_if_h_is_ratio": 11.0140625,
+        "sidebands_hz_if_both_are_tones": [
+          29.009422492401214,
+          36.79057750759878
+        ]
+      }
+    ],
+    "combination_rule": "abs(i*32.90 + j*3.89), abs(i)+abs(j) <= order, i,j integers",
+    "nearest_combination": [
+      {
+        "order": 1,
+        "closest_hz": 32.9,
+        "offset_hz": 95.1,
+        "i": 1,
+        "j": 0
+      },
+      {
+        "order": 2,
+        "closest_hz": 65.8,
+        "offset_hz": 62.2,
+        "i": 2,
+        "j": 0
+      },
+      {
+        "order": 3,
+        "closest_hz": 98.7,
+        "offset_hz": 29.3,
+        "i": 3,
+        "j": 0
+      },
+      {
+        "order": 4,
+        "closest_hz": 131.6,
+        "offset_hz": 3.6,
+        "i": 4,
+        "j": 0
+      },
+      {
+        "order": 5,
+        "closest_hz": 127.71,
+        "offset_hz": 0.29,
+        "i": 4,
+        "j": -1
+      },
+      {
+        "order": 10,
+        "closest_hz": 127.71,
+        "offset_hz": 0.29,
+        "i": 4,
+        "j": -1
+      }
+    ],
+    "first_exact_order": 1461,
+    "first_exact_ij": [
+      151,
+      -1310
+    ],
+    "nonlinearity_limit": "Algebra for the printed decimals only. A transient, independent drive or nonlinear mechanism can add components. No order proves they are present."
+  },
+  "coffer": {
+    "literal_inner_m": [
+      7.895683520871486,
+      1.1968268412042982,
+      0.8726646259971648
+    ],
+    "repair_inner_m": [
+      1.9739208802178716,
+      0.6752372371178296,
+      0.8726646259971648
+    ],
+    "ideal_outer_m": [
+      2.2846306484003143,
+      0.9723416214496746,
+      1.0471975511965976
+    ],
+    "equation": "outer pi^2/q, q/(pi*sqrt(2)), pi/3. q cancels. Inner pi^2/5, 3/(pi*sqrt(2)), 5*pi/18 reproduces the quoted ratio.",
+    "exterior_for_q": [
+      {
+        "q": 1.0,
+        "m3": 2.3262880665462933
+      },
+      {
+        "q": 4.32,
+        "m3": 2.3262880665462933
+      },
+      {
+        "q": 9.0,
+        "m3": 2.3262880665462933
+      }
+    ],
+    "literal": {
+      "outer_m3": 2.326288066546293,
+      "inside_m3": 8.24647648373105,
+      "granite_m3": -5.9201884171847565,
+      "outer_over_inside": 0.2820947917738781,
+      "hollow_minus_granite_l": 14166.664900915805
+    },
+    "repaired": {
+      "outer_m3": 2.326288066546293,
+      "inside_m3": 1.1631440332731466,
+      "granite_m3": 1.1631440332731462,
+      "outer_over_inside": 1.9999999999999996,
+      "hollow_minus_granite_l": 4.440892098500626e-13
+    },
+    "slide_numbers": {
+      "outer_m3": 2.330209482,
+      "inside_m3": 1.167110088,
+      "granite_m3": 1.1630993939999998,
+      "outer_over_inside": 1.9965635683889313,
+      "hollow_minus_granite_l": 4.010694000000203
+    },
+    "petrie_mean_planes_as_box": {
+      "outer_m3": 2.3357266391051206,
+      "inside_m3": 1.180422222211995,
+      "granite_m3": 1.1553044168931255,
+      "outer_over_inside": 1.9787213381396689,
+      "hollow_minus_granite_l": 25.117805318869646
+    },
+    "slide_minus_petrie_mm": [
+      1.6519999999999868,
+      -0.9000000000000119,
+      -2.2740000000001093,
+      -5.72399999999984,
+      -3.973999999999922,
+      -2.2680000000000478
+    ],
+    "repair_minus_petrie_mm": [
+      8.28264840031423,
+      -5.558378550325371,
+      -2.0764488034024087,
+      -8.803119782128332,
+      -5.736762882170399,
+      -1.6033740028352783
+    ],
+    "petrie_bulk_methods": {
+      "offsets": {
+        "hollow_minus_granite_in3": 1530,
+        "hollow_minus_granite_l": 25.07220792,
+        "hollow_excess_over_granite_pct": 2.1702127659574466,
+        "exterior_to_hollow": 1.978758850478967,
+        "hollow_m3": 1.1803602199199998,
+        "required_area_over_effective_length_in_m": 0.006028666945773555,
+        "f_hz_at_fixed_neck_if_ideal_gave_3_89": 3.8615269270799075
+      },
+      "calipers": {
+        "hollow_minus_granite_in3": 1330,
+        "hollow_minus_granite_l": 21.79479512,
+        "hollow_excess_over_granite_pct": 1.8830525272547076,
+        "exterior_to_hollow": 1.9815175097276265,
+        "hollow_m3": 1.17921312544,
+        "required_area_over_effective_length_in_m": 0.006022808182949675,
+        "f_hz_at_fixed_neck_if_ideal_gave_3_89": 3.8634046451228397
+      }
+    },
+    "fixed_neck_limit": "For a small air cavity with a specified opening, f is proportional to sqrt(A/(V L_eff)). Hold A/L_eff and sound speed fixed and change only the internal volume. This tests sensitivity. It is not a model of an uncovered or flooded coffer.",
+    "ideal_neck": {
+      "hollow_m3": 1.1631440332731466,
+      "required_area_over_effective_length_in_m": 0.005940735606154887,
+      "f_hz_at_fixed_neck_if_ideal_gave_3_89": 3.89
+    },
+    "slide_neck": {
+      "hollow_m3": 1.167110088,
+      "required_area_over_effective_length_in_m": 0.005960992153803138,
+      "f_hz_at_fixed_neck_if_ideal_gave_3_89": 3.8833849076798557
+    }
+  },
+  "room": {
+    "C_times_BO": 431.85663800000003,
+    "C_times_Livorno_BO": 431.85698627196,
+    "BO_m_for_target": 72.89986495611073,
+    "C_m_for_pi_cubed": 5.924011593484871,
+    "C_m_for_target": 5.924029657267882,
+    "half_diagonal": [
+      {
+        "source": "Livorno 4",
+        "side_m": 103.09,
+        "BO_m": 72.89563807252118,
+        "C_times_BO": 431.83375994161554,
+        "C_for_target": 5.9243435055793
+      },
+      {
+        "source": "Petrie p111",
+        "side_m": 105.50144,
+        "BO_m": 74.60078364894567,
+        "C_times_BO": 441.9350423363542,
+        "C_for_target": 5.788931146249473
+      }
+    ],
+    "third_side_range_m": [
+      105.38967999999998,
+      105.60812,
+      105.50905999999999
+    ],
+    "floor_area_m2": 54.789512,
+    "AC": 31.006216000000002,
+    "pi_cubed": 31.006276680299816,
+    "BC": 62.012432000000004,
+    "twice_pi_cubed": 62.01255336059963,
+    "AC_residual": -6.068029981420864e-05,
+    "BC_residual": -0.00012136059962841728,
+    "BC_minus_2AC": 0.0,
+    "tan_degrees": 1.4170396085958152,
+    "tan_radians": 5.2460631533200335,
+    "sqrt2": 1.4142135623730951,
+    "sqrt_ABC": 18.01591155306886,
+    "one_hundred_pi_squared_divided_by_AB": 18.013674589927646,
+    "implied_equality_if_sqrt_ABC_equals_that": {
+      "AB_cubed_times_C": 974332.8532870569,
+      "ten_pi_to_fourth": 974090.9103400243
+    },
+    "AB_cubed": 164472.12243198123,
+    "hundred_pi_to_fourth": 9740909103.400244,
+    "sqrt_A": 2.2877936969928037,
+    "water_m3_from_printed_dims": 57.419408576,
+    "printed_product": 360.77421715294463,
+    "h_m_for_claimed_water": 1.0479925428063677,
+    "water_hypotheses": {
+      "no vessel": {
+        "room_water_m3": 57.419408576,
+        "product_numeric": 360.77678431166476,
+        "h_m_to_have_180_over_pi_m3": 1.045743563349904
+      },
+      "completely submerged closed exterior": {
+        "room_water_m3": 55.09312050945371,
+        "product_numeric": 346.1602853116739,
+        "h_m_to_have_180_over_pi_m3": 1.088202201538656
+      },
+      "completely submerged open vessel full of same water": {
+        "room_water_m3": 56.25626454272685,
+        "product_numeric": 353.4685348116693,
+        "h_m_to_have_180_over_pi_m3": 1.0669728824442801
+      }
+    },
+    "acoustic_input_if_subtract_outer_m": 4.877000000000001,
+    "acoustic_input_if_subtract_water_m": 4.876,
+    "water_limits": "Uniform depth, no other objects and ideal coffer. A conditional displacement calculation only. At the depth on the slide the ideal coffer is fully submerged. A raised corner or lid would change it. This quantity has dimensions of volume. Multiplication by 2 pi does not turn it into an angle."
+  }
+}

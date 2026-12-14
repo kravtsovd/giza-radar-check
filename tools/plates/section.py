@@ -40,14 +40,14 @@ def clipped(raw,bounds):
     x,y,x1,y1=bounds
     return raw[y:y1+1,x:x1+1]
 
-def decode(img,src,bar):
+def decode(img,src,bar,lookup=None):
     x,y,y1=bar
     key=np.median(src[y:y1+1,x-4:x+5],axis=1)
     # Match to unique colors so a plateau in the bar uses the middle row.
     unique,inv=np.unique(key,axis=0,return_inverse=True)
     inv=inv.ravel()
     value=1-np.bincount(inv,weights=np.linspace(0,1,len(inv)))/np.bincount(inv)
-    distance,index=cKDTree(unique).query(img.reshape(-1,3),workers=1)
+    distance,index=(lookup(unique,img) if lookup is not None else cKDTree(unique).query(img.reshape(-1,3),workers=1))
     return value[index].reshape(img.shape[:2]),distance.reshape(img.shape[:2])
 
 def valid_mask(i,err):
@@ -314,4 +314,3 @@ def main():
 
 if __name__=='__main__':
     main()
-
