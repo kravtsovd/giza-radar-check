@@ -1,0 +1,1522 @@
+{
+  "audit_utc_date": "2026-12-13",
+  "scope": "Fisher G 3000 held-field A and S source audit only. No predictions, scores or error files were read.",
+  "inputs": {
+    "A": {
+      "input": "key.json",
+      "sha256": "59295025132283cafeb4fbf40b057f42a39aea97de7d446b6e8c9e79f5b0c29e",
+      "record_count": 15
+    },
+    "S": {
+      "input": "supplement_key.json",
+      "sha256": "c4585f386899e6232d01922c2e77dc9e5a5c294587c04a3aec478d149a3737be",
+      "record_count": 28
+    }
+  },
+  "checks": {
+    "records": 43,
+    "main_physical_datum_corrections": [
+      "G 3000 C",
+      "G 3000 E",
+      "G 3001 B",
+      "G 3008 A",
+      "G 3030 B"
+    ],
+    "supplement_historical_opening_to_floor_corrections": [],
+    "supplement_rock_transition_corrections": [
+      "G 3004 C",
+      "G 3011 C"
+    ],
+    "source_preference": "Prefer a dimensioned cumulative ordinate anchored by a visible wall-material change and a dated field sheet when both it and independent Plan 3 agree. Preserve conflicting printed arrows as document readings. Check that lower features are shaft floors and not chamber, passage or burial pit floors.",
+    "rounding": "Centimetre digits are source reading granularity rather than known survey accuracy. Differences of 0.45-1.50 m between reconstructed intervals exceed rounding. The undimensioned Plan 3 readings identify surfaces approximately (typically several quarter pixels or a few tenths of a metre) and only corroborate, rather than replace, the original ordinates.",
+    "plan3_vertical_calibration": {
+      "AB_y_15_to_10_m_quarter_px": [
+        252.5,
+        272.0,
+        292.0,
+        311.5,
+        331.0,
+        350.7
+      ],
+      "approx_quarter_px_per_m": 19.65,
+      "source": "https://giza.fas.harvard.edu/mapsandplans/38283/full/"
+    },
+    "horizontal": {
+      "aperture_visual_check": "43 locations checked on the original sheets, with overlays against the labelled opening. No shaft-label swap was found. Individual ambiguous collars, branch pits, and the G 3013 A scan seam are described in the records.",
+      "coordinate_consistency_not_absolute_accuracy": {
+        "north": {
+          "points": 24,
+          "quarter_pixel_ground_axis_scales_m": [
+            0.051717,
+            0.051101
+          ],
+          "max_reconstruction_residual_m": 0.0
+        },
+        "south": {
+          "points": 19,
+          "quarter_pixel_ground_axis_scales_m": [
+            0.044449,
+            0.043464
+          ],
+          "max_reconstruction_residual_m": 0.0
+        }
+      },
+      "independent_image_check": "Public Esri World Imagery level 19 tiles show the right monuments and broadly track the archived CFA outlines, including the large sharply bounded G 3030. Level 20 tiles contained no imagery. Modern wall remains, orthophoto registration and a shared CFA frame can shift all positions. No ground surveyed shaft check is available from these sources, so no revised absolute coordinates or statistical radii are proposed.",
+      "cfa_layer": "https://services1.arcgis.com/qN3V93cYGMKQCOxL/ArcGIS/rest/services/Giza_Cemetery__Search_From_Above__WFL1/FeatureServer/18",
+      "imagery_source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "G3030_B_modern_visible_opening_check": {
+        "zoom19_mosaic_upper_left_global_pixel_xy": [
+          78714029,
+          55383004
+        ],
+        "reference_slot_nominal_double_display_pixel_xy": [
+          267.4,
+          529.3
+        ],
+        "manual_identity": "The middle of the three visually aligned G 3030 openings matches the middle B on Plan 2. The dark-pixel centroid is observable in the Esri image; the aperture base itself is not visible.",
+        "dark_pixel_thresholds_grayscale": [
+          40,
+          48,
+          56,
+          64,
+          72
+        ],
+        "native_zoom19_roi_xyxy_relative_to_mosaic": [
+          134,
+          255,
+          154,
+          277
+        ],
+        "measured_dark_centroid_double_display_xy_range": [
+          [
+            286.1,
+            287.0
+          ],
+          [
+            531.1,
+            531.8
+          ]
+        ],
+        "centroid_minus_key_east_m_range": [
+          2.42,
+          2.53
+        ],
+        "centroid_minus_key_north_m_range": [
+          -0.33,
+          -0.23
+        ],
+        "interpretation": "A roughly 2.5 m discrepancy for one clearly recognizable opening is inside the key's operational radius. This does not identify a common site translation: the dark shape, mouth rim, historic centering, orthophoto alignment and parallax can differ."
+      }
+    },
+    "field_sheet_external_receipt": {
+      "object": "G 3008 A",
+      "catalog_url": "https://giza.fas.harvard.edu/mapsandplans/68276/full/",
+      "public_manifest": "https://giza.fas.harvard.edu/manifests/mapsandplans-68276.json",
+      "public_catalog_image_sha256": "77742ea9bf98794a31ed55eff840ba1e1d81ef01faa5febdd28590d379de87f0",
+      "field_readings_m": [
+        1.15,
+        3.3,
+        4.2,
+        4.9
+      ],
+      "field_reading_levels": [
+        "rock contact",
+        "chamber roof",
+        "shaft floor",
+        "chamber floor"
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "s_412f26210975e6",
+      "set": "A",
+      "shaft": "G 3000 B",
+      "key_depth_m": 0.9,
+      "book_pdf_page": 88,
+      "book_printed_page": 70,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=88",
+      "book_locator": "catalogue text",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          808.6,
+          450.9
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 0.9,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Catalogue gives 2.60 m from upper opening, only 0.90 m into rock. The manuscript places rock at cumulative 1.70 m and the flat shaft termination at 2.60 m. The standing slab is separate. No chamber was completed.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68079/full/"
+      ],
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "AB",
+        "read_rock_and_floor_quarter_pixel_y": [
+          292.5,
+          311.7
+        ],
+        "approx_m": 0.98
+      }
+    },
+    {
+      "id": "s_ea61033d0fa320",
+      "set": "A",
+      "shaft": "G 3000 C",
+      "key_depth_m": 5.05,
+      "book_pdf_page": 88,
+      "book_printed_page": 70,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=88",
+      "book_locator": "fig. 56",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          808.0,
+          413.2
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.55,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "physical_datum_correction",
+      "evidence": "Fig. 56 places 5.05 m under the rock break but the field ordinates from the same upper opening are 1.50 m to rock, 4.00 m at the chamber-roof step and 5.05 m to the shaft floor. The final value is the whole shaft, so its rock segment is 3.55 m. Independent scaled profile AB is about 3.7 m from the visible rock interface to floor.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68071/full/"
+      ],
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "AB",
+        "read_rock_and_floor_quarter_pixel_y": [
+          294.3,
+          366.8
+        ],
+        "approx_m": 3.69
+      },
+      "key_minus_audited_m": 1.5
+    },
+    {
+      "id": "s_682b82aa9d952e",
+      "set": "A",
+      "shaft": "G 3000 E",
+      "key_depth_m": 3.9,
+      "book_pdf_page": 88,
+      "book_printed_page": 70,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=88",
+      "book_locator": "fig. 57",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          819.8,
+          309.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 4.0
+      },
+      "audit_depth_m": 2.72,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "physical_datum_correction",
+      "evidence": "Fig. 57 prints 1.18 m above rock and places 3.90 m on the rock-only arrow. The field sketch gives 1.18 m to rock, 3.05 m at the chamber roof and 3.90 m to the shaft floor in a single ordinal system. Rock segment 3.90 minus 1.18 = 2.72 m. AB reads about 2.6 m to the bottom of the dark-shaded shaft segment. The absence of a wall on one side is noted on the sketch.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68073/full/"
+      ],
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "AB",
+        "read_rock_and_floor_quarter_pixel_y": [
+          292.8,
+          344.8
+        ],
+        "approx_m": 2.65
+      },
+      "key_minus_audited_m": 1.18
+    },
+    {
+      "id": "s_5b5acbd5611306",
+      "set": "A",
+      "shaft": "G 3001 B",
+      "key_depth_m": 4.25,
+      "book_pdf_page": 91,
+      "book_printed_page": 73,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=91",
+      "book_locator": "fig. 59",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          817.3,
+          234.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.7,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "physical_datum_correction",
+      "evidence": "Fig. 59 draws 0.55 m above rock and mistakenly shows 4.25 m below. The field sketch lists 3.90 and 4.25 m, identifying the chamber and shaft floors by the catalogue's exact 0.35 m difference. With 0.55 m to rock the shaft's rock segment is 3.70 m. AB independently gives about 3.7 m. Do not use the chamber burial pit as the shaft bottom.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68076/full/"
+      ],
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "AB",
+        "read_rock_and_floor_quarter_pixel_y": [
+          293.4,
+          366.2
+        ],
+        "approx_m": 3.7
+      },
+      "key_minus_audited_m": 0.55
+    },
+    {
+      "id": "s_e93ca8b6742f99",
+      "set": "A",
+      "shaft": "G 3005 B",
+      "key_depth_m": 3.05,
+      "book_pdf_page": 96,
+      "book_printed_page": 78,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=96",
+      "book_locator": "fig. 64",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          651.6,
+          308.7
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.05,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Fig. 64 labels the direct rock-to-floor arrow 3.05 m. The field sketch gives rock entry at cumulative 2.40 m and bottom at 5.45 m. The 1.35 m field mark is the masonry transition. The original catalogue describes 1.05 m of brick above rock. Section AB also has the expected greater full length.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68138/full/"
+      ],
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "AB",
+        "read_rock_and_floor_quarter_pixel_y": [
+          305.0,
+          367.5
+        ],
+        "approx_m": 3.18
+      }
+    },
+    {
+      "id": "s_314f5c00e125ff",
+      "set": "A",
+      "shaft": "G 3005 X",
+      "key_depth_m": 0.2,
+      "book_pdf_page": 98,
+      "book_printed_page": 80,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=98",
+      "book_locator": "catalogue text",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          729.3,
+          356.8
+        ],
+        "check": "Correct marked X in the small eastern enclosure next to G 3005, away from the A-D row.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 0.2,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Printed p. 80 explicitly separates the 0.20 m full-width rock cut from a 0.41 m wide western pit sunk a further 0.40 m. The latter reaches a different feature's base. Fig. 67 is the burial plan. Plan 1 places X in the separate eastern enclosure, not in the main A-D row."
+    },
+    {
+      "id": "s_5a1711a4f10429",
+      "set": "A",
+      "shaft": "G 3008 A",
+      "key_depth_m": 4.2,
+      "book_pdf_page": 103,
+      "book_printed_page": 85,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=103",
+      "book_locator": "fig. 70",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          633.1,
+          186.8
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.05,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "physical_datum_correction",
+      "evidence": "Fig. 70 labels 4.20 m below rock and 1.15 m above. The dated primary sketch 68276 shows the actual cumulative readings 1.15 m to rock, 3.30 m to chamber roof, 4.20 m to the shaft floor, and 4.90 m to the lower chamber floor. The 0.70 m chamber offset agrees with printed p. 84. Thus 4.20 minus 1.15 gives 3.05 m from rock. In Plan 3 AB the sloping rock surface gives approximately 2.8-3.1 m across the mouth.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68276/full/",
+        "https://giza.fas.harvard.edu/mapsandplans/68278/full/"
+      ],
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "AB",
+        "read_rock_and_floor_quarter_pixel_y": [
+          325.7,
+          383.4
+        ],
+        "approx_m": 2.94
+      },
+      "key_minus_audited_m": 1.15
+    },
+    {
+      "id": "s_bdadb377882e69",
+      "set": "A",
+      "shaft": "G 3008 B",
+      "key_depth_m": 0.5,
+      "book_pdf_page": 102,
+      "book_printed_page": 84,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=102",
+      "book_locator": "catalogue text",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          638.0,
+          162.5
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 0.5,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Printed p. 84 gives 2.75 m from the historical top and explicitly only 0.50 m into rock. The shallow flat cut is B on Plan 3 AB between A and C. Variation at the sloping rock interface limits scale precision.",
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "AB",
+        "read_rock_and_floor_quarter_pixel_y": [
+          331.0,
+          342.0
+        ],
+        "approx_m": 0.56
+      }
+    },
+    {
+      "id": "s_338385aa99cd02",
+      "set": "A",
+      "shaft": "G 3011 F",
+      "key_depth_m": 0.17,
+      "book_pdf_page": 107,
+      "book_printed_page": 89,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=107",
+      "book_locator": "catalogue text",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          708.2,
+          214.4
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 0.17,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Printed p. 89 gives 1.95 m full height and 17 cm into rock. The original section gives 1.78 m to rock and 1.95 m to the flat shaft floor, an exact check. Plan 2 has F above E in the northeast pair.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68166/full/"
+      ]
+    },
+    {
+      "id": "s_21000a4eeb0b85",
+      "set": "A",
+      "shaft": "G 3012 D",
+      "key_depth_m": 3.5,
+      "book_pdf_page": 110,
+      "book_printed_page": 92,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=110",
+      "book_locator": "fig. 79",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          706.4,
+          50.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.5,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Fig. 79 starts the 3.50 m arrow at the rock contact. Printed p. 91 and the field section give 4.50 m to the shaft floor from the higher opening. The field sketch puts the chamber roof at cumulative 3.65 m, not the terminal level.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68175/full/"
+      ]
+    },
+    {
+      "id": "s_44a99f6876c9e0",
+      "set": "A",
+      "shaft": "G 3013 A",
+      "key_depth_m": 2.95,
+      "book_pdf_page": 111,
+      "book_printed_page": 93,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=111",
+      "book_locator": "fig. 80",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          576.1,
+          718.4
+        ],
+        "check": "Correct A in the older G 3013 rectangle. A scan seam crosses the aperture; independently visible edges locate it, with reduced center precision.",
+        "key_planning_radius_m": 4.0
+      },
+      "audit_depth_m": 2.95,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep_with_logged_conflict",
+      "evidence": "Fig. 80 shows separate 1.65 and 2.95 m intervals. Field ordinates independently give 1.65 m at rock and 4.60 m at the shaft floor, with the chamber-roof mark 3.70 m. The printed 4.50 m whole number on p. 93 is 0.10 m shorter. The chamber pit is a separate feature below the adjacent floor.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68177/full/"
+      ]
+    },
+    {
+      "id": "s_26bc4a6b4062ef",
+      "set": "A",
+      "shaft": "G 3013 B",
+      "key_depth_m": 2.05,
+      "book_pdf_page": 112,
+      "book_printed_page": 94,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=112",
+      "book_locator": "fig. 81",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          578.3,
+          653.4
+        ],
+        "check": "Correct B of G 3013 below the B in G 3014.",
+        "key_planning_radius_m": 4.0
+      },
+      "audit_depth_m": 2.05,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Fig. 81 explicitly separates 1.50 m of upper lining and 2.05 m from rock to the shaft floor. Catalogue p. 94 gives a compatible total of 3.55 m. Field sheet 68179 independently marks 1.50 m at rock, 2.75 m at chamber roof and 3.55 m at the floor. The lower pit belongs to the chamber. Next to G 3014 A/B, the selected Plan 1 B is the southern one in the earlier G 3013 structure.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68179/full/"
+      ]
+    },
+    {
+      "id": "s_f8a0d969c48100",
+      "set": "A",
+      "shaft": "G 3014 A",
+      "key_depth_m": 0.6,
+      "book_pdf_page": 113,
+      "book_printed_page": 95,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=113",
+      "book_locator": "catalogue text",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          567.5,
+          616.5
+        ],
+        "check": "Correct A in the G 3014 addition, immediately west of its B.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 0.6,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Printed p. 95 gives 2.00 m from the top and explicitly only 0.60 m in rock. The archive depicts the lined, closed floor and a rock break near the bottom. The labelled A is in the upper G 3014 addition, not G 3013 A at the damaged lower seam.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68181/full/"
+      ]
+    },
+    {
+      "id": "s_6f5b7541e4a470",
+      "set": "A",
+      "shaft": "G 3030 B",
+      "key_depth_m": 13.05,
+      "book_pdf_page": 129,
+      "book_printed_page": 111,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=129",
+      "book_locator": "fig. 102",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          345.8,
+          248.8
+        ],
+        "check": "Correct B in the central square inner aperture, with a surrounding larger casing.",
+        "key_planning_radius_m": 3.75,
+        "modern_orthophoto_apparent_offset_m": 2.5
+      },
+      "audit_depth_m": 12.6,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "physical_datum_correction",
+      "evidence": "Plan 3 CD directly labels 12.60 m from rock to the shaft bottom. Field sheet has 3.30 m at the upper masonry transition, 4.80 m at rock and 17.40 m at the main shaft-floor line. Printed p. 110 agrees with the 17.40 m full depth and distinguishes a passage floor 0.45 m below the shaft. Fig. 102 instead labels the shaft arrow 13.05 m, exactly the field-derived depth of that lower passage. The chamber floor is lower again.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68391/full/"
+      ],
+      "plan3_vertical_check": {
+        "url": "https://giza.fas.harvard.edu/mapsandplans/38283/full/",
+        "section": "CD",
+        "direct_label_m": 12.6
+      },
+      "key_minus_audited_m": 0.45
+    },
+    {
+      "id": "s_3dea7444681934",
+      "set": "A",
+      "shaft": "G 3041 A",
+      "key_depth_m": 3.0,
+      "book_pdf_page": 145,
+      "book_printed_page": 127,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=145",
+      "book_locator": "fig. 120",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          169.8,
+          347.6
+        ],
+        "check": "Correct southern A of the clearly ordered D-C-B-A set on Plan 2.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.0,
+      "measurement": "bedrock contact to full-width shaft floor",
+      "status": "keep",
+      "evidence": "Fig. 120 and printed p. 126 distinguish 2.50 m above rock and a 3.00 m rock interval, for 5.50 m total. The field sketch puts the shaft floor at 5.50 m, with a different 5.33 m ordinate on the chamber side. Plan 2 A is the southern shaft in the G 3041 row.",
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68455/full/"
+      ]
+    },
+    {
+      "id": "s_a016e4b2b5ebd2",
+      "set": "S",
+      "shaft": "G 3000 A",
+      "key_depth_m": 4.55,
+      "book_pdf_page": 87,
+      "book_printed_page": 69,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=87",
+      "book_locator": "catalogue line 24",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          825.0,
+          486.2
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.55,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field ordinals place the rock transition at 1.20 m, the floor of chamber I at 2.52 m, and the shaft floor at 4.55 m. Printed p. 69 gives chamber I floor 1.32 m below rock, exactly 2.52 minus 1.20. Chamber II opens at the shaft bottom.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": 1.2,
+        "status": "added",
+        "derived_rock_only_m": 3.35
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68294/full/"
+      ]
+    },
+    {
+      "id": "s_7ed2802ce8854d",
+      "set": "S",
+      "shaft": "G 3000 D",
+      "key_depth_m": 4.22,
+      "book_pdf_page": 89,
+      "book_printed_page": 71,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=89",
+      "book_locator": "catalogue line 11",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          808.3,
+          342.2
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.22,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field ordinals are 0.65 m at the first lining transition, 1.30 m at rock, 3.40 m at chamber roof and 4.22 m at the shaft floor. Printed p. 71 independently describes 0.65 m of rubble above rock. The chamber floor is 0.20 m lower.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": 1.3,
+        "status": "added",
+        "derived_rock_only_m": 2.92
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68072/full/"
+      ]
+    },
+    {
+      "id": "s_e32f607af5b1c6",
+      "set": "S",
+      "shaft": "G 3001 C",
+      "key_depth_m": 3.55,
+      "book_pdf_page": 90,
+      "book_printed_page": 72,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=90",
+      "book_locator": "catalogue line 24",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          809.7,
+          144.8
+        ],
+        "check": "Correct smaller opening C at north end of the larger later lined space; the centroid is in the opening, not the middle of the attached space.",
+        "key_planning_radius_m": 4.0
+      },
+      "audit_depth_m": 3.55,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Sketch separates 0.95 m of upper rubble to rough rock and 3.55 m cumulative to the bottom. The catalogue describes a later wider chamber above the rock and subsequent narrowing; this is the drawn lining datum, not a guaranteed original construction or present-day aperture.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": 0.95,
+        "status": "added_with_collar_caveat",
+        "derived_rock_only_m": 2.6
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68077/full/"
+      ]
+    },
+    {
+      "id": "s_fb622e61794b10",
+      "set": "S",
+      "shaft": "G 3001 D",
+      "key_depth_m": 3.0,
+      "book_pdf_page": 90,
+      "book_printed_page": 72,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=90",
+      "book_locator": "catalogue line 32",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          819.3,
+          93.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.0,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field sketch separates 1.20 m above rock and cumulative 3.00 m to the narrowed shaft burial floor. There was no lateral chamber. Dashed wall height is not extra shaft depth.",
+      "above_rock": {
+        "key_m": 1.2,
+        "audited_m": 1.2,
+        "status": "confirmed",
+        "derived_rock_only_m": 1.8
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68078/full/"
+      ]
+    },
+    {
+      "id": "s_8ef6f8254783aa",
+      "set": "S",
+      "shaft": "G 3001 X",
+      "key_depth_m": 4.58,
+      "book_pdf_page": 91,
+      "book_printed_page": 73,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=91",
+      "book_locator": "catalogue line 19",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          748.3,
+          68.9
+        ],
+        "check": "Correct X in the narrow passage between the G 3001 and G 3012 building outlines.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.58,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "4.58 m is the terminal ordinal on the original section and matches the catalogue. The 2.05 m label is at an upper level but the passage fill, original wall and chamber I intervene; there is no unambiguous single transferable rock-contact height. The passage X is separately marked between G 3001 and G 3012.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": null,
+        "status": "unclear"
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68081/full/"
+      ]
+    },
+    {
+      "id": "s_87bfba9bf7a447",
+      "set": "S",
+      "shaft": "G 3002 C",
+      "key_depth_m": 2.7,
+      "book_pdf_page": 92,
+      "book_printed_page": 74,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=92",
+      "book_locator": "catalogue line 33",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          655.5,
+          645.2
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 2.7,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The 2.70 m terminal ordinate and 1.20 m rock contact are separated by the chamber roof mark. Terminal floor and the small west chamber are drawn.",
+      "above_rock": {
+        "key_m": 1.2,
+        "audited_m": 1.2,
+        "status": "confirmed",
+        "derived_rock_only_m": 1.5
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68085/full/"
+      ]
+    },
+    {
+      "id": "s_cb16507ba86faf",
+      "set": "S",
+      "shaft": "G 3002 D",
+      "key_depth_m": 3.8,
+      "book_pdf_page": 92,
+      "book_printed_page": 74,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=92",
+      "book_locator": "catalogue line 35",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          652.7,
+          613.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.8,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Lining/rock contact is 1.65 m from the drawn upper opening; the main floor is cumulative 3.80 m. The side connection into neighbouring shaft B in the catalogue is not a lower shaft continuation.",
+      "above_rock": {
+        "key_m": 1.65,
+        "audited_m": 1.65,
+        "status": "confirmed",
+        "derived_rock_only_m": 2.15
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68086/full/"
+      ]
+    },
+    {
+      "id": "s_51931fae0c2a3a",
+      "set": "S",
+      "shaft": "G 3003 A",
+      "key_depth_m": 5.9,
+      "book_pdf_page": 94,
+      "book_printed_page": 76,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "book_locator": "catalogue line 2",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          646.0,
+          575.2
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 5.9,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field section has 2.05 m to the rock contact, 4.55 m at chamber roof and 5.90 m at shaft floor. The pit in the chamber does not move the shaft floor.",
+      "above_rock": {
+        "key_m": 2.05,
+        "audited_m": 2.05,
+        "status": "confirmed",
+        "derived_rock_only_m": 3.85
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68088/full/"
+      ]
+    },
+    {
+      "id": "s_50b30e8a541327",
+      "set": "S",
+      "shaft": "G 3003 B",
+      "key_depth_m": 5.75,
+      "book_pdf_page": 94,
+      "book_printed_page": 76,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "book_locator": "catalogue line 8",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          648.2,
+          533.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 5.75,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The sketch gives 2.00 m to rock and 5.75 m to shaft floor. The chamber floor 0.20 m lower in the catalogue is expressly a separate termination.",
+      "above_rock": {
+        "key_m": 2.0,
+        "audited_m": 2.0,
+        "status": "confirmed",
+        "derived_rock_only_m": 3.75
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68090/full/"
+      ]
+    },
+    {
+      "id": "s_5e8c8bde50cdff",
+      "set": "S",
+      "shaft": "G 3004 A",
+      "key_depth_m": 7.45,
+      "book_pdf_page": 94,
+      "book_printed_page": 76,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "book_locator": "catalogue line 28",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          658.5,
+          475.2
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 7.45,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Original section gives the upper lining/rock contact as 1.50 m and the terminal shaft ordinate as 7.45 m. The chamber is offset and its floor is higher according to catalogue text. The figure is a cumulative section.",
+      "above_rock": {
+        "key_m": 1.5,
+        "audited_m": 1.5,
+        "status": "confirmed",
+        "derived_rock_only_m": 5.95
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68093/full/"
+      ]
+    },
+    {
+      "id": "s_e1b976d255ed69",
+      "set": "S",
+      "shaft": "G 3004 B",
+      "key_depth_m": 1.7,
+      "book_pdf_page": 94,
+      "book_printed_page": 76,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=94",
+      "book_locator": "catalogue line 32",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          629.1,
+          456.8
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 1.7,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Sketch shows 1.20 m at rock and 1.70 m at burial shaft floor with no side chamber. The burial drawing separately records the horizontal floor.",
+      "above_rock": {
+        "key_m": 1.2,
+        "audited_m": 1.2,
+        "status": "confirmed",
+        "derived_rock_only_m": 0.5
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68109/full/"
+      ]
+    },
+    {
+      "id": "s_23c812693680e2",
+      "set": "S",
+      "shaft": "G 3004 C",
+      "key_depth_m": 3.6,
+      "book_pdf_page": 95,
+      "book_printed_page": 77,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=95",
+      "book_locator": "catalogue line 3",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          636.7,
+          428.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.6,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The enlarged manuscript shows 1.15 m where diagonal upper lining changes to rough rock, 2.25 m at chamber roof and 3.60 m at shaft floor. The key's 1.45 m is not the notation. Rock-to-shaft alternative is 2.45 m; the 3.60 m historical upper-to-floor scalar is unchanged.",
+      "above_rock": {
+        "key_m": 1.45,
+        "audited_m": 1.15,
+        "status": "correct_key_above_rock",
+        "derived_rock_only_m": 2.45
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68129/full/"
+      ]
+    },
+    {
+      "id": "s_13dc36864af262",
+      "set": "S",
+      "shaft": "G 3004 D",
+      "key_depth_m": 4.1,
+      "book_pdf_page": 95,
+      "book_printed_page": 77,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=95",
+      "book_locator": "catalogue line 9",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          664.9,
+          431.2
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.1,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The original wall changes from hatching to rough rock at the 1.40 m ordinate; 2.90 m marks chamber roof and 4.10 m marks shaft floor. Catalogue field reading is compatible. Adjacent traces are labelled C and D separately.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": 1.4,
+        "status": "added",
+        "derived_rock_only_m": 2.7
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68130/full/"
+      ]
+    },
+    {
+      "id": "s_0c8ecbe29bc337",
+      "set": "S",
+      "shaft": "G 3005 A",
+      "key_depth_m": 5.55,
+      "book_pdf_page": 96,
+      "book_printed_page": 78,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=96",
+      "book_locator": "catalogue line 21",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          663.6,
+          266.3
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 5.55,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Hatched upper lining ends at 2.50 m; the shaft reaches cumulative 5.55 m. The 4.35 m annotation belongs to the near wall chamber-roof level; the lower ledge is not the shaft base.",
+      "above_rock": {
+        "key_m": 2.5,
+        "audited_m": 2.5,
+        "status": "confirmed",
+        "derived_rock_only_m": 3.05
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68136/full/"
+      ]
+    },
+    {
+      "id": "s_6d7fa6baa18f9d",
+      "set": "S",
+      "shaft": "G 3005 C",
+      "key_depth_m": 3.9,
+      "book_pdf_page": 97,
+      "book_printed_page": 79,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=97",
+      "book_locator": "catalogue line 10",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          648.1,
+          348.3
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.9,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field ordinates 1.35 and 2.35 m separate upper rubble from lower brick and rock. Difference 1.00 m matches p. 79's brick above rock. Flat shaft end is cumulative 3.90 m and no chamber is drawn.",
+      "above_rock": {
+        "key_m": 2.35,
+        "audited_m": 2.35,
+        "status": "confirmed",
+        "derived_rock_only_m": 1.55
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68185/full/"
+      ]
+    },
+    {
+      "id": "s_3814b7ac8dd211",
+      "set": "S",
+      "shaft": "G 3005 D",
+      "key_depth_m": 6.6,
+      "book_pdf_page": 97,
+      "book_printed_page": 79,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=97",
+      "book_locator": "catalogue line 23",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          635.8,
+          390.6
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 4.0
+      },
+      "audit_depth_m": 6.6,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Manuscript has a numbered rock break at 1.85 m, chamber roof at 5.60 m and a closed shaft floor at 6.60 m. The facing geometry on different sides of the mouth is asymmetrical.",
+      "above_rock": {
+        "key_m": 1.85,
+        "audited_m": 1.85,
+        "status": "confirmed",
+        "derived_rock_only_m": 4.75
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68186/full/"
+      ]
+    },
+    {
+      "id": "s_361809071c82ce",
+      "set": "S",
+      "shaft": "G 3007 A",
+      "key_depth_m": 5.55,
+      "book_pdf_page": 99,
+      "book_printed_page": 81,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=99",
+      "book_locator": "catalogue line 7",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          744.5,
+          182.6
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 5.55,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Rock transition 2.70 m, high mark 4.45 m at chamber roof, depth to floor 5.55 m. Horizontal chamber width is unrelated to the vertical mark.",
+      "above_rock": {
+        "key_m": 2.7,
+        "audited_m": 2.7,
+        "status": "confirmed",
+        "derived_rock_only_m": 2.85
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68269/full/"
+      ]
+    },
+    {
+      "id": "s_20a9d8874c7885",
+      "set": "S",
+      "shaft": "G 3007 B",
+      "key_depth_m": 3.9,
+      "book_pdf_page": 99,
+      "book_printed_page": 81,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=99",
+      "book_locator": "catalogue line 14",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          753.6,
+          144.8
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.9,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field sketch gives 2.00 m at contact and 3.90 m at the terminal floor, with an internal annotation at chamber roof. The heavy overwriting in the middle does not affect the end or rock marks.",
+      "above_rock": {
+        "key_m": 2.0,
+        "audited_m": 2.0,
+        "status": "confirmed",
+        "derived_rock_only_m": 1.9
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68271/full/"
+      ]
+    },
+    {
+      "id": "s_b3101f98a92525",
+      "set": "S",
+      "shaft": "G 3007 C",
+      "key_depth_m": 3.7,
+      "book_pdf_page": 99,
+      "book_printed_page": 81,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=99",
+      "book_locator": "catalogue line 17",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          760.9,
+          106.7
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.7,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Rock break 1.80 m, chamber roof 3.00 m and shaft floor 3.70 m. The upper drawn opening and precise floor are separate.",
+      "above_rock": {
+        "key_m": 1.8,
+        "audited_m": 1.8,
+        "status": "confirmed",
+        "derived_rock_only_m": 1.9
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68272/full/"
+      ]
+    },
+    {
+      "id": "s_d35cf3822a9fd2",
+      "set": "S",
+      "shaft": "G 3007 D",
+      "key_depth_m": 3.35,
+      "book_pdf_page": 100,
+      "book_printed_page": 82,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=100",
+      "book_locator": "catalogue line 3",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          768.2,
+          75.1
+        ],
+        "check": "Correct inner outlined D at the north end of G 3007, near the plot margin.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.35,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The sketch shows aperture narrowed in stages: 1.05 m at an upper ledge, 1.80 m at rock, 2.85 m at chamber roof, and 3.35 m at the shaft floor. The plan coordinates are inside the inner D aperture, not the surrounding wider collar.",
+      "above_rock": {
+        "key_m": 1.8,
+        "audited_m": 1.8,
+        "status": "confirmed",
+        "derived_rock_only_m": 1.55
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68273/full/"
+      ]
+    },
+    {
+      "id": "s_97cc7a2df23269",
+      "set": "S",
+      "shaft": "G 3008 C",
+      "key_depth_m": 4.5,
+      "book_pdf_page": 102,
+      "book_printed_page": 84,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=102",
+      "book_locator": "catalogue line 28",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          646.7,
+          128.1
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.5,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field contact 2.50 m and terminal ordinate 4.50 m match the catalogue. The shaft has partially filled cuts and door material, but the floor is shown; 3.50 m is an intermediate ordinate. AB section shows around 2 m of physical rock cut.",
+      "above_rock": {
+        "key_m": 2.5,
+        "audited_m": 2.5,
+        "status": "confirmed",
+        "derived_rock_only_m": 2.0
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68280/full/"
+      ]
+    },
+    {
+      "id": "s_43d09799065e37",
+      "set": "S",
+      "shaft": "G 3010 A",
+      "key_depth_m": 4.9,
+      "book_pdf_page": 105,
+      "book_printed_page": 87,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=105",
+      "book_locator": "catalogue line 5",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          695.2,
+          462.6
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.9,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The 4.90 m floor is clear. Opposing walls carry separate upper construction marks including 1.25, 2.00 and a reading near 2.88 m. The simplified paper text also describes repair on two faces. No unique collar-to-rock correction was assigned.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": null,
+        "status": "multiple_wall_transitions"
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68206/full/"
+      ]
+    },
+    {
+      "id": "s_87900fe61f70f8",
+      "set": "S",
+      "shaft": "G 3010 B",
+      "key_depth_m": 4.4,
+      "book_pdf_page": 105,
+      "book_printed_page": 87,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=105",
+      "book_locator": "catalogue line 17",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          696.6,
+          422.3
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.4,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Manuscript gives 2.00 m at rock and 4.40 m at the drawn floor. The 3.60 m ordinal is the burial-chamber roof; the burial plan and notes corroborate clearance.",
+      "above_rock": {
+        "key_m": 2.0,
+        "audited_m": 2.0,
+        "status": "confirmed",
+        "derived_rock_only_m": 2.4
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68209/full/"
+      ]
+    },
+    {
+      "id": "s_49953754b622ac",
+      "set": "S",
+      "shaft": "G 3010 C",
+      "key_depth_m": 4.3,
+      "book_pdf_page": 105,
+      "book_printed_page": 87,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=105",
+      "book_locator": "catalogue line 27",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          698.6,
+          386.6
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.3,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Field ordinal 4.30 m reaches the shaft floor. The 1.60 m mark is adjacent to the two facing-material transitions closely spaced above the rough-rock segment. Printed p. 87 gives 0.45 m of brick above rock. 1.60 m is the leading rock-entry interpretation; first shallow ordinal is overwritten and should remain flagged.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": 1.6,
+        "status": "candidate_added"
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68210/full/"
+      ]
+    },
+    {
+      "id": "s_ac528d99af7abb",
+      "set": "S",
+      "shaft": "G 3011 C",
+      "key_depth_m": 4.8,
+      "book_pdf_page": 107,
+      "book_printed_page": 89,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=107",
+      "book_locator": "catalogue line 26",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          586.8,
+          214.3
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.8,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The enlarged field section clearly reads cumulative 2.55 m where rubble ends, 3.85 m at the chamber roof and 4.80 m at the excavated floor. The key's 2.15 m conflicts. Rock-to-floor candidate is 2.25 m; historical upper-to-floor remains 4.80 m.",
+      "above_rock": {
+        "key_m": 2.15,
+        "audited_m": 2.55,
+        "status": "correct_key_above_rock",
+        "derived_rock_only_m": 2.25
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68163/full/"
+      ]
+    },
+    {
+      "id": "s_ddad3ab33eb1ab",
+      "set": "S",
+      "shaft": "G 3011 E",
+      "key_depth_m": 4.4,
+      "book_pdf_page": 107,
+      "book_printed_page": 89,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=107",
+      "book_locator": "catalogue line 33",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          708.8,
+          249.0
+        ],
+        "check": "The keyed center is within the correctly lettered shaft mouth on its named mastaba.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 4.4,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Cumulative 2.00 m at the field break from rubble lining to rough-cut rock, 3.50 m at chamber roof and 4.40 m at shaft floor. The 2.00 m value is absent from the key and can be retained as a field-datum candidate.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": 2.0,
+        "status": "added",
+        "derived_rock_only_m": 2.4
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68165/full/"
+      ]
+    },
+    {
+      "id": "s_ff083fc59b2cf7",
+      "set": "S",
+      "shaft": "G 3011 X",
+      "key_depth_m": 2.18,
+      "book_pdf_page": 109,
+      "book_printed_page": 91,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=109",
+      "book_locator": "catalogue line 5",
+      "map": {
+        "plan": "Plan 2 South",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38282/full/",
+        "key_center_quarter_pixel_xy": [
+          662.2,
+          181.1
+        ],
+        "check": "Correct X at the north end of the G 3011 passage. Its host boundary is less distinct than the rectangular opening.",
+        "key_planning_radius_m": 4.0
+      },
+      "audit_depth_m": 2.18,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "The original and printed catalogue agree at 2.18 m to shaft floor. The side chamber floor is 1.77 m and its roof is 0.95 m, consistent with the stated 0.82 m height. The latter is not a demonstrated rock datum. The upper datum is documented relative to the east wall of G 3011; no rock subtraction is justified.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": null,
+        "status": "unclear"
+      },
+      "field_scans": [
+        "https://giza.fas.harvard.edu/mapsandplans/68170/full/"
+      ]
+    },
+    {
+      "id": "s_29351bcd78bd42",
+      "set": "S",
+      "shaft": "G 3033 E",
+      "key_depth_m": 3.1,
+      "book_pdf_page": 136,
+      "book_printed_page": 118,
+      "book_url": "https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/fisher_minor_cemetery.pdf#page=136",
+      "book_locator": "catalogue and Fig. 109",
+      "map": {
+        "plan": "Plan 1 North",
+        "source_url": "https://giza.fas.harvard.edu/mapsandplans/38281/full/",
+        "key_center_quarter_pixel_xy": [
+          357.2,
+          489.1
+        ],
+        "check": "Correct small inner E west of F and north of D on Plan 1.",
+        "key_planning_radius_m": 3.75
+      },
+      "audit_depth_m": 3.1,
+      "measurement": "documented historical upper opening to shaft floor",
+      "status": "keep_upper_depth",
+      "evidence": "Fig. 109 and p. 118 give the 3.10 m arrow from upper brick lining to actual shaft floor. The rock contact intersects the upper half of the chamber. Figure has a break in the upper interval and no separate rock height, so pixel ratios should not be used to split it.",
+      "above_rock": {
+        "key_m": null,
+        "audited_m": null,
+        "status": "not_dimensioned"
+      }
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+ "product": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2023/3/8/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831.cphd",
+ "phase_origin": "2023-03-08T21:28:31.000000Z",
+ "time_variable": "PVP RefTime, relative only",
+ "dwell_s": 24.545222326399315,
+ "n_rows": 249857,
+ "bands_hz": [
+  9399992059.5,
+  9899984247.0
+ ],
+ "valid": 249857,
+ "group_size": 128,
+ "complete_groups": 1952,
+ "unused_end_rows": 1,
+ "seconds": [
+  0.008569751952786826,
+  24.541095843561756
+ ],
+ "max_within_group_clock_deviation_s": 0.0007523331002335905,
+ "direct_groups": 89,
+ "fft_bins_hz": [
+  64.50286986009594,
+  79.83668414680717
+ ],
+ "interval_m": 0.49965409666666666,
+ "frequency_origin_hz": 9649999872.0,
+ "bases": [
+  {
+   "label": "WT1",
+   "rivm": 1106,
+   "lat": 51.86633234608552,
+   "lon": 4.275030468218315
+  },
+  {
+   "label": "WT2",
+   "rivm": 1105,
+   "lat": 51.86612471149301,
+   "lon": 4.270440302218842
+  },
+  {
+   "label": "WT3",
+   "rivm": 1108,
+   "lat": 51.86696420588157,
+   "lon": 4.2620262919345
+  },
+  {
+   "label": "WT4",
+   "rivm": 1110,
+   "lat": 51.86859249830391,
+   "lon": 4.2569559915556185
+  },
+  {
+   "label": "WT5",
+   "rivm": 1115,
+   "lat": 51.87085159835233,
+   "lon": 4.250543348127282
+  },
+  {
+   "label": "WT6",
+   "rivm": 1116,
+   "lat": 51.87285812559355,
+   "lon": 4.244800549254168
+  },
+  {
+   "label": "WT7",
+   "rivm": 1117,
+   "lat": 51.875263330934565,
+   "lon": 4.239567261171818
+  },
+  {
+   "label": "WT8",
+   "rivm": 1119,
+   "lat": 51.87888572037463,
+   "lon": 4.2366791381628275
+  }
+ ],
+ "hub_hae": 145.68,
+ "design_sha256": "caa63840153ae9108beb49086f33f27e405d58a66fc76f7401624b209bb03b33",
+ "code_sha256": "43ec0cf7ccb014f78903a61e7b4c932a4b635164f8450b181ecfabe23104bf6f",
+ "object": {
+  "source": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2023/3/8/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831.cphd",
+  "bytes": 25656328580,
+  "sha256": "b2bd47c91cf5f5753893de5dd6db8ba26d1d10d28921b6a9adab25dde8987f7f",
+  "multipart_bytes": 8388608,
+  "parts": 3059,
+  "etag": "\"448f28a1923ea8a4bbce6ce158d9184b-3059\""
+ },
+ "self_sha256": "3789c57887b8de65ad0286e9a292610e7d611faab2af9e6b8acb87285aed97e7",
+ "settings": {
+  "range_samples": 883,
+  "grid_first_m": -220.34745662999998,
+  "step_m": 0.49965409666666666,
+  "shifts_m": [
+   -12.0,
+   -10.0,
+   -8.0,
+   -6.0,
+   -4.0,
+   -2.0,
+   0.0,
+   2.0,
+   4.0,
+   6.0,
+   8.0,
+   10.0,
+   12.0,
+   -172.0,
+   -170.0,
+   -168.0,
+   -166.0,
+   -164.0,
+   -162.0,
+   -160.0,
+   -158.0,
+   -156.0,
+   -154.0,
+   -152.0,
+   -150.0,
+   -148.0,
+   -92.0,
+   -90.0,
+   -88.0,
+   -86.0,
+   -84.0,
+   -82.0,
+   -80.0,
+   -78.0,
+   -76.0,
+   -74.0,
+   -72.0,
+   -70.0,
+   -68.0,
+   68.0,
+   70.0,
+   72.0,
+   74.0,
+   76.0,
+   78.0,
+   80.0,
+   82.0,
+   84.0,
+   86.0,
+   88.0,
+   90.0,
+   92.0,
+   148.0,
+   150.0,
+   152.0,
+   154.0,
+   156.0,
+   158.0,
+   160.0,
+   162.0,
+   164.0,
+   166.0,
+   168.0,
+   170.0,
+   172.0
+  ],
+  "operator": "Positive range transform, 8 taps. Spectrum of consecutive pulse groups, actual time for nonuniform samples. Bin spacing rounded to .01 Hz for the third and sixth moments.",
+  "normalized_taper_extremes": [
+   0.0,
+   9.37514632823877e-05
+  ],
+  "checked_groups": [
+   0,
+   479,
+   976,
+   1312,
+   1893,
+   1951
+  ]
+ },
+ "completed": 1952,
+ "checks": [
+  {
+   "index": 0,
+   "range_relative": 6.03872193557996e-05,
+   "doppler_relative": 7.778759054789537e-07,
+   "round_relative": 0.001309382845647633
+  },
+  {
+   "index": 479,
+   "range_relative": 3.3369226373852354e-05,
+   "doppler_relative": 2.6917375648497315e-07,
+   "round_relative": 0.0013487511314451694
+  },
+  {
+   "index": 976,
+   "range_relative": 7.520804436174456e-05,
+   "doppler_relative": 3.4968605647759316e-07,
+   "round_relative": 0.0005894406349398196
+  },
+  {
+   "index": 1312,
+   "range_relative": 7.270997916325106e-05,
+   "doppler_relative": 3.6672635297481687e-07,
+   "round_relative": 0.0008160024881362915
+  },
+  {
+   "index": 1893,
+   "range_relative": 5.5792157300102086e-05,
+   "doppler_relative": 8.072773418271702e-07,
+   "round_relative": 0.0005139020504429936
+  },
+  {
+   "index": 1951,
+   "range_relative": 6.720496556978849e-05,
+   "doppler_relative": 4.388996493675657e-07,
+   "round_relative": 0.0008384123211726546
+  }
+ ],
+ "time_sha256": "8d52ce1c3a682fa83dceba93d6f7b2455dec06d98fbd20d2f727b395203ca919",
+ "moments_sha256": "cf415cbae2143307ec46348ab91f311dca591ce027b5b16dee03418b5272efa7"
+}

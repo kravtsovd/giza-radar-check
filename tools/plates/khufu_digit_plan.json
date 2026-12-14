@@ -1,0 +1,39 @@
+{
+  "question": "Is the obscured dimension in Figure 57 printed as 126.036 or 126.086 m?",
+  "context": "Our original reading of 126.086 differs from another reader’s 126.036. The dimension stroke crosses the digit. A close look favors 3. The displayed color values around it have already been viewed, including the bright pixels on the left. This is a retrospective check of the printed number, not a scientific measurement. The caption warns against taking the decimals as significant.",
+  "source": "https://arxiv.org/html/2208.00811v1/Figures/Cad_con_Misure_6.jpeg. The same raster occurs in journal figure 57. Use the original JPEG without recompression. Origin at the top left. Compare against three examples of 3 and two examples of 8 in horizontal labels in this same image. One 8 has a green background partly behind it.",
+  "method": "Use mean RGB intensity. Center the target at (635,120). Use offsets -5 through 5 horizontally and vertically. Exclude the two columns crossed by the vertical line (632 and 633). Shift each template by -2 to 2 pixels per coordinate in 0.2 steps. Use bilinear sampling. Report the best centered correlation with each example. Compare the best for each digit, also the median across templates. Check leave-one-out on the reference crops with the same occlusion pattern. Repeat masking x 631 through 634 and omitting the bottom two rows separately. No training update using the second reading. Show the effect of both lengths on the preexisting decision.",
+  "rule": "Prefer a digit only if it wins on best and median, best correlations differ by .05 or more on the primary mask, and leave-one-out with the same strongest example rule recovers at least four of five controls. Report sensitivity even if qualified. If ambiguous carry both interpretations. Retain the historical input and its hash for reproduction.",
+  "centers": [
+    [
+      3,
+      619,
+      81
+    ],
+    [
+      3,
+      639,
+      283
+    ],
+    [
+      3,
+      649,
+      283
+    ],
+    [
+      8,
+      625,
+      283
+    ],
+    [
+      8,
+      902,
+      222
+    ]
+  ],
+  "target": [
+    635,
+    120
+  ],
+  "sha256": "200c431049d694d8bae38a939227b653703edcc68576da888f5b0291dbd59698"
+}

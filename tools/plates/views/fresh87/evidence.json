@@ -1,0 +1,356 @@
+{
+  "checked_at_utc": "2026-12-14T02:33:13Z",
+  "local_date": "2026-12-13 America/Los_Angeles",
+  "search_window_utc": {
+    "quarter_review": "2026-09-13 through time checked",
+    "december_review": "2026-12-01 through time checked"
+  },
+  "scope": "Public primary research and numerical materials from Biondi, Malanga, Alessandro Lotti, Armando Mei, Canini, and direct independent checks of the pyramid SAR Doppler method. Older records reviewed only for version, provenance, comparators, or archive overlap.",
+  "result": {
+    "new_public_numerical_material_establishing_pyramid_depth_found": false,
+    "new_unarchived_giza_radar_scene_or_author_algorithm_found": false,
+    "new_source_provenance": "Camelia's January 2026 preprint has a previously unidentified registered concept DOI and a deleted Zenodo version record. The public text remains readable. The registered abstract promises analysis code and processed data, but the exact Zenodo record and file listing return HTTP 410.",
+    "new_public_activity": "A Foreman commit after the local audit cutoff adds a public comment and a status entry only. The date on Mei's public bibliography is December 2026, whereas the matched DataCite deposits have January–May 2026 issue dates."
+  },
+  "records": [
+    {
+      "source": "Pasquale Camelia, Boundary-induced phase locking and guided helical modes in SAR Doppler tomography of the Giza Plateau",
+      "published": "DataCite describes v3. The date and version of the accessible Academia edition could not be established.",
+      "provenance": "The concept DOI describes code and processed outputs. Its recorded landing link pointed to v2, 18192407. The DataCite activity history also identifies v3, 18196992. Zenodo lists all three versions as removed on May 3, 2026. We verified the notices but could not check the files.",
+      "sources": [
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.18157411",
+          "locator": "data.attributes.titles, dates, version, descriptions, relatedIdentifiers and url"
+        },
+        {
+          "url": "https://zenodo.org/records/18192407",
+          "locator": "Zenodo tombstone and date of removal"
+        },
+        {
+          "url": "https://zenodo.org/api/records/18192407/files",
+          "locator": "HTTP 410; tombstone.citation_text and removal_date"
+        },
+        {
+          "url": "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau",
+          "locator": "Sections 4.2-4.4, Table 3, sections 8.2-8.3, equations 26, 28 and 29, Appendix B and code availability. Readable text only."
+        },
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.18196992/activities",
+          "locator": "Third version history"
+        },
+        {
+          "url": "https://zenodo.org/api/records/18196992/files",
+          "locator": "Removal notice, HTTP 410"
+        }
+      ],
+      "archive_comparison": "The earlier archive lists the separate theory DOI 18127511. See the later record and version check in the cam128 source ledger.",
+      "interpretation": "The paper derives phase from the Hilbert transform of a filtered longitudinal image trace and uses an assumed 1,200 m span for nominal depth. This tests properties of processed illustrations. Absolute metric depth requires independent calibration and original radar or independently registered ground reference.",
+      "page_check": "In the readable text the angular factor is exp(i·l·theta). Eq. 28 gives +1 on a half turn at l=2. Eq. 29 in that text gives -1. A quarter turn gives -1 at l=2. The original page image has not been verified.",
+      "verification_if_package_is_released": "Reproduce Table 3 after fixing the regions and band before testing, with the exact input image hashes. Compare phase locking to a null that preserves each trace's spectrum, autocorrelation and preprocessing, with independent phases or relative circular shifts. Check the registered images separately from alternative color renderings of the same products. Express pitch first in pixels and propagate any independently established depth scale."
+    },
+    {
+      "source": "Piramidi, gabriele-marc69",
+      "published": "Latest public commit 2026-10-15T13:00:24Z",
+      "provenance": "GitHub API returned 4167c9c5a557470424ee003d0634979fcd8daec8 as HEAD and an empty releases list; the older commit sequence contains the same Capella work already archived.",
+      "sources": [
+        {
+          "url": "https://api.github.com/repos/gabriele-marc69/Piramidi/commits?per_page=4",
+          "locator": "Latest four commits: 4167c9c5, 2c607af1, 98e78c4f, 3f4fd465"
+        },
+        {
+          "url": "https://api.github.com/repos/gabriele-marc69/Piramidi/releases?per_page=2",
+          "locator": "HTTP 200 with an empty result"
+        },
+        {
+          "url": "https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/README.md",
+          "locator": "Capella inputs table and processing description"
+        },
+        {
+          "url": "https://github.com/gabriele-marc69/Piramidi/tree/4167c9c5a557470424ee003d0634979fcd8daec8/capella/confronto",
+          "locator": "Six paired implementation runs and numerical summaries"
+        }
+      ],
+      "archive_comparison": "Exact commit and both Capella CPHD acquisitions were examined in independent_papers32/audit.json and bp_referee33/review.json. The former records Khafre pooled interdate Spearman 0.3065/0.2813 versus median same-depth 0.0419/0.0175, and mean-depth-profile correlation 0.7105/0.6509. No individually labeled structure reached nominal p<0.05 at both dates within one reconstruction.",
+      "verification": "Recompute paired rank statistics at equal depths from the exact pinned outputs or review the archived numerical audit. A pixel-count or pooled rank across depths cannot establish repeat spatial localization."
+    },
+    {
+      "source": "Hassan Foreman, No Reproducible Evidence for Deep Subsurface Structures Beneath the Giza Plateau",
+      "published": "Manuscript v6.3 on 2026-11-09; latest public repository change checked 2026-12-13T10:12:05Z",
+      "provenance": "DataCite and Zenodo returned 200 for 24062309. The deposit lists one PDF, Giza_SAR_Doppler_Reproduction_v6.3.pdf, 199874 bytes. The concept metadata lists five version IDs and 24062309 has the newest issue date in the titles query. GitHub releases still list v1.1.0 of 2026-07-29. December 13 change f3faff5 adds 12 lines to a public comment record and three lines to STATE.md. No compute code or result file is in that commit. Public PCI Archaeology article lookup #1130 redirected to the general list; review completion could not be verified. The author's version description calls it under review.",
+      "sources": [
+        {
+          "url": "https://api.datacite.org/dois/10.5281/zenodo.21066657",
+          "locator": "Concept record and HasVersion links"
+        },
+        {
+          "url": "https://zenodo.org/api/records/24062309",
+          "locator": "Version PDF and file metadata"
+        },
+        {
+          "url": "https://github.com/Hassanforeman/subsurface-sar-tomo/commit/f3faff534e93c74f82b6a731f7258a788fbeeff2",
+          "locator": "Two-file diff, existing controls referenced at comment lines 8–12"
+        },
+        {
+          "url": "https://github.com/Hassanforeman/subsurface-sar-tomo/releases",
+          "locator": "v1.1.0 (29 July 2026)"
+        },
+        {
+          "url": "https://archaeo.peercommunityin.org/articles/rec?id=1130",
+          "locator": "Observed redirect to general site list"
+        }
+      ],
+      "archive_comparison": "foreman_independent/audit.md covers v6.3, Test P, Q, R, the November site runs, and the public tree through 78cf542. It found the P summaries and code but lacked the exact intermediate score arrays for a complete arithmetic replay. f3faff5 extends the public commentary chronology only."
+    },
+    {
+      "source": "Simone Pomposi, On the Reproducibility of Single-Pass SAR Doppler Tomography for Subsurface Imaging",
+      "published": "Version 3 on 2026-11-10 and matching GitHub HEAD on the same day",
+      "provenance": "DataCite and Zenodo returned 200 for the v3 record. Zenodo lists a single PDF, technical_note_SAR_tomography.pdf, 104522 bytes. GitHub HEAD was c34bd03c07422ea4130ee51504ba576628d2dbfa. A stale indexed GitHub note still presents the 285 m and 240-run claims.",
+      "sources": [
+        {
+          "url": "https://doi.org/10.5281/zenodo.24112543",
+          "locator": "v3 PDF pp. 4, 9–11 and 13–15; geometry and withdrawal of empirical claims"
+        },
+        {
+          "url": "https://zenodo.org/api/records/24112543",
+          "locator": "Version file manifest"
+        },
+        {
+          "url": "https://github.com/simossss/sar-tomography-reproduction/commit/c34bd03c07422ea4130ee51504ba576628d2dbfa",
+          "locator": "v3 code and manuscript revision"
+        },
+        {
+          "url": "https://punkjazz.ai/research/pyramid-radar-paper/",
+          "locator": "Main article, corrected geometry and noise baseline"
+        }
+      ],
+      "archive_comparison": "The corrected v3 PDF is already archived as proof/24112543.pdf and reviewed in independent_papers32/audit.json.",
+      "correction": "The 618 mm along-track quantity does not supply the conventional elevation baseline, so 285 m was withdrawn. The 240-run experiment gives the same aggregate behavior on simulated noise. The comparative patch was settled and irrigated, and the registration chain lacked the full displacement stage.",
+      "verification": "Use the v3 noise controls at the pinned revision to check the diagnostic's lack of input sensitivity. A test of the authors' stated method would additionally need a complete observation chain and independent controls."
+    },
+    {
+      "source": "Canini, Accadrà di nuovo Lab",
+      "published": "Sections dated 2026-12-11, 2026-12-12 and 2026-12-13 were publicly visible.",
+      "sources": [
+        {
+          "url": "https://www.accadradinuovo.com/Lab/giza_sar_verifica_en.html",
+          "locator": "December 11 known-chamber run; December 12 Osiris fine grid and Campbell control; December 13 Figure 24 comparison, lines 543–572"
+        },
+        {
+          "url": "https://www.accadradinuovo.com/Lab/giza_sar_verifica.html",
+          "locator": "Italian chronology and source of correction notes"
+        }
+      ],
+      "archive_comparison": "The December 12 Osiris correction and the December 13 joint Figure 24 comparison are already reflected in canini/dec12-en.html and canini24/site.txt, fig24dec13cmp.txt, with numerical checks beside them.",
+      "reported_corrections": "The Osiris comparison rises from Spearman 0.02 to 0.65 after the fine initial registration step and 850 Hz mask. This recovers a displayed cluster on the same source scene, with physical cause unresolved. Figure 24 gives a horizontal minimum of 52 pixels in the tested estimators. The vertical minimum is 18 or 22 pixels depending on removal of the row mean. Enlargements share source pixels."
+    },
+    {
+      "source": "Biondi, Malanga, and Khafre Research Project public releases",
+      "published": "Main preprint 2022-08-01, journal paper 2022-10-19, journal retraction 2026-08-10, author book 2026-06-09",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2208.00811",
+          "locator": "Submission history gives 2022-08-01"
+        },
+        {
+          "url": "https://www.mdpi.com/2072-4292/18/16/2679",
+          "locator": "Original retraction statement and authors' disagreement"
+        },
+        {
+          "url": "https://www.harmonicsar.com/",
+          "locator": "Home points to the 2022 paper, books, patent/application references and a WAV labeled The sound of Khefren"
+        },
+        {
+          "url": "https://www.spaziointeriore.com/casaeditrice/catalogo/giza-la-citta-svelata/",
+          "locator": "Scheda tecnica: June 9, 2026; 256 pages; ISBN 979-12-81798-30-4"
+        },
+        {
+          "url": "https://archaeologicalrescue.org/about-archaeosar/",
+          "locator": "Software described as private intellectual property and future public initiative"
+        }
+      ],
+      "archive_comparison": "Papers, patent, sound material and Torino talk are already in the working archive. The 2022 paper is a different item from the later Khafre claim. The December review found no new public Khafre method paper or executable author pipeline on the checked primary pages."
+    },
+    {
+      "source": "Armando Mei, public publications catalogue and events",
+      "published": "Catalogue marked updated December 2026. The most recent issue date in the 21 matched 2026 DataCite records was 2026-05-06. The listed Western Escarpment paper was issued 2026-04-09.",
+      "sources": [
+        {
+          "url": "https://armandomei.blogspot.com/p/publications.html",
+          "locator": "Archaeological section and catalogue footer"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.19484812",
+          "locator": "Rock-cut cavity preliminary observations; publication metadata"
+        },
+        {
+          "url": "https://armandomei.blogspot.com/p/media-conferences.html",
+          "locator": "December 10 lecture listing; November 23 documentary shoot note"
+        },
+        {
+          "url": "https://www.eventbrite.it/e/the-road-to-amenti-beyond-the-gates-of-giza-tickets-2004518398490",
+          "locator": "December 10 EST paid lecture description; no public data attachment found"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Re0W0NMCRIY",
+          "locator": "Prior archive shows a separate public premiere scheduled for December 15, 20:00 UTC"
+        }
+      ],
+      "archive_comparison": "December lecture announcements are already in edition_gap/notes.txt. The November shoot entry proves filming only. A December website footer does not date a new deposition."
+    },
+    {
+      "source": "Alessandro Lotti and collaborators",
+      "published": "Wiley and IEEE work from early 2026; INSIGHT poster presented 2026-05-11",
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1155/stc/3858095",
+          "locator": "§2.2 and Data Availability Statement"
+        },
+        {
+          "url": "https://strathprints.strath.ac.uk/95029/7/Lotti-etal-SCHM-2026-Monitoring-bridge-vibrations-via-spaceborne-SAR-micro_Doppler.pdf#page=20",
+          "locator": "p. 20, data on request and unavailable publicly"
+        },
+        {
+          "url": "https://iris.unitn.it/handle/11572/488451",
+          "locator": "IEEE Access abstract and open publisher PDF, pp. 6043–6064"
+        },
+        {
+          "url": "https://pureportal.strath.ac.uk/en/publications/experimental-validation-of-spaceborne-sar-for-measurement-of-stru/",
+          "locator": "Official poster record, date and abstract"
+        },
+        {
+          "url": "https://pureportal.strath.ac.uk/en/projects/eo4security-microdoppler/publications/",
+          "locator": "Project bibliography"
+        }
+      ],
+      "archive_comparison": "lotti_method_review/method.md already compares the method, synchronized surface control and public access. The measurements calibrate surface-motion sensing. The checked bibliography produced no Giza depth inversion or new public synchronized records."
+    },
+    {
+      "source": "Seyfzadeh as presented by the Archaeological Rescue Foundation",
+      "published": "2026-11-11",
+      "sources": [
+        {
+          "url": "https://archaeologicalrescue.org/biondi-validation/",
+          "locator": "November 11 signed report, Western Cemetery control section and source links"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SjJTRVgr9Mw",
+          "locator": "Direct recorded discussion, already in prior research"
+        }
+      ],
+      "archive_comparison": "Reports and comparison figures already analyzed. The same-scene comparison is useful at the image-output level. No new public runnable pipeline or complete X13/X33 primary acquisition package was found on the checked author and publisher surfaces."
+    },
+    {
+      "source": "Emmanuel Pio Pastore",
+      "published": "Known August manuscript and addendum",
+      "sources": [
+        {
+          "url": "https://doi.org/10.5281/zenodo.21948720",
+          "locator": "Main audit, printed pp. 8–9 and 24–27"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.21965821",
+          "locator": "Addendum I, pp. 3–7 and 12–15"
+        },
+        {
+          "url": "https://api.github.com/repos/emmanuel6474/biondirepro/commits?per_page=4",
+          "locator": "Latest 2026-08-15 and two returned commits"
+        }
+      ],
+      "archive_comparison": "The archive has the addendum PDF/text in proof and reviews it in independent_papers32/audit.json. No verified autumn or December repository revision was found. The independent Zenodo author search timed out."
+    }
+  ],
+  "search_ledger": [
+    {
+      "surface": "Crossref public works API",
+      "endpoint": "https://api.crossref.org/works",
+      "repeatable_query": {
+        "query.bibliographic": "Giza pyramid SAR Doppler tomography",
+        "filter": "from-pub-date:2026-09-13,until-pub-date:2026-12-14",
+        "rows": 5,
+        "select": "title,DOI,author,published,type"
+      },
+      "authors": [
+        "Filippo Biondi",
+        "Corrado Malanga",
+        "Alessandro Lotti",
+        "Armando Mei",
+        "Canini",
+        "Manu Seyfzadeh",
+        "Hassan Foreman",
+        "Simone Pomposi",
+        "Pasquale Camelia",
+        "Emmanuel Pio Pastore"
+      ],
+      "result": "Results are rank-based fuzzy matches. Top returned items had no direct new Giza method publication. An exact shorter follow-up for Armando Mei with query.title=Giza returned 0; a shorter Pastore follow-up with query.title=SAR Doppler returned one unrelated medical work.",
+      "reviewed_false_positives": [
+        {
+          "url": "https://doi.org/10.23919/ntsp70002.2026.11743393",
+          "source": "Crossref metadata and public abstract",
+          "reason": "Biondi co-authors a multichannel SAR simulator; the public abstract describes an urban simulation and beamforming, with no pyramid validation."
+        },
+        {
+          "url": "https://isprs-archives.copernicus.org/articles/L-M-1-2026/417/2026/index.html",
+          "source": "ISPRS publisher, pp. 417–423",
+          "reason": "December 2 PAZ image filtering and fusion at Lempes Hill, Romania; outside the Giza operator scope."
+        }
+      ]
+    },
+    {
+      "surface": "DataCite",
+      "endpoint": "https://api.datacite.org/dois",
+      "queries": [
+        "titles.title:(giza AND (\"doppler\" OR \"radar\")) AND publicationYear:2026",
+        "titles.title:\"Boundary-induced phase locking and guided helical modes\"",
+        "creators.name:\"Mei, Armando\" AND publicationYear:2026"
+      ],
+      "result": "HTTP 200, respectively 8, 1 and 21 records. A title search omits relevant items without Giza in the title, including current Pomposi v3. Known DOIs were therefore queried directly. Camelia's DOI was located by the broad title query and verified by the exact title query."
+    },
+    {
+      "surface": "Zenodo",
+      "endpoint": "https://zenodo.org/api/records",
+      "queries": [
+        "title:(giza AND (doppler OR radar)) AND publication_date:[2026-09-13 TO 2026-12-14]",
+        "doi:\"10.5281/zenodo.18157411\"",
+        "creators.name:\"Mei, Armando\" AND publication_date:[2026-09-13 TO 2026-12-14]",
+        "creators.name:\"Pastore, Emmanuel Pio\" AND publication_date:[2026-09-13 TO 2026-12-14]"
+      ],
+      "result": "The first returned one record, Foreman 24062309. The other keyword requests were intermittent and timed out. Exact route checks and independent DataCite metadata are recorded per item."
+    },
+    {
+      "surface": "OSF Preprints",
+      "endpoint": "https://api.osf.io/v2/preprints/?filter%5Btitle%5D=Giza",
+      "result": "HTTP 200 on all three pages, 21 records total, many substring matches to unrelated words. No in-scope Doppler paper among the returned titles. Separate domain-restricted web queries looked for exact method/author phrases."
+    },
+    {
+      "surface": "Figshare",
+      "endpoint": "https://api.figshare.com/v2/articles/search",
+      "request_body": {
+        "search_for": "\"Giza\" \"Doppler\"",
+        "page_size": 30
+      },
+      "result": "Public search returned HTTP 200 and []. This is one exact phrase-pair probe."
+    },
+    {
+      "surface": "arXiv and public web indexing",
+      "endpoints": [
+        "https://arxiv.org/abs/2208.00811",
+        "https://export.arxiv.org/api/query"
+      ],
+      "queries": [
+        "au:\"Filippo Biondi\" AND (all:Giza OR all:Khafre OR ti:\"Doppler tomography\")",
+        "\"Biondi\" \"Mei\" Giza tomography after:2026-09-13 before:2026-12-15",
+        "\"Corrado Malanga\" \"dicembre 2026\" giza tomografia radar novità dati",
+        "\"Manu Seyfzadeh\" Giza \"December\" 2026 dataset Osiris Python v1.9 report",
+        "\"Biondi\" \"tomography\" site:eartharxiv.org OR site:osf.io OR site:figshare.com Giza Doppler 2026"
+      ],
+      "result": "Author API returned 429. Direct arXiv history and date-bounded public web searches were accessible. No newer original method preprint matched in the returned sources."
+    }
+  ],
+  "remaining_gaps": [
+    "Unindexed or unpublished material and private interviews may exist. Coverage extends to the listed searches and open sources.",
+    "Official authors' complete SAR scene IDs, matched input products and source or executable remain unavailable in the reviewed materials.",
+    "The public Camelia preprint lacks a verified live numerical supplement. The old permanent identifier now establishes what to cite and which retrieval failed.",
+    "The ticketed December 10 talk was screened from its public listing only. The separate December 15 recording had yet to premiere at the coverage cutoff.",
+    "The raw resonance interpretation behind the same-scene Osiris cluster and publication status of Foreman's PCI submission remain unverified."
+  ]
+}

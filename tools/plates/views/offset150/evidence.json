@@ -1,0 +1,632 @@
+{
+  "as_of_utc": "2026-12-14",
+  "question": "Can a public example by Biondi outside Giza and Gran Sasso independently convert Doppler samples to vertical metres?",
+  "decision": "A named mine offers a geometry check against a published survey drawing. A deep bright branch fails a literal portal comparison with that drawing. No verified match or target-independent depth conversion follows.",
+  "requirements": "A calibration needs a dated scene, a surveyed profile and depth reference, a fixed conversion from observables, errors and a target kept out of the fit. Repeated images cannot establish blind recovery.",
+  "association": "Biondi calls the site the Carlin gold mine in Nevada and describes a tunnel about 1 km deep. The HarmonicSAR montage labels the photo Goldstrike pit 2014, looking north. Its upper left section closely matches the right panel in the author's 2023 video. This identifies the illustration. It does not identify a surveyed passage.",
+  "video": {
+    "url": "https://www.linkedin.com/posts/filippo-biondi-ph-d-52254b40_httpslnkdindaj2qh3c-harmonicsar-is-activity-7053696959831781376-M8sr",
+    "published_utc": "2023-04-17T11:53:26.561Z",
+    "access": "Public post and video. Sampled the 720 by 746 MP4 rendition in memory.",
+    "size_px": [
+      720,
+      746
+    ],
+    "fps": 30,
+    "frame_count": 1507,
+    "duration_s": 50.233333,
+    "bytes": 1306587,
+    "sha256": "48c8b1470aa5f1b0daa0d127f42d093dd5fd295639e5a8e059d0a48ef98d2dd8",
+    "locator": "Frame 60 at 2.0 s for the early deep branch. Frame 450 at 15.0 s for the static section match.",
+    "axis_words": {
+      "x": "Azimuth [m]",
+      "y": "Depth [m]"
+    },
+    "y_label_center_px_and_m": [
+      [
+        112,
+        200
+      ],
+      [
+        663,
+        2000
+      ]
+    ],
+    "x_label_center_px_and_m": [
+      [
+        474,
+        500
+      ],
+      [
+        610,
+        1500
+      ]
+    ],
+    "approx_vertical_m_per_display_px": 3.27
+  },
+  "static": {
+    "url": "https://www.harmonicsar.com/Mining.html",
+    "figure": "https://www.harmonicsar.com/HarmonicSAR/Mining/Carlin_1.png",
+    "access": "Public publisher PNG at native resolution",
+    "size_px": [
+      1844,
+      1596
+    ],
+    "sha256": "0e1feb3968fc861d6755396fc84b4d9771bd7e4c2ac2d26b718342cfbc715b54",
+    "locator": "Upper left section, upper right plan and lower photograph. The photo date gives no radar acquisition date.",
+    "axis_words": {
+      "x": "Range (m)",
+      "y": "Depth (m)"
+    },
+    "y_label_center_px_and_m": [
+      [
+        153.5,
+        200
+      ],
+      [
+        252.5,
+        400
+      ],
+      [
+        352.5,
+        600
+      ],
+      [
+        451.5,
+        800
+      ],
+      [
+        550.5,
+        1000
+      ],
+      [
+        650.5,
+        1200
+      ],
+      [
+        749.5,
+        1400
+      ]
+    ],
+    "x_label_center_px_and_m": [
+      [
+        173,
+        200
+      ],
+      [
+        610,
+        1800
+      ]
+    ],
+    "vertical_m_per_display_px": 2.0134228187919465,
+    "horizontal_m_per_display_px": 3.6613272311212817,
+    "pixel_convention": "Integer coordinates, zero based from upper left. Printed label centers approximate the tick heights. These scales describe the rendering, not the radar resolution.",
+    "vertical_rule": "Multiply a row difference by 1200/596. For absolute displayed depths use a zero at row 54. The first and last label centers imply row 54.17.",
+    "map_limit": "The plan labels the horizontal coordinate Range and vertical coordinate Azimuth. The red horizontal rectangle indicates a swath. No geographic grid or profile trace links the arrow to a named portal."
+  },
+  "registration": {
+    "purpose": "Test whether the two sections show the same material despite different horizontal axis names.",
+    "equation": "u = 367.15685 + 2.01322*(x - 530), v = 410.02062 + 1.63147*(y - 270). Here x,y are video pixel coordinates at frame 450. u,v are website PNG pixels.",
+    "fit": "Use FFmpeg, then Pillow L grayscale. Gaussian smoothing sigma 0.55 video pixels and 1 PNG pixel. Use video x from 420 to 640 step 2 and y from 79 to 461 step 3. Bilinearly sample the PNG for 120 <= u < 663, 54 <= v < 768. Maximize Pearson correlation over scales and offsets using SciPy Nelder-Mead with start [370,418,1.99,1.625] in intercept and scale order. Stop at 170 iterations or position tolerance 0.005 and objective tolerance 0.000002.",
+    "ncc": 0.95674,
+    "left_only_fit": {
+      "rule": "Refit on x < 530 with start [390,410,2.19,1.62], then evaluate x >= 530.",
+      "coefficients": [
+        367.6066,
+        410.15004,
+        2.01842,
+        1.62987
+      ],
+      "fit_ncc": 0.95554,
+      "other_half_ncc": 0.94124
+    },
+    "ratios": {
+      "meaning": "Metres on the website per displayed video metre after registration. The different horizontal labels leave the physical direction unresolved.",
+      "x": 1.00246,
+      "y": 1.00553,
+      "calculation": "x = 2.01322*(136/1000)/(437/1600). y = 1.63147*(551/1800)/(596/1200)."
+    },
+    "limit": "Agreement within about 1% is a comparison of two renderings. It estimates neither the radar error nor the depth accuracy."
+  },
+  "display_checks": {
+    "selection": "Exploratory. The 2 s frame gives an early clear example on a deep bright branch. The 20 s frame also picks PNG row 676. The rows include ambiguous bright spots and failures.",
+    "rule": "At video row 641 take the rounded median x in 416-640 where all RGB channels exceed 205. On the right panel take the row of highest mean RGB within x +/- 3 and y 60-569. Map cursor x to u by the registration above and round to nearest integer. In the PNG find the row of highest mean RGB for u +/- 6 and v 150-757. Ties take the first row. For the yellow line search at u in rows 54-415 for R > 185, G > 165 and B < 110. Take the median matching row within the last nine rows ending at the deepest such pixel.",
+    "columns": [
+      "frame_0_based",
+      "video_cursor_x",
+      "video_bright_y",
+      "video_display_depth_m",
+      "website_x",
+      "website_bright_y",
+      "website_topography_y",
+      "relative_to_yellow_line_m",
+      "relative_to_entrance_arrow_m",
+      "website_display_depth_m"
+    ],
+    "rows": [
+      [
+        0,
+        449,
+        199,
+        483.5,
+        204,
+        293,
+        66,
+        457,
+        -159.1,
+        481.2
+      ],
+      [
+        60,
+        456,
+        438,
+        1264.2,
+        218,
+        676,
+        64,
+        1232.2,
+        612.1,
+        1252.3
+      ],
+      [
+        150,
+        468,
+        69,
+        58.8,
+        242,
+        659,
+        62,
+        1202,
+        577.9,
+        1218.1
+      ],
+      [
+        300,
+        488,
+        232,
+        591.3,
+        283,
+        345,
+        76,
+        541.6,
+        -54.4,
+        585.9
+      ],
+      [
+        450,
+        507,
+        372,
+        1048.6,
+        321,
+        584,
+        118,
+        938.3,
+        426.8,
+        1067.1
+      ],
+      [
+        600,
+        526,
+        432,
+        1244.6,
+        359,
+        676,
+        160.5,
+        1037.9,
+        612.1,
+        1252.3
+      ],
+      [
+        750,
+        546,
+        357,
+        999.6,
+        399,
+        552,
+        186.5,
+        735.9,
+        362.4,
+        1002.7
+      ],
+      [
+        900,
+        567,
+        338,
+        937.6,
+        442,
+        516,
+        217,
+        602,
+        289.9,
+        930.2
+      ],
+      [
+        1050,
+        587,
+        297,
+        803.6,
+        482,
+        453,
+        247,
+        414.8,
+        163.1,
+        803.4
+      ],
+      [
+        1200,
+        608,
+        271,
+        718.7,
+        524,
+        413,
+        275,
+        277.9,
+        82.6,
+        722.8
+      ],
+      [
+        1350,
+        618,
+        267,
+        705.6,
+        544,
+        408,
+        281,
+        255.7,
+        72.5,
+        712.8
+      ],
+      [
+        1500,
+        618,
+        266,
+        702.4,
+        544,
+        408,
+        281,
+        255.7,
+        72.5,
+        712.8
+      ]
+    ],
+    "warning": "Video depths use (y - 51)*1800/551. Brightest rows need not track one physical feature. Frame 150 is an explicit failure. The video pick is near 59 m while the PNG pick is near 1218 m. The searches use different clipping and widths. No unique tunnel center is asserted.",
+    "main_pick": {
+      "frame": 60,
+      "time_s": 2,
+      "website_u": 218,
+      "website_v": 676,
+      "local_yellow_line_v": 64,
+      "entrance_arrow_uv": [
+        670,
+        372
+      ],
+      "last_yellow_pixel_uv": [
+        648,
+        328
+      ],
+      "derived_m": {
+        "displayed_depth": 1252.3,
+        "below_local_topography": 1232.2,
+        "below_arrow": 612.1,
+        "arrow_minus_last_yellow_point": 88.6
+      },
+      "arrow_limit": "The black arrow is outside the panel. Its tip spans rows 371-373 at x=670. The last yellow point is at a different x. Their separation warns about the depth reference. It is not an observed 88.6 m burial.",
+      "alternative_picks": {
+        "u": [
+          215,
+          218,
+          221
+        ],
+        "half_window_px": [
+          3,
+          6,
+          9
+        ],
+        "peak_v_matrix": [
+          [
+            676,
+            676,
+            676
+          ],
+          [
+            675,
+            676,
+            676
+          ],
+          [
+            673,
+            676,
+            676
+          ]
+        ],
+        "range_m_with_arrow_shift_plus_minus_3": [
+          600,
+          618.1
+        ],
+        "interpretation": "Varying the center, averaging width and arrow location tests readout sensitivity only. This does not bound the geological uncertainty or settle feature identity."
+      }
+    }
+  },
+  "report2019": {
+    "url": "https://s28.q4cdn.com/583965976/files/doc_multimedia/portfolios/goldstrike_technical_report_03222019.pdf",
+    "sha256": "538d8d10236cd7f202d5cf703bebfae316f7541a85fd1b94cebfcdbc129c5d32",
+    "date": "2019-03-22",
+    "access": "Direct public technical report PDF. Read native text layer and rendered map.",
+    "locators": [
+      {
+        "pages": "16-7",
+        "pdf_page": 159,
+        "url": "https://s28.q4cdn.com/583965976/files/doc_multimedia/portfolios/goldstrike_technical_report_03222019.pdf#page=159",
+        "claim": "Eleven production areas described as approximately 600-2000 ft below surface, or 182.88-609.6 m. This statement concerns production areas, not every gallery."
+      },
+      {
+        "pages": "16-8, Fig. 16-2, plan and east-looking longitudinal section",
+        "pdf_page": 160,
+        "url": "https://s28.q4cdn.com/583965976/files/doc_multimedia/portfolios/goldstrike_technical_report_03222019.pdf#page=160",
+        "claim": "Three portal labels. Pit outline marked end of 2013. Feet on the plan. The lowest labeled elevation grid line is 2600 ft, or 792.48 m. The text layer and printed drawing give 4441 for North Post. The map does not provide a borehole log at the selected pixel."
+      },
+      {
+        "pages": "16-10",
+        "pdf_page": 162,
+        "url": "https://s28.q4cdn.com/583965976/files/doc_multimedia/portfolios/goldstrike_technical_report_03222019.pdf#page=162",
+        "claim": "Reported dewatering to 3400 ft. No reserve credit below 3200 ft. Neither threshold is a passage floor."
+      }
+    ]
+  },
+  "report2025": {
+    "url": "https://data.nbmg.unr.edu/Public/43-101reports/CarlinComplex20241231.pdf#page=230",
+    "operator_copy": "https://www.barrick.com/files/doc_downloads/ngm/Carlin_Complex_TechnicalReport_14032025.pdf#page=230",
+    "sha256": "e476e0c0998ee8b9ba2557d59013a0d87a4f041666851e7d38e51e402c99af52",
+    "date": "2025-03-14",
+    "locator": "Carlin Complex NI 43-101 report, pp. 229-230, PDF pp. 230-231. Goldstrike Underground, Material Handling.",
+    "access": "Nevada Bureau of Mines and Geology PDF opened directly. The hash refers to this copy.",
+    "claim": "The operator lists three portals into the open pit and two distinct shafts. Meikle is approximately 549 m deep to elevation 1128 m. Rodeo is 396 m deep to elevation 1250 m. Neither shaft is identified with a bright peak in the HarmonicSAR section."
+  },
+  "conditional_portal_test": {
+    "assumptions": "Assume the photograph identifies this mine, the printed portal numbers are elevations in feet, the arrow height denotes an actual portal and the bright pick belongs to the same mine on the stated linear vertical axis. An absolute zero is not required for the difference.",
+    "equation": "Feature elevation in metres = 0.3048 * portal number - (676 - 372) * 1200/596. Subtract this elevation from 2600 * 0.3048 to obtain distance below the plotted grid.",
+    "columns": [
+      "portal",
+      "map_label_ft",
+      "portal_m",
+      "implied_feature_m",
+      "below_lower_grid_line_m"
+    ],
+    "rows": [
+      [
+        "Betze 2 vent",
+        4270,
+        1301.496,
+        689.42,
+        103.06
+      ],
+      [
+        "Betze drift",
+        4280,
+        1304.544,
+        692.46,
+        100.02
+      ],
+      [
+        "North Post",
+        4441,
+        1353.6168,
+        741.54,
+        50.94
+      ]
+    ],
+    "finding": "For each listed portal the selected bright branch falls below the lower labeled edge of the 2019 mine drawing. Even the most favorable label leaves about 51 m. This is a failed literal match to that section.",
+    "limitations": "The acquisition date, portal assignment, vertical reference and profile trace are missing. The mine figure is a longitudinal projection. Its lower grid line is not a certified maximum excavation depth. A different feature, an unshown heading, changed workings or an approximate arrow could change the result."
+  },
+  "vesuvius": {
+    "question": "Is the vertical scale in an independently published scientific example recoverable without using the comparison image?",
+    "source": "https://doi.org/10.3390/rs14153828",
+    "pdf": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-03828/article_deploy/remotesensing-14-03828.pdf#page=19",
+    "sha256": "7a89562293797f3525bf79ddaaa535e9f1f1afe025e0a37fc525cc59930a2bc3",
+    "locator": "Biondi (2022) p. 7 section 2.2, pp. 13-15 section 4.1 and pp. 18-20 section 4.3, especially Fig. 24b and d. Reference 27 cites Troiano et al.",
+    "access": "Open publication. Used the 30,038,287 byte journal PDF. Page 19 image 3252 by 2268 pixels.",
+    "reference": {
+      "url": "https://doi.org/10.4401/ag-3043",
+      "pdf": "https://www.annalsofgeophysics.eu/index.php/annals/article/download/3043/3086/3146#page=3",
+      "sha256": "c84c2e40c0122089818fce0b07e439444260393175f25170061c776b148f4f42",
+      "locator": "Troiano et al. (2008), Fig. 2 upper panel on p. 183, acquisition and inversion on p. 184. Fig. 1 for the profile locations.",
+      "access": "Open journal PDF. Page 3 image 1181 by 686 pixels.",
+      "method": "North-south dipole-dipole electrical resistivity tomography. Dipole length 500 m, separations 1000-4500 m in 500 m steps. The authors fit an electrical model and also report a separate controlled-source survey.",
+      "limit": "The electrical section is an inversion. Dipole spacing is not vertical resolution. The axes in that section are distance and elevation in metres."
+    },
+    "finding": "The resistivity pattern in the right-hand overlay strongly resembles the horizontally reversed north-south section in Troiano Fig. 2. The earlier paper labels that panel as electrical resistivity tomography. Biondi describes the comparison as magnetotelluric. The image match checks which reference is visible. A shared color pattern in a composite is expected.",
+    "axes": "Biondi Fig. 24a,c display height in metres. Panels b,d label both horizontal and vertical axes in pixels. The conversion here applies only to the vertical pixel labels in d. It is inferred from the added reference itself.",
+    "fit": {
+      "preparation": "Read the embedded PDF images with PyMuPDF and Pillow. Convert to RGB and use Pillow thumbnail with default bicubic interpolation, bounding boxes (870,620) and (1270,910), producing (870,505) and (1270,886) respectively. Use zero-based whole-image coordinates. Subtract blue from red as a signed value for each pixel.",
+      "domain": "In Biondi Fig. 24d use x in range(677,1210,3) and y in range(445,716,3). Evaluate the Troiano red minus blue field at (u,v) by bilinear interpolation with zero outside the image. Maximize Pearson correlation over offsets and scale using scipy.optimize.minimize, Nelder-Mead, maxiter 250, xatol 0.0005 and fatol 1e-8.",
+      "equation": "u = a + b*(x-925) and v = c + d*(y-599). Coefficient order is [a,c,b,d].",
+      "start": [
+        384,
+        108,
+        -0.52,
+        0.37
+      ],
+      "coefficients": [
+        384.437763,
+        100.458266,
+        -0.566576525,
+        0.363139053
+      ],
+      "correlation": 0.82255,
+      "other_starts_and_correlations": [
+        [
+          [
+            384,
+            108,
+            0.52,
+            0.37
+          ],
+          0.43789
+        ],
+        [
+          [
+            384,
+            348,
+            -0.52,
+            0.37
+          ],
+          0.42916
+        ],
+        [
+          [
+            384,
+            348,
+            0.52,
+            0.37
+          ],
+          0.47555
+        ]
+      ],
+      "half_fits": [
+        {
+          "fit_interval": "x < 925",
+          "coefficients": [
+            384.967261,
+            98.7026336,
+            -0.562864762,
+            0.360235214
+          ],
+          "other_half_correlation": 0.80625
+        },
+        {
+          "fit_interval": "x >= 925",
+          "coefficients": [
+            382.067037,
+            100.099204,
+            -0.554969425,
+            0.348468215
+          ],
+          "other_half_correlation": 0.77279
+        }
+      ],
+      "comparison": "For the same fitted reference pixels compare Figure 24b, the radar panel alone, at x-4 and y-410. Red minus blue correlation is 0.29155. Vary both offsets by -2, 0 and +2 pixels for 0.282-0.295. Different color palettes and spatial autocorrelation make this a graphic check only. It is not a significance test or a comparison of physical amplitudes."
+    },
+    "scale": {
+      "troiano_y_elevation_m": [
+        [
+          36.5,
+          1000
+        ],
+        [
+          185.5,
+          -2500
+        ]
+      ],
+      "biondi_y_height_pixels": [
+        [
+          474,
+          100
+        ],
+        [
+          701,
+          600
+        ]
+      ],
+      "rule": "Approximate metres per labeled height pixel = abs(d) * (701-474)/(600-100) * 3500/(185.5-36.5). This connects label centers in two published plots. The origin is not a surveyed datum.",
+      "result_m_per_labeled_pixel": 3.87267,
+      "separate_half_fit_results": [
+        3.8417,
+        3.71621
+      ],
+      "interpretation": "About 3.9 m per plotted height unit on the overlaid figure. The two separate fits show sensitivity and do not bound error. The scale comes from the comparison image. It does not predict a physical depth independently.",
+      "resolution": "Biondi reports about 36 m theoretical tomographic resolution. Using the displayed wavelength 4.86 m, distance 650000 m and aperture 42000 m gives 37.61 m from lambda*R/(2*A). A pixel step is distinct from resolution. The example supplies no calibration for a different radar scene."
+    }
+  },
+  "oil": {
+    "author_post": {
+      "url": "https://www.linkedin.com/posts/filippo-biondi-ph-d-52254b40_harmonicsar-activity-7145545766562955264-5QaZ",
+      "date_utc": "2023-12-26",
+      "access": "Public post text and 800 by 523 image inspected. The image shows the same four pump icons and Begin tube and End tube labels as the full website figure.",
+      "image_sha256": "662cfdead958d1896a1a2dd2436bcc67a1c781c3440ed9cffd550f318652e256"
+    },
+    "application_page": {
+      "url": "https://www.harmonicsar.com/Oil_and_gas.html",
+      "figure": "https://www.harmonicsar.com/HarmonicSAR/Petrolio_2_2.PNG",
+      "sha256": "b6f9e27d81e30ee26a8ae8354dcdf08c08a9a7ee23cf773be29e337b42808d17",
+      "size_px": [
+        1735,
+        1136
+      ],
+      "axis_words": {
+        "x": "Range (m)",
+        "y": "Depth (km)"
+      },
+      "depth_label_center_y_and_km": [
+        [
+          278.5,
+          0
+        ],
+        [
+          894,
+          -3
+        ]
+      ],
+      "yellow_arrow_tip_xy": [
+        [
+          318,
+          263.5
+        ],
+        [
+          340,
+          894
+        ]
+      ],
+      "method": "Centers of the 0 and -3 km numerals in the native PNG, and leftmost yellow arrow tips. A linear label interpolation gives 3000/(894-278.5) = 4.87 m per display row. The arrow separation implies about 3.07 km on this reading.",
+      "limit": "Arrow tips differ horizontally. This is an approximate 3 km illustration. The image contains no identified well name, trajectory or terminal survey. No diameter or resolving power follows from the graphic."
+    },
+    "bologna": {
+      "source": "https://www.youtube.com/watch?v=wH792ihvbhk&t=8496s",
+      "depth": "https://www.youtube.com/watch?v=wH792ihvbhk&t=8544s",
+      "section": "https://www.youtube.com/watch?v=wH792ihvbhk&t=8605s",
+      "english": "https://www.youtube.com/watch?v=rUl0G7N2iGk&t=8472s",
+      "access": "Public presentation captions and Italian frame reviewed. Captions are not a transcript certified by the speaker.",
+      "result": "The Italian speaker says the reference comparisons are withheld for other pilot work and describes a roughly 400-500 m hole. The conference image has a narrow central feature and differs from the four-pump graphic. No shared identifier justifies equating the two. A 24 cm diameter in English captions is not a measured depth or resolution."
+    },
+    "other_accounts": [
+      {
+        "url": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=1392s",
+        "locator": "23:12 onwards, October 2025 upload",
+        "result": "Biondi mentions Saudi Arabia in an account of small surface subsidence associated with extraction. No named well or link to the later Bologna image."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5mQuVpdAM60&t=3684s",
+        "locator": "1:01:24 onwards, event labeled 27 June 2025",
+        "result": "The example concerns surface displacement from persistent scatterer interferometry. It provides no bore trajectory or interval-depth calibration."
+      }
+    ],
+    "missing": "No matched drilling log, true vertical depth, depth datum, acquisition ID, station coordinates or direct subsurface resolution test in these records."
+  },
+  "disambiguation": {
+    "source": "https://www.youtube.com/watch?v=NvQXmtcwHA8&t=10400s",
+    "access": "Public captions around 10392-10416 seconds and preview images near 10400 and 10410 seconds.",
+    "finding": "The interview refers to a Carlin Tunnel. Its preview shows a different scene. Do not merge it with the author's Carlin gold mine presentation by name alone.",
+    "other_name_source": "https://rosap.ntl.bts.gov/view/dot/54520/dot_54520_DS1.pdf#page=12",
+    "reason": "Carlin also names I-80 road tunnels in Nevada. The interview scene is not assigned to a named mine portal or a road tunnel here."
+  },
+  "search_scope": {
+    "as_of_utc": "2026-12-14",
+    "languages": [
+      "English",
+      "Italian",
+      "Spanish",
+      "French",
+      "Russian"
+    ],
+    "specific_queries": [
+      "Filippo Biondi pozzo petrolifero tomografia 500 metri",
+      "Filippo Biondi oil well petroleum extraction HarmonicSAR borehole",
+      "Biondi pozo petrolero profundidad radar",
+      "Biondi puits pétrole profondeur tomographie",
+      "Бионди нефтяная скважина глубина",
+      "Carlin Goldstrike Nevada Biondi tunnel mine",
+      "Betze Post technical report portal levels Meikle Rodeo",
+      "Troiano shallow resistivity structure Vesuvius"
+    ],
+    "limits": "Targeted public search, selected public video captions and figures, scientific papers and mine technical reports. No claim of exhaustive coverage. No private survey, raw SAR scene or proprietary processing parameters were available in the checked examples."
+  }
+}

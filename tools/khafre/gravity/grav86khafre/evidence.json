@@ -1,0 +1,101 @@
+{
+  "title": "The 2000 Khafre microgravity campaign and its sensitivity to the deep claim",
+  "checked_on_utc": "2026-12-14",
+  "status": "Conditional numerical signal bounds. No site-data exclusion or confirmation of the claimed structures.",
+  "conclusion": "A documented SAFEGE microgravity survey took place inside Khafre in 2000. Its two reported anomalies concern a shallow access and a possible nearby chamber. Testing the specific prediction from the two modeled deep blocks would require broader spatial coverage and independently constrained mass and terrain fields. Published gravity and survey records inspected here cannot validate eight cylinders, a 648 m endpoint, or hollow 80 m blocks. The shallow open-shaft variant could be tested with sufficiently documented interior readings. A survey along the historic interior corridor has very little sensitivity to the modeled shaft endpoints under the fitted background assumptions.",
+  "new_primary_source": {
+    "authors": "Gilles Dormion and Jean-Yves Verd’hurt",
+    "title": "Étude architecturale de la pyramide de Chephren",
+    "published_document_date": "2004-05-08",
+    "field_missions": ["2000-09-22 to 2000-09-30", "2000-11-04 to 2000-11-09"],
+    "locators": "Date on PDF page 1. SAFEGE and Jean-Pierre Baron on PDF page 2. The same page credits both microgravity and ground radar with a point anomaly at the hypothesized access and reports a second mass deficit interpreted as a larger void.",
+    "public_source": "https://web.archive.org/web/20250415210443id_/http://www.egyptologues.net/pdf/pyramides/chephren.pdf",
+    "website_mirror": "https://web.archive.org/web/20241129231827id_/http://www.egyptologues.net/archeologie/pyramides/chephrent.htm",
+    "local_evidence_file": "chephren-archived.pdf",
+    "sha256": "de2d7d7d37da2b7ef81a6b37fed221d9449b5e089f7c44acbbbd70474e8541ac",
+    "available_here": "Two-page primary account. The PDF contains zero station locations, gravity values, amplitudes, uncertainty estimates, or correction and trend specifications. It describes two positive local interpretation results and provides no reduced residual from which to infer a deep null.",
+    "published_book": {
+      "title": "La chambre de Khephren, Actes Sud, 2018, ISBN 9782330109035",
+      "publisher_excerpt": "https://assets.edenlivres.fr/medias/fc/4e46270b7bfc479bd4938387e07469aa3721dd.pdf#page=11",
+      "locator": "Shawki Nakhla, foreword, printed p. 10, PDF page 11, describes the horizontal passage and upper chamber as the microgravity measurement areas.",
+      "secondary_annex_pointer": "https://www.academia.edu/48950476/The_Pyramid_of_Khafre_A_laymans_guide",
+      "secondary_annex_locator": "P. 74 and footnote 95 identify the survey appendix as pp. 174–185 and report interpretation of a passage below the masonry floor.",
+      "annex_access": "The publisher's 21-page open preview ends long before the appendix. Wayback supplied the 2004 author summary only. The ARCE catalogue lists a print copy. The BAnQ catalogue shows a licensed loan. No matching Internet Archive item was returned by queries for the print and PDF ISBNs. Searches by the two ISBNs, survey author and contractor did not locate an openly readable annex. No contact, loan, or purchase was attempted.",
+      "archive_catalogue": "https://library.arce.org/portal/Search/Results?lookfor=9782330109035&type=AllFields",
+      "licensed_ebook": "https://www.leslibraires.ca/livres/la-chambre-de-khephren-analyse-architecturale-gilles-dormion-9782330109035.html"
+    }
+  },
+  "historical_architecture_and_target": {
+    "geometry_sources": [
+      {
+        "source": "Legon (1989), The Design of the Pyramid of Khaefre, Göttinger Miszellen 110, pp. 27–34",
+        "links": ["https://rombergintegrali.org/pdf/legon/Khaefre.pdf#page=3", "https://rombergintegrali.org/pdf/legon/Khaefre.pdf#page=4", "https://rombergintegrali.org/pdf/legon/Khaefre.pdf#page=5"],
+        "readout": "Own lengths and inclinations in Tables I and II. Upper horizontal floor is 3.55 m below base. Its north end near K is 42.77 m south of the north base. The north wall H of the upper chamber is 100.74 m south of the north base. Room center I is 103.23 m south, so a level line can extend to about 105.72 m south. The difference 105.72−42.77 is 62.95 m. Shape in model spans 62.96 m north to south."
+      },
+      {
+        "source": "W. M. F. Petrie, The Pyramids and Temples of Gizeh, §73–75, printed pp. 103–106",
+        "links": ["https://www.ronaldbirdsall.com/gizeh/petrie/c9.html", "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/petrie_gizeh.pdf"],
+        "readout": "Petrie places the upper entrance axis 490.3 inches (12.45 m) east of the centerline. Azimuth differs by a small fraction of a degree from north. The model uses a constant 12.45 m east and adds sensitivity to position and receiver height."
+      }
+    ],
+    "claim_sources": ["https://ufologiacosmos.com/wp-content/uploads/2025/03/khafre-project2025.pdf#page=5", "https://ufologiacosmos.com/wp-content/uploads/2025/03/khafre-project2025.pdf#page=6", "https://opusmagnum.org/khafre-project-gallery/"],
+    "input_lineage": "Nominal plan picks, chamber assumptions, and alternative height references from ../gravity/design.json. Historical room and passage registration independent of SAR from ../khafre_ground33/survey_inputs.json and ../khafre_ground33/survey.json. Other geophysical coverage tracked in ../deep_ground/audit.json. The target release does not supply a surveyed shaft diameter, cavity void fraction, or chamber roof, depth datum, and plan coordinates. Hollow tubes of radius 10 m and wholly hollow 80 m cubes are illustrative high-contrast cases.",
+    "measurement_geometry_status": "No known SAFEGE station file was used. The nominal level axis is an optimistic synthetic line reaching along the entire upper horizontal corridor and through the upper chamber. The hypothetical 27 m subset and 3 to 65 readings are only sensitivities. The real occupied segment, spacing, gap sizes, station datum, trends, and errors are unknown."
+  },
+  "other_observation_paths_checked": [
+    {
+      "source": "NRIAG Greater Cairo repeat survey. Issawy et al. (2010), pp. 177–179, Fig. 4–6 and Table 1.",
+      "link": "https://www.sav.sk/journals/uploads/09211158Issawy-et-al_CGG-40-2.pdf#page=6",
+      "evidence": "Pyramid is a real regional network station on the map. It has no surveyed coordinates in the paper. Published changes at the Pyramid station are +41 and −50 microgal for 2000–2004 and 2004–2007, adjusted relative to Helwan. Loop precision 6.4–15.2 microgal. A fixed static source cancels in the difference of epochs, including its field at both Pyramid and Helwan. Raw adjusted absolute or stable spatial gravity at Pyramid is absent from the examined publication."
+    },
+    {
+      "source": "Dawod, 1998 dissertation, printed pp. 118, 130–136, and 2001 BGI Bulletin 88 Fig. 2",
+      "links": ["https://publication-cpas-egypt.com/wp-content/uploads/2024/09/015-A-National-Gravity-Standardiztion-Network-for-Egypt.pdf", "https://publication-cpas-egypt.com/wp-content/uploads/2024/09/040-The-Egyptian-National-Gravity-Standardization-Network.pdf#page=4"],
+      "evidence": "SRI1 is the 1997 Giza FG5 datum in the SRI building. Coordinates 30°00′10″ N, 31°10′50″ E and ~19 m MSL put it 5.636 km from Khafre. The dissertation gives this station 5 microgal absolute observation uncertainty and discusses possible vibrations. The dry tube and cube benchmark gives about −0.092 microgal here, as replayed in ../gravity/result.json. The map interpolates the 150 observations to a 5′ grid. The network's 0.136 km minimum separation applies nationally, with no evidence of such spacing at the monument."
+    },
+    {
+      "source": "NOAA NGDC (1999), Egypt compilation",
+      "links": ["https://www.ngdc.noaa.gov/mgg/gravity/1999/document/html/egypt.html", "https://www.ngdc.noaa.gov/mgg/gravity/1999/data/regional/egypt/egypt.xyz"],
+      "evidence": "Direct public tabulation refreshed. 71 rows plus header. The nearest is id 30 at 5.829 km, with observed 979294.06 mGal, −3.74 mGal simple Bouguer and +6.36 mGal free air. No terrain model or station error. Reporting step 0.01 mGal. The dry tube and cube benchmark gives ~−0.102 microgal there per ../gravity/result.json."
+    },
+    {
+      "source": "BGI public land gravity map",
+      "links": ["https://bgi.obs-mip.fr/data-products/gravity-databases/land-gravity-data-prod/", "https://api.sedoo.fr/sedoo-bgi-rest/data/v1_0/dataGeojsonByFilter?type=land&northBound=30.003078&southBound=29.949122&eastBound=31.161953&westBound=31.099647", "https://bgi.obs-mip.fr/data-products/terms-of-use/"],
+      "evidence": "Refreshed bounded endpoint returns two coordinate symbols only, survey ids 20000001 and 30130001, 0.80 km and 2.66 km from the model origin. The observed value, elevation, named monument and error are absent from the public API output. The roof-648 dry cube contribution at approximate map coordinates and assumed base-level instrument elevations is ~−9.0 and −0.52 microgal respectively. These are biased coverage samples of a broad field. Two numbers with unrestricted regional offset and slope could fit any target amplitude."
+    },
+    {
+      "source": "Al-Krargy and Dawod (2026) Acta Geophysica, Figs. 1–2 and study data availability",
+      "link": "https://link.springer.com/article/10.1007/s11600-025-01760-w",
+      "evidence": "9,724 integrated observations with records available by request from SRI. The stated 1 km on-line interval applies to Ganoub lines. The article supplies no evidence of comparable sampling around Khafre. Cross-system differences at common ENGSN and NGSBN points have SD 1.98 mGal, a datum comparison distinct from a local station error.",
+      "related_field_footprint": "Araffa et al. reported 2,250 map points and 1 mGal contours in northeastern Cairo. The conservative southwest map corner is about 26 km from Khafre. https://www.intechopen.com/chapters/57705"
+    },
+    {
+      "source": "Lakshmanan and Montlucon (1987), The Leading Edge pp. 10–17, and Lakshmanan and Erling (1987), AFTES no. 454 pp. 115–119",
+      "links": ["https://www.cpgf-horizon.fr/pdf/lakshmanan-1987.pdf#page=8", "https://www.cpgf-horizon.fr/pdf/aspects-techniques-et-physiques-de-l-operation-kheops-1986-.pdf#page=7"],
+      "evidence": "Real targeted measurements in and beside Khufu, commonly better than 5 microgal repeat precision reported in the French field account. This is scale context only. The 1987 proceedings p. 130 reference Khafre in an architectural aside about storage. The adjacent statement about a zero microgravity anomaly concerns the vicinity of Khufu’s King’s Chamber. The publications supply no SAFEGE station accuracy or coverage."
+    },
+    {
+      "source": "Giza Plateau Mapping Project and national levelling and geoid products",
+      "links": ["https://aeraweb.org/giza-meter-by-meter/", "https://www.academia.edu/36669448/Giza_Reports_Vol_1_Project_History_Survey_Ceramics_and_the_Main_Street_and_Gallery_III_4_Operations", "https://hgss.copernicus.org/articles/9/1/2018/#section3", "https://doi.org/10.1515/jag-2022-0017"],
+      "evidence": "The local mapping control contains elevation and closure data in Table 3.1, not gravity or astronomical plumb measurements. The paper on Egyptian GPS and levelling reports ~1.5 cm vertical accuracy for the GPS coordinates in its sample. It is a regional comparison, not a local error. At the Khafre center the two dry cubes give only 0.023 mm of equipotential height under the Bruns approximation. On an east–west line the maximum predicted tilt is 0.00268 arcsec. Smallwood reports virtual astronomical deflections calculated using terrain and gravity records too sparse for resolving his stations. Position measurements can sharpen terrain corrections but do not in themselves recover this gravity field."
+    }
+  ],
+  "computed_results": {
+    "file": "calculations.json",
+    "headline_benchmark": "Two 80 m air-filled cubes, roof at 648 m, host density 2300 kg/m³ and modeled profile length 63 m produce mean −33.09 microgal. The raw differential span is 0.584. A least-squares affine background leaves a 0.102 microgal span. A quadratic background leaves 0.00119 microgal. When 648 m is center or floor, rather than roof, affine spans are 0.130 and 0.166 microgal.",
+    "uniform_limit": "For any plan placement of two dry 80 m cubes with their roofs at 648 m or deeper, along a level 65 m line at most 4 m below base, the maximum deviation from the straight line through the model endpoints is 0.145 microgal and peak-to-peak residual relative to that chord is bounded by 0.290 microgal. The corresponding limits for roof at 568 m are 0.246 and 0.493 microgal. The original station elevations are unknown. A 1 m receiver-elevation change in the 648 m roof case can change the cube field by at most 0.118 microgal. A separate height error changes ordinary reduced gravity by roughly 3.086 microgal per cm before compensating Bouguer and terrain terms.",
+    "shallow_shaft_sensitivity": "Eight 20 m diameter open cylinders from 20 to 648 m give 77.71 microgal affine span on the nominal profile. A diametric 10 m variant gives 22.30, and 4 m gives 3.71. If the 20 m cylinders begin at 50 m, the same filter leaves 2.29. If they begin at 100 m it leaves 4.15. Altering the start depth changes the shape relative to the fitted trend, so the filtered response is nonmonotonic. Across the E and Z sensitivity sweeps the open 20 m top-20 m case spans 36.65 to 85.38 microgal after linear trend removal. Those receiver sweeps are alternatives, not station error bars.",
+    "deep_shaft_sensitivity": "The sole difference between 600 m and 648 m endpoints has 0.103 microgal raw range and 0.0165 microgal affine range for the 20 m air diameters. A column pattern constrained by such differences could not resolve 648 m through the historical survey. This sensitivity compares fixed geometry and fill with only endpoint depth changed.",
+    "size_fill_and_geology": "On the full nominal line, 60 m and 100 m dry cubes with the roof at 648 m give 0.0459 and 0.1880 microgal after an affine fit. For 80 m cubes, fresh water density 1000 kg/m³ gives 0.0579; bulk density 1800 gives 0.0223; bulk density 2200 gives 0.00445. All scale with signed density contrast. The claim does not constrain the lumen size or filling. A 0.10 m equivalent-water sheet produces 4.19 microgal in the infinite-slab approximation. A hypothetical 10×10×1 m shallow source with a density deficit of 500 kg/m³ at 5 m roof depth produces ~6.28 microgal overhead. These are scales, with no geological model fit. Local structural mapping documents karst and fracturing, and shallow piezometers demonstrate nonuniform groundwater in the nearby Sphinx and Valley Temple area. Neither documents the actual modeled layer or the occurrence of fluid under Khafre at 648 m.",
+    "geology_links": ["https://research.asu.edu.eg/bitstream/123456789/167959/2/GizaPyraamidsplateau.pdf#page=6", "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019.pdf#page=13"],
+    "constructive_nonuniqueness": "The entire external gravity field of the two modeled dry cubes is exactly reproduced above a synthetic 20 m thick layer lying 90–110 m below base. Its calculated center density perturbation is approximately −53.85 kg/m³, and approximately −6.94 kg/m³ 1 km east. This is an explicit inverse nonuniqueness example with no physical evidence for that layer. Even truncating it at 3 km radius alters g_z by less than 0.043 microgal at base-level stations within 1 km, using a conservative bound. Detecting a broad low therefore would constrain missing mass under geological assumptions and could not by itself identify depth, archaeology, or the count of objects.",
+    "survey_capability": "A new gravity line and well-tied control distances of order a kilometer on either side can preserve the broad bench signal. Existing ideal west-profile results in ../gravity/result.json predict a 25.84 microgal affine span and 9.70 quadratic span for 2 km length. Actual precision must be established from repeated observations and tied terrain, monument and geology corrections. For a deterministic matched profile contrast, a target span greater than twice the total per-point residual-envelope bound is necessary for rejection by that range criterion. Station error alone does not provide the residual-envelope bound."
+  },
+  "method": {
+    "direct_integration": "For mass element dm at horizontal distance r and vertical separation z > 0, g_down = G dm z/(r²+z²)^(3/2). Integrate each vertical column exactly to G Δρ dA [1/sqrt(r²+z_top²) − 1/sqrt(r²+z_bottom²)] and use Gauss-Legendre quadrature in the disk or square. Sign is negative for lost mass. Fitted backgrounds use ordinary least squares on the exact same samples. Full resolved gravity and profiles are separate from every observed value above.",
+    "horizontal_bound": "The magnitude of the horizontal radial derivative of z/(r²+z²)^(3/2) is bounded by (1.5/1.25^(5/2)) z^(-3), with equality at r=z/2. The absolute Hessian eigenvalues in the horizontal plane are bounded by 3/z^4. Radial and tangential factors follow by differentiating the kernel twice. Replacing every local z by the minimum roof-relative separation gives H=3 G M/z_min^4 for the total. For any line of length L with that H, the interpolation error relative to the endpoint chord is ≤H L²/8. The span is at most twice that error.",
+    "equivalent_layer": "Replace each mass element at source depth d by a sheet at depth s<d with surface density dm P_(d−s), where P_a(r)=a/[2π(r²+a²)^(3/2)]. P_a integrates to 1 and transforms to exp(−a |k|). The external gravitational-potential Fourier kernel from the sheet has exp(−(s+z)|k|); multiplying gives exp(−(d+z)|k|), exactly the original potential and all its derivatives above the sheet. Assigning each infinitesimal depth in 90–110 m an equal share of the original mass gives the 20 m layer. For a cut at radius R, the discarded mass per sheet element is at most |dm| a/sqrt(a²+(R−r_source)²) by radial integration and the triangle inequality. Multiply the sum by G z_max/(R−r_station)^3 to bound the largest omitted vertical acceleration within the stated inner radius.",
+    "equivalent_layer_reference": "R. Blakely, Potential Theory in Gravity and Magnetic Applications, section 12.1. https://www.eoas.ubc.ca/academics/courses/eosc450/ewExternalFiles/Blakely_PotentialFieldsText.pdf#page=343",
+    "validation": "Use python3 replay.py from any working directory. The script uses only the standard library. It checks the analytic on-axis finite-cylinder field, doubled quadrature order, and a separate radial integration of the single-point equivalent sheet. All array values can be traced to profile.csv."
+  }
+}

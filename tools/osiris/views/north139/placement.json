@@ -1,0 +1,442 @@
+{
+  "as_of_utc": "2026-12-14",
+  "sources": {
+    "excavation_plan": "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf#page=11",
+    "excavation_section": "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf#page=13",
+    "AERA_vector_map": "https://irp.cdn-website.com/ef20729f/files/uploaded/Aeragram12-2_Alignmments.pdf#page=3",
+    "survey_notebook": "https://www.academia.edu/36669448/Giza_Reports_Vol_1_Project_History_Survey_Ceramics_and_the_Main_Street_and_Gallery_III_4_Operations",
+    "Hassan_p19_Khufu": "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/hassan_giza_10.pdf#page=28",
+    "aerial_catalog": "https://gizapyramids.org/static/html/air.jsp",
+    "aerial_1936": "https://gizapyramids.org/static/html/khafre1936zoomify.jsp",
+    "aerial_1999": "https://gizapyramids.org/static/html/giza1999zoomify.jsp",
+    "esri": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{row}/{column}",
+    "north_looking_photo": "https://www.towers-online.co.uk/graphics/v6.jpg",
+    "original_photo_caption": "https://www.towers-online.co.uk/pages/shafted.htm",
+    "frozen_X50_line": "https://github.com/kravtsovd/giza-radar-check/blob/main/tools/osiris/design.json",
+    "comparison_model": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Osiris_Shaft_Interactive_3D.html"
+  },
+  "original_coordinate_convention": {
+    "P0_and_GCF6_lon_lat": [
+      [
+        31.13380073,
+        29.97589267
+      ],
+      [
+        31.13527728,
+        29.9755428
+      ]
+    ],
+    "GCF6_at_P": 147.685,
+    "positive_cross_track": "north"
+  },
+  "historical_optical_registration": {
+    "modern_origin_z_row_col": [
+      19,
+      216348,
+      307487
+    ],
+    "modern_control_xy": [
+      [
+        47.0,
+        242.0
+      ],
+      [
+        28.0,
+        452.0
+      ],
+      [
+        180.0,
+        460.0
+      ],
+      [
+        148.0,
+        347.5
+      ],
+      [
+        331.5,
+        406.0
+      ]
+    ],
+    "names": [
+      "north rectangular quarry",
+      "west cut south of the causeway",
+      "east cut south of the causeway",
+      "small square on the causeway to the west",
+      "small square on the causeway to the east"
+    ],
+    "images": {
+      "1936": {
+        "identifier": "khafre_causeway",
+        "zoom": 4,
+        "crop_origin_xy": [
+          100,
+          1570
+        ],
+        "px": [
+          [
+            406,
+            191
+          ],
+          [
+            130,
+            187
+          ],
+          [
+            148,
+            376
+          ],
+          [
+            286,
+            327
+          ],
+          [
+            240,
+            563
+          ]
+        ],
+        "modern_ESRI_xy1_to_crop_xy_affine": [
+          [
+            0.16574849912192433,
+            1.25293898951937
+          ],
+          [
+            -1.291928814508283,
+            0.08954826284263281
+          ],
+          [
+            710.5223882139006,
+            110.58060016514057
+          ]
+        ],
+        "residual_per_control_m": [
+          0.07357894689385638,
+          0.3059918940909,
+          0.47863644040385644,
+          0.033814925299788495,
+          0.24408523568549695
+        ],
+        "leave_one_out_m": [
+          0.46175590601640926,
+          1.2230571225515197,
+          0.7803968014393903,
+          0.04446005926847574,
+          1.127024781729403
+        ]
+      },
+      "1999": {
+        "identifier": "giza1999",
+        "zoom": 5,
+        "crop_origin_xy": [
+          1700,
+          2850
+        ],
+        "px": [
+          [
+            747,
+            169
+          ],
+          [
+            578,
+            147
+          ],
+          [
+            575,
+            264
+          ],
+          [
+            666,
+            243
+          ],
+          [
+            622,
+            389
+          ]
+        ],
+        "modern_ESRI_xy1_to_crop_xy_affine": [
+          [
+            0.023666177849302767,
+            0.7915376825758863
+          ],
+          [
+            -0.8044785126596182,
+            -0.037786626453124264
+          ],
+          [
+            941.0319910535836,
+            140.5387124214697
+          ]
+        ],
+        "residual_per_control_m": [
+          0.2052628340251967,
+          0.4514424940033984,
+          0.5320131244152744,
+          0.6247092648433302,
+          0.47269426503437756
+        ],
+        "leave_one_out_m": [
+          1.2570076656400064,
+          1.7629365666573826,
+          0.87366858440738,
+          0.8225693019493607,
+          2.2272892741971435
+        ]
+      }
+    }
+  },
+  "strip_manual_feature_ranges": {
+    "1936_and_1999_narrow_dark_linear_edge": [
+      -6.2,
+      -5.1
+    ],
+    "1936_and_1999_north_dark_scar_rise": [
+      -1.1,
+      0.7
+    ],
+    "1936_and_1999_rectangular_feature_approx_centroid": [
+      145.4,
+      -17.7
+    ],
+    "approx_north_scar_extent_P": [
+      136,
+      155
+    ]
+  },
+  "archaeological_masonry_edge_tie": {
+    "fig1_picks_px": {
+      "bar_2m": [
+        [
+          519,
+          549
+        ],
+        [
+          734,
+          550
+        ]
+      ],
+      "axis_up_passage": [
+        [
+          360,
+          609
+        ],
+        [
+          830,
+          607
+        ]
+      ],
+      "north_arrow": [
+        [
+          587,
+          488
+        ],
+        [
+          684,
+          472
+        ]
+      ],
+      "b_line": [
+        [
+          946,
+          613
+        ],
+        [
+          946.5,
+          766
+        ]
+      ],
+      "a_line": [
+        [
+          835,
+          608
+        ],
+        [
+          835,
+          764
+        ]
+      ],
+      "shaft_rim": [
+        [
+          1084,
+          433
+        ],
+        [
+          1286,
+          422
+        ],
+        [
+          1306.5,
+          648
+        ],
+        [
+          1108.5,
+          670
+        ]
+      ]
+    },
+    "fig2_picks_px": {
+      "bar_10m": [
+        [
+          498,
+          1261
+        ],
+        [
+          764,
+          1261
+        ]
+      ],
+      "south_construction_edge_x": 338.5,
+      "vertical_shaft_opening_left_right_x": [
+        375.6,
+        425.7
+      ],
+      "outer_roof_edge_x": 312.5
+    },
+    "shaft_center_on_fig1_px": [
+      1196.25,
+      543.25
+    ],
+    "fig1_b_to_A_parallel_m": 2.3313242839683346,
+    "fig1_a_to_b_parallel_m": 1.0347246151325977,
+    "fig2_edge_to_shaft_m": 2.336466165413533,
+    "minimum_north_passage_trace_beyond_shaft_center_m": 1.7371905118321618,
+    "fig1_bearing_deg": 9.122699600908037,
+    "x50_cross_track_north_shift_m": 2.318110798872392,
+    "candidate_route_edges_cross_m": {
+      "AERA_southern_polygon": -12.32746,
+      "narrow_archival_line": -5.7,
+      "outer_modern_break_south_of_road": -20.0
+    },
+    "candidate_shaft_if_edges_are_b_m": {
+      "AERA_southern_polygon": -10.009349201127609,
+      "narrow_archival_line": -3.381889201127608,
+      "outer_modern_break_south_of_road": -17.681889201127607
+    },
+    "edge_b_required_if_shaft_at_minus2_minus11": [
+      -4.318110798872392,
+      -13.318110798872393
+    ],
+    "candidate_AERA_tied_shaft_lon_lat_at_P143": [
+      31.135203200598806,
+      29.975466773682847
+    ]
+  },
+  "north_view_sensitivity_only": {
+    "picks_in_original_640_480_photo": {
+      "horizontal_parallel_bars": [
+        [
+          [
+            33,
+            143
+          ],
+          [
+            440,
+            71
+          ]
+        ],
+        [
+          [
+            115,
+            300
+          ],
+          [
+            455,
+            284
+          ]
+        ],
+        [
+          [
+            117,
+            415
+          ],
+          [
+            465,
+            422
+          ]
+        ]
+      ],
+      "vertical_parallel_bars": [
+        [
+          [
+            448,
+            76
+          ],
+          [
+            474,
+            479
+          ]
+        ],
+        [
+          [
+            288,
+            124
+          ],
+          [
+            277,
+            410
+          ]
+        ],
+        [
+          [
+            369,
+            97
+          ],
+          [
+            357,
+            413
+          ]
+        ],
+        [
+          [
+            230,
+            0
+          ],
+          [
+            200,
+            275
+          ]
+        ]
+      ],
+      "cage_front_panel": [
+        [
+          117,
+          415
+        ],
+        [
+          465,
+          422
+        ]
+      ],
+      "clear_north_daylight_width": [
+        [
+          529,
+          399
+        ],
+        [
+          588,
+          399
+        ]
+      ]
+    },
+    "focal_length_px_fit": 534.5245295434994,
+    "leave_one_bar_out_focal_length_px_extrema": [
+      486.70143780918534,
+      607.8467691514603
+    ],
+    "depth_per_meter_physical_width": {
+      "gate_panel": 1.3881995083505334,
+      "north_aperture": 11.077833325804411
+    },
+    "conditional_given_2_2m_panel_and_1_25m_center_setback": {
+      "0.65": 2.8965527434016938,
+      "0.85": 5.112119408562576,
+      "1.0": 6.773794407433238,
+      "1.2": 8.98936107259412,
+      "1.4": 11.204927737755002,
+      "1.5": 12.312711070335443
+    },
+    "required_aperture_given_north_exit_offset_0_9_m": {
+      "-2": 0.6503111850934132,
+      "-11": 1.462744423192026
+    },
+    "limits": "Door opening width and position, cage width, and cage-to-shaft setback are unmeasured. Same crosswise plane orientation and centred principal point are assumptions."
+  }
+}

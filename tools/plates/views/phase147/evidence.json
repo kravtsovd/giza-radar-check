@@ -1,0 +1,687 @@
+{
+  "as_of_utc": "2026-12-14",
+  "question": "Does a published steering equation, a demonstration or executable code identify mechanical travel time from a vertical output index and the duration of a single observation?",
+  "verdict": "An acquisition clock is explicit. The 2020 electromagnetic model and the two 2022 preprints share distinctive TeX equation labels. A geometry-based Fourier fit can recover the printed resolution under extra assumptions. A delay transform requires a referenced complex frequency response. The checked material supplies no unique assignment of an observed Giza echo time to a displayed vertical pixel.",
+  "evidence_classes": {
+    "primary": "An author paper, archive, application, presentation or public web page.",
+    "interpretation": "An algebraic completion or a consistency check from listed inputs. No Giza observations are inferred.",
+    "independent": "A separate implementation or statement. It cannot identify the authors' undisclosed choices."
+  },
+  "sources": {
+    "M19": {
+      "kind": "primary",
+      "title": "Micro-motion estimation of maritime targets",
+      "url": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-11-01637/article_deploy/remotesensing-11-01637.pdf#page=7",
+      "doi": "10.3390/rs11141637",
+      "sha256": "ada92a0baa8305ac46926e9a4002859de4c52979ed80e716fd5db44c88e12629",
+      "locators": [
+        "pp. 7-8, Sections 2.2-2.3, Fig. 4 on p. 9",
+        "p. 8 Table 1, p. 9 Table 3"
+      ],
+      "finding": "For an earlier non-overlapping temporal splitter the authors use 200 subapertures in 12 seconds, hence 0.06 s between neighboring observations. The complex shift trace is interpolated and Fourier transformed. They also quote a roughly 33 Hz ceiling, incompatible with the stated interval under their own half-sampling-frequency rule. Table 1 and Table 3 report different dates. Table 3 start and stop span 7.568237304 s.",
+      "scope": "Observation spacing for ships. No depth delay."
+    },
+    "R20": {
+      "kind": "primary",
+      "title": "Measurements of surface river Doppler velocities",
+      "url": "https://pure.strath.ac.uk/ws/portalfiles/portal/100055392/Biondi_etal_IEEE_JSTAEORS_2020_Measurements_of_surface_river_doppler_velocities.pdf#page=2",
+      "sha256": "f1784880661b6e36e34aad1323c258a6464dfda6591f82cb140667c009e4d377",
+      "locators": [
+        "PDF p. 2 Eq. 1",
+        "PDF p. 4 Eqs. 6-8"
+      ],
+      "finding": "The along-track phase expression is 4*pi*u*B/(lambda_RF*V). The factor B/V has time units. The unknown is line-of-sight speed u. The proposed synthetic baseline in Eq. 6 is 2V/Delta_f_D. This paper concerns moving water and radar wavelength."
+    },
+    "O20": {
+      "kind": "primary",
+      "title": "Geostationary real-time 3D polarimetric RADAR imaging by orbital angular momentum interferometry and multi-chromatic analysis",
+      "url": "https://arxiv.org/pdf/2012.03899v1#page=11",
+      "landing": "https://arxiv.org/abs/2012.03899v1",
+      "pdf_fetched_from": "https://arxiv.org/pdf/2012.03899",
+      "sha256": "0a97243010ca319cdf1b245f91c2bfb73ec8d0d15f02db248ebcf7d5f80c486a",
+      "locators": [
+        "pp. 7-8, Eqs. 14-16, carrier time and sample duration",
+        "p. 10 Fig. 5, distinct transmitter frequency epochs",
+        "p. 11 Eqs. 28-34, Eq. 30 inspected visually",
+        "pp. 13-15, 500 MHz example, Table III and Fig. 12"
+      ],
+      "finding": "A simulated stepped-frequency electromagnetic system. Eqs. 28-29 contain exp(+i*2*pi*f_i*t). Eq. 30 includes the extra z factor and visibly repeats f_1 even at the far end. Eqs. 31-32 give a forward model and a dagger inverse. Eq. 33 gives lambda*R/(2A) for standard multiple spatial baselines. Eq. 34 gives c/(2*B_chirp) for the new frequency sweep. The authors' 500 MHz example gives about 30 cm. In Eq. 30 a seconds-per-bin interpretation could work only with a dimensionless bin index and a declared scale. Neither a seismic channel nor a Giza configuration is used.",
+      "tex": {
+        "url": "https://arxiv.org/src/2012.03899v1",
+        "bytes": 11083341,
+        "sha256": "21822b2308a99959d2e854f7a85d2d011ef7a6cebf017058cc480ff4661bf7ec",
+        "member": "manuscriptv13.tex",
+        "members_including_directories": 31,
+        "eq_labels_in_file_order": [
+          "Eq_31",
+          "Eq_35",
+          "Eq_34"
+        ],
+        "label_lines": [
+          486,
+          495,
+          499
+        ],
+        "phase_rows": [
+          488,
+          489,
+          491
+        ],
+        "printed_equations": [
+          30,
+          31,
+          32
+        ],
+        "additional_line": 295,
+        "phase_factor": "f_1 t z_j",
+        "inversion_script_found": false
+      }
+    },
+    "V1": {
+      "kind": "primary",
+      "title": "Scanning inside volcanoes, preprint",
+      "url": "https://arxiv.org/pdf/2206.09200v1#page=6",
+      "locators": [
+        "pp. 6-7, steering matrix, forward model, solution and resolution",
+        "p. 18, dedicated software"
+      ],
+      "finding": "The frequency factor in the 2020 template is replaced with indexed vertical wavenumbers. The unindexed t remains. The displacement vector is described as time samples and multi-frequency data.",
+      "tex": {
+        "url": "https://arxiv.org/src/2206.09200v1",
+        "bytes": 17733311,
+        "sha256": "c7bbac81ff8dc591a4b11e5e7a8ca1eb7ca6f63f92b8e1661953b6143175ef1a",
+        "member": "templateArxiv.tex",
+        "members_including_directories": 32,
+        "eq_labels_in_file_order": [
+          "Eq_31",
+          "Eq_35",
+          "Eq_34"
+        ],
+        "label_lines": [
+          213,
+          222,
+          227
+        ],
+        "phase_rows": [
+          215,
+          216,
+          218
+        ],
+        "phase_factor": "k_z,i t z_j",
+        "inversion_script_found": false
+      },
+      "archived_pdf_sha256": "037cd49b5e62a403b84b26651177463f6ad83837d2cdc70cbeb8009298e66cae",
+      "pdf_bytes": 17907843,
+      "pages": 25,
+      "embedded_file_count": 0
+    },
+    "V22": {
+      "kind": "primary",
+      "title": "Scanning inside volcanoes, journal article",
+      "url": "https://strathprints.strath.ac.uk/81781/1/Biondi_RS_2022_Scanning_inside_volcanoes_with_synthetic_aperture_radar_echography.pdf#page=7",
+      "doi": "10.3390/rs14153828",
+      "locators": [
+        "p. 3 acquisition clock",
+        "pp. 6-8, Eqs. 8-12 and Fig. 4",
+        "p. 9 Table 1",
+        "pp. 16-19 Figs. 20-23",
+        "p. 22 discussion and data availability",
+        "pp. 23-24 Appendix A"
+      ],
+      "finding": "The journal's Eq. 10 retains t. The chosen vibration frequency is 200 Hz versus a different radar bandwidth. The diagram takes complex shifts to a DFT, then geocodes the result. Nominal 14 s and 7 km/s imply 49 km for a half segment under a constant-speed full-dwell reading, versus 42 km used. Ground spectra are separate from the registration of depth pixels. The author mentions purpose-built software and directs data requests to providers.",
+      "archived_pdf_sha256": "355d438881ed7cebc1ac540e878d23c3e1f7d56be78d74e1c4b5bd4b99af1a26",
+      "pdf_bytes": 30002356,
+      "pages": 26,
+      "embedded_file_count": 0
+    },
+    "F22": {
+      "kind": "primary",
+      "title": "Towards 3D synthetic aperture radar echography",
+      "url": "https://strathprints.strath.ac.uk/82820/1/Fiscante_etal_IGARSS_2022_Towards_3D_synthetic_aperture_radar_echography.pdf#page=2",
+      "doi": "10.1109/IGARSS46834.2022.9883213",
+      "locators": [
+        "accepted manuscript p. 2, Sections 2.1 and 3, Eqs. 2-5",
+        "p. 3 Figs. 2-5"
+      ],
+      "finding": "The earlier alternative uses Doppler frequencies and exp(2*pi*z*f) without an imaginary unit or an explicit conversion to seconds. It gives resolution v/(2B_D). Reports a 1 kHz sweep, about 1000 half-band looks, 24 kHz full bandwidth, about 2 kHz of stepped shift and a 100 Hz map. The spectral panels show Hz, while the tomogram axes are in pixels. No traced floor bin and reference travel time are given.",
+      "archived_pdf_sha256": "ccd79fc8bfc7e97735597c9d21e8baada7daa92b399c232fd076c08eb0ead740",
+      "pdf_bytes": 2445548,
+      "pages": 4,
+      "embedded_file_count": 0
+    },
+    "K1": {
+      "kind": "primary",
+      "title": "Great Pyramid of Giza, preprint",
+      "url": "https://arxiv.org/pdf/2208.00811v1#page=11",
+      "locators": [
+        "p. 5 Table 1",
+        "p. 6 acquisition clock",
+        "pp. 10-11 standing-wave discussion and Eqs. 19-24"
+      ],
+      "finding": "The equations use the same TeX pattern as V1. The preprint already contains the approximate longitudinal harmonic doubling argument but uses 12,500 Hz directly with 42 km. Its Table 1 says 5 s and Stripmap. The journal table instead lists Spotlight and 15 s.",
+      "tex": {
+        "url": "https://arxiv.org/src/2208.00811v1",
+        "bytes": 45003454,
+        "sha256": "6182789a5a6e5c4b1da1c1ec45dbec315056c8c633863cf4d10e57bed140c492",
+        "member": "templateArxiv.tex",
+        "members_including_directories": 70,
+        "eq_labels_in_file_order": [
+          "Eq_31",
+          "Eq_35",
+          "Eq_34"
+        ],
+        "label_lines": [
+          453,
+          462,
+          466
+        ],
+        "phase_rows": [
+          455,
+          456,
+          458
+        ],
+        "printed_equations": [
+          22,
+          23,
+          24
+        ],
+        "additional_lines": [
+          "221-228",
+          "437-452",
+          "461",
+          "470-472"
+        ],
+        "phase_factor": "k_z,i t z_j",
+        "inversion_script_found": false
+      },
+      "archived_pdf_sha256": "906b9c64e2537a24d8e473a9dbce00c2a866a8e4dd98d6e6042cd0575c53d35c",
+      "pdf_bytes": 43122176,
+      "pages": 37,
+      "embedded_file_count": 0
+    },
+    "K22": {
+      "kind": "primary",
+      "title": "Great Pyramid of Giza, original journal PDF, 46 pages",
+      "url": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf?version=1666593872#page=15",
+      "doi": "10.3390/rs14205231",
+      "retrieval": "Original PDF re-read. Public URL returned HTTP 200 with 74930398 bytes declared. SHA-256 comes from the archived PDF.",
+      "locators": [
+        "p. 6 Table 1",
+        "pp. 8-9 Figs. 4-6, t and T, Eq. 1",
+        "pp. 10-11 Fig. 7 and Eqs. 4-5",
+        "pp. 13-14 Fig. 9 and standing waves",
+        "pp. 15-16 Eqs. 19-24, K_z and resolution",
+        "p. 44 data availability"
+      ],
+      "finding": "t is acquisition time, T observation duration. Eq. 1 separately uses 2R/c for electromagnetic range. Figs. 4-5 plot time from 0 to 12 s despite Table 1 listing 15 s. The paper indexes the baseline and elevation in Eq. 22, not t. Page 14 mentions the longitudinal response near twice the transverse frequency. Page 16 states 24 kHz synthesized, 12,500 Hz chosen and about 42 km aperture, yet substitutes 25,000 Hz and 84 km. Table 1 instead says 22 kHz Doppler. No acoustic timing calibration accompanies these choices.",
+      "status": "Retracted",
+      "notice": "https://www.mdpi.com/2072-4292/18/16/2679",
+      "notice_date": "2026-08-10",
+      "archived_pdf_sha256": "29d7be57ed9522e916ca347724f1f427e74a63a8eb349d8016dd384e7977c79d",
+      "pdf_bytes": 74930398,
+      "pages": 46,
+      "embedded_file_count": 0
+    },
+    "K2": {
+      "kind": "primary",
+      "title": "Great Pyramid of Giza, 44-page journal rendering",
+      "url": "https://pub.mdpi-res.com/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231-v2.pdf#page=15",
+      "locators": [
+        "p. 9 clock definition",
+        "p. 15 Eqs. 19-24 and numerical substitution"
+      ],
+      "finding": "Same ambiguity. The numerical paragraph fits on p. 15 in this rendering.",
+      "archived_pdf_sha256": "e987c54facf2f04826b9dfe6b24813a990416399d025c07f29b567a4f98e21c0",
+      "pdf_bytes": 74930910,
+      "pages": 44,
+      "embedded_file_count": 0
+    },
+    "P24": {
+      "kind": "primary",
+      "title": "International application WO2024008365A1",
+      "url": "https://patentimages.storage.googleapis.com/54/5e/77/ca7edecc04c7d2/WO2024008365A1.pdf#page=16",
+      "family": "https://patents.google.com/patent/WO2024008365A1/en",
+      "locators": [
+        "PDF p. 8 baseline is spatial",
+        "PDF p. 9, Eq. 1 and longitudinal response",
+        "PDF pp. 15-16, printed pp. 13-14, Eqs. 19-24",
+        "PDF pp. 17-18, printed pp. 15-16, paragraph 0007 and blocks 7-11"
+      ],
+      "finding": "The scan retains both 2*pi and unindexed t with the 4*pi definition. It uses 6600 m/s, 22000 Hz and 75000 m in the resolution example. It describes complex shift generation, a DFT in block 9 and geocoding in block 11. No second-to-pixel example accompanies those blocks.",
+      "boundary": "The family page lists Maltese priority MTP4451B. The national register returned HTTP 403 here. No inference is made about uninspected national documents.",
+      "national": "https://ips.gov.mt/NR/patent/PT4451",
+      "archived_pdf_sha256": "5ca0edc606e5c6bb5e7fc1bbf46bc21e91977584d501a0158160165e368f9a07",
+      "pdf_bytes": 873894,
+      "pages": 30,
+      "embedded_file_count": 0
+    },
+    "L22": {
+      "kind": "primary",
+      "title": "Khnum-Khufu, Livorno presentation",
+      "url": "https://corradomalangaexperience.com/wp-content/uploads/KHUFU-LIVORNO-2022-low.pdf#page=10",
+      "locators": [
+        "slides 8-13, especially 10 and 13"
+      ],
+      "finding": "The presenters allocate half an orbital span to image formation and describe N phase measurements on the other half. They mention a roughly 12 km arc in this explanation, not the 12 seconds seen on two journal charts. Slide 13 discusses choosing a suitable frequency. No vertical bin index equation is given on these slides.",
+      "archived_pdf_sha256": "f2087d3e95c8d44caa3e54363e74958126dcdfe7fdc40b8fee8a493756981be4",
+      "pdf_bytes": 5673135,
+      "pages": 97,
+      "embedded_file_count": 0
+    }
+  },
+  "media_method": "Targeted review of time-coded public caption segments, including Italian and English tracks, plus the publisher transcript where specified. Caption times are approximate. Spoleto graphics checked at storyboard resolution. Speaker words are paraphrased. No separate audit of the original audio for this note.",
+  "media": [
+    {
+      "id": "M432",
+      "url": "https://www.youtube.com/watch?v=_Cz1I1nm5cY&t=560s",
+      "seconds": [
+        560,
+        609
+      ],
+      "who": "Malanga, 2022",
+      "finding": "Reports trying several frequencies, including 4.32 Hz at about 600 s. No link to the f used for wavelength on p. 16."
+    },
+    {
+      "id": "MFT",
+      "url": "https://www.youtube.com/watch?v=eFLbiH5paJY&t=836s",
+      "seconds": [
+        836,
+        936
+      ],
+      "who": "Malanga, May 2025",
+      "finding": "Mentions an inverse Fourier transform, omega*t and a sound speed. No launch marker or sampling rule."
+    },
+    {
+      "id": "CSB",
+      "url": "https://www.youtube.com/watch?v=KgB7j9YVF74&t=1328s",
+      "seconds": [
+        1328,
+        1386
+      ],
+      "who": "Biondi, Cosmic Summit 2025",
+      "finding": "Ties the acoustic band of roughly 10-11 kHz to use of half a 22-25 kHz Spotlight Doppler band. Transcript part two 04:45-05:42.",
+      "vtt": "https://transcription.spreaker.com/starship/3906d9c3-f421-481d-b298-143217e2471b/3906d9c3-f421-481d-b298-143217e2471b.vtt",
+      "vtt_sha256": "b352d5eae78c34a503d72f6b6cd15d1962302cd535f8f9ca0877ba06118265f4"
+    },
+    {
+      "id": "CST",
+      "url": "https://www.youtube.com/watch?v=KgB7j9YVF74&t=1438s",
+      "seconds": [
+        1438,
+        1523
+      ],
+      "who": "Biondi, Cosmic Summit 2025",
+      "finding": "Quotes 7 km/s for the satellite, 10-15 s acquisition and around 5-7 s listening. The observation duration is linked to a depth limit. No mechanical propagation clock is shown. Transcript part two 06:35-08:00.",
+      "vtt": "https://transcription.spreaker.com/starship/3906d9c3-f421-481d-b298-143217e2471b/3906d9c3-f421-481d-b298-143217e2471b.vtt",
+      "vtt_sha256": "b352d5eae78c34a503d72f6b6cd15d1962302cd535f8f9ca0877ba06118265f4"
+    },
+    {
+      "id": "SB",
+      "url": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=5398s",
+      "seconds": [
+        5398,
+        5470
+      ],
+      "who": "Biondi, Spoleto 2025",
+      "finding": "Suggests radar-generated phonons and a return to the surface."
+    },
+    {
+      "id": "SR",
+      "url": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=5585s",
+      "seconds": [
+        5585,
+        5664
+      ],
+      "who": "Biondi, Spoleto 2025",
+      "finding": "Compares the radar bursts with a source in reflection seismology. A reflected path is a plausible reading. The reference channel and measured echo time remain unspecified."
+    },
+    {
+      "id": "SM",
+      "url": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=8462s",
+      "seconds": [
+        8462,
+        8540
+      ],
+      "who": "Malanga, Spoleto 2025",
+      "finding": "Frequency times time should be dimensionless at 8462-8476 s. Distance divided by speed at 8482-8487 s. Granite at 4000 m/s at 8493-8499 s. Select the contribution from a point at 30 m at 8526-8539 s. This is a requested distance, not a recovered bin."
+    },
+    {
+      "id": "SN",
+      "url": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=8540s",
+      "seconds": [
+        8540,
+        8670
+      ],
+      "who": "Malanga, Spoleto 2025",
+      "finding": "The 88 versus 8 example concerns numbers of harmonic components approximating a drawing. No time or depth calibration of the recording is provided."
+    },
+    {
+      "id": "SS",
+      "url": "https://www.youtube.com/watch?v=UrC0mrWFVo4&t=9603s",
+      "seconds": [
+        9603,
+        9649
+      ],
+      "who": "Malanga, Spoleto 2025",
+      "finding": "The speaker treats 4000 m/s as a material assumption for this part of the discussion and contrasts water."
+    },
+    {
+      "id": "SA",
+      "url": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=710s",
+      "seconds": [
+        710,
+        803
+      ],
+      "who": "Biondi, Spoleto 2025, shorter upload",
+      "finding": "Describes a 0-20 kHz band from azimuth Doppler. This is another cut of the event."
+    },
+    {
+      "id": "BQ",
+      "url": "https://www.youtube.com/watch?v=fszqQaODIcs&t=6948s",
+      "seconds": [
+        6948,
+        7143
+      ],
+      "who": "Biondi, Matt Beall interview, March 2026",
+      "finding": "Asked how 10 m and 500 m are distinguished, he describes a surface time series, a Fourier spectrum and a roughly ten-second record from sliding windows. No phase, bin or known-delay example is given in the answer."
+    },
+    {
+      "id": "DC",
+      "url": "https://www.youtube.com/watch?v=UlNtCrDEAFs&t=4368s",
+      "seconds": [
+        4368,
+        4415
+      ],
+      "who": "Biondi, Italian interview",
+      "finding": "Describes a time history of the Doppler centroid as input to the inversion. A history of frequency estimates has a time axis. The statement alone gives no complex transfer function sampled across acoustic frequencies."
+    },
+    {
+      "id": "GUI",
+      "url": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=863s",
+      "seconds": [
+        863,
+        974
+      ],
+      "who": "Biondi, 11 November 2026",
+      "finding": "Discusses desktop software and exporting vertical sections. Does not release the algorithm in this passage."
+    },
+    {
+      "id": "SC",
+      "url": "https://www.youtube.com/watch?v=SjJTRVgr9Mw&t=4894s",
+      "seconds": [
+        4894,
+        4955
+      ],
+      "who": "Seyfzadeh with Biondi, 11 November 2026",
+      "finding": "Seyfzadeh says he used a different wavelength from 0.24 m and calibrated on a known site. Separate implementation."
+    }
+  ],
+  "other_public_checks": [
+    {
+      "id": "SQ",
+      "kind": "independent",
+      "url": "https://www.accadradinuovo.com/Lab/giza_sar/sette_filtri/package_en.zip",
+      "member": "seven_gates_package/seyfzadeh_sui_filtri.txt",
+      "sha256": "857b7f52a621dae6a931a3440e085808a50a5d2e91ffaae6febfd58327ecf202",
+      "lines": [
+        "24-32",
+        "154"
+      ],
+      "finding": "Reply 6 explicitly adds an elapsed-time divisor. Follow-up 2 distinguishes cumulative time and incremental perpendicular baselines. Reply 7 discusses 0.0807481657 m calibration and 3124 m/s. Parenthesization and the numerator time need specification. This is Seyfzadeh's reading."
+    },
+    {
+      "id": "H",
+      "kind": "primary",
+      "url": "https://www.harmonicsar.com/Scientific_Papers.html",
+      "also": [
+        "https://www.harmonicsar.com/",
+        "https://www.harmonicsar.com/Applications.html",
+        "https://www.harmonicsar.com/Infrastructure_Monitoring.html",
+        "https://www.harmonicsar.com/San_Gottardo.html"
+      ],
+      "finding": "The papers page points to 2019 and 2020 articles and the Giza preprint. The home page lists the PCT application number and links a short recording. No source release or worked depth test located on these pages."
+    },
+    {
+      "id": "W",
+      "kind": "primary",
+      "url": "https://www.harmonicsar.com/HarmonicSAR/Sound_1.wav",
+      "finding": "Byte request 0-255 returned HTTP 206 with total size 60044 bytes. The RIFF header identifies 1189 samples/s, mono 16-bit PCM. The recording is labeled Khefren. Its playback sample rate does not identify a mechanical frequency grid or vertical depth datum."
+    },
+    {
+      "id": "R",
+      "kind": "independent",
+      "url": "https://github.com/teoAmico/ResonarSat/blob/3af02ffb6798c7602575f576fdb7d2d4f0c75e92/docs/IMPLEMENTATION-VERIFICATION.md#L287-L355",
+      "code": "https://github.com/teoAmico/ResonarSat/blob/3af02ffb6798c7602575f576fdb7d2d4f0c75e92/src/core/tomo.c#L312-L355",
+      "source_sha256": "495d4dcf2d05b393e897d16f76226397882e250b2a685c3c61107ee39ce0c73b",
+      "lines": [
+        "30-39",
+        "312-355",
+        "467-488"
+      ],
+      "finding": "The default uses an angular wavenumber times depth. Optional scalar t scales it by 2*pi*t. A separate standing-wave model sums possible harmonic orders. The review document is hosted by ResonarSat. The public giza-radar-check tree at 262c2b419605d3ec7849e32fb3b4437e76465fd1 has no file by that name."
+    },
+    {
+      "id": "SIM",
+      "kind": "independent",
+      "url": "https://github.com/simossss/sar-tomography-reproduction/blob/c34bd03c07422ea4130ee51504ba576628d2dbfa/scripts/run_tomo.py#L128-L131",
+      "source_sha256": "ebeadbeb680b58cda16f8b2fc08766eed7e5dec59af5e348538cc4ee24880d8d",
+      "finding": "Forms exp(+i*Kz*z) without the unindexed factor."
+    },
+    {
+      "id": "JL",
+      "kind": "independent",
+      "url": "https://github.com/not-JASH/sar-doppler-tomography/blob/8fa3f5fdbafdad76b6978fd45e97bcbce37d8711/cuda/src/sar_tomo_kernels.cu#L42-L65",
+      "source_sha256": "793cf5f9334446540f45f5394fa023952d3f1cc00384782dd4f2e21dcd7f1aa0",
+      "finding": "The CUDA kernel multiplies the supplied Kz value by a depth. This observation does not establish the upstream scale."
+    },
+    {
+      "id": "MW",
+      "kind": "independent",
+      "url": "https://github.com/mfwarren/Pyramid/blob/b65e87ede6e8b94b1c54304f81016e2bf2f7b7ca/biondi_core.py#L230-L258",
+      "source_sha256": "f7e9ff04f45cbcb3744beabff15c1db35673222b3b2efdd4251e54006a91b2a7",
+      "finding": "Tests linear, quadratic and hyperbolic paths. Sound speed and vibration frequency define wavelength."
+    },
+    {
+      "id": "WEB",
+      "kind": "independent",
+      "url": "https://github.com/juanvillaverde/harmonicsar/blob/0259299b30eaf0f7084cf578231a2e3b1f4246fc/README.md",
+      "finding": "Describes website code. The listed project tree is not an analysis package."
+    },
+    {
+      "id": "CTRL",
+      "kind": "independent",
+      "url": "https://www.mdpi.com/2813-477x/4/1/6",
+      "locators": [
+        "Sections 3.2-3.3",
+        "Eq. 13 and Figs. 16-17"
+      ],
+      "finding": "Independent illustration of the extra information in an actual stepped-frequency experiment. A known transmitted sweep is combined with physical test distances and measured two-way times. This comparison uses no Giza data."
+    }
+  ],
+  "search_limits": {
+    "authors": "A bounded public search in English and Italian covered the papers, archives, patent family, sites, uploads and repositories named in this file. It did not examine private software, private correspondence, restricted material or every presentation. Code was read without running third-party software.",
+    "queries": [
+      "Filippo Biondi steering matrix vertical orthogonal baseline OAM MCA tomography",
+      "Filippo Biondi SAR tomography cadence phase time delay code",
+      "Biondi tomografia frequenza tempo acquisizione pixel verticale ritardo",
+      "Biondi acoustic wavelength SAR Doppler tomography delayed pulse inversion",
+      "Biondi author software Vesuvius review report",
+      "Biondi patent SAR seismic tomography Doppler 2023 2024 2025 2026"
+    ],
+    "repository_search": {
+      "api": "https://api.github.com/search/repositories",
+      "queries": [
+        "\"harmonicsar\"",
+        "\"Biondi\" \"SAR\" tomography",
+        "\"Biondi\" \"Doppler\" tomography"
+      ],
+      "totals": [
+        1,
+        2,
+        2
+      ],
+      "limits": "GitHub repository metadata searches are not full-text code searches. Also followed links in named public reports."
+    },
+    "datacite": {
+      "url": "https://api.datacite.org/dois?query=creators.name%3A%22Biondi%2C+Filippo%22+AND+%28titles.title%3Atomography+OR+titles.title%3ASAR%29&page%5Bsize%5D=20",
+      "records": [
+        "10.48550/arxiv.2208.00811",
+        "10.48550/arxiv.2106.10872"
+      ],
+      "limits": "Exact creator formatting and title filters limit coverage. A direct Zenodo query timed out twice."
+    },
+    "review_reports": [
+      {
+        "url": "https://web.archive.org/web/20251004064313/https://www.mdpi.com/2072-4292/14/20/5231/review_report",
+        "finding": "The public review archive includes a question on mapping vertical versus surface-normal direction. Five linked response PDFs, reports 22252228, 22482717, 21262808, 21281285, 21321716, returned HTTP 403 on this pass. Their contents are excluded."
+      },
+      {
+        "url": "https://www.mdpi.com/2072-4292/14/15/3828/review_report",
+        "finding": "Main page readable. Linked replies could not be checked in the web reader. Separate author response 19518256 also returned HTTP 403 in a direct request."
+      }
+    ]
+  },
+  "tex_test": {
+    "source_ids": [
+      "O20",
+      "V1",
+      "K1"
+    ],
+    "finding": "The TeX sources preserve the non-monotone sequence Eq_31, Eq_35, Eq_34 for matrix, forward equation and inverse. The first archive uses f_1 and the next two use indexed k_z. This supports shared mathematical typesetting. It does not prove what ran in the software or why t survived.",
+    "reproduce": "Download each public source archive, open the specified .tex member as text, count lines from 1 including blank lines, and compare the listed label and phase rows."
+  },
+  "conditional_operators": {
+    "notation": "x_n=B_perp,n/sin(theta) in m, R constant in m, v mechanical speed in m/s, f_ref=v/lambda in Hz, U=dx/dt signed in m/s. Positive complex exponential for the forward model. N measured looks spaced dt seconds. F transform bins. T_span=N*dt is the periodic transform interval, distinct from a first-to-last center span (N-1)*dt.",
+    "printed": "K_z=4*pi*x_n/(lambda*R) in rad/m. The product K_z*t*z retains seconds for z in m and t in s. A leading 2*pi is redundant if K_z is angular. t as an uncalibrated scalar can be absorbed into z.",
+    "geometry_repair": "A[n,j]=exp(+i*4*pi*x_n*z_j/(lambda*R)). With x_n=x_0+U*(t_n-t0), the fitted tone frequency is 2*U*z_j/(lambda*R) Hz. A coefficient 2*U/(lambda*R) in cycles/(m*s) could multiply elapsed time in Eq. 22. This is a slope in place of the printed spatial wavenumber. A constant x_0 contributes a depth-dependent coefficient phase.",
+    "geometry_grid": "z_j=(j-j0)*lambda*R/(2*U*F*dt). For F=N, a rectangular spectrum and A=abs(U)*T_span, one bin is lambda*R/(2*A). Padding changes the bin spacing and leaves the data resolution unchanged. Only a signed elevation-sensitive effective projection justifies U. Equating it to orbital speed is a hypothesis.",
+    "frequency_repair": "Y_n=sum_j h_j exp(+i*2*pi*f_n*tau_j) with f_n=f0+n*df in Hz and tau_j=q*z_j/v. q=1 for a direct one-way path, q=2 for a vertical reflection through a homogeneous medium. Calibrated common source and phase reference required. Sign reversal reverses the delay axis. A complex unknown h_j absorbs the constant f0 phase.",
+    "delay_grid": "tau_j=(j-j0)/(F*df), modulo 1/df for uniformly sampled frequencies. tau_j=(j-j0)*T_obs/F only when df=1/T_obs and an origin j0 and unwrapped branch have been specified. If Y_n are ordinary time samples, the Fourier output has units of Hz, with step 1/(F*dt).",
+    "equivalent_relabelling": "Equating steering phases gives f_eff,n=2*f_ref*x_n/(q*R) and tau=q*z/v. This formal re-labeling recovers the same image without a measurement of acoustic travel time.",
+    "counterexample": "For Y_n=a*exp(i*2*pi*f*(t_n-tau)) and arbitrary complex a, any tau' yields the same samples with a'=a*exp(i*2*pi*f*(tau'-tau)). A broadband reference, constrained source model, synchronized arrivals or other independent information would change this. A standing mode z=m*v/(2*f) needs boundary conditions, path length and a mode number m.",
+    "alternative_incremental": "With the same elapsed t in both places in SQ and constant incremental baseline, geometry and wavelength, t/t cancels for every later row. The rows then repeat. The zero time requires separate treatment. Distinct clocks or variable increments would define another model."
+  },
+  "checks": {
+    "kind": "interpretation",
+    "note": "Arithmetic on reported values. The calculated delay columns are implications of the chosen path model. No delay in this table was observed.",
+    "resolution_rows": [
+      {
+        "source": "V22",
+        "v_m_s": 972.2222222222222,
+        "f_ref_Hz": 200,
+        "R_m": 650000,
+        "A_m": 42000,
+        "lambda_m": 4.861111111111111,
+        "delta_m": 37.61574074074074,
+        "reported_approx_m": 36,
+        "implied_two_way_delta_tau_s": 0.07738095238095238,
+        "equivalent_two_way_bandwidth_Hz": 12.923076923076923,
+        "note": "speed converted from km/h. Printed 4.86 m is rounded."
+      },
+      {
+        "source": "K1",
+        "v_m_s": 6000,
+        "f_ref_Hz": 12500,
+        "R_m": 650000,
+        "A_m": 42000,
+        "lambda_m": 0.48,
+        "delta_m": 3.7142857142857144,
+        "reported_approx_m": 3.71,
+        "implied_two_way_delta_tau_s": 0.001238095238095238,
+        "equivalent_two_way_bandwidth_Hz": 807.6923076923077,
+        "note": "preprint arithmetic and journal prose"
+      },
+      {
+        "source": "K22",
+        "v_m_s": 6000,
+        "f_ref_Hz": 12500,
+        "R_m": 650000,
+        "A_m": 84000,
+        "lambda_m": 0.48,
+        "delta_m": 1.8571428571428572,
+        "reported_approx_m": null,
+        "implied_two_way_delta_tau_s": 0.000619047619047619,
+        "equivalent_two_way_bandwidth_Hz": 1615.3846153846155,
+        "note": "hybrid only"
+      },
+      {
+        "source": "K22",
+        "v_m_s": 6000,
+        "f_ref_Hz": 25000,
+        "R_m": 650000,
+        "A_m": 42000,
+        "lambda_m": 0.24,
+        "delta_m": 1.8571428571428572,
+        "reported_approx_m": null,
+        "implied_two_way_delta_tau_s": 0.000619047619047619,
+        "equivalent_two_way_bandwidth_Hz": 1615.3846153846155,
+        "note": "hybrid only"
+      },
+      {
+        "source": "K22",
+        "v_m_s": 6000,
+        "f_ref_Hz": 25000,
+        "R_m": 650000,
+        "A_m": 84000,
+        "lambda_m": 0.24,
+        "delta_m": 0.9285714285714286,
+        "reported_approx_m": 0.92,
+        "implied_two_way_delta_tau_s": 0.0003095238095238095,
+        "equivalent_two_way_bandwidth_Hz": 3230.769230769231,
+        "note": "journal numerical line"
+      },
+      {
+        "source": "P24",
+        "v_m_s": 6600,
+        "f_ref_Hz": 22000,
+        "R_m": 650000,
+        "A_m": 75000,
+        "lambda_m": 0.3,
+        "delta_m": 1.3,
+        "reported_approx_m": 1.3,
+        "implied_two_way_delta_tau_s": 0.00039393939393939396,
+        "equivalent_two_way_bandwidth_Hz": 2538.4615384615386,
+        "note": "international application"
+      }
+    ],
+    "O20": {
+      "sweep_Hz": 500000000,
+      "c_m_s": 299792458,
+      "delta_m": 0.299792458
+    },
+    "M19": {
+      "duration_s": 12,
+      "temporal_looks": 200,
+      "dt_s": 0.06,
+      "Nyquist_for_real_samples_Hz": 8.333333333333334,
+      "paper_approx_max_Hz": 33
+    },
+    "F22": {
+      "v_m_s": 555.5555555555555,
+      "sweep_Hz": 1000,
+      "conditional_resolution_m": 0.2777777777777778,
+      "two_way_delay_step_s": 0.001
+    },
+    "SM": {
+      "example_distance_m": 30,
+      "assumed_speed_m_s": 4000,
+      "one_way_s": 0.0075,
+      "two_way_s": 0.015
+    },
+    "K22_conditional": {
+      "assumptions": "Treat 0-12 s chart limits as a transform interval, U as 7000 m/s, R as 650000 m, z relative to zero. Set F=N and use 0.24 m. The paper does not specify these assumptions together.",
+      "A_full_m": 84000,
+      "A_half_m": 42000,
+      "table_half_m": 52500,
+      "Hz_per_m": 0.08974358974358974,
+      "m_per_Hz": 11.142857142857142,
+      "first_bin_Hz": 0.08333333333333333,
+      "first_bin_m": 0.9285714285714286,
+      "one_way_first_bin_s": 0.00015476190476190475,
+      "two_way_first_bin_s": 0.0003095238095238095,
+      "if_table_15s_first_bin_m": 0.7428571428571429,
+      "if_sweep_is_25000Hz_two_way_m": 0.12,
+      "if_sweep_is_12500Hz_two_way_m": 0.24
+    }
+  }
+}

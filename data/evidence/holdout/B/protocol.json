@@ -1,0 +1,25 @@
+{
+  "version": "2026-12-13-v1",
+  "scope": "Central Field south of the Khafre causeway, G8000 and G9000 sectors, Giza",
+  "maps": [
+    "https://giza.fas.harvard.edu/mapsandplans/71146/full/",
+    "https://giza.fas.harvard.edu/mapsandplans/38389/full/"
+  ],
+  "ordered_source_frames": [
+    "Hassan, Excavations at Giza, Fifth Season (1933-1934), field catalogue in printed page order, https://giza.fas.harvard.edu/pubdocs/245/full/",
+    "Hassan's additional original Central Field field publications, ordered by printed volume number, then printed page order, then shaft heading order",
+    "Independent modern firsthand Central Field surveys from Harvard repository or official excavation archive, ordered by published deposition date, then printed page order, then shaft heading order"
+  ],
+  "candidate_order": "Enumerate all explicitly labelled shaft mouths in the source frames in their published tomb heading and shaft heading order, with printed labels as final lexical tie-break. Group by excavation tomb or mastaba complex, including physical superstructures shared by nominally separate records. Group position is the first occurrence of an eligible mouth. Use the first eligible published reading of each mouth. Include whole eligible groups in frozen order up to 40 mouths. If the next eligible group overfills, stop with the preceding whole groups. Exhaust the frame before adding the next frame. Keep order independent of measured depth.",
+  "primary_inclusion": [
+    "Vertical shaft with excavator's explicit numeric measured distance from natural rock cut mouth to the excavated shaft floor; a section or description must support both ends and full excavation",
+    "Exact measured shaft must match a unique identified mouth on a linked original surveyed plan",
+    "Mouth is in scope and georeferenced from at least three non-collinear stable controls to an independent GIS plan, with at least one excluded check point near the target or explicit local translation check against a separately registered plan",
+    "Prefer local original plan cross-checked against labelled Harvard CFA tomb geometry. Record transform type, control features, residuals, local check offsets, scaling and digitizing allowance; reject if credible horizontal uncertainty exceeds 8 m or alternate matches remain",
+    "Tomb/shaft must pass old blind series exact alias and coordinate overlap checks"
+  ],
+  "secondary_measurements": "Record ambiguous from ground, chamber-floor or unspecified entrance datums, aggregated section differences absent an explicit measurement token, and incomplete or blocked passages only in private exclusions. Exact labels from supplementary descriptions can establish rocky datum, but numerical estimates are excluded.",
+  "categorical_exclusions": "Osiris, Campbell, Roman, pyramids, widely publicized named feature landmarks, ambiguous paired shafts, prior blind series records, inferred depths, unidentifiable exact mouths, inaccessible bottoms and unconfirmed datum. Nearby demonstrably distinct shafts do not inherit prior labels.",
+  "formats": "Anonymous shuffled targets only contain id, lat, lon, building_group, horizontal_uncertainty_m. Key contains answers by id and exclusions, with source, text and spatial audit. Depth-bearing intermediates are private to _work.",
+  "blindness": "Avoid prior predictions, radar and scoring materials. Compare only prior targets and relevant key identity fields for overlap. Report only aggregate coverage and georeferencing precision, paths and hashes."
+}

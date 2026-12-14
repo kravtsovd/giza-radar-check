@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-13",
+  "scope": "East-wall niche of the Queen's Chamber, Khufu. Measurements and provenance, without acoustic or musical fitting.",
+  "definitions": {
+    "tier": "A vertical clear section of the niche, bottom up. There are 5 clear sections produced by 4 pairs of lateral corbels. The tall first section spans two masonry courses.",
+    "floor": "Petrie's survey footing at the bottom of the wall/niche, approximately the historic rough floor. It is not an assumed missing pavement, a fill level or a modern walkway surface.",
+    "width": "North-south dimension between the sides of the niche. Depth points into the east wall. Heights are vertical."
+  },
+  "sources": {
+    "petrie": {
+      "survey": "1880-1882; published 1883",
+      "niche_table_p70": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=109",
+      "niche_back_p69": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=108",
+      "queen_position_p66": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=105",
+      "queen_wall_and_floor_p67": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=106",
+      "queen_floor_datum_p68": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=107",
+      "king_position_p83": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=122",
+      "positions_p95": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=134",
+      "method": "p.70 prints width means and nine offsets for each tier, grouped by upper/middle/lower elevation and by front/middle/back depth. Height offsets are listed by side and depth. He estimated and corrected for salt in the lower two tiers. p.69 identifies traces of removed back at about 41 inches, with exposed mortar and pick-dressing distinguishing the forced enlargement."
+    },
+    "smyth": {
+      "survey": "1865, vol. II published 1867",
+      "width_p66": "https://watchtowerdocuments.org/wp-content/documents/1867_Life_and_Work_at_the_Great_Pyramid_02_Smyth_bw.pdf#page=128",
+      "height_p67": "https://watchtowerdocuments.org/wp-content/documents/1867_Life_and_Work_at_the_Great_Pyramid_02_Smyth_bw.pdf#page=129",
+      "method": "Explicitly says he had no ladder on the width measurement date; only the lowest two widths were measured, top three estimated. He reports repeat readings on the tier heights. His lower shelf and rough upper recess are described with a caveat about later excavation."
+    },
+    "perring": {
+      "survey": "1837; table in Vyse II Appendix, printed p.113",
+      "url": "https://watchtowerdocuments.org/wp-content/documents/1840_Operations_Carried_Out_at_the_Pyramids_of_Gizeh_vol_02_Howa.pdf#page=165",
+      "method": "Tabulates the overall width at bottom, height and depth to the forced passage. No complete per-tier table in this source. Whole-inch figures are coarse field measurements."
+    },
+    "maragioglio_rinaldi": {
+      "published": 1965,
+      "plate": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav.pdf#page=7",
+      "alternate_plates_subset": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav-2-6.pdf#page=5",
+      "text_p44": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4.pdf#page=45",
+      "text_p124": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4.pdf#page=125",
+      "method": "Parte IV, Tav. 6 Fig.2 labels widths 157, 134, 106, 77, 51 cm bottom-up and 88+84 cm for the lower two masonry courses in the east elevation. Other stair heights are graphic readings here. Fig.6 has distinct side section and plan of the forced breach, Fig.4 plan of chamber and passage. Text p.44 identifies the 15.30 m rough eastward continuation, south offset 0.64 m, vertical first two courses and four corbels. Observations §23 treats a former statue as a hypothesis, not a documented find."
+    },
+    "dormion": {
+      "published": 2004,
+      "bibliography": "https://data.bnf.fr/fr/ark%3A/12148/cb12702052c.pdf",
+      "plan9_p290": "https://martouf.ch/utile/fichiers/scan-livre-dormion-plan-pyramide-kheops.pdf#page=15",
+      "plan9_p291": "https://martouf.ch/utile/fichiers/scan-livre-dormion-plan-pyramide-kheops.pdf#page=16",
+      "method": "Metric architectural survey plate: east elevation and PLAN on book p.290, scale/legend on p.291. Explicit basal width 1.57 m, niche depth 1.045 m, whole chamber 5.77 by 5.235 m and side wall 4.69 m. A partly circular shallow south-east floor feature is drawn and labeled cuvette. The drawing gives no cylinder standing there and no evidence for its cap geometry. Independent graphical readings of the five stages only approximate due to scan blur and page deformation."
+    },
+    "modern": {
+      "field_study_2022_2024_publication_2026": "https://doi.org/10.1038/s41598-026-48805-8",
+      "open_text_fig1": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13087131/#Fig1",
+      "modern_field_reading": "The conservation teams sampled deposits in the Thieves' Corridor and document its opening behind the niche, reprinting an orthogonal schematic modified from Dormion. They give the chamber's approximate dimensions but no new five-tier measurements.",
+      "lidar_abstract_2026": "https://doi.org/10.14236/ewic/EVA2026.35",
+      "lidar_availability": "Abstract confirms measurement-based LiDAR for Queen's, King's and Subterranean chambers. Searches of project pages, DOI landing and academic indices did not locate a downloadable Queen's Chamber metric mesh, point cloud or new per-tier survey. ScienceOpen full HTML returned 403 in the anonymous HTTP probe. No claim about data behind that boundary."
+    },
+    "author": {
+      "deck_with_open_cylinder_calculation_and_object_height": "https://it.scribd.com/document/393942937/KEOPE-pdf",
+      "calculation_slide_mirror_image": "https://usuaris.tinet.cat/pas/cm/cm63-148.jpg",
+      "author_hosted_offset_and_wooden_cylinder": "https://corradomalangaexperience.com/wp-content/uploads/GIZA-Milano-TERZA-low.pdf#page=6",
+      "continuation": "https://corradomalangaexperience.com/wp-content/uploads/GIZA-Milano-TERZA-low.pdf#page=7",
+      "author_deck_catalogue": "https://corradomalangaexperience.com/articoli/",
+      "translation_with_explanations": "https://usuaris.tinet.cat/pas/cm/cm63.html",
+      "labelled_floor": "https://usuaris.tinet.cat/pas/cm/cm63-71.jpg",
+      "raw_photo": "https://usuaris.tinet.cat/pas/cm/cm63-77.jpg",
+      "photo_with_hypothetical_cylinder": "https://usuaris.tinet.cat/pas/cm/cm63-79.jpg",
+      "other_balustrade_photo": "https://usuaris.tinet.cat/pas/cm/cm63-53.jpg",
+      "reading": "The quantity 11.014 m is shown by a horizontal line between two projections (left south King's/relieving-stack centerline, right pyramid and Queen's roof axis), confirmed by the deck's wording disassate. The accompanying presentation arrives at the same quantity from 1409.8 m/s and 128 Hz. The Spanish mirror's barandilla on the left is the railing at the pit of the Subterranean Chamber and occurs in a separate section. Neither offset line terminates at it. The drawing labels the nearby cylinder hypothetical; the wood cylinder aside from the calculation section is given a different height 1.71693 m and diameter 1.1107 m. The plan marking C is an interpretation over a reused architectural floor plan; a cuvette is verifiable, but not its function or missing occupant."
+    }
+  },
+  "readings": {
+    "petrie": {
+      "tier_width_mean_in": [
+        61.74,
+        52.74,
+        41.83,
+        30.43,
+        20.3
+      ],
+      "tier_width_deviation_at_three_elevations_in": [
+        [
+          [
+            -0.3,
+            -0.1,
+            0.21
+          ],
+          [
+            -0.28,
+            0,
+            0.26
+          ],
+          [
+            -0.32,
+            0.19,
+            0.31
+          ]
+        ],
+        [
+          [
+            -0.66,
+            -0.04,
+            0.19
+          ],
+          [
+            -0.46,
+            0.1,
+            0.34
+          ],
+          [
+            -0.12,
+            0.23,
+            0.36
+          ]
+        ],
+        [
+          [
+            -0.36,
+            -0.13,
+            0.07
+          ],
+          [
+            -0.2,
+            0.05,
+            0.19
+          ],
+          [
+            -0.1,
+            0.17,
+            0.31
+          ]
+        ],
+        [
+          [
+            -0.42,
+            -0.08,
+            0.23
+          ],
+          [
+            -0.25,
+            -0.11,
+            0.25
+          ],
+          [
+            -0.02,
+            0.06,
+            0.35
+          ]
+        ],
+        [
+          [
+            -0.55,
+            -0.02,
+            0.23
+          ],
+          [
+            -0.29,
+            0.11,
+            0.33
+          ],
+          [
+            -0.17,
+            0.15,
+            0.26
+          ]
+        ]
+      ],
+      "tier_height_mean_in": [
+        67.14,
+        31.79,
+        28.23,
+        28.94,
+        27.7
+      ],
+      "tier_height_spot_deviations_in": [
+        [
+          -0.22,
+          0.23,
+          null,
+          null
+        ],
+        [
+          -0.08,
+          0.24,
+          -0.04,
+          -0.14
+        ],
+        [
+          -0.01,
+          0.01,
+          -0.01,
+          0.02
+        ],
+        [
+          0.08,
+          -0.06,
+          0.16,
+          -0.22
+        ],
+        [
+          -0.02,
+          -0.1,
+          0.02,
+          0.1
+        ]
+      ],
+      "tier_z_bounds_in": [
+        0,
+        67.14,
+        98.93,
+        127.16,
+        156.1,
+        183.8
+      ],
+      "niche_midpoints_to_s_of_plumb_below_roof_in": [
+        25.31,
+        25.16,
+        25.28,
+        25.21,
+        25.08
+      ],
+      "niche_original_depth_between_faces_in": [
+        [
+          41.1,
+          41.32
+        ],
+        [
+          41.05
+        ],
+        [
+          41.2
+        ],
+        [
+          41.06
+        ],
+        [
+          40.72
+        ]
+      ],
+      "queen_east_roof_apex_to_n_of_pyramid_center_in": 0.3,
+      "queen_roof_relative_absolute_survey_plusminus_in": 0.8,
+      "queen_east_mean_wall_offset_n_from_apex_in": 102.92,
+      "queen_east_mean_wall_offset_s_from_apex_in": 102.76,
+      "queen_floor_at_north_side_of_niche_above_pavement_in": 834.4,
+      "king_wall_north_and_south_both_to_s_of_pyramid_center_in": [
+        330.6,
+        537
+      ],
+      "king_wall_relative_absolute_survey_plusminus_in": 0.8,
+      "king_floor_above_pavement_in": 1692.8,
+      "subterranean_center_s_of_pyramid_center_in": 203,
+      "gallery_lower_end_to_n_of_pyramid_center_in": 1626.8,
+      "gallery_step_north_face_midsurvey_to_s_of_pyramid_center_in": 0.4
+    },
+    "smyth": {
+      "tier_width_in": [
+        61.3,
+        52.3,
+        43.3,
+        34.3,
+        25.3
+      ],
+      "upper_widths_estimated": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "tier_height_readings_in": [
+        [
+          66.7,
+          66.7
+        ],
+        [
+          31.6,
+          31.5
+        ],
+        [
+          28.3,
+          29
+        ],
+        [
+          28.5,
+          30.2
+        ],
+        [
+          29.7,
+          29
+        ]
+      ],
+      "tier_mean_reported_height_in": [
+        66.7,
+        31.6,
+        28.7,
+        29.4,
+        29.4
+      ],
+      "niche_total_reported_height_in": 185.8,
+      "typical_back_in": 41,
+      "shelf_elevation_in": 38,
+      "rough_recess_above_shelf_apparent_depth_in": 100,
+      "rough_recess_above_shelf_height_in": 40
+    },
+    "perring": {
+      "recess_bottom_width_in": 61,
+      "recess_height_in": 183,
+      "recess_depth_to_forced_passage_in": 41
+    },
+    "maragioglio_rinaldi": {
+      "tier_width_m": [
+        1.57,
+        1.34,
+        1.06,
+        0.77,
+        0.51
+      ],
+      "first_two_wall_course_heights_in_east_view_m": [
+        0.88,
+        0.84
+      ],
+      "original_niche_depth_m": 1.04,
+      "forced_tunnel_end_m_from_east_chamber_wall": 15.3,
+      "forced_tunnel_typical_invert_above_niche_floor_m": 0.88,
+      "forced_tunnel_typical_clear_height_m": 0.84,
+      "forced_tunnel_width_annotation_m_examples": [
+        1.03,
+        1.08,
+        1.13
+      ],
+      "niche_midaxis_s_of_room_axis_m": 0.64
+    },
+    "dormion": {
+      "bottom_tier_width_label_m": 1.57,
+      "niche_depth_label_m": 1.045,
+      "room_plan_length_width_m": [
+        5.77,
+        5.235
+      ],
+      "vertical_wall_to_eave_m": 4.69,
+      "room_roof_ridge_to_floor_m": 6.26
+    },
+    "digitized_drawings": {
+      "maragioglio_rinaldi_tav6_fig2": {
+        "raster": "mr-east-wall.png",
+        "crop_xyxy_of_3000px_scan": [
+          190,
+          755,
+          641,
+          1310
+        ],
+        "floor_then_upper_edges_y_px": [
+          426,
+          330,
+          285,
+          245,
+          205,
+          165
+        ],
+        "niche_cap_z_m_from_wall_eave_anchor": 4.69,
+        "working_graphical_error_m": 0.05
+      },
+      "dormion_plan9_east_elevation": {
+        "raster": "dormion-east-wall.png",
+        "crop_xyxy_of_2100px_scan": [
+          332,
+          690,
+          759,
+          1058
+        ],
+        "rotate_ccw_deg_then_double_each_dimension": 270,
+        "floor_then_upper_edges_y_px": [
+          788,
+          598,
+          510,
+          435,
+          355,
+          278
+        ],
+        "niche_cap_z_m_from_wall_eave_anchor": 4.69,
+        "eave_width_x_px": [
+          44,
+          688
+        ],
+        "wall_width_m": 5.235,
+        "tier_clear_width_x_px": [
+          [
+            359,
+            552
+          ],
+          [
+            369,
+            533
+          ],
+          [
+            383,
+            513
+          ],
+          [
+            397,
+            491
+          ],
+          [
+            410,
+            472
+          ]
+        ],
+        "working_graphical_error_m": 0.07
+      }
+    },
+    "author_figures": {
+      "chamber_offset_m": 11.014,
+      "claimed_water_speed_m_s": 1409.8,
+      "quoted_frequency_hz": 128,
+      "asserted_niche_base_width_m": 1.587,
+      "pictured_reconstruction_height_m": 1.71693,
+      "pictured_reconstruction_diameter_m": 1.1107,
+      "one_open_end_first_row_model_length_m": 1.29939,
+      "quoted_model_air_speed_m_s": 342,
+      "quoted_model_frequency_hz": 65.8
+    }
+  },
+  "limits": [
+    "Petrie spot spans quantify differences across the stone surfaces after estimated salt correction. They are not statistical confidence intervals and exclude possible systematic floor-datum differences. Source variation is greatest for Smyth's three estimated widths. Perring overall width 1.5494 m, Smyth measured base 1.5570 m, Petrie mean 1.5682 m and later diagram 1.57 m reflect different points and survey conditions.",
+    "The modern paved/filled floor in front of the opening should not be used to transparently replace the historic base plane. Dormion distinguishes modern fill in the niche foreground and records a shallow cuvette in a floor with many cut depressions and holes. Petrie notes eight sunken spaces and considers similar round holes compatible with construction operations. Neither observation identifies what a particular hole held.",
+    "Both graphical readings use the later plans' own eave and wall dimensions. They serve as checks on gross geometry. None of the digitized widths or heights is a precision scan or independent millimetre-level survey. Stage 1 contains an intermediate floor stone course which is not an additional corbel.",
+    "The structural niche is roughly 1.04 m deep, has a continuously open rectangular stepped front and a later passage broken into its back. No measured remaining cylindrical container/open-ended tube at its side was documented by the surveys considered. The author's 1.29939 m is calculated and distinct from his sketch height 1.71693 m.",
+    "The north-south center offset is measurable to centimetre scale, while its millimetre reading 11.014 is not supported by original specifications. Petrie's absolute coordinate errors are quoted ±0.8 in, and exact choice of Queen's ridge versus east wall midpoint changes the estimate. The east-wall niche has its own south-offset axis. An actual three-dimensional point-to-point distance between elevations exceeds the plan offset, and the difference between two travel paths would need their physical traces."
+  ],
+  "sha256": {
+    "petrie": "bced464c57b8c34df491368113c076896c1e43d54d1b08ccb5fb7ccb5b3fbfeb",
+    "perring_vyse": "f36ee925b393bdb8162f1ce81b9c393d04693972b4973e978f58fb3a0aad69ae",
+    "maragioglio_rinaldi_plates": "40daceb941ab6627c7a72061a579d0c490c1065a18ce5e91d7307a2e38263bf3",
+    "dormion_archive": "12b4988c6507c44837e96557cb6ada46f04d226fbb90839e7a7318e6b0f0dbd7",
+    "author_milano": "ba15cb1db819090afd1f665fa70262b39b78be0083001e13de2ce0a4cfeef239",
+    "dormion_east_crop": "af6b665a9feafee9c194b926029dd41d32fbce314b808e858e6b475951aa25b9",
+    "mr_east_crop": "fd36d278a4076822ae604a698e5d6b22f7caad4b8ab0cb14a7ac720d3371e5b7",
+    "model_table_mirror": "3ce8b93010996842d36d6935c84b8e0648c25efcd9cdd718daf7a8c71bd31fd6"
+  },
+  "arithmetic": {
+    "written_formula_in_2018": "A = 32.9 * 3.89 * 1.587^n / 2^(n-1). B = A / 3.89.",
+    "printed_A": [
+      255.91,
+      203.09,
+      161.33,
+      127.89,
+      101.45
+    ],
+    "printed_B": [
+      65.8,
+      52.21,
+      41.47,
+      32.87,
+      26.08
+    ],
+    "described_bottom_first": [
+      3,
+      2.5,
+      2,
+      1.5,
+      1
+    ],
+    "units": "The formula is tested numerically with length entered in metres. The meaning of the exponent in the talk needs a separate check. A ladder in cubits and a position index are different possibilities.",
+    "written_figure": "https://usuaris.tinet.cat/pas/cm/cm63-147.jpg",
+    "talk": "https://www.youtube.com/watch?v=ZIot1T-RaA0&t=8482s",
+    "plan": "https://github.com/kravtsovd/giza-radar-check/issues/28#issuecomment-7682101993",
+    "tube": "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave",
+    "mirror_tube_table": "https://usuaris.tinet.cat/pas/cm/cm63-148.jpg",
+    "lengths_printed_m": [
+      1.29939,
+      1.6376,
+      2.0617,
+      2.6011,
+      3.278
+    ],
+    "n_times_lengths_printed": [
+      3.898,
+      4.094,
+      4.123,
+      3.901,
+      3.278
+    ],
+    "mirror_note": "The values in the next A column correspond to the blue B values on the previous slide.",
+    "author_cubit_m": 0.523,
+    "author_cubit_in": 20.59,
+    "disputed_base_m": 1.5698,
+    "separate_cubit_comparison_m": 0.5234,
+    "cubit_note": "KEOPE, the slide with 20.59 times 3 and the two competing widths. The independent 0.5234 m comparison is one twentieth of the 10.468 m width used in the later room calculation."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-12-13",
+  "scope": "Physical interpretation of aperture and surface resolution claims. Closed verified scene set: Capella C13 2024-09-16 and 2024-10-04; Umbra 2023-02-07, 2023-02-08 and 2023-03-08; ICEYE X50 2025-06-02. The first two Capella and first two Umbra passes have CPHD orbit metadata. All except ICEYE have embedded SICD metadata. ICEYE has public SLC STAC metadata. The exact Khafre team's product identifiers were not published in the checked speech, video description, or meeting abstract.",
+  "claims": [
+    {
+      "url": "https://www.youtube.com/watch?v=bM8vzUUZdVM&t=4938s",
+      "publication_date": "2025-03-23",
+      "location": "Bologna recording, seconds 4938-4994, original Italian",
+      "observation": "Biondi refers to an 80 km synthetic antenna, thanks two American providers that make data available for free, says they used satellite data with an 80 km aperture, and assigns about 6 or 7 cm spatial resolution on the ground. He does not label an azimuth-only axis or define a one-sided convention."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5aH8tGLQtGk&t=930s",
+      "publication_date": "2025-03-28",
+      "location": "Malanga response to Geopop, seconds 930-972, original Italian",
+      "observation": "Malanga identifies Umbra and Capella in the Khafre study and gives 25 cm specifically in Capella azimuth. He calls this the world's finest limit and makes a remark about an extremely small target.",
+      "reading": "This fits a nominal Capella Spotlight Ultra product class. Capella had publicly specified 5 cm theoretical complex azimuth resolution by October 2024, and the same Giza open catalog has complex image metadata below 5 cm. Neither field identifies the team's actual input product or proves identification of a very small target."
+    },
+    {
+      "url": "https://ufologiacosmos.com/wp-content/uploads/2025/03/khafre-project2025.pdf#page=2",
+      "location": "Khafre Project authors' English press abstract, p. 2",
+      "observation": "The abstract names the open sources Capella Space and Umbra. It supplies no scene IDs, instrument settings, per-scene resolution definition or aperture convention. The linked Bologna video description names Capella open-source data. The cover and abstract use March 15 and March 16 respectively for the meeting."
+    }
+  ],
+  "provider_sources": [
+    {
+      "url": "https://www.capellaspace.com/resources/full-resolution-slc-imagery-revolutionizing-commercial-sar-data",
+      "date": "2024-10-01",
+      "location": "Opening paragraphs and Breaking Through Expectations",
+      "observation": "Capella announced 0.05 m theoretical azimuth resolution for full-aperture PFA complex Spotlight. It describes the earlier detected product as nine 0.5 m looks and explicitly includes full-aperture CPHD in the change."
+    },
+    {
+      "url": "https://support.capellaspace.com/hubfs/Capella_Space_SAR_Products_Format_Specification_v1.8.pdf?hsLang=en#page=5",
+      "date": "2025-02-10",
+      "location": "Capella v1.8, pp. 4-5, SLC and GEO product definitions",
+      "observation": "Complex SLC is in slant-range and azimuth image geometry. Spotlight Ultra GEO uses five azimuth sub-apertures with 0.25 m constituent SLC looks for detected imagery. Complex full-aperture PFA and constituent looks are different products."
+    },
+    {
+      "url": "https://support.capellaspace.com/what-are-capellas-collection-types",
+      "date": "2026-01-11",
+      "location": "Technical specifications",
+      "observation": "Spotlight Ultra lists 0.25 m azimuth, 0.25/0.3 m slant range, 0.38-1.34 m ground range, and 28-52 seconds acquisition. Other collection types list larger nominal azimuth widths."
+    },
+    {
+      "url": "https://registry.opendata.aws/capella_opendata/",
+      "location": "Capella open registry, description, license and bucket",
+      "observation": "The named public dataset exists and both audited Capella SLC, SICD and CPHD products were accessible through it. The reviewed statements do not identify which public IDs the authors used."
+    },
+    {
+      "url": "https://registry.opendata.aws/umbra-open-data/",
+      "provider_page": "https://umbra.space/open-data/",
+      "location": "Umbra open registry and provider program",
+      "observation": "Public access to selected assets is documented, including the reviewed SICD and CPHD. This establishes an open catalog route, without establishing collection on request for any user."
+    },
+    {
+      "url": "https://developers.maxar.com/docs/tasking/guides/umbra-parameters",
+      "location": "Vantor documentation, Dwell Duration, Long Dwell table and footnotes, read 2026-12-13",
+      "observation": "Current native SLC modes include about 25 s with 0.50 m ground range and 0.063 m azimuth (8 looks), or 0.35 m by 0.070 m (5 looks). A 20 s mode lists 0.25 m by 0.083 m (3 looks). DI/CSI remain 0.50 by 0.50 m, 0.35 by 0.35 m, or 0.25 by 0.25 m. The provider says as-collected resolution can vary up to 30%. The current table documents a physical capability and gives no proof that these modes were the original Khafre study inputs."
+    },
+    {
+      "url": "https://umbra.space/blog/umbra-generates-the-highest-resolution-commercial-satellite-image-ever-released/",
+      "date": "2023-08-07",
+      "location": "Umbra first-party press release, announced 16 cm actual image",
+      "observation": "The vendor reported a 16 cm SAR image and availability of complex data finer than 25 cm. This does not specify 6-7 cm ground-range performance in 2023."
+    },
+    {
+      "url": "https://umbra.space/blog/umbra-hits-regulatory-jackpot-for-its-satellite-constellation/",
+      "date": "2021-03-11",
+      "location": "Umbra's 1200 MHz announcement",
+      "observation": "Umbra's published FCC-approved 1.2 GHz large-bandwidth mode advertised 25 by 25 cm ground-plane resolution under applicable geometries."
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20260004654/downloads/Umbra_QA_Report_Signed.pdf#page=27",
+      "date": "2026-02-09",
+      "location": "NASA independent quality assessment, corner-reflector method and p. 31 sample table",
+      "observation": "NASA independently measured half-power impulse width on corner reflectors for evaluated Umbra products. The values in this audit are the metadata widths of the audited Giza scenes, with an additional geometry cross-check, and do not constitute Giza corner-reflector measurements."
+    },
+    {
+      "url": "https://umbra.space/blog/umbra-introduces-freetail-a-next-generation-u-s-built-satellite-platform-enabling-a-new-era-of-space-based-sar-imaging-intelligence-and-multi-mission-operations/",
+      "date": "2026-11-23",
+      "location": "Umbra Freetail announcement",
+      "related_specification": "https://umbra.space/freetail-5/",
+      "observation": "FT-05 lists an On Orbit 2028 target and 450-650 km operational altitude. Its engineering table lists 4 GHz waveform ground range of 7.5 cm at 30 degrees and 5 cm at 50 degrees. For 1.2 GHz the same table lists 25 cm and 16 cm. The 4 GHz future hardware is distinct from the 9.6 GHz carrier and 0.5-0.6 GHz bandwidths of the audited 2024 Capella passes. The press release reports a product roadmap, not a flown Giza example."
+    },
+    {
+      "url": "https://docs.fcc.gov/public/attachments/DA-24-506A1.pdf#page=2",
+      "date": "2024-05-31",
+      "location": "FCC Capella and Umbra authorization, relevant context for possible lower slant range",
+      "observation": "The May 24 action reported in this notice permits SAR during descent to approximately 350 km altitude with 9.65 GHz carrier and up to 700 MHz SAR waveform bandwidth. That is a plausible numerical alternative to a doubled 80 km baseline for azimuth near 6-7 cm in another geometry. The waveform bandwidth cannot produce 6-7 cm ground range. Neither reviewed Giza Capella pass has comparable low slant range."
+    },
+    {
+      "url": "https://www.iceye.com/newsroom/press-releases/iceye-announces-new-dwell-precise-imaging-mode-providing-25-cm-resolution",
+      "date": "2024-10-02",
+      "location": "ICEYE Dwell Precise nominal specification",
+      "observation": "ICEYE advertised a nominal 25 cm product. The later public Giza SLC STAC gives 0.080001 m azimuth and 0.065632 m sample spacing. Its acquisition date, 2025-06-02, is after the Bologna presentation. ICEYE is not one of the two American providers named in the English conference abstract."
+    }
+  ],
+  "method": [
+    "The colocated transmit and receive approximation gives a two-way phase vector of 2 f/c times a unit look vector. The exact sampled CPHD calculation uses (f/c) times the sum of the separate transmit and receive unit look vectors, in cycles per meter.",
+    "The azimuth component is measured in the local horizontal plane perpendicular to the middle ground-range direction. The reciprocal of its full spatial support gives the ideal rectangular-window first-null separation. The full width at half maximum of power is 0.8858929414 times that value.",
+    "In a symmetric straight-aperture example, the full slant look angle is 2 atan(L/(2 R)), for full baseline L and near-center slant range R. Azimuth first null is wavelength divided by 4 sin(full angle/2). The horizontal bearing sweep and full slant vector rotation differ when the radar is elevated. The exact vector calculation avoids substituting one angle for the other.",
+    "Ground range is approximately slant range divided by sin(local incidence measured from the vertical). For nominal uniform spectral weighting, its half-power width is 0.8858929414 c/(2 B sin(incidence)), where B is waveform bandwidth and is different from carrier frequency. This approximation applies locally in these near-broadside scenes and omits terrain slope."
+  ],
+  "closed_findings": [
+    "The two public full-complex Capella passes give SICD Col (azimuth) widths 0.049876865 and 0.045037392 m, independently consistent with CPHD aperture estimates 0.049114 and 0.044198 m. SICD Row (slant range) is 0.318347301 and 0.265639031 m. Local ground-range widths are about 0.45106 and 0.42598 m. These are near-center widths expressed in meters.",
+    "The September extended JSON labels range and azimuth IPR fields in the opposite order to its paired SICD product. SICD Row ImpRespBW 2.77836 cycles/m agrees with the extended JSON processed range bandwidth 416466361.48 Hz. Multiplying c/(2B) by the stated window factor gives 0.318347301 m. SICD Col and the ground raster sample spacings corroborate the axis assignment. October extended and SICD labels are consistent.",
+    "Capella true end-to-end CPHD chords are 231.407 and 238.734 km, dwell 31.847 and 32.869 seconds from the sampled valid vectors. Slant ranges are 818.554 and 754.216 km, full 3D view rotations 16.106 and 18.006 degrees, and ground bearing sweeps 22.657 and 28.482 degrees. Effective cross-range baselines are 229.343 and 236.043 km. The slant vector rotation, target horizontal bearing change, and platform chord are individually defined.",
+    "If 80 km denotes an end-to-end broadside baseline at those ranges, the ideal ground-azimuth widths are 14.10 and 13.06 cm at half power. If 80 km is a radius on each side, then 160 km full gives 7.07 and 6.56 cm. The latter yields the closest numbers without changing wavelength or scene geometry. This is a viable interpretation, but the recording does not define the half-aperture convention.",
+    "A true 80 km full baseline can reach about 6-7 cm azimuth from slant ranges of roughly 350-405 km, depending on window convention and carrier. This requires a different observation geometry. At the actual Giza Capella angles, 6-7 cm ground range needs about 2.69-3.55 GHz of waveform bandwidth under the favorable rectangular assumption. The 2024 Capella data have 500 and 600 MHz transmitted bandwidth and 416 and 499 MHz processed range bandwidth.",
+    "The two audited 2023 Umbra Giza CPHDs span about 9.70 and 9.03 km, and their SICD azimuth impulse widths are 0.91585 and 0.91870 m. The third public Umbra image centers by Khafre, lasts 5.04 s and gives 0.23361 m slant-grid azimuth IPR and 0.25752 m slant-range IPR. Its nominal 0.5 m target product and 0.25 m base resolution are separate fields. The three archived acquisitions do not demonstrate Long Dwell 6-7 cm azimuth at Giza.",
+    "For the Giza ICEYE control, 0.065632 m is azimuth grid spacing, 0.080001 m is the azimuth resolution field, and 10.971289 degrees is the stated synthetic angle. The angle formula gives 0.08000061 m using its 9.8 GHz carrier and its first-null convention. The 1.2 GHz pulse bandwidth reproduces 0.124914 m slant range, approximately 0.2152 m ground range.",
+    "Capella azimuth sampling is about 0.04678 and 0.04214 m. Sample spacing times full azimuth bandwidth is about 0.83 in both passes, consistent with sampling a complex baseband spectrum. Spacing, impulse-response width, possible detection of a small bright scatterer, target identification, and geolocation accuracy are separate quantities.",
+    "The two Capella projected azimuth axes differ by 84.07 degrees. Near-orthogonal observations can provide complementary constraints on common, stable scatterers. An unrestricted two-dimensional 6-7 cm image or a depth scale does not follow from the separate surface point-spread widths.",
+    "Capella CPHD files store an XML CollectionStart close to the acquisition end in the paired SLC and SICD metadata. This observed timestamp contradiction is retained in metadata.json. Aperture calculations use relative TX time differences and ECEF positions, while the image acquisition timestamp is taken from SICD and matching SLC metadata."
+  ],
+  "reproduce": "From this directory run python3 calculate.py, using the supplied metadata.json. To independently re-fetch only public metadata, run python3 collect_metadata.py and compare against metadata.json. Manifest URLs point to stable vendor objects. CPHD samples use five records per pass chosen across the published valid index span. SICD queries read only NITF fixed header, header segment listings and XML data-extension bytes. No echo samples or complex image pixels were fetched."
+}

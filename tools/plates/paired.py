@@ -1,6 +1,6 @@
 """Crossed analysis of Fig. 24b. See paired_plan.json for the named public inputs.
 
-No code from the independent ZIP is loaded. Only numeric arrays, polynomial
+No code from the independent ZIP is loaded. These historical calculations extend the edge correction to 25-27. See palette_cross.py for the Lab fields. Only numeric arrays, polynomial
 coordinates, registration data and reference tables are parsed.
 """
 from __future__ import annotations
@@ -45,7 +45,7 @@ def guides(shape):
     return [((abs(x-u)<4)&(y<v+4))|((abs(y-v)<4)&(x<u+4)) for u,v in ((229,329),(637,695))]
 
 
-def independent_rgb(im,rect,fid):
+def independent_rgb(im,rect,fid,lookup=None):
     # Use the journal stream decoded by MuPDF. Compare its field to the independent JPEG reader.
     raw=im[24][179:1084,2606:2633]
     lut=np.median(raw,axis=1)[::-1].copy()
@@ -53,7 +53,7 @@ def independent_rgb(im,rect,fid):
     lut[-3:]=lut[-4]
     x,y,t,u=rect
     img=im[fid][y:u,x:t]
-    error,j=cKDTree(lut).query(img,workers=1)
+    error,j=(lookup(lut,img) if lookup is not None else cKDTree(lut).query(img,workers=1))
     value=j.astype(float)/(len(lut)-1)
     y,x=np.indices(error.shape)
     reject=(np.minimum(y,error.shape[0]-1-y)<5)|(np.minimum(x,error.shape[1]-1-x)<5)
@@ -118,12 +118,12 @@ def score(a,ok,step=1,mean='global',axis=0,verify=False,window=None):
     return {name:describe(x) for name,x in series.items()}
 
 
-def detail(images,data):
+def detail(images,data,lookup=None):
     out={}
     for fid in (25,26,27):
         k=str(fid)
         box=data['ritagli']['campi'][k]
-        val,m=independent_rgb(images,box,fid)
+        val,m=independent_rgb(images,box,fid,lookup)
         sx,sy=data['registro']['dettagli'][k]['x0_y0_sx_sy'][2:]
         row={}
         for key,axis,scale,left in (('horizontal',1,sx,10),('vertical',0,sy,round(3/sy))):
@@ -134,18 +134,18 @@ def detail(images,data):
     return out
 
 
-def test(images,data):
+def test(images,data,lookup=None):
     c=data['campo24']
     r=source()[1]['crop_xyxy_end_excluded']
     assert data['ritagli']['campi']['24']==r
     x,y,t,u=r
     assert PLAN['rectangles']['24']==[x,y,t-1,u-1]
     img=images[24][y:u,x:t]
-    a,err=decode(img,images[24],PLAN['bar'])
+    a,err=decode(img,images[24],PLAN['bar'],lookup)
     m=valid_mask(24,err)
     b,n=c['v'],c['valido']
     assert b.shape==n.shape==a.shape==m.shape
-    jv,jm=independent_rgb(images,r,24)
+    jv,jm=independent_rgb(images,r,24,lookup)
     comparable=(m&n)
     assert comparable.any()
     result=dict(removed={'original':float(1-m.mean()),'independent':float(1-n.mean()),'union':float(1-comparable.mean()),
@@ -173,7 +173,7 @@ def test(images,data):
     for key,sel in {'top':np.s_[:450,:],'bottom':np.s_[450:,:],'left':np.s_[:,:504],'right':np.s_[:,504:],
                     'no_guide_rectangle':np.s_[12:889,755:990]}.items():
         result['raw_subsets'][key]=dict(original=score(a[sel],m[sel])['pairs'],independent=score(b[sel],n[sel],mean='per_transition')['zero'])
-    result['same_figure_enlargements']=detail(images,data)
+    result['same_figure_enlargements']=detail(images,data,lookup)
     return result
 
 
@@ -195,4 +195,3 @@ def main():
 
 if __name__=='__main__':
     main()
-

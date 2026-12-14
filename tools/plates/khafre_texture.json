@@ -1,0 +1,775 @@
+{
+  "frame": {
+    "size_xy": [
+      3840,
+      2160
+    ],
+    "video": "https://www.youtube.com/watch?v=LbZ4Lvir-wA&t=5980s",
+    "sha256": "fca35a32a010ccc59cf935d1425080919dc38e28decccdc35b4838a3520d86a2"
+  },
+  "optical_reference": {
+    "width": 1530,
+    "height": 1412,
+    "extent": {
+      "xmin": 31.119997875354105,
+      "ymin": 29.965999999999998,
+      "xmax": 31.13950212464589,
+      "ymax": 29.983999999999998,
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326
+      }
+    },
+    "scale": 5363.467672219532,
+    "request": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=31.120,29.966,31.1395,29.984&bboxSR=4326&imageSR=4326&size=1530,1412&format=jpg&f=json&dpi=96",
+    "sha256": "bcb9317c4e6eb493c09d2080d62e147252949067ffc2435b7cb4e96cfb48fcde",
+    "retrieval_date": "2026-12-13",
+    "coordinate_convention": "For zero-indexed pixel centers (x,y), lon=xmin+(x+0.5)*(xmax-xmin)/width and lat=ymax-(y+0.5)*(ymax-ymin)/height."
+  },
+  "source_limits": {
+    "optical_release": "Esri World Imagery, saved WGS84 export retrieved 2026-12-13, point metadata at previously checked Giza locations records WorldView-2, 2025-04-17, 0.5 m native nominal resolution and SRC_ACC 8.47 m. Dates at points outside sample are not implied.",
+    "second_reference": "Wayback release 2024-10-10, own small tiles and existing plateau point metadata. 2024-01-16 at verified locations, WorldView-3, 0.31 m native nominal resolution and SRC_ACC 5 m, as checked separately in visibility_assessment.",
+    "frame_texture": "Unknown source original, acquisition date, raster format, projection and any terrain correction. A texture is visible on a flat displayed surface. The parent video frame is the only conference image used.",
+    "prealignment": "Rough optical preview uses approximate geometry, including rough pyramid centre positions to orient panels and find matches. No pyramid centre, wire corner, model or icon is present in the final fit or any reported accuracy metric.",
+    "holdouts": "Check rows were kept out of the reported fit. The same reviewer used a provisional preview to find the matches, so systematic visual biases and repeated structures remain possible.",
+    "geodesy": "East and north use local WGS84 meridian and parallel scales at the project origin, with positive E and N. No elevation or terrain model is fitted."
+  },
+  "origin_lon_lat": [
+    31.130833,
+    29.976111
+  ],
+  "metres_per_degree_lon_lat": [
+    96509.38136704941,
+    110852.0399877466
+  ],
+  "frame_xy_to_en_homography": [
+    [
+      0.9178008827434885,
+      0.7520431757990028,
+      -2270.8475232520254
+    ],
+    [
+      0.33887345769352123,
+      -1.7515858651232945,
+      544.1974892806037
+    ],
+    [
+      -0.00018268652996464364,
+      0.001033384074419632,
+      1
+    ]
+  ],
+  "affine_frame_xy_to_en": [
+    [
+      0.6299065737315382,
+      0.36225125005529124,
+      -1413.0323818952184
+    ],
+    [
+      0.20162967921906147,
+      -1.286930613371095,
+      551.1515578207924
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "accuracy": {
+    "fit": {
+      "n": 14,
+      "rmse_m": 4.818,
+      "median_m": 3.238,
+      "p90_m": 7.644,
+      "max_m": 10.082
+    },
+    "left_out_points": {
+      "n": 10,
+      "rmse_m": 7.7,
+      "median_m": 5.861,
+      "p90_m": 12.433,
+      "max_m": 14.824
+    },
+    "training_point_leave_one_out": {
+      "n": 14,
+      "rmse_m": 7.107,
+      "median_m": 4.997,
+      "p90_m": 12.017,
+      "max_m": 13.034
+    },
+    "leave_sector_out": {
+      "n": 14,
+      "rmse_m": 15.936,
+      "median_m": 15.682,
+      "p90_m": 23.28,
+      "max_m": 28.214
+    },
+    "affine_left_out_points": {
+      "n": 10,
+      "rmse_m": 79.106,
+      "median_m": 47.348,
+      "p90_m": 103.112,
+      "max_m": 174.544
+    },
+    "fit_hull_area_m2": 455348.1,
+    "fit_sectors": [
+      "central_island",
+      "east_cemetery",
+      "menkaure_temple",
+      "middle_east",
+      "northeast",
+      "west_cemetery"
+    ]
+  },
+  "control_points": [
+    {
+      "id": "N01",
+      "sector": "northeast",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 10,
+      "description": "Sphinx Temple outer corner where long west wall meets the rear wall",
+      "frame_xy": [
+        2884.80627,
+        924.94559
+      ],
+      "optical_native_xy": [
+        1452.18803,
+        670.21213
+      ],
+      "optical_lon_lat": [
+        31.138516561288718,
+        29.975449845322416
+      ],
+      "optical_en_m": [
+        741.535747,
+        -73.290345
+      ]
+    },
+    {
+      "id": "N02",
+      "sector": "northeast",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 9,
+      "description": "Interior seam between Sphinx Temple and Khafre Valley Temple at the long low wall",
+      "frame_xy": [
+        2816.12741,
+        960.55056
+      ],
+      "optical_native_xy": [
+        1420.01902,
+        705.48737
+      ],
+      "optical_lon_lat": [
+        31.138106474779637,
+        29.975000160959834
+      ],
+      "optical_en_m": [
+        701.958551,
+        -123.138774
+      ]
+    },
+    {
+      "id": "N03",
+      "sector": "northeast",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 8,
+      "description": "Far end of the continuous outer low wall of Khafre Valley Temple, near the folded corner",
+      "frame_xy": [
+        2810.90481,
+        1011.40509
+      ],
+      "optical_native_xy": [
+        1418.99465,
+        744.73881
+      ],
+      "optical_lon_lat": [
+        31.138093416275222,
+        29.974499788535237
+      ],
+      "optical_en_m": [
+        700.698283,
+        -178.606078
+      ]
+    },
+    {
+      "id": "N04",
+      "sector": "northeast",
+      "kind": "tree",
+      "use": "check",
+      "pick_uncertainty_m": 15,
+      "description": "Dark tree canopy immediately west of paved road by Sphinx approach. Canopy centre can vary",
+      "frame_xy": [
+        2909.41911,
+        899.579
+      ],
+      "optical_native_xy": [
+        1476.72041,
+        641.04737
+      ],
+      "optical_lon_lat": [
+        31.138829297069652,
+        29.975821634102275
+      ],
+      "optical_en_m": [
+        771.717683,
+        -32.0768
+      ]
+    },
+    {
+      "id": "N05",
+      "sector": "northeast",
+      "kind": "masonry",
+      "use": "check",
+      "pick_uncertainty_m": 12,
+      "description": "Candidate turn in the low wall or outer boundary farther east of the Valley Temple",
+      "frame_xy": [
+        2825.32194,
+        1039.67533
+      ],
+      "optical_native_xy": [
+        1423.25707,
+        767.86269
+      ],
+      "optical_lon_lat": [
+        31.13814775307141,
+        29.974205008248486
+      ],
+      "optical_en_m": [
+        705.942294,
+        -211.283074
+      ]
+    },
+    {
+      "id": "E01",
+      "sector": "east_cemetery",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 9,
+      "description": "Low left corner of the largest enclosure within the upper Eastern Cemetery grid",
+      "frame_xy": [
+        2774.87201,
+        634.78872
+      ],
+      "optical_native_xy": [
+        1384.38483,
+        386.58255
+      ],
+      "optical_lon_lat": [
+        31.13765221458004,
+        29.979065519916606
+      ],
+      "optical_en_m": [
+        658.118181,
+        327.51456
+      ]
+    },
+    {
+      "id": "E02",
+      "sector": "east_cemetery",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 10,
+      "description": "Opposite low corner on the same enclosure boundary",
+      "frame_xy": [
+        2770.19289,
+        687.48374
+      ],
+      "optical_native_xy": [
+        1384.18573,
+        457.59271
+      ],
+      "optical_lon_lat": [
+        31.137649676423056,
+        29.978160291231585
+      ],
+      "optical_en_m": [
+        657.873225,
+        227.168114
+      ]
+    },
+    {
+      "id": "E03",
+      "sector": "east_cemetery",
+      "kind": "masonry",
+      "use": "check",
+      "pick_uncertainty_m": 12,
+      "description": "Left low corner of the elongated enclosure one row farther toward Khufu",
+      "frame_xy": [
+        2749.36889,
+        629.47655
+      ],
+      "optical_native_xy": [
+        1366.17305,
+        385.19426
+      ],
+      "optical_lon_lat": [
+        31.13742005303341,
+        29.979083217592883
+      ],
+      "optical_en_m": [
+        635.712413,
+        329.476383
+      ]
+    },
+    {
+      "id": "E04",
+      "sector": "east_cemetery",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 8,
+      "description": "Midpoint of elongated, narrow isolated stone feature below the group of three small pyramids in preview orientation",
+      "frame_xy": [
+        2571.68525,
+        623.07314
+      ],
+      "optical_native_xy": [
+        1235.85172,
+        420.96949
+      ],
+      "optical_lon_lat": [
+        31.13575873291433,
+        29.978627159415716
+      ],
+      "optical_en_m": [
+        475.379436,
+        278.921404
+      ]
+    },
+    {
+      "id": "E05",
+      "sector": "east_cemetery",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 9,
+      "description": "Midpoint of separate low elongated feature between small enclosure and first subsidiary pyramid",
+      "frame_xy": [
+        2584.95334,
+        555.19218
+      ],
+      "optical_native_xy": [
+        1231.63141,
+        333.15825
+      ],
+      "optical_lon_lat": [
+        31.135704933036333,
+        29.97974656623477
+      ],
+      "optical_en_m": [
+        470.187243,
+        403.009934
+      ]
+    },
+    {
+      "id": "E06",
+      "sector": "east_cemetery",
+      "kind": "masonry",
+      "use": "check",
+      "pick_uncertainty_m": 12,
+      "description": "Visible lower corner, middle subsidiary pyramid. Height and shadow introduce uncertainty",
+      "frame_xy": [
+        2606.00036,
+        651.66914
+      ],
+      "optical_native_xy": [
+        1263.22497,
+        451.85752
+      ],
+      "optical_lon_lat": [
+        31.13610768370684,
+        29.97823340271037
+      ],
+      "optical_en_m": [
+        509.056461,
+        235.27267
+      ]
+    },
+    {
+      "id": "W01",
+      "sector": "west_cemetery",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 10,
+      "description": "Lower-left outside corner of prominent double-sized Western Cemetery mastaba above regular rows",
+      "frame_xy": [
+        2194.13193,
+        520.32513
+      ],
+      "optical_native_xy": [
+        945.83235,
+        388.53744
+      ],
+      "optical_lon_lat": [
+        31.13206160221941,
+        29.979040599228476
+      ],
+      "optical_en_m": [
+        118.57164,
+        324.752051
+      ]
+    },
+    {
+      "id": "W02",
+      "sector": "west_cemetery",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 10,
+      "description": "Lower-left outside corner of the adjoining broad lower Western Cemetery mastaba",
+      "frame_xy": [
+        2161.05532,
+        548.26571
+      ],
+      "optical_native_xy": [
+        936.75979,
+        425.6829
+      ],
+      "optical_lon_lat": [
+        31.131945946289207,
+        29.978567073545932
+      ],
+      "optical_en_m": [
+        107.409758,
+        272.260763
+      ]
+    },
+    {
+      "id": "W03",
+      "sector": "west_cemetery",
+      "kind": "masonry",
+      "use": "check",
+      "pick_uncertainty_m": 12,
+      "description": "Lower-left end of first small mastaba in the first open low row of rectangular plots",
+      "frame_xy": [
+        2088.97042,
+        463.15865
+      ],
+      "optical_native_xy": [
+        844.4262,
+        334.14902
+      ],
+      "optical_lon_lat": [
+        31.130768889195046,
+        29.979733935959533
+      ],
+      "optical_en_m": [
+        -6.187294,
+        401.609842
+      ]
+    },
+    {
+      "id": "W04",
+      "sector": "west_cemetery",
+      "kind": "masonry",
+      "use": "check",
+      "pick_uncertainty_m": 12,
+      "description": "Separate wall end in the next row of regular tombs",
+      "frame_xy": [
+        2062.22529,
+        474.33646
+      ],
+      "optical_native_xy": [
+        830.21919,
+        351.09025
+      ],
+      "optical_lon_lat": [
+        31.13058778004893,
+        29.979517971345636
+      ],
+      "optical_en_m": [
+        -23.666026,
+        377.669724
+      ]
+    },
+    {
+      "id": "C01",
+      "sector": "central_island",
+      "kind": "road",
+      "use": "fit",
+      "pick_uncertainty_m": 6,
+      "description": "White round island or plinth marking the road junction between Khufu and Khafre",
+      "frame_xy": [
+        2213.80888,
+        638.23651
+      ],
+      "optical_native_xy": [
+        1004.30482,
+        517.38087
+      ],
+      "optical_lon_lat": [
+        31.13280700192852,
+        29.977398119252328
+      ],
+      "optical_en_m": [
+        190.509705,
+        142.679795
+      ]
+    },
+    {
+      "id": "C02",
+      "sector": "central_island",
+      "kind": "road",
+      "use": "fit",
+      "pick_uncertainty_m": 11,
+      "description": "Highest shoulder of the paved lobe off the same junction. Bus outlines ignored",
+      "frame_xy": [
+        2267.66329,
+        682.49819
+      ],
+      "optical_native_xy": [
+        1052.02422,
+        552.39436
+      ],
+      "optical_lon_lat": [
+        31.133415322875855,
+        29.97695177165038
+      ],
+      "optical_en_m": [
+        249.218383,
+        93.201253
+      ]
+    },
+    {
+      "id": "C03",
+      "sector": "middle_east",
+      "kind": "track",
+      "use": "check",
+      "pick_uncertainty_m": 16,
+      "description": "Low bend of long curved exposed track in the cemetery southeast of the Sphinx causeway",
+      "frame_xy": [
+        2146.73907,
+        973.47856
+      ],
+      "optical_native_xy": [
+        1061.84477,
+        808.85233
+      ],
+      "optical_lon_lat": [
+        31.133540514128367,
+        29.973682477433535
+      ],
+      "optical_en_m": [
+        261.300514,
+        -269.206681
+      ]
+    },
+    {
+      "id": "C04",
+      "sector": "middle_east",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 15,
+      "description": "Rear corner of detached sloping rectangular structure beside that curved track",
+      "frame_xy": [
+        2253.30695,
+        850.98746
+      ],
+      "optical_native_xy": [
+        1092.97625,
+        707.08933
+      ],
+      "optical_lon_lat": [
+        31.133937374316805,
+        29.974979739454323
+      ],
+      "optical_en_m": [
+        299.601245,
+        -125.402539
+      ]
+    },
+    {
+      "id": "C05",
+      "sector": "middle_east",
+      "kind": "masonry",
+      "use": "check",
+      "pick_uncertainty_m": 16,
+      "description": "One prominent low wall return of Khafre upper temple. Detailed raster texture weaker than outer monuments",
+      "frame_xy": [
+        2143.14181,
+        741.93715
+      ],
+      "optical_native_xy": [
+        998.20433,
+        622.91512
+      ],
+      "optical_lon_lat": [
+        31.13272923370809,
+        29.9760527818183
+      ],
+      "optical_en_m": [
+        183.004342,
+        -6.453604
+      ]
+    },
+    {
+      "id": "S01",
+      "sector": "menkaure_temple",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 12,
+      "description": "Menkaure upper temple outer northern corner in preview, from the short solid straight wall",
+      "frame_xy": [
+        1449.41124,
+        951.81045
+      ],
+      "optical_native_xy": [
+        745.10147,
+        884.03921
+      ],
+      "optical_lon_lat": [
+        31.12950270996388,
+        29.972724004467537
+      ],
+      "optical_en_m": [
+        -128.385468,
+        -375.455364
+      ]
+    },
+    {
+      "id": "S02",
+      "sector": "menkaure_temple",
+      "kind": "masonry",
+      "use": "fit",
+      "pick_uncertainty_m": 12,
+      "description": "Opposite end of the same upper temple wall, where the perpendicular wall returns",
+      "frame_xy": [
+        1393.52908,
+        1017.80226
+      ],
+      "optical_native_xy": [
+        746.74865,
+        917.14028
+      ],
+      "optical_lon_lat": [
+        31.12952370801996,
+        29.972302036083345
+      ],
+      "optical_en_m": [
+        -126.358959,
+        -422.23142
+      ]
+    },
+    {
+      "id": "S03",
+      "sector": "menkaure_temple",
+      "kind": "masonry",
+      "use": "check",
+      "pick_uncertainty_m": 16,
+      "description": "Northern projecting leg on the outer temple, long alignment used rather than a shadow tip",
+      "frame_xy": [
+        1467.67992,
+        999.06513
+      ],
+      "optical_native_xy": [
+        770.11311,
+        899.82299
+      ],
+      "optical_lon_lat": [
+        31.12982155526605,
+        29.97252279472606
+      ],
+      "optical_en_m": [
+        -97.613906,
+        -397.759875
+      ]
+    },
+    {
+      "id": "S04",
+      "sector": "south_road",
+      "kind": "road",
+      "use": "check",
+      "pick_uncertainty_m": 18,
+      "description": "Centreline before south turn on the road west of Khafre. Its pavement and connection changed between the views",
+      "frame_xy": [
+        1475.4518,
+        459.99885
+      ],
+      "optical_native_xy": [
+        456.43304,
+        473.71802
+      ],
+      "optical_lon_lat": [
+        31.125822800803924,
+        29.977954727744844
+      ],
+      "optical_en_m": [
+        -483.531225,
+        204.380982
+      ]
+    },
+    {
+      "id": "S05",
+      "sector": "south_road",
+      "kind": "road",
+      "use": "rejected",
+      "pick_uncertainty_m": 25,
+      "description": "Looks like the end of the east-side access road, but same junction is absent in the optical dates",
+      "frame_xy": [
+        1756.38529,
+        518.358
+      ],
+      "optical_native_xy": [
+        661.97645,
+        496.84528
+      ],
+      "optical_lon_lat": [
+        31.128443042524808,
+        29.977659904388016
+      ],
+      "optical_en_m": [
+        -230.653317,
+        171.699211
+      ]
+    },
+    {
+      "id": "X01",
+      "sector": "northeast",
+      "kind": "overlay",
+      "use": "rejected",
+      "pick_uncertainty_m": null,
+      "description": "Blue Sphinx icon and the labelled Sphinx are distinct from the underlying masonry",
+      "frame_xy": [
+        2746.83456,
+        901.76456
+      ]
+    },
+    {
+      "id": "X02",
+      "sector": "central_island",
+      "kind": "overlay",
+      "use": "rejected",
+      "pick_uncertainty_m": null,
+      "description": "Blue icon is adjacent to, and does not mark the centre of, the circular traffic island",
+      "frame_xy": [
+        2179.82705,
+        626.97734
+      ]
+    },
+    {
+      "id": "X03",
+      "sector": "south_road",
+      "kind": "construction",
+      "use": "rejected",
+      "pick_uncertainty_m": null,
+      "description": "Reference visitor facility and associated roadwork do not match phase in the texture",
+      "frame_xy": [
+        1558.516,
+        435.64322
+      ]
+    },
+    {
+      "id": "X04",
+      "sector": "menkaure_temple",
+      "kind": "model",
+      "use": "rejected",
+      "pick_uncertainty_m": null,
+      "description": "Blue labelled Menkaure icon. Measured separately after the ground-only fit",
+      "frame_xy": [
+        1305.62701,
+        937.58319
+      ]
+    }
+  ]
+}

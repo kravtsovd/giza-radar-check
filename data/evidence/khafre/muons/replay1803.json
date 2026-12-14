@@ -1,0 +1,188 @@
+{
+ "plan": "https://github.com/kravtsovd/giza-radar-check/issues/37#issuecomment-7698749106",
+ "witness_file": "share178g.json",
+ "witness_digest": "6d282807d02fbd85723e9aea1c49408d4c4002f3257c3679848ed36f3ad69973",
+ "grid": [
+  10,
+  10,
+  40
+ ],
+ "intervals": 256,
+ "steps": 55,
+ "replay_only": true,
+ "meaning": "Positive change favors no extra air with identical calibration freedom. A negative upper bound is a feasible counterexample on a fitted discrete count model. Calibrations are additive fractions of each printed expectation. The laboratory tolerance is unknown. Angular integration and cell occupancy are finite, with floating-point arithmetic.",
+ "dual": "For any proposed residual y the lower support of the squared norm is twice its inner product minus its square. On a background with design U and C=U/sqrt(expected), find C'lambda=U'y. The correction term is bounded below by -2 cap ||lambda||_1. All cell costs are then minimized with the same monotone ray bounds as in zed_shared. For a stone layer per story, enumerate each of eight layers and combine the optimal costs at every count by convolution of minima. The dual certificate does not need convergence.",
+ "baseline": {
+  "0.05": 489.7595300742371,
+  "0.1": 489.7595300742371,
+  "0.15": 489.7595300742371,
+  "0.2": 489.7595300742371,
+  "0.25": 489.7595300742371,
+  "None": 489.7595300742371
+ },
+ "sites": {
+  "casing_base": {
+   "angular_samples": 3,
+   "extend": false,
+   "new_rays": 0,
+   "rays": 22060,
+   "signal_extrapolated_if_empty": 0,
+   "minimum_GeV": 38.938353349011244,
+   "same_binary_replayed": {
+    "air_per_slice": [
+     80.0,
+     77.0,
+     75.0,
+     72.0,
+     68.0,
+     62.0,
+     63.0,
+     60.0,
+     60.0,
+     56.0,
+     55.0,
+     51.0,
+     51.0,
+     48.0,
+     47.0,
+     47.0,
+     47.0,
+     48.0,
+     48.0,
+     49.0,
+     51.0,
+     51.0,
+     52.0,
+     58.0,
+     64.0,
+     70.0,
+     74.0,
+     76.0,
+     81.0,
+     86.0,
+     91.0,
+     93.0,
+     95.0,
+     98.0,
+     98.0,
+     98.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "air_per_story": [
+     557.0,
+     415.0,
+     404.0,
+     635.0,
+     789.0
+    ],
+    "whole_slices_of_stone": [],
+    "regions": [
+     2800
+    ],
+    "extra": 48455.18167716217,
+    "raw_delta": 6717.955178278218,
+    "delta": {
+     "0.05": 3163.337673449645,
+     "0.1": 1233.8900980040014,
+     "0.15": 266.60998628313905,
+     "0.2": 7.608743107067085,
+     "0.25": -6.58615548392163,
+     "None": -6.58615548392163
+    },
+    "max_correction": {
+     "0.05": 0.0500000000000001,
+     "0.1": 0.09999999999999999,
+     "0.15": 0.15000000000000002,
+     "0.2": 0.20000000000000004,
+     "0.25": 0.22081566832416627,
+     "None": 0.22081566832416627
+    }
+   }
+  },
+  "lower_mouth_tip": {
+   "angular_samples": 3,
+   "extend": false,
+   "new_rays": 0,
+   "rays": 5755,
+   "signal_extrapolated_if_empty": 0,
+   "minimum_GeV": 41.85366584199907,
+   "same_binary_replayed": {
+    "air_per_slice": [
+     82.0,
+     81.0,
+     80.0,
+     79.0,
+     74.0,
+     73.0,
+     71.0,
+     68.0,
+     66.0,
+     65.0,
+     63.0,
+     61.0,
+     56.0,
+     56.0,
+     54.0,
+     53.0,
+     51.0,
+     51.0,
+     48.0,
+     47.0,
+     48.0,
+     48.0,
+     48.0,
+     52.0,
+     53.0,
+     59.0,
+     61.0,
+     65.0,
+     68.0,
+     76.0,
+     80.0,
+     86.0,
+     90.0,
+     95.0,
+     98.0,
+     95.0,
+     100.0,
+     99.0,
+     100.0,
+     100.0
+    ],
+    "air_per_story": [
+     608.0,
+     474.0,
+     393.0,
+     548.0,
+     777.0
+    ],
+    "whole_slices_of_stone": [],
+    "regions": [
+     2799,
+     1
+    ],
+    "extra": 11735.88897321112,
+    "raw_delta": 1421.1062015981151,
+    "delta": {
+     "0.05": 725.2417315095279,
+     "0.1": 454.22529032803254,
+     "0.15": 330.4603553603629,
+     "0.2": 321.3122937765196,
+     "0.25": 321.3122937765196,
+     "None": 321.3122937765196
+    },
+    "max_correction": {
+     "0.05": 0.050000000000000114,
+     "0.1": 0.10000000000000002,
+     "0.15": 0.15,
+     "0.2": 0.16778280976439056,
+     "0.25": 0.16778280976439056,
+     "None": 0.16778280976439056
+    }
+   }
+  }
+ }
+}

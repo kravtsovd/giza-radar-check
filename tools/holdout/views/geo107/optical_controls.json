@@ -1,0 +1,54 @@
+{
+  "coordinate_basis": "Plan raster x right/y down in pixels. Optical x right/y down in the 2312x708 2x Web Mercator image with zoom 19 origin (78716013,55384347). Clicks on visible monument wall endpoints, not on fitted overlays. Approximate image read uncertainty is 5 to 10 display pixels for clear walls and more at ruined termini.",
+  "optical_wall_controls": {
+    "5": {
+      "I": [[514, 199, 181, 126], [249, 199, 185, 427]],
+      "III": [[514, 558, 592, 128], [251, 558, 598, 415]],
+      "IV": [[518, 730, 797, 124], [251, 730, 796, 430]]
+    },
+    "6": {
+      "VI": [[730, 165, 1218, 135], [482, 163, 1218, 420]],
+      "VII": [[732, 344, 1419, 135], [481, 344, 1422, 417]],
+      "VIII": [[731, 522, 1618, 134], [478, 521, 1620, 417]],
+      "IX": [[738, 690, 1819, 136], [469, 689, 1818, 419]],
+      "X": [[726, 860, 2006, 130], [475, 860, 2008, 428]]
+    }
+  },
+  "extra_north_wall_east_end_controls": {
+    "5": {"I": [[514, 322, 328, 130]], "III": [[515, 676, 728, 133]], "IV": [[519, 861, 941, 130]]},
+    "6": {"VI": [[731, 270, 1344, 139]], "VII": [[731, 456, 1544, 137]], "VIII": [[730, 631, 1741, 135]], "IX": [[738, 814, 1945, 143]], "X": [[727, 970, 2162, 136]]}
+  },
+  "apertures_visible_in_two_images": {
+    "I north optical-only": {"world_imagery": [275, 204], "clarity": [290, 183]},
+    "I south optical-only": {"world_imagery": [272, 335], "clarity": [288, 315]},
+    "III north check": {"world_imagery": [681, 201], "clarity": [699, 173], "plan": [5, 460, 628]},
+    "III south check": {"world_imagery": [681, 338], "clarity": [697, 319], "plan": [5, 336, 626]},
+    "Mastaba IV S68": {"world_imagery": [890, 207], "clarity": [906, 177]},
+    "IV south optical-only": {"world_imagery": [890, 327], "clarity": [904, 301]},
+    "Mastaba VI S71": {"world_imagery": [1286, 203], "clarity": [1297, 186]},
+    "VI south check": {"world_imagery": [1292, 320], "clarity": [1299, 297], "plan": [6, 582, 217]},
+    "Mastaba VII S108": {"world_imagery": [1483, 194], "clarity": [1495, 183]},
+    "VII south check": {"world_imagery": [1498, 296], "clarity": [1505, 271], "plan": [6, 598, 397]},
+    "VIII north check": {"world_imagery": [1695, 193], "clarity": [1702, 177], "plan": [6, 676, 579]},
+    "VIII south check": {"world_imagery": [1699, 294], "clarity": [1704, 276], "plan": [6, 599, 579]},
+    "IX south check": {"world_imagery": [1897, 294], "clarity": [1904, 272], "plan": [6, 599, 754]},
+    "Mastaba X south": {"world_imagery": [2084, 297], "clarity": [2089, 270]},
+    "S129": {"world_imagery": [1122, 505], "clarity": [1137, 490]}
+  },
+  "duplicate_plan_picks": {
+    "Mastaba VI S71": {"5": [462, 1149], "6": [683.5, 218.3]},
+    "VI south check": {"5": [359, 1148.5], "6": [582, 217]},
+    "S126": {"5": [232.6, 1109.8], "6": [455.3, 181.6]},
+    "S125": {"5": [252.5, 1109.3], "6": [475.9, 181.4]}
+  },
+  "printed_0_to_50m_scale_x_px": {"5": [267, 611], "6": [363, 705]},
+  "detail_figure_pairs": {
+    "S9 to S33": {"names": ["S9", "S33"], "image": "v10-100.png", "figure": 37, "a_xy": [594, 334], "b_xy": [341, 470], "scale_span_px": 158, "scale_m": 5},
+    "S39 to S40": {"names": ["S39", "S40"], "image": "v10-145.png", "figure": 47, "a_xy": [289, 741], "b_xy": [389, 737], "scale_span_px": 201, "scale_m": 5},
+    "S50 to S176": {"names": ["S50", "S176"], "image": "v10-146.png", "figure": 48, "a_xy": [403, 333], "b_xy": [586, 396], "scale_span_px": 198, "scale_m": 5},
+    "S121 to S105": {"names": ["S121", "S105"], "image": "v10-152.png", "figure": 52, "a_xy": [372, 389], "b_xy": [356, 588], "scale_span_px": 289, "scale_m": 10},
+    "S110 to S106": {"names": ["S110", "S106"], "image": "v10-172.png", "figure": 62, "a_xy": [603, 690], "b_xy": [716, 691], "scale_span_px": 511, "scale_m": 10},
+    "S126 to S125": {"names": ["S126", "S125"], "image": "v10-180.png", "figure": 65, "a_xy": [818, 313], "b_xy": [916, 315], "scale_span_px": 346, "scale_m": 10}
+  },
+  "s68_east_fraction_inputs": {"detailed_fig20_west_aperture_east": [196,385,645], "sheet5_west_aperture_east": [730,784.5,861], "world_imagery_north_wall_west_candidate_east": [797,890,941]}
+}

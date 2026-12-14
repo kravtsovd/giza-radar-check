@@ -1,0 +1,104 @@
+{
+  "retrieval_date_utc": "2026-12-14",
+  "scope": "Historical public engineering and geological benchmarks for an unlabeled Gotthard rail radar slide. Slide interpretation is conditional on the supplied header Max depth 2450 m.",
+  "findings": {
+    "base_tunnel": "The 2016 project owner lists 2450 m maximum rock cover for the roughly 57 km Base Tunnel. The highest rail level is about 549 m above sea level. The values describe different quantities.",
+    "original_rail_tunnel": "The original railway tunnel opened in 1882. Swiss federal statistics give roughly 15 km length and a crest near 1150 m above sea level. Zangerl et al. give 1700 m maximum cover.",
+    "slice_attribution": "Published geology localizes high cover around the Sedrun/Piz Vatgira area, but there is no correspondence between this geological profile and a particular image on an unlabeled radar slide. The 2450 m project maximum is a pre-existing benchmark.",
+    "depth_definition": "Vertical geometry requires subtracting rail or tunnel-axis elevation from the overlying surface elevation at the same horizontal position and on the same datum. Tunnel-axis depth and cover to the crown differ by the local axis-to-crown offset.",
+    "two_km": "As rock cover, 2000 m is plausible in the Base Tunnel and higher than the approximately 1700 m maximum for the original railway. The numerical match has no independent detection value without a predeclared, georeferenced comparison. Distance along the tunnel and vertical cover are separate dimensions."
+  },
+  "sources": [
+    {
+      "id": "atg-2016",
+      "title": "AlpTransit Gotthard AG, Projektkennzahlen Rohbau Gotthard-Basistunnel",
+      "date": "2016-06-01",
+      "url": "https://www.ing-goebel.de/app/download/5803779421/Projektkennzahlen_Basistunnel_Gotthard_Alp_Transit.pdf#page=8",
+      "pdf_sha256": "a58ff870073d2b026e56d565c30ffa952b04bd33708f6b1fffda6d32faadcec5",
+      "provenance": "Project-owner document LZ01-183503-v14, mirrored by Ing. Goebel. Original publisher attribution and date verified in PDF.",
+      "location": "PDF p. 8, maximum rock cover 2450 m. PDF p. 7, about 549 m highest rail elevation. PDF p. 1, approximately 57 km tunnel length."
+    },
+    {
+      "id": "stober-2022",
+      "title": "Stober et al., Deep hydrochemical section through the Central Alps",
+      "date": "2022-03-24",
+      "url": "https://link.springer.com/article/10.1186/s00015-022-00413-0#Fig2",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1186/s00015-022-00413-0.pdf#page=4",
+      "pdf_sha256": "fd8f5faeb5777da4a6a0018547c1c815b56ef23f025ef887354357b5499a1100",
+      "location": "PDF p. 4, Figure 2 and text beneath. Sedrun section, 17-28 km along the route. Local reported cover about 2350 m near the 2983 m summit Piz Vatgira."
+    },
+    {
+      "id": "scarponi-2022",
+      "title": "Scarponi et al., A gravimetric assessment of the Gotthard Base Tunnel geological model",
+      "date": "2022",
+      "url": "https://link.springer.com/article/10.1186/s00015-022-00422-z#Fig1",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1186/s00015-022-00422-z.pdf",
+      "pdf_sha256": "e5a06d3f75f8fee38f70f340dfe1f1482926e0f42db14bf79a03e16ea7fea80f",
+      "location": "Introduction, about 2500 m below the surface in the areas of high topography. Figure 1 reproduces Guntli et al. (2016) and splits the geological profile into five panels for display. The geological model was assessed with gravity data, a separate measurement technique."
+    },
+    {
+      "id": "stapff-1880",
+      "title": "F. M. Stapff, Profil géologique du St-Gothard dans l'axe du Grand Tunnel",
+      "date": "1873-1880 survey",
+      "url": "https://www.alptransit-portal.ch/Storages/User/Meilensteine/Pin_002%20%2822.5.1822%29/Dokumente_002/002-CH-BAR_E53_1000-893_440_7-lowres.pdf#page=62",
+      "pdf_sha256": "6aa7f416c8cb922b18f5d5aae36e3fcb3c12e1bc24bc01e5a3c4606bcf4012a5",
+      "location": "Swiss Federal Archives scan, PDF p. 62, plate XII, historical alignment along Göschenen-Airolo."
+    },
+    {
+      "id": "zangerl-2008",
+      "title": "Zangerl et al., Consolidation settlements above deep tunnels in fractured crystalline rock: Part 1",
+      "date": "2008",
+      "url": "https://www.eoas.ubc.ca/personal/erik/e-papers/08EE_IJRMMS-Gotthard-Part1.pdf#page=3",
+      "doi": "10.1016/j.ijrmms.2008.02.002",
+      "pdf_sha256": "907aae7415b4c63e8b4e565b259b15fe41f92deaec590c391336ca1b592ccf06",
+      "location": "Journal p. 1197 (PDF p. 3), original Gotthard railway tunnel maximum rock cover 1700 m. The paper principally studies the separate highway tunnel."
+    },
+    {
+      "id": "zhu-2019",
+      "title": "Zhu et al., Challenges and Development Prospects of Ultra-Long and Ultra-Deep Mountain Tunnels",
+      "date": "2019",
+      "url": "https://doi.org/10.1016/j.eng.2019.04.009",
+      "pdf_url": "https://jf2.hep.com.cn/c7aabcecd47f464fa28cab38b221ad11.pdf#page=2",
+      "pdf_sha256": "59ac23da4594b4c5071496def908c718868be85eb30d5d4780c907da15cb84fc",
+      "location": "Table 1, 57.10 km length and 2450 m maximum depth for the Gotthard Base Tunnel. Secondary engineering compilation, separate publication but not evidence of an independent survey."
+    },
+    {
+      "id": "bfs-rail",
+      "title": "Swiss Federal Statistical Office, Alpen-, Voralpen- und Jurapässe",
+      "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/346213/master#page=14",
+      "location": "PDF p. 14, Bahntunnel table, old Gotthard opened 1882, crest 1150 m, length 15.003 km."
+    },
+    {
+      "id": "sala-wick-2016",
+      "title": "Sala and Wick, Gotthard Base Tunnel - Technical project overview",
+      "date": "2016",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/geot.201600007",
+      "location": "Abstract: approximate overburden about 2300 m."
+    }
+  ],
+  "figure_checks": {
+    "sedrun": {
+      "source_id": "stober-2022",
+      "render_command": "pdftoppm -f 4 -l 4 -r 150 -png -singlefile sedrun.pdf sedrun-page4",
+      "image_px": [1241, 1648],
+      "horizontal_axis": [{"x_px": 218, "km": 17}, {"x_px": 1062, "km": 28}],
+      "vertical_axis": [{"y_px": 281, "m_asl": 3000}, {"y_px": 516, "m_asl": 500}],
+      "formula": "cover_m = (y_tunnel - y_surface) * (3000 - 500) / (516 - 281)",
+      "reads": [
+        {"x_px": 448, "distance_km_approx": 20.00, "y_surface_px": 438, "y_tunnel_px": 513, "cover_m_graphical_approx": 798},
+        {"x_px": 755, "distance_km_approx": 24.00, "y_surface_px": 372, "y_tunnel_px": 514, "cover_m_graphical_approx": 1511},
+        {"x_px": 1042, "distance_km_approx": 27.74, "y_surface_px": 288, "y_tunnel_px": 515, "cover_m_graphical_approx": 2415}
+      ],
+      "limit": "Manual raster readings of a schematic, with about 10.6 m per vertical pixel. Report rounded to roughly 10-100 m. These are spot estimates along this figure and cannot adjudicate the difference between the article's about-2350 m statement and the 2450 m project-wide figure. The original reference section and the source of the slide's image remain unlinked."
+    },
+    "historical_tunnel": {
+      "source_id": "stapff-1880",
+      "render_command": "pdftoppm -f 62 -l 62 -r 42 -png -singlefile stapff.pdf stapff-62",
+      "image_px": [1288, 621],
+      "vertical_axis": {"tunnel_crest_m_asl": 1156.04, "sea_level_y_px": 424, "tunnel_crest_y_px_approx": 348},
+      "read": {"x_px_approx": 648, "y_surface_px_approx": 234, "y_tunnel_px_approx": 348},
+      "formula": "(348 - 234) * 1156.04 / (424 - 348) = 1734 m",
+      "limit": "Manual graphical check on a scanned archival profile. Only the rounded result of about 1.7 km is supported."
+    }
+  }
+}

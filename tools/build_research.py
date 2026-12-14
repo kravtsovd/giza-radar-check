@@ -182,8 +182,31 @@ def make_report():
     rows={x["id"]:dict(x) for x in tests}
     additions=json.loads((ROOT/"data"/"crosschecks.json").read_text(encoding="utf-8"))
     scene_sets={"none":[],"all":SCENES,"long":LONG,"capella":C,"iceye":SCENES[2:3],
-                "october":C[1:],"september":C[:1],"pulse":C+U[:2],"umbra2":U[:2],"umbra13":U[::2]}
+                "october":C[1:],"september":C[:1],"pulse":C+U[:2],"umbra":U,"umbra2":U[:2],"umbra13":U[::2]}
     # retain the original scene order even when a new record tests only one stage.
+    more_inputs={'clock-ebro': ['zu2015'],
+ 'clock-cosc': ['cosc1'],
+ 'buoy-': ['duck-433p1', 'spacetime-20230511', 'spacetime-20230723', 'spacetime-20230901'],
+ 'giza-tandem': ['tandem-1043518_12', 'tandem-1083071_14'],
+ 'rotor-steps': ['spacetime-20220605',
+                 'spacetime-20230207',
+                 'spacetime-20230321',
+                 'spacetime-20240205',
+                 'spacetime-20240730',
+                 'spacetime-20241121'],
+ 'rotor-step': ['spacetime-20230308', 'capella-20240916', 'capella-20241004'],
+ 'rotor-catalog': ['spacetime-20220605',
+                   'spacetime-20230207',
+                   'spacetime-20230308',
+                   'spacetime-20230321',
+                   'spacetime-20230511',
+                   'spacetime-20230723',
+                   'spacetime-20230901',
+                   'spacetime-20240205',
+                   'spacetime-20240730',
+                   'spacetime-20241121'],
+ 'rotor-': ['spacetime-20230308']}
+    catalog=[r["id"]for r in json.loads((ROOT/"data"/"datasets.json").read_text())["items"]]
     recent={}
     for entry in additions["tests"]:
         item=dict(entry)
@@ -191,6 +214,8 @@ def make_report():
         if key in rows or key in recent:
             raise ValueError("Duplicate test "+key)
         item["scene_ids"]=scene_sets[item.pop("scene_set")]
+        inputs=next((v for u,v in more_inputs.items() if key.startswith(u)),[])
+        item["scene_ids"]=list(dict.fromkeys(item["scene_ids"]+inputs))
         item["ru"]=item["ru_title"]
         origins=[additions["links"].get(alias,alias) for alias in item["sources"]]
         if any(not source.startswith("https://") for source in origins):
@@ -240,11 +265,11 @@ def make_report():
     check_external={x[0] for x in external}
     for row in rows.values():
         assert set(row["stage_ids"])<=set(x["id"] for x in stages)
-        assert set(row["scene_ids"])<=set(SCENES) and set(row["evidence_ids"])<=check_external
+        assert set(row["scene_ids"])<=set(catalog) and set(row["evidence_ids"])<=check_external
     stage_rows=[]
     for row in stages:
         refs=[x for x in rows.values() if row["id"] in x["stage_ids"]]
-        stage_rows.append(dict(row,related=[x["id"] for x in refs],scene_ids=[i for i in SCENES if any(i in x["scene_ids"] for x in refs)]))
+        stage_rows.append(dict(row,related=[x["id"] for x in refs],scene_ids=[i for i in catalog if any(i in x["scene_ids"] for x in refs)]))
     quotes={
         "inputs":[PAPER,RETRACTION,GA,IG,UG],
         "looks":["https://youtu.be/ioRDPMeOymc?t=1529","https://opusmagnum.org/cracking-the-biondi-code-with-ai/",PATENT],

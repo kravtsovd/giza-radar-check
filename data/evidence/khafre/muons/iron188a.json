@@ -1,0 +1,1508 @@
+{
+ "plan": "https://github.com/kravtsovd/giza-radar-check/issues/37#issuecomment-7699345685",
+ "sources": [
+  "https://www.osti.gov/servlets/purl/4426923#page=4",
+  "https://www.physics.purdue.edu/~nneumeis/cosmic_muons2.pdf#page=95",
+  "https://alvarezphysicsmemos.lbl.gov/physics_pdfs/APM681-690.pdf#page=49"
+ ],
+ "q": 5,
+ "order": 5,
+ "margin_ft": 0.0,
+ "absorber": "metric",
+ "source_hash": {
+  "joint180a.json": "7438162d83ff02fd85ecdcf2274fbf8994cfa9b8caf8d85f8859262c93af4fd8",
+  "joint180b.json": "ca2511da5a485d9e2c2be1152862ceb41822ec6b395e7abd64535ef7a32cd17e"
+ },
+ "steps": 75,
+ "intervals": 256,
+ "replay": true,
+ "sites": {
+  "casing_base": {
+   "rays": 331975,
+   "outside35": 118078,
+   "min_cos": 0.5453005862840093,
+   "short_at_full": 100,
+   "extrapolated_at_least_one_example": 100,
+   "lowest_GeV": 38.76269485608756,
+   "iron": {
+    "short_fraction": 0.0,
+    "min_vertical": 1.2,
+    "max_vertical": 1.2
+   },
+   "variants": {
+    "2.0": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 85.77651161270023,
+       "outer": 231.59491979226442,
+       "union_refit": 269.763904623088,
+       "over_cap": 0,
+       "predicted_extra": 51571.544844982185
+      },
+      "cut/0.05/any": {
+       "inner": 2242.7013218714837,
+       "outer": 376.325765566694,
+       "union_refit": 2619.286215425709,
+       "over_cap": 1,
+       "predicted_extra": 46891.25725862787
+      },
+      "cut/0.1/any": {
+       "inner": 742.6058746549563,
+       "outer": 273.1729230456738,
+       "union_refit": 983.2047909981676,
+       "over_cap": 0,
+       "predicted_extra": 49677.17502207216
+      },
+      "cut/0.2/any": {
+       "inner": -30.991586914433356,
+       "outer": 276.219091880205,
+       "union_refit": 184.5622533452057,
+       "over_cap": 13,
+       "predicted_extra": 53619.97854872961
+      },
+      "cut/None/any": {
+       "inner": -47.868703100665925,
+       "outer": 311.4110921844679,
+       "union_refit": 189.10006224292613,
+       "over_cap": 0,
+       "predicted_extra": 54200.34535235414
+      },
+      "cut/None/equal": {
+       "inner": -5.961983145055001,
+       "outer": 413.85124846766377,
+       "union_refit": 297.02014479255365,
+       "over_cap": 0,
+       "predicted_extra": 59595.48387890356
+      },
+      "cut/None/floor": {
+       "inner": 25.032820100117533,
+       "outer": 389.37473989364224,
+       "union_refit": 302.9541808177647,
+       "over_cap": 0,
+       "predicted_extra": 57468.807478946874
+      },
+      "extended/0.15/any": {
+       "inner": 79.67183598714018,
+       "outer": 218.58144470562894,
+       "union_refit": 252.77909868361996,
+       "over_cap": 0,
+       "predicted_extra": 51470.93797130544
+      },
+      "extended/0.05/any": {
+       "inner": 2238.6698685301953,
+       "outer": 357.2190783166504,
+       "union_refit": 2596.1025365597184,
+       "over_cap": 1,
+       "predicted_extra": 46621.198187475406
+      },
+      "extended/0.1/any": {
+       "inner": 734.6882641355548,
+       "outer": 255.90893875627336,
+       "union_refit": 959.1321278142076,
+       "over_cap": 0,
+       "predicted_extra": 49682.87943104829
+      },
+      "extended/0.2/any": {
+       "inner": -39.05150634572419,
+       "outer": 275.97086145810414,
+       "union_refit": 171.84619240461018,
+       "over_cap": 13,
+       "predicted_extra": 53204.364060874505
+      },
+      "extended/None/any": {
+       "inner": -54.17505899561934,
+       "outer": 359.6460965838058,
+       "union_refit": 214.93230770523462,
+       "over_cap": 0,
+       "predicted_extra": 54420.1702963594
+      },
+      "extended/None/equal": {
+       "inner": -12.153601771782633,
+       "outer": 458.32695064581,
+       "union_refit": 321.11295879762986,
+       "over_cap": 0,
+       "predicted_extra": 59833.718232890955
+      },
+      "extended/None/floor": {
+       "inner": 25.496981711261014,
+       "outer": 396.67558952057385,
+       "union_refit": 310.62260629782406,
+       "over_cap": 0,
+       "predicted_extra": 57753.4409514335
+      }
+     },
+     "extrapolation": 6.856835147970045e-06,
+     "smallest_den": 0.0001256683348395979
+    },
+    "1.0": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 99.59894172576583,
+       "outer": 242.76088217349144,
+       "union_refit": 294.46657818117285,
+       "over_cap": 0,
+       "predicted_extra": 51631.59563608386
+      },
+      "cut/0.05/any": {
+       "inner": 2342.5500956809074,
+       "outer": 390.0205007025896,
+       "union_refit": 2732.8631022742493,
+       "over_cap": 1,
+       "predicted_extra": 46951.92128810411
+      },
+      "cut/0.1/any": {
+       "inner": 796.0847467614519,
+       "outer": 285.44925030028554,
+       "union_refit": 1048.252375394175,
+       "over_cap": 0,
+       "predicted_extra": 49732.30952951277
+      },
+      "cut/0.2/any": {
+       "inner": -32.060117657777084,
+       "outer": 292.4660580274263,
+       "union_refit": 196.00907023060324,
+       "over_cap": 11,
+       "predicted_extra": 53679.11938580279
+      },
+      "cut/None/any": {
+       "inner": -51.50958609452937,
+       "outer": 332.40742801004905,
+       "union_refit": 200.8719413364314,
+       "over_cap": 0,
+       "predicted_extra": 54255.80133152935
+      },
+      "cut/None/equal": {
+       "inner": -7.748947051393884,
+       "outer": 439.8012229785339,
+       "union_refit": 313.5139421725954,
+       "over_cap": 0,
+       "predicted_extra": 59658.53339058958
+      },
+      "cut/None/floor": {
+       "inner": 32.66815097948927,
+       "outer": 411.86085608671164,
+       "union_refit": 325.87063277075015,
+       "over_cap": 0,
+       "predicted_extra": 57527.56723618854
+      },
+      "extended/0.15/any": {
+       "inner": 91.96846555434524,
+       "outer": 234.42692895289537,
+       "union_refit": 275.9842521234592,
+       "over_cap": 0,
+       "predicted_extra": 51526.7119415669
+      },
+      "extended/0.05/any": {
+       "inner": 2338.806923150859,
+       "outer": 372.7843072631766,
+       "union_refit": 2710.2750356699944,
+       "over_cap": 0,
+       "predicted_extra": 46682.900452177506
+      },
+      "extended/0.1/any": {
+       "inner": 786.5162778419619,
+       "outer": 268.14583033670414,
+       "union_refit": 1022.4693883658712,
+       "over_cap": 0,
+       "predicted_extra": 49733.693893802134
+      },
+      "extended/0.2/any": {
+       "inner": -42.99985385441255,
+       "outer": 292.8160345247256,
+       "union_refit": 180.4804398300413,
+       "over_cap": 11,
+       "predicted_extra": 53259.44234419707
+      },
+      "extended/None/any": {
+       "inner": -61.85396511758711,
+       "outer": 384.02155937255276,
+       "union_refit": 224.71642885438644,
+       "over_cap": 0,
+       "predicted_extra": 54468.9091034
+      },
+      "extended/None/equal": {
+       "inner": -17.376861860611257,
+       "outer": 487.10174198828946,
+       "union_refit": 335.86399601908363,
+       "over_cap": 0,
+       "predicted_extra": 59891.32437850361
+      },
+      "extended/None/floor": {
+       "inner": 31.475876600805577,
+       "outer": 419.3275792454912,
+       "union_refit": 332.15180415916745,
+       "over_cap": 0,
+       "predicted_extra": 57806.368478423414
+      }
+     },
+     "extrapolation": 4.082365402609067e-06,
+     "smallest_den": 0.00012571737811701937
+    },
+    "3.0": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 76.60231853295477,
+       "outer": 216.41195156704174,
+       "union_refit": 245.23980248362943,
+       "over_cap": 0,
+       "predicted_extra": 51493.49933883652
+      },
+      "cut/0.05/any": {
+       "inner": 2132.715990982517,
+       "outer": 356.64303265476616,
+       "union_refit": 2489.573753905914,
+       "over_cap": 1,
+       "predicted_extra": 46813.13997844116
+      },
+      "cut/0.1/any": {
+       "inner": 688.8340818415902,
+       "outer": 255.24182159517767,
+       "union_refit": 912.8398753649761,
+       "over_cap": 0,
+       "predicted_extra": 49607.38734546503
+      },
+      "cut/0.2/any": {
+       "inner": -21.121441934940492,
+       "outer": 255.369201833217,
+       "union_refit": 176.31728421517516,
+       "over_cap": 13,
+       "predicted_extra": 53541.06481676223
+      },
+      "cut/None/any": {
+       "inner": -33.89457966213604,
+       "outer": 282.1416622131367,
+       "union_refit": 181.2719272397536,
+       "over_cap": 0,
+       "predicted_extra": 54126.713466937
+      },
+      "cut/None/equal": {
+       "inner": 6.508827456920699,
+       "outer": 376.9133561774859,
+       "union_refit": 283.1776292628541,
+       "over_cap": 0,
+       "predicted_extra": 59509.220383736145
+      },
+      "cut/None/floor": {
+       "inner": 25.29886125552821,
+       "outer": 356.70420149429293,
+       "union_refit": 280.71636896847565,
+       "over_cap": 0,
+       "predicted_extra": 57388.9269945783
+      },
+      "extended/0.15/any": {
+       "inner": 71.69227226877433,
+       "outer": 201.0916350169246,
+       "union_refit": 230.58198820291398,
+       "over_cap": 0,
+       "predicted_extra": 51399.299524011105
+      },
+      "extended/0.05/any": {
+       "inner": 2127.5169769834893,
+       "outer": 336.56647017079723,
+       "union_refit": 2465.4006340309325,
+       "over_cap": 1,
+       "predicted_extra": 46541.44259421129
+      },
+      "extended/0.1/any": {
+       "inner": 681.8193593295939,
+       "outer": 238.72968020487502,
+       "union_refit": 890.5280838061386,
+       "over_cap": 0,
+       "predicted_extra": 49620.36719258514
+      },
+      "extended/0.2/any": {
+       "inner": -26.484952810833306,
+       "outer": 252.4882833141658,
+       "union_refit": 166.6322586050279,
+       "over_cap": 13,
+       "predicted_extra": 53131.663352240954
+      },
+      "extended/None/any": {
+       "inner": -35.81801220061425,
+       "outer": 325.1298083688185,
+       "union_refit": 208.23716192711174,
+       "over_cap": 0,
+       "predicted_extra": 54356.49445940501
+      },
+      "extended/None/equal": {
+       "inner": 4.042817539233283,
+       "outer": 416.8785545381182,
+       "union_refit": 308.2427952204745,
+       "over_cap": 0,
+       "predicted_extra": 59755.66307815567
+      },
+      "extended/None/floor": {
+       "inner": 27.764478234155035,
+       "outer": 363.505018796383,
+       "union_refit": 289.8627150666051,
+       "over_cap": 0,
+       "predicted_extra": 57683.4216546937
+      }
+     },
+     "extrapolation": 1.0385224618793663e-05,
+     "smallest_den": 0.0001240015566570285
+    },
+    "30h2": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 99.71277469114204,
+       "outer": 242.73856422908108,
+       "union_refit": 294.53554881770117,
+       "over_cap": 0,
+       "predicted_extra": 51631.57042432464
+      },
+      "cut/0.05/any": {
+       "inner": 2343.785028134461,
+       "outer": 389.89046315001934,
+       "union_refit": 2733.9688252671217,
+       "over_cap": 1,
+       "predicted_extra": 46951.922078888514
+      },
+      "cut/0.1/any": {
+       "inner": 797.0160230682061,
+       "outer": 285.3328988672735,
+       "union_refit": 1049.0729100216722,
+       "over_cap": 0,
+       "predicted_extra": 49732.329309004715
+      },
+      "cut/0.2/any": {
+       "inner": -32.382472570762786,
+       "outer": 292.396688569686,
+       "union_refit": 195.62808080707111,
+       "over_cap": 11,
+       "predicted_extra": 53678.85077887573
+      },
+      "cut/None/any": {
+       "inner": -51.892142553009876,
+       "outer": 332.3881185218913,
+       "union_refit": 200.43947625850672,
+       "over_cap": 0,
+       "predicted_extra": 54255.66364494155
+      },
+      "cut/None/equal": {
+       "inner": -8.17799798715663,
+       "outer": 439.74596993856227,
+       "union_refit": 313.01963777989715,
+       "over_cap": 0,
+       "predicted_extra": 59658.375950340414
+      },
+      "cut/None/floor": {
+       "inner": 32.78375361480039,
+       "outer": 411.7851431257545,
+       "union_refit": 325.90754072271613,
+       "over_cap": 0,
+       "predicted_extra": 57527.16329872686
+      },
+      "extended/0.15/any": {
+       "inner": 92.0080344247433,
+       "outer": 234.45674558399907,
+       "union_refit": 276.0475666882793,
+       "over_cap": 0,
+       "predicted_extra": 51526.724189340894
+      },
+      "extended/0.05/any": {
+       "inner": 2339.911965639092,
+       "outer": 372.7133349300296,
+       "union_refit": 2711.32094058949,
+       "over_cap": 0,
+       "predicted_extra": 46682.84554047846
+      },
+      "extended/0.1/any": {
+       "inner": 787.3660567946931,
+       "outer": 268.11308302572564,
+       "union_refit": 1023.2990684888777,
+       "over_cap": 0,
+       "predicted_extra": 49733.80608658701
+      },
+      "extended/0.2/any": {
+       "inner": -43.46066437338362,
+       "outer": 292.8189905826437,
+       "union_refit": 180.0062972302802,
+       "over_cap": 11,
+       "predicted_extra": 53259.304669134995
+      },
+      "extended/None/any": {
+       "inner": -62.375027023459324,
+       "outer": 383.99554355604397,
+       "union_refit": 224.1392756550582,
+       "over_cap": 0,
+       "predicted_extra": 54468.890993277106
+      },
+      "extended/None/equal": {
+       "inner": -17.860586912731208,
+       "outer": 487.0346812109304,
+       "union_refit": 335.30754773269575,
+       "over_cap": 0,
+       "predicted_extra": 59891.128230488466
+      },
+      "extended/None/floor": {
+       "inner": 31.656868102405383,
+       "outer": 419.259400794108,
+       "union_refit": 332.2675712353822,
+       "over_cap": 0,
+       "predicted_extra": 57806.239448500215
+      }
+     },
+     "extrapolation": 4.88925066154088e-06,
+     "smallest_den": 0.00012534465517207458
+    },
+    "100h2": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 97.75385781784632,
+       "outer": 241.65693757848823,
+       "union_refit": 291.5328792465317,
+       "over_cap": 0,
+       "predicted_extra": 51625.76814537615
+      },
+      "cut/0.05/any": {
+       "inner": 2333.0206605206095,
+       "outer": 388.60548796464064,
+       "union_refit": 2721.916289730524,
+       "over_cap": 1,
+       "predicted_extra": 46945.99560099577
+      },
+      "cut/0.1/any": {
+       "inner": 790.8902118044891,
+       "outer": 284.17377059113124,
+       "union_refit": 1041.85365950109,
+       "over_cap": 0,
+       "predicted_extra": 49726.95183213397
+      },
+      "cut/0.2/any": {
+       "inner": -33.008974608824076,
+       "outer": 290.82455814942756,
+       "union_refit": 193.80746502058844,
+       "over_cap": 11,
+       "predicted_extra": 53673.23679746609
+      },
+      "cut/None/any": {
+       "inner": -52.337317946796134,
+       "outer": 330.3629209475644,
+       "union_refit": 198.51493815008837,
+       "over_cap": 0,
+       "predicted_extra": 54250.365107712685
+      },
+      "cut/None/equal": {
+       "inner": -9.123515150023252,
+       "outer": 437.2608984356478,
+       "union_refit": 310.32934157767625,
+       "over_cap": 0,
+       "predicted_extra": 59652.38040374525
+      },
+      "cut/None/floor": {
+       "inner": 31.435956627202927,
+       "outer": 409.637450757924,
+       "union_refit": 323.1049435735023,
+       "over_cap": 0,
+       "predicted_extra": 57521.636086336934
+      },
+      "extended/0.15/any": {
+       "inner": 90.24818253863077,
+       "outer": 232.90926105989564,
+       "union_refit": 273.21585967001636,
+       "over_cap": 0,
+       "predicted_extra": 51521.31174321234
+      },
+      "extended/0.05/any": {
+       "inner": 2329.1581646295426,
+       "outer": 371.38980205586216,
+       "union_refit": 2699.231695555778,
+       "over_cap": 0,
+       "predicted_extra": 46676.82907234318
+      },
+      "extended/0.1/any": {
+       "inner": 781.4363394157319,
+       "outer": 266.9374317177997,
+       "union_refit": 1016.259712818715,
+       "over_cap": 0,
+       "predicted_extra": 49728.81339382115
+      },
+      "extended/0.2/any": {
+       "inner": -43.729326279433906,
+       "outer": 291.1858990307492,
+       "union_refit": 178.52382124697226,
+       "over_cap": 11,
+       "predicted_extra": 53254.037626581165
+      },
+      "extended/None/any": {
+       "inner": -62.423628004486886,
+       "outer": 381.65156100774965,
+       "union_refit": 222.41863516054548,
+       "over_cap": 0,
+       "predicted_extra": 54464.214700859884
+      },
+      "extended/None/equal": {
+       "inner": -18.488376830659945,
+       "outer": 484.28624399157803,
+       "union_refit": 332.7778521290369,
+       "over_cap": 0,
+       "predicted_extra": 59885.67091587522
+      },
+      "extended/None/floor": {
+       "inner": 30.446212886790818,
+       "outer": 417.098729395553,
+       "union_refit": 329.57601693704544,
+       "over_cap": 0,
+       "predicted_extra": 57801.19740811353
+      }
+     },
+     "extrapolation": 4.870937120094975e-06,
+     "smallest_den": 0.00012544720170359493
+    },
+    "302": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 89.69183190140461,
+       "outer": 236.94653321883067,
+       "union_refit": 278.65850256755914,
+       "over_cap": 0,
+       "predicted_extra": 51599.663667490604
+      },
+      "cut/0.05/any": {
+       "inner": 2293.600910769941,
+       "outer": 382.3139114283866,
+       "union_refit": 2676.1749912023874,
+       "over_cap": 1,
+       "predicted_extra": 46919.28728146243
+      },
+      "cut/0.1/any": {
+       "inner": 769.1507642963334,
+       "outer": 278.26379238646774,
+       "union_refit": 1014.6691467273071,
+       "over_cap": 0,
+       "predicted_extra": 49703.08245808241
+      },
+      "cut/0.2/any": {
+       "inner": -36.52195161737052,
+       "outer": 283.23538553562076,
+       "union_refit": 184.58197217717827,
+       "over_cap": 12,
+       "predicted_extra": 53646.86888825068
+      },
+      "cut/None/any": {
+       "inner": -54.873090898252485,
+       "outer": 321.1580361667357,
+       "union_refit": 189.05897351834767,
+       "over_cap": 0,
+       "predicted_extra": 54225.73357447496
+      },
+      "cut/None/equal": {
+       "inner": -13.463936364886763,
+       "outer": 425.5504573817578,
+       "union_refit": 297.59074170626593,
+       "over_cap": 0,
+       "predicted_extra": 59623.39552925052
+      },
+      "cut/None/floor": {
+       "inner": 26.875392706175035,
+       "outer": 399.09629320052346,
+       "union_refit": 311.2130659760172,
+       "over_cap": 0,
+       "predicted_extra": 57494.79597627008
+      },
+      "extended/0.15/any": {
+       "inner": 82.69611160937302,
+       "outer": 226.3488352285005,
+       "union_refit": 261.2161618369486,
+       "over_cap": 0,
+       "predicted_extra": 51497.13092430219
+      },
+      "extended/0.05/any": {
+       "inner": 2289.12530136443,
+       "outer": 364.24838743150855,
+       "union_refit": 2653.08857580721,
+       "over_cap": 1,
+       "predicted_extra": 46649.503003709404
+      },
+      "extended/0.1/any": {
+       "inner": 759.9599171852371,
+       "outer": 261.3833606279339,
+       "union_refit": 989.7565938663091,
+       "over_cap": 0,
+       "predicted_extra": 49707.381582942064
+      },
+      "extended/0.2/any": {
+       "inner": -46.290650008006935,
+       "outer": 283.75766879645784,
+       "union_refit": 170.40375526741298,
+       "over_cap": 13,
+       "predicted_extra": 53229.668569322486
+      },
+      "extended/None/any": {
+       "inner": -63.874077057954764,
+       "outer": 370.8356930152948,
+       "union_refit": 213.04589805662238,
+       "over_cap": 0,
+       "predicted_extra": 54442.766523339225
+      },
+      "extended/None/equal": {
+       "inner": -21.812713499530446,
+       "outer": 471.1521668309247,
+       "union_refit": 320.1795010879856,
+       "over_cap": 0,
+       "predicted_extra": 59859.392254915474
+      },
+      "extended/None/floor": {
+       "inner": 26.44386736099341,
+       "outer": 406.46648414153316,
+       "union_refit": 318.14189699369615,
+       "over_cap": 0,
+       "predicted_extra": 57777.50280951496
+      }
+     },
+     "extrapolation": 5.865190360251143e-06,
+     "smallest_den": 0.0001252890777241066
+    },
+    "1002": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 88.0392321871559,
+       "outer": 235.84872470597116,
+       "union_refit": 275.9284232704805,
+       "over_cap": 0,
+       "predicted_extra": 51593.73068250618
+      },
+      "cut/0.05/any": {
+       "inner": 2283.3407824784845,
+       "outer": 380.97486016774695,
+       "union_refit": 2664.57116935299,
+       "over_cap": 1,
+       "predicted_extra": 46913.2576099104
+      },
+      "cut/0.1/any": {
+       "inner": 763.4686420098176,
+       "outer": 277.046865241699,
+       "union_refit": 1007.8475355445768,
+       "over_cap": 0,
+       "predicted_extra": 49697.634540297164
+      },
+      "cut/0.2/any": {
+       "inner": -36.746462140173264,
+       "outer": 281.5964993164392,
+       "union_refit": 183.11249002150373,
+       "over_cap": 12,
+       "predicted_extra": 53641.05900701543
+      },
+      "cut/None/any": {
+       "inner": -54.86553042421701,
+       "outer": 319.0705721899573,
+       "union_refit": 187.53562679600225,
+       "over_cap": 0,
+       "predicted_extra": 54220.257223979104
+      },
+      "cut/None/equal": {
+       "inner": -13.81351781889424,
+       "outer": 422.96309826278747,
+       "union_refit": 295.41826135520716,
+       "over_cap": 0,
+       "predicted_extra": 59617.13705770946
+      },
+      "cut/None/floor": {
+       "inner": 25.870675745599556,
+       "outer": 396.84134791496564,
+       "union_refit": 308.6745867256874,
+       "over_cap": 0,
+       "predicted_extra": 57489.02679214195
+      },
+      "extended/0.15/any": {
+       "inner": 81.21350890543067,
+       "outer": 224.78143571872448,
+       "union_refit": 258.65711881816844,
+       "over_cap": 0,
+       "predicted_extra": 51491.608022021326
+      },
+      "extended/0.05/any": {
+       "inner": 2278.849308306855,
+       "outer": 362.6181739024575,
+       "union_refit": 2641.435941294263,
+       "over_cap": 1,
+       "predicted_extra": 46643.37193088238
+      },
+      "extended/0.1/any": {
+       "inner": 754.4411324370376,
+       "outer": 260.16372513136304,
+       "union_refit": 983.0980042903149,
+       "over_cap": 0,
+       "predicted_extra": 49702.3623242753
+      },
+      "extended/0.2/any": {
+       "inner": -46.194187114928525,
+       "outer": 282.0733550635478,
+       "union_refit": 169.24408439325327,
+       "over_cap": 13,
+       "predicted_extra": 53224.23421092154
+      },
+      "extended/None/any": {
+       "inner": -63.47769621284692,
+       "outer": 368.40750503167266,
+       "union_refit": 211.70363729220696,
+       "over_cap": 0,
+       "predicted_extra": 54437.93866958041
+      },
+      "extended/None/equal": {
+       "inner": -21.847418666416957,
+       "outer": 468.2781848288036,
+       "union_refit": 318.14890361879463,
+       "over_cap": 0,
+       "predicted_extra": 59853.70490489508
+      },
+      "extended/None/floor": {
+       "inner": 25.574940374736343,
+       "outer": 404.19177875554414,
+       "union_refit": 315.7088603971025,
+       "over_cap": 0,
+       "predicted_extra": 57772.27186142694
+      }
+     },
+     "extrapolation": 5.868635892888183e-06,
+     "smallest_den": 0.0001253825059418402
+    }
+   }
+  },
+  "lower_mouth_tip": {
+   "rays": 125692,
+   "outside35": 65459,
+   "min_cos": 0.5453005862840093,
+   "short_at_full": 0,
+   "extrapolated_at_least_one_example": 0,
+   "lowest_GeV": 41.73544966608572,
+   "iron": {
+    "short_fraction": 0.0,
+    "min_vertical": 1.2,
+    "max_vertical": 1.2
+   },
+   "variants": {
+    "2.0": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 361.6854259332407,
+       "outer": 241.62264863823503,
+       "union_refit": 710.0011923066407,
+       "over_cap": 46,
+       "predicted_extra": 14993.919240909729
+      },
+      "cut/0.05/any": {
+       "inner": 737.1728514905983,
+       "outer": 437.9362710047189,
+       "union_refit": 1169.9908300068782,
+       "over_cap": 16,
+       "predicted_extra": 14715.436151831713
+      },
+      "cut/0.1/any": {
+       "inner": 484.8984258743935,
+       "outer": 277.68480895362046,
+       "union_refit": 873.0694245592068,
+       "over_cap": 40,
+       "predicted_extra": 14779.492332618633
+      },
+      "cut/0.2/any": {
+       "inner": 342.1115929898101,
+       "outer": 286.38425308550705,
+       "union_refit": 621.6205840000936,
+       "over_cap": 31,
+       "predicted_extra": 15124.203731906871
+      },
+      "cut/None/any": {
+       "inner": 342.1115929898101,
+       "outer": 286.38425308550705,
+       "union_refit": 606.4719295218596,
+       "over_cap": 0,
+       "predicted_extra": 15124.203731906871
+      },
+      "cut/None/equal": {
+       "inner": 400.4762418420453,
+       "outer": 294.0515893928559,
+       "union_refit": 648.3684577993009,
+       "over_cap": 0,
+       "predicted_extra": 16085.769202150444
+      },
+      "cut/None/floor": {
+       "inner": 447.1878504467071,
+       "outer": 323.05940139932596,
+       "union_refit": 715.5619486396473,
+       "over_cap": 0,
+       "predicted_extra": 16362.003288533571
+      },
+      "extended/0.15/any": {
+       "inner": 351.3624959103288,
+       "outer": 224.06349544017672,
+       "union_refit": 662.7575683529952,
+       "over_cap": 46,
+       "predicted_extra": 14830.677546817315
+      },
+      "extended/0.05/any": {
+       "inner": 726.8327636357449,
+       "outer": 394.129068597081,
+       "union_refit": 1116.1491038512922,
+       "over_cap": 17,
+       "predicted_extra": 14627.189612565238
+      },
+      "extended/0.1/any": {
+       "inner": 475.06333463168187,
+       "outer": 246.24790049872212,
+       "union_refit": 821.4926038280724,
+       "over_cap": 38,
+       "predicted_extra": 14665.343494228315
+      },
+      "extended/0.2/any": {
+       "inner": 332.93795235106995,
+       "outer": 265.7549736190355,
+       "union_refit": 584.8003440656427,
+       "over_cap": 30,
+       "predicted_extra": 15039.28685942684
+      },
+      "extended/None/any": {
+       "inner": 332.93795235106995,
+       "outer": 265.7549736190355,
+       "union_refit": 575.8015289808164,
+       "over_cap": 0,
+       "predicted_extra": 15039.28685942684
+      },
+      "extended/None/equal": {
+       "inner": 398.5141986576764,
+       "outer": 297.54504700050853,
+       "union_refit": 647.426393007465,
+       "over_cap": 0,
+       "predicted_extra": 16141.509520463795
+      },
+      "extended/None/floor": {
+       "inner": 442.1722591513884,
+       "outer": 311.35712326118147,
+       "union_refit": 698.6395056425482,
+       "over_cap": 0,
+       "predicted_extra": 16288.753946601173
+      }
+     },
+     "extrapolation": 6.856835147970045e-06,
+     "smallest_den": 0.0001256683348395979
+    },
+    "1.0": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 416.7696988219607,
+       "outer": 261.6837919448448,
+       "union_refit": 789.5395440616725,
+       "over_cap": 46,
+       "predicted_extra": 15015.41559944374
+      },
+      "cut/0.05/any": {
+       "inner": 798.7982454983337,
+       "outer": 470.93897249912476,
+       "union_refit": 1264.5407048784082,
+       "over_cap": 14,
+       "predicted_extra": 14741.991462061029
+      },
+      "cut/0.1/any": {
+       "inner": 543.3438224200913,
+       "outer": 303.5693707640435,
+       "union_refit": 959.0072200549486,
+       "over_cap": 38,
+       "predicted_extra": 14803.855831991543
+      },
+      "cut/0.2/any": {
+       "inner": 394.5817272996961,
+       "outer": 307.1239050868929,
+       "union_refit": 696.1669151872094,
+       "over_cap": 33,
+       "predicted_extra": 15144.729521511847
+      },
+      "cut/None/any": {
+       "inner": 394.5817272996961,
+       "outer": 307.1239050868929,
+       "union_refit": 678.6231154308947,
+       "over_cap": 0,
+       "predicted_extra": 15144.729521511847
+      },
+      "cut/None/equal": {
+       "inner": 465.254112233632,
+       "outer": 311.8016339075328,
+       "union_refit": 727.3598258459875,
+       "over_cap": 0,
+       "predicted_extra": 16108.180067417212
+      },
+      "cut/None/floor": {
+       "inner": 511.55277030059744,
+       "outer": 343.09670209521533,
+       "union_refit": 795.9522498334264,
+       "over_cap": 0,
+       "predicted_extra": 16383.46326466755
+      },
+      "extended/0.15/any": {
+       "inner": 402.6209737973427,
+       "outer": 243.6270786384119,
+       "union_refit": 737.6465423924809,
+       "over_cap": 46,
+       "predicted_extra": 14852.95192412081
+      },
+      "extended/0.05/any": {
+       "inner": 787.6103973543682,
+       "outer": 426.06383567576637,
+       "union_refit": 1209.0168061331192,
+       "over_cap": 15,
+       "predicted_extra": 14653.719317588671
+      },
+      "extended/0.1/any": {
+       "inner": 531.3342592024849,
+       "outer": 271.8132487769056,
+       "union_refit": 904.5565712483632,
+       "over_cap": 39,
+       "predicted_extra": 14689.779767282263
+      },
+      "extended/0.2/any": {
+       "inner": 382.1138474687283,
+       "outer": 284.741750271739,
+       "union_refit": 654.7122108551654,
+       "over_cap": 30,
+       "predicted_extra": 15060.008899399028
+      },
+      "extended/None/any": {
+       "inner": 382.1138474687283,
+       "outer": 284.741750271739,
+       "union_refit": 643.9091212593011,
+       "over_cap": 0,
+       "predicted_extra": 15060.008899399028
+      },
+      "extended/None/equal": {
+       "inner": 462.4127003657534,
+       "outer": 315.56904551828296,
+       "union_refit": 726.1955222000091,
+       "over_cap": 0,
+       "predicted_extra": 16162.563787756171
+      },
+      "extended/None/floor": {
+       "inner": 504.6233864764647,
+       "outer": 329.61967903960186,
+       "union_refit": 776.5313713924103,
+       "over_cap": 0,
+       "predicted_extra": 16310.259763647857
+      }
+     },
+     "extrapolation": 4.082365402609067e-06,
+     "smallest_den": 0.00012571737811701937
+    },
+    "3.0": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 307.51484692670704,
+       "outer": 215.59123004878808,
+       "union_refit": 622.5220351111221,
+       "over_cap": 46,
+       "predicted_extra": 14959.67264880222
+      },
+      "cut/0.05/any": {
+       "inner": 669.7061435256533,
+       "outer": 395.9293093407893,
+       "union_refit": 1060.6391123965122,
+       "over_cap": 16,
+       "predicted_extra": 14674.838673261469
+      },
+      "cut/0.1/any": {
+       "inner": 423.60445047512997,
+       "outer": 244.43529779221302,
+       "union_refit": 775.8552687107496,
+       "over_cap": 41,
+       "predicted_extra": 14741.536619963572
+      },
+      "cut/0.2/any": {
+       "inner": 292.21709573626083,
+       "outer": 257.7004563559456,
+       "union_refit": 541.3669614894574,
+       "over_cap": 30,
+       "predicted_extra": 15091.240115853632
+      },
+      "cut/None/any": {
+       "inner": 292.21709573626083,
+       "outer": 257.7004563559456,
+       "union_refit": 529.7498493008371,
+       "over_cap": 0,
+       "predicted_extra": 15091.240115853632
+      },
+      "cut/None/equal": {
+       "inner": 340.1462635031942,
+       "outer": 269.15311874216724,
+       "union_refit": 568.013971951014,
+       "over_cap": 0,
+       "predicted_extra": 16051.617526722654
+      },
+      "cut/None/floor": {
+       "inner": 380.6932231897973,
+       "outer": 294.366538960368,
+       "union_refit": 626.2999324411691,
+       "over_cap": 0,
+       "predicted_extra": 16326.899815788265
+      },
+      "extended/0.15/any": {
+       "inner": 299.70188378455157,
+       "outer": 199.55847520823892,
+       "union_refit": 579.8424746973946,
+       "over_cap": 47,
+       "predicted_extra": 14796.215787648924
+      },
+      "extended/0.05/any": {
+       "inner": 660.1679126987026,
+       "outer": 354.54411596912774,
+       "union_refit": 1009.7091108007647,
+       "over_cap": 18,
+       "predicted_extra": 14587.143207719499
+      },
+      "extended/0.1/any": {
+       "inner": 415.3129164661498,
+       "outer": 214.7057639410146,
+       "union_refit": 728.0345374679583,
+       "over_cap": 38,
+       "predicted_extra": 14627.934801401025
+      },
+      "extended/0.2/any": {
+       "inner": 285.2774521572014,
+       "outer": 239.50723490824868,
+       "union_refit": 509.44804299457576,
+       "over_cap": 28,
+       "predicted_extra": 15006.782534608674
+      },
+      "extended/None/any": {
+       "inner": 285.2774521572014,
+       "outer": 239.50723490824868,
+       "union_refit": 503.0192217331438,
+       "over_cap": 0,
+       "predicted_extra": 15006.782534608674
+      },
+      "extended/None/equal": {
+       "inner": 339.3919584026884,
+       "outer": 271.87896743686025,
+       "union_refit": 567.347523315521,
+       "over_cap": 0,
+       "predicted_extra": 16108.645748117704
+      },
+      "extended/None/floor": {
+       "inner": 377.21005784359727,
+       "outer": 284.46909243903855,
+       "union_refit": 611.8350830619441,
+       "over_cap": 0,
+       "predicted_extra": 16254.075523427715
+      }
+     },
+     "extrapolation": 1.0385224618793663e-05,
+     "smallest_den": 0.0001240015566570285
+    },
+    "30h2": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 418.3453560620844,
+       "outer": 261.7323379150608,
+       "union_refit": 791.1019656911388,
+       "over_cap": 46,
+       "predicted_extra": 15014.803096708565
+      },
+      "cut/0.05/any": {
+       "inner": 799.5889053701949,
+       "outer": 471.1296407725575,
+       "union_refit": 1265.5218327114508,
+       "over_cap": 14,
+       "predicted_extra": 14741.455181335885
+      },
+      "cut/0.1/any": {
+       "inner": 544.4530559566676,
+       "outer": 303.67703271106626,
+       "union_refit": 960.2022207757783,
+       "over_cap": 38,
+       "predicted_extra": 14803.307015046703
+      },
+      "cut/0.2/any": {
+       "inner": 396.15010707190663,
+       "outer": 307.0766064540532,
+       "union_refit": 697.6658966978299,
+       "over_cap": 33,
+       "predicted_extra": 15144.118648665088
+      },
+      "cut/None/any": {
+       "inner": 396.15010707190663,
+       "outer": 307.0766064540532,
+       "union_refit": 680.1504281795491,
+       "over_cap": 0,
+       "predicted_extra": 15144.118648665088
+      },
+      "cut/None/equal": {
+       "inner": 467.54040173393014,
+       "outer": 311.8530139660364,
+       "union_refit": 729.6562473717669,
+       "over_cap": 0,
+       "predicted_extra": 16107.882584219504
+      },
+      "cut/None/floor": {
+       "inner": 513.1075705857332,
+       "outer": 343.0753411772401,
+       "union_refit": 797.4858504068058,
+       "over_cap": 0,
+       "predicted_extra": 16382.886179094306
+      },
+      "extended/0.15/any": {
+       "inner": 403.92120951021366,
+       "outer": 243.71408691322944,
+       "union_refit": 738.9787087807453,
+       "over_cap": 46,
+       "predicted_extra": 14852.397080270726
+      },
+      "extended/0.05/any": {
+       "inner": 788.514110098424,
+       "outer": 426.30794573572354,
+       "union_refit": 1210.1722416709922,
+       "over_cap": 15,
+       "predicted_extra": 14653.177340492271
+      },
+      "extended/0.1/any": {
+       "inner": 532.4040141612954,
+       "outer": 272.0294965613411,
+       "union_refit": 905.8152490264453,
+       "over_cap": 39,
+       "predicted_extra": 14689.203758473057
+      },
+      "extended/0.2/any": {
+       "inner": 383.4684138698715,
+       "outer": 284.70065429514506,
+       "union_refit": 656.0745803959177,
+       "over_cap": 30,
+       "predicted_extra": 15059.426123545807
+      },
+      "extended/None/any": {
+       "inner": 383.4684138698715,
+       "outer": 284.70065429514506,
+       "union_refit": 645.2914495858487,
+       "over_cap": 0,
+       "predicted_extra": 15059.426123545807
+      },
+      "extended/None/equal": {
+       "inner": 464.761323883444,
+       "outer": 315.5390447085463,
+       "union_refit": 728.4926868271747,
+       "over_cap": 0,
+       "predicted_extra": 16162.164571764893
+      },
+      "extended/None/floor": {
+       "inner": 506.1171140736943,
+       "outer": 329.5605394917864,
+       "union_refit": 778.0269918155806,
+       "over_cap": 0,
+       "predicted_extra": 16309.717734490125
+      }
+     },
+     "extrapolation": 4.88925066154088e-06,
+     "smallest_den": 0.00012534465517207458
+    },
+    "100h2": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 411.8005854394346,
+       "outer": 259.7343211231603,
+       "union_refit": 782.162710593372,
+       "over_cap": 46,
+       "predicted_extra": 15012.92730263763
+      },
+      "cut/0.05/any": {
+       "inner": 792.6664053017173,
+       "outer": 467.85448141692933,
+       "union_refit": 1255.3314547047576,
+       "over_cap": 14,
+       "predicted_extra": 14739.062694731754
+      },
+      "cut/0.1/any": {
+       "inner": 537.7572315480927,
+       "outer": 301.10039322373933,
+       "union_refit": 950.7865012430899,
+       "over_cap": 38,
+       "predicted_extra": 14801.133604289782
+      },
+      "cut/0.2/any": {
+       "inner": 389.8114008323546,
+       "outer": 305.047363672632,
+       "union_refit": 689.1735359254118,
+       "over_cap": 33,
+       "predicted_extra": 15142.3323412567
+      },
+      "cut/None/any": {
+       "inner": 389.8114008323546,
+       "outer": 305.047363672632,
+       "union_refit": 671.8836732694509,
+       "over_cap": 0,
+       "predicted_extra": 15142.3323412567
+      },
+      "cut/None/equal": {
+       "inner": 459.63321025213634,
+       "outer": 310.1031092996532,
+       "union_refit": 720.348983973419,
+       "over_cap": 0,
+       "predicted_extra": 16105.814129716986
+      },
+      "cut/None/floor": {
+       "inner": 505.77517629817544,
+       "outer": 341.1254976702315,
+       "union_refit": 788.5899095653991,
+       "over_cap": 0,
+       "predicted_extra": 16381.00864420252
+      },
+      "extended/0.15/any": {
+       "inner": 397.8636224720002,
+       "outer": 241.75190214156743,
+       "union_refit": 730.5917278151711,
+       "over_cap": 46,
+       "predicted_extra": 14850.435149369709
+      },
+      "extended/0.05/any": {
+       "inner": 781.6343955867926,
+       "outer": 423.12972971008963,
+       "union_refit": 1200.0966696728806,
+       "over_cap": 15,
+       "predicted_extra": 14650.78899838883
+      },
+      "extended/0.1/any": {
+       "inner": 525.9350765743293,
+       "outer": 269.45671222520724,
+       "union_refit": 896.6683008157216,
+       "over_cap": 39,
+       "predicted_extra": 14687.034768281283
+      },
+      "extended/0.2/any": {
+       "inner": 377.53654208208036,
+       "outer": 282.8336319374221,
+       "union_refit": 648.0949894249458,
+       "over_cap": 30,
+       "predicted_extra": 15057.62030870104
+      },
+      "extended/None/any": {
+       "inner": 377.53654208208036,
+       "outer": 282.8336319374221,
+       "union_refit": 637.4835763201573,
+       "over_cap": 0,
+       "predicted_extra": 15057.62030870104
+      },
+      "extended/None/equal": {
+       "inner": 456.9023948766203,
+       "outer": 313.7982090949377,
+       "union_refit": 719.2008804930539,
+       "over_cap": 0,
+       "predicted_extra": 16160.26021080319
+      },
+      "extended/None/floor": {
+       "inner": 498.99209682336755,
+       "outer": 327.790675172834,
+       "union_refit": 769.3888551728988,
+       "over_cap": 0,
+       "predicted_extra": 16307.829692743802
+      }
+     },
+     "extrapolation": 4.870937120094975e-06,
+     "smallest_den": 0.00012544720170359493
+    },
+    "302": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 392.8823703864816,
+       "outer": 251.54921445266206,
+       "union_refit": 752.7043721008469,
+       "over_cap": 46,
+       "predicted_extra": 15001.625433007819
+      },
+      "cut/0.05/any": {
+       "inner": 768.5008719917421,
+       "outer": 455.5152296053329,
+       "union_refit": 1218.8641867145957,
+       "over_cap": 15,
+       "predicted_extra": 14725.831942780438
+      },
+      "cut/0.1/any": {
+       "inner": 516.2191382655966,
+       "outer": 290.95365921186846,
+       "union_refit": 918.2790175159381,
+       "over_cap": 39,
+       "predicted_extra": 14788.74815352177
+      },
+      "cut/0.2/any": {
+       "inner": 372.3161961141004,
+       "outer": 295.74991852011345,
+       "union_refit": 661.8206995268048,
+       "over_cap": 32,
+       "predicted_extra": 15131.376966090895
+      },
+      "cut/None/any": {
+       "inner": 372.3161961141004,
+       "outer": 295.74991852011345,
+       "union_refit": 645.8085324263069,
+       "over_cap": 0,
+       "predicted_extra": 15131.376966090895
+      },
+      "cut/None/equal": {
+       "inner": 438.62435642586115,
+       "outer": 302.0151718696024,
+       "union_refit": 692.8794066662775,
+       "over_cap": 0,
+       "predicted_extra": 16094.353519966058
+      },
+      "cut/None/floor": {
+       "inner": 483.7472645767955,
+       "outer": 331.67103740069757,
+       "union_refit": 759.082722422501,
+       "over_cap": 0,
+       "predicted_extra": 16369.254018991995
+      },
+      "extended/0.15/any": {
+       "inner": 379.686692168057,
+       "outer": 234.2512919779668,
+       "union_refit": 702.7328969256233,
+       "over_cap": 46,
+       "predicted_extra": 14839.24298789486
+      },
+      "extended/0.05/any": {
+       "inner": 757.5679011992502,
+       "outer": 411.87195262273195,
+       "union_refit": 1164.721961696664,
+       "over_cap": 15,
+       "predicted_extra": 14637.80731948305
+      },
+      "extended/0.1/any": {
+       "inner": 504.72554017579375,
+       "outer": 260.1545138044781,
+       "union_refit": 865.4847426001458,
+       "over_cap": 39,
+       "predicted_extra": 14674.908284205885
+      },
+      "extended/0.2/any": {
+       "inner": 360.6472015153529,
+       "outer": 274.4031735277725,
+       "union_refit": 622.425749300674,
+       "over_cap": 30,
+       "predicted_extra": 15046.935642463935
+      },
+      "extended/None/any": {
+       "inner": 360.6472015153529,
+       "outer": 274.4031735277725,
+       "union_refit": 612.7663980521762,
+       "over_cap": 0,
+       "predicted_extra": 15046.935642463935
+      },
+      "extended/None/equal": {
+       "inner": 436.1185448039714,
+       "outer": 305.5598366981413,
+       "union_refit": 691.8115746684442,
+       "over_cap": 0,
+       "predicted_extra": 16149.150456132524
+      },
+      "extended/None/floor": {
+       "inner": 477.34470773983173,
+       "outer": 318.90547654356016,
+       "union_refit": 740.6646537264772,
+       "over_cap": 0,
+       "predicted_extra": 16296.34396702622
+      }
+     },
+     "extrapolation": 5.865190360251143e-06,
+     "smallest_den": 0.0001252890777241066
+    },
+    "1002": {
+     "cases": {
+      "cut/0.15/any": {
+       "inner": 386.9415167629843,
+       "outer": 249.5579501554716,
+       "union_refit": 744.3254736862006,
+       "over_cap": 46,
+       "predicted_extra": 14999.566557135484
+      },
+      "cut/0.05/any": {
+       "inner": 762.0373947286314,
+       "outer": 452.2663295083183,
+       "union_refit": 1209.1597858958467,
+       "over_cap": 16,
+       "predicted_extra": 14723.260376654762
+      },
+      "cut/0.1/any": {
+       "inner": 510.03988855475245,
+       "outer": 288.392252660119,
+       "union_refit": 909.3764903485388,
+       "over_cap": 39,
+       "predicted_extra": 14786.392809169129
+      },
+      "cut/0.2/any": {
+       "inner": 366.6271906420685,
+       "outer": 293.67476133490806,
+       "union_refit": 653.9330341676701,
+       "over_cap": 32,
+       "predicted_extra": 15129.409177122818
+      },
+      "cut/None/any": {
+       "inner": 366.6271906420685,
+       "outer": 293.67476133490806,
+       "union_refit": 638.1617619837062,
+       "over_cap": 0,
+       "predicted_extra": 15129.409177122818
+      },
+      "cut/None/equal": {
+       "inner": 431.5417397252205,
+       "outer": 300.1991051900506,
+       "union_refit": 684.3489258128153,
+       "over_cap": 0,
+       "predicted_extra": 16092.120519458053
+      },
+      "cut/None/floor": {
+       "inner": 476.98531218967105,
+       "outer": 329.63721572619266,
+       "union_refit": 750.6980519817554,
+       "over_cap": 0,
+       "predicted_extra": 16367.156239023836
+      },
+      "extended/0.15/any": {
+       "inner": 374.1730710505183,
+       "outer": 232.31940943885257,
+       "union_refit": 694.8729886317998,
+       "over_cap": 46,
+       "predicted_extra": 14837.112964096259
+      },
+      "extended/0.05/any": {
+       "inner": 751.1415908742895,
+       "outer": 408.746367953693,
+       "union_refit": 1155.1530609849292,
+       "over_cap": 15,
+       "predicted_extra": 14635.248818458822
+      },
+      "extended/0.1/any": {
+       "inner": 498.74649265434346,
+       "outer": 257.62835784262364,
+       "union_refit": 856.8564629352283,
+       "over_cap": 39,
+       "predicted_extra": 14672.567591045241
+      },
+      "extended/0.2/any": {
+       "inner": 355.3172761098476,
+       "outer": 272.50009973554,
+       "union_refit": 615.0298267089989,
+       "over_cap": 30,
+       "predicted_extra": 15044.9612792326
+      },
+      "extended/None/any": {
+       "inner": 355.3172761098476,
+       "outer": 272.50009973554,
+       "union_refit": 605.5512830852844,
+       "over_cap": 0,
+       "predicted_extra": 15044.9612792326
+      },
+      "extended/None/equal": {
+       "inner": 429.09025192093486,
+       "outer": 303.74163608218856,
+       "union_refit": 683.2985009529153,
+       "over_cap": 0,
+       "predicted_extra": 16147.072466423539
+      },
+      "extended/None/floor": {
+       "inner": 470.7695369419048,
+       "outer": 317.0456041595672,
+       "union_refit": 732.5242326262907,
+       "over_cap": 0,
+       "predicted_extra": 16294.245662158806
+      }
+     },
+     "extrapolation": 5.868635892888183e-06,
+     "smallest_den": 0.0001253825059418402
+    }
+   }
+  }
+ },
+ "limits": "Assume a centered absorber where specified. Keep the quadratic tied to the printed B. Multiply by one projected-area cosine. Apply spread after the aperture to both predictions. These kernels bracket modeling choices and do not reconstruct historical response. 30h2 and 100h2 use a common deflection scale per energy for the two axes at 30 or 100 m with hardening. 302 and 1002 remove hardening in the angular kernel alone."
+}

@@ -1,0 +1,725 @@
+{
+ "source": "https://www.academia.edu/167376646/Boundary_induced_phase_locking_and_guided_helical_modes_in_SAR_Doppler_tomography_of_the_Giza_Plateau",
+ "plan": "https://github.com/kravtsovd/giza-radar-check/issues/23#issuecomment-7691490728",
+ "question": "If one changes the order in section 6.5.3 and averages phase differences first, how close could the four pairs get to opposition?",
+ "assumption": "The centers are circular means and the dispersions are conventional circular SD of individual unit phases with the same weights and support for both members and the pair. We do not know the actual definition, weights, symbols or masks. A new support, estimator or other file is a new test.",
+ "derivation": "For unit complex phases U and V, E(U conjugate(V)) is in a disk around E(U) conjugate(E(V)) with radius sqrt((1-Ru^2)(1-Rv^2)) by Cauchy-Schwarz. Its largest change in angle is bounded by arcsin(radius/(Ru Rv)). Triangle inequality gives the lower bound for each edge. Minimize the maximum of those lower bounds over all 105 matchings. It need not be attainable.",
+ "results": {
+  "4a": [
+   {
+    "allowance_mean": 0,
+    "allowance_sd": 0,
+    "max_angle_slack": 0.032936549614309474,
+    "least_independent_length": 0.9681192569165628,
+    "worst_case_minimum_length": 0.9362385138331255,
+    "lower_bound_best_worst_error": 0.09236681291477652,
+    "per_edge": {
+     "1-2": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 3.104015165724641
+     },
+     "1-3": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 3.0705138737573963
+     },
+     "1-4": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 0.08051387375739603
+     },
+     "1-5": {
+      "worst_case_angle_change": 0.029325860384965357,
+      "least_pair_length": 0.9430272219405913,
+      "independent_pair_length": 0.9715136109702956,
+      "error_bound": 0.07226679320482772
+     },
+     "1-6": {
+      "worst_case_angle_change": 0.029325860384965357,
+      "least_pair_length": 0.9430272219405913,
+      "independent_pair_length": 0.9715136109702956,
+      "error_bound": 0.0522667932048277
+     },
+     "1-7": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 0.1005138737573965
+     },
+     "1-8": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 3.104015165724641
+     },
+     "2-3": {
+      "worst_case_angle_change": 0.029225840675016573,
+      "least_pair_length": 0.9430300430922609,
+      "independent_pair_length": 0.9714164644666048,
+      "error_bound": 3.0823668129147763
+     },
+     "2-4": {
+      "worst_case_angle_change": 0.029225840675016573,
+      "least_pair_length": 0.9430300430922609,
+      "independent_pair_length": 0.9714164644666048,
+      "error_bound": 0.09236681291477652
+     },
+     "2-5": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 0.08401516572464048
+     },
+     "2-6": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 0.0640151657246409
+     },
+     "2-7": {
+      "worst_case_angle_change": 0.029225840675016573,
+      "least_pair_length": 0.9430300430922609,
+      "independent_pair_length": 0.9714164644666048,
+      "error_bound": 0.11236681291477654
+     },
+     "2-8": {
+      "worst_case_angle_change": 0.02593340097310741,
+      "least_pair_length": 0.9494498032035878,
+      "independent_pair_length": 0.9747249016017939,
+      "error_bound": 3.0956592526166857
+     },
+     "3-4": {
+      "worst_case_angle_change": 0.032936549614309474,
+      "least_pair_length": 0.9362385138331255,
+      "independent_pair_length": 0.9681192569165628,
+      "error_bound": 0.11865610397548343
+     },
+     "3-5": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 0.11051387375739628
+     },
+     "3-6": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 0.09051387375739627
+     },
+     "3-7": {
+      "worst_case_angle_change": 0.032936549614309474,
+      "least_pair_length": 0.9362385138331255,
+      "independent_pair_length": 0.9681192569165628,
+      "error_bound": 0.1386561039754839
+     },
+     "3-8": {
+      "worst_case_angle_change": 0.029225840675016573,
+      "least_pair_length": 0.9430300430922609,
+      "independent_pair_length": 0.9714164644666048,
+      "error_bound": 3.0623668129147767
+     },
+     "4-5": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 3.1005138737573965
+     },
+     "4-6": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 3.080513873757396
+     },
+     "4-7": {
+      "worst_case_angle_change": 0.032936549614309474,
+      "least_pair_length": 0.9362385138331255,
+      "independent_pair_length": 0.9681192569165628,
+      "error_bound": 3.0886561039754836
+     },
+     "4-8": {
+      "worst_case_angle_change": 0.029225840675016573,
+      "least_pair_length": 0.9430300430922609,
+      "independent_pair_length": 0.9714164644666048,
+      "error_bound": 0.07236681291477651
+     },
+     "5-6": {
+      "worst_case_angle_change": 0.029325860384965357,
+      "least_pair_length": 0.9430272219405913,
+      "independent_pair_length": 0.9715136109702956,
+      "error_bound": 3.0922667932048276
+     },
+     "5-7": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 3.080513873757396
+     },
+     "5-8": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 0.0640151657246409
+     },
+     "6-7": {
+      "worst_case_angle_change": 0.031078779832396836,
+      "least_pair_length": 0.9396791355014456,
+      "independent_pair_length": 0.9698149489139096,
+      "error_bound": 3.0605138737573965
+     },
+     "6-8": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 0.04401516572464044
+     },
+     "7-8": {
+      "worst_case_angle_change": 0.029225840675016573,
+      "least_pair_length": 0.9430300430922609,
+      "independent_pair_length": 0.9714164644666048,
+      "error_bound": 0.09236681291477652
+     }
+    }
+   },
+   {
+    "allowance_mean": 0.005,
+    "allowance_sd": 0.005,
+    "max_angle_slack": 0.03482445287682802,
+    "least_independent_length": 0.9663540505134697,
+    "worst_case_minimum_length": 0.9327081010269394,
+    "lower_bound_best_worst_error": 0.08058889087038551,
+    "per_edge": {
+     "1-2": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 3.092291797203777
+     },
+     "1-3": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 3.0586811089551724
+     },
+     "1-4": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 0.06868110895517208
+     },
+     "1-5": {
+      "worst_case_angle_change": 0.031103784299395885,
+      "least_pair_length": 0.9396783891814044,
+      "independent_pair_length": 0.9698391945907022,
+      "error_bound": 0.060488869290397186
+     },
+     "1-6": {
+      "worst_case_angle_change": 0.031103784299395885,
+      "least_pair_length": 0.9396783891814044,
+      "independent_pair_length": 0.9698391945907022,
+      "error_bound": 0.040488869290397175
+     },
+     "1-7": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 0.08868110895517255
+     },
+     "1-8": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 3.092291797203777
+     },
+     "2-3": {
+      "worst_case_angle_change": 0.031003762719407597,
+      "least_pair_length": 0.9396813744250193,
+      "independent_pair_length": 0.9697422155202776,
+      "error_bound": 3.0705888908703853
+     },
+     "2-4": {
+      "worst_case_angle_change": 0.031003762719407597,
+      "least_pair_length": 0.9396813744250193,
+      "independent_pair_length": 0.9697422155202776,
+      "error_bound": 0.08058889087038551
+     },
+     "2-5": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 0.07229179720377635
+     },
+     "2-6": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 0.05229179720377677
+     },
+     "2-7": {
+      "worst_case_angle_change": 0.031003762719407597,
+      "least_pair_length": 0.9396813744250193,
+      "independent_pair_length": 0.9697422155202776,
+      "error_bound": 0.10058889087038553
+     },
+     "2-8": {
+      "worst_case_angle_change": 0.027602491437811825,
+      "least_pair_length": 0.946284519762705,
+      "independent_pair_length": 0.9731422598813525,
+      "error_bound": 3.0839901621519816
+     },
+     "3-4": {
+      "worst_case_angle_change": 0.03482445287682802,
+      "least_pair_length": 0.9327081010269394,
+      "independent_pair_length": 0.9663540505134697,
+      "error_bound": 0.10676820071296489
+     },
+     "3-5": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 0.09868110895517233
+     },
+     "3-6": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 0.07868110895517232
+     },
+     "3-7": {
+      "worst_case_angle_change": 0.03482445287682802,
+      "least_pair_length": 0.9327081010269394,
+      "independent_pair_length": 0.9663540505134697,
+      "error_bound": 0.12676820071296535
+     },
+     "3-8": {
+      "worst_case_angle_change": 0.031003762719407597,
+      "least_pair_length": 0.9396813744250193,
+      "independent_pair_length": 0.9697422155202776,
+      "error_bound": 3.0505888908703858
+     },
+     "4-5": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 3.0886811089551727
+     },
+     "4-6": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 3.068681108955172
+     },
+     "4-7": {
+      "worst_case_angle_change": 0.03482445287682802,
+      "least_pair_length": 0.9327081010269394,
+      "independent_pair_length": 0.9663540505134697,
+      "error_bound": 3.0767682007129653
+     },
+     "4-8": {
+      "worst_case_angle_change": 0.031003762719407597,
+      "least_pair_length": 0.9396813744250193,
+      "independent_pair_length": 0.9697422155202776,
+      "error_bound": 0.060588890870385485
+     },
+     "5-6": {
+      "worst_case_angle_change": 0.031103784299395885,
+      "least_pair_length": 0.9396783891814044,
+      "independent_pair_length": 0.9698391945907022,
+      "error_bound": 3.0804888692903973
+     },
+     "5-7": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 3.068681108955172
+     },
+     "5-8": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 0.05229179720377677
+     },
+     "6-7": {
+      "worst_case_angle_change": 0.032911544634620794,
+      "least_pair_length": 0.9362393022409896,
+      "independent_pair_length": 0.9680950542376746,
+      "error_bound": 3.0486811089551726
+     },
+     "6-8": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 0.032291797203776305
+     },
+     "7-8": {
+      "worst_case_angle_change": 0.031003762719407597,
+      "least_pair_length": 0.9396813744250193,
+      "independent_pair_length": 0.9697422155202776,
+      "error_bound": 0.08058889087038551
+     }
+    }
+   }
+  ],
+  "4b": [
+   {
+    "allowance_mean": 0,
+    "allowance_sd": 0,
+    "max_angle_slack": 0.029325860384965357,
+    "least_independent_length": 0.9715136109702956,
+    "worst_case_minimum_length": 0.9430272219405913,
+    "lower_bound_best_worst_error": 0.04575926907649645,
+    "per_edge": {
+     "1-2": {
+      "worst_case_angle_change": 0.022756998349662442,
+      "least_pair_length": 0.9555024743866729,
+      "independent_pair_length": 0.9777512371933365,
+      "error_bound": 3.108835655240131
+     },
+     "1-3": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 3.077299334128344
+     },
+     "1-4": {
+      "worst_case_angle_change": 0.02583338451329638,
+      "least_pair_length": 0.9494523091047654,
+      "independent_pair_length": 0.9746274339850959,
+      "error_bound": 0.01575926907649665
+     },
+     "1-5": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 0.027299334128344142
+     },
+     "1-6": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 0.0072993341283436805
+     },
+     "1-7": {
+      "worst_case_angle_change": 0.02583338451329638,
+      "least_pair_length": 0.9494523091047654,
+      "independent_pair_length": 0.9746274339850959,
+      "error_bound": 0.055759269076496684
+     },
+     "1-8": {
+      "worst_case_angle_change": 0.022756998349662442,
+      "least_pair_length": 0.9555024743866729,
+      "independent_pair_length": 0.9777512371933365,
+      "error_bound": 3.108835655240131
+     },
+     "2-3": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 3.087299334128344
+     },
+     "2-4": {
+      "worst_case_angle_change": 0.02583338451329638,
+      "least_pair_length": 0.9494523091047654,
+      "independent_pair_length": 0.9746274339850959,
+      "error_bound": 0.02575926907649688
+     },
+     "2-5": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 0.03729933412834393
+     },
+     "2-6": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 0.01729933412834391
+     },
+     "2-7": {
+      "worst_case_angle_change": 0.02583338451329638,
+      "least_pair_length": 0.9494523091047654,
+      "independent_pair_length": 0.9746274339850959,
+      "error_bound": 0.06575926907649692
+     },
+     "2-8": {
+      "worst_case_angle_change": 0.022756998349662442,
+      "least_pair_length": 0.9555024743866729,
+      "independent_pair_length": 0.9777512371933365,
+      "error_bound": 3.098835655240131
+     },
+     "3-4": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 0.05401516572464067
+     },
+     "3-5": {
+      "worst_case_angle_change": 0.02593340097310741,
+      "least_pair_length": 0.9494498032035878,
+      "independent_pair_length": 0.9747249016017939,
+      "error_bound": 0.06565925261668588
+     },
+     "3-6": {
+      "worst_case_angle_change": 0.02593340097310741,
+      "least_pair_length": 0.9494498032035878,
+      "independent_pair_length": 0.9747249016017939,
+      "error_bound": 0.04565925261668542
+     },
+     "3-7": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 0.0940151657246407
+     },
+     "3-8": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 3.0672993341283443
+     },
+     "4-5": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 3.104015165724641
+     },
+     "4-6": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 3.104015165724641
+     },
+     "4-7": {
+      "worst_case_angle_change": 0.029325860384965357,
+      "least_pair_length": 0.9430272219405913,
+      "independent_pair_length": 0.9715136109702956,
+      "error_bound": 3.0722667932048275
+     },
+     "4-8": {
+      "worst_case_angle_change": 0.02583338451329638,
+      "least_pair_length": 0.9494523091047654,
+      "independent_pair_length": 0.9746274339850959,
+      "error_bound": 0.005759269076496418
+     },
+     "5-6": {
+      "worst_case_angle_change": 0.02593340097310741,
+      "least_pair_length": 0.9494498032035878,
+      "independent_pair_length": 0.9747249016017939,
+      "error_bound": 3.0956592526166857
+     },
+     "5-7": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 3.0840151657246406
+     },
+     "5-8": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 0.01729933412834391
+     },
+     "6-7": {
+      "worst_case_angle_change": 0.027577487865152395,
+      "least_pair_length": 0.9462851851102869,
+      "independent_pair_length": 0.9731179316289599,
+      "error_bound": 3.064015165724641
+     },
+     "6-8": {
+      "worst_case_angle_change": 0.024293319461449116,
+      "least_pair_length": 0.9525231945529242,
+      "independent_pair_length": 0.9762368966927583,
+      "error_bound": 0
+     },
+     "7-8": {
+      "worst_case_angle_change": 0.02583338451329638,
+      "least_pair_length": 0.9494523091047654,
+      "independent_pair_length": 0.9746274339850959,
+      "error_bound": 0.04575926907649645
+     }
+    }
+   },
+   {
+    "allowance_mean": 0.005,
+    "allowance_sd": 0.005,
+    "max_angle_slack": 0.031103784299395885,
+    "least_independent_length": 0.9698391945907022,
+    "worst_case_minimum_length": 0.9396783891814044,
+    "lower_bound_best_worst_error": 0.03409018015887099,
+    "per_edge": {
+     "1-2": {
+      "worst_case_angle_change": 0.024318322295935408,
+      "least_pair_length": 0.9525226058405041,
+      "independent_pair_length": 0.976261302920252,
+      "error_bound": 3.097274331293858
+     },
+     "1-3": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 3.0656842558020667
+     },
+     "1-4": {
+      "worst_case_angle_change": 0.027502473430921843,
+      "least_pair_length": 0.9462871811203721,
+      "independent_pair_length": 0.9730449505209134,
+      "error_bound": 0.004090180158871184
+     },
+     "1-5": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 0.015684255802066734
+     },
+     "1-6": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 0
+     },
+     "1-7": {
+      "worst_case_angle_change": 0.027502473430921843,
+      "least_pair_length": 0.9462871811203721,
+      "independent_pair_length": 0.9730449505209134,
+      "error_bound": 0.04409018015887122
+     },
+     "1-8": {
+      "worst_case_angle_change": 0.024318322295935408,
+      "least_pair_length": 0.9525226058405041,
+      "independent_pair_length": 0.976261302920252,
+      "error_bound": 3.097274331293858
+     },
+     "2-3": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 3.0756842558020665
+     },
+     "2-4": {
+      "worst_case_angle_change": 0.027502473430921843,
+      "least_pair_length": 0.9462871811203721,
+      "independent_pair_length": 0.9730449505209134,
+      "error_bound": 0.014090180158871415
+     },
+     "2-5": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 0.02568425580206652
+     },
+     "2-6": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 0.005684255802066501
+     },
+     "2-7": {
+      "worst_case_angle_change": 0.027502473430921843,
+      "least_pair_length": 0.9462871811203721,
+      "independent_pair_length": 0.9730449505209134,
+      "error_bound": 0.05409018015887145
+     },
+     "2-8": {
+      "worst_case_angle_change": 0.024318322295935408,
+      "least_pair_length": 0.9525226058405041,
+      "independent_pair_length": 0.976261302920252,
+      "error_bound": 3.087274331293858
+     },
+     "3-4": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 0.042291797203776536
+     },
+     "3-5": {
+      "worst_case_angle_change": 0.027602491437811825,
+      "least_pair_length": 0.946284519762705,
+      "independent_pair_length": 0.9731422598813525,
+      "error_bound": 0.05399016215198147
+     },
+     "3-6": {
+      "worst_case_angle_change": 0.027602491437811825,
+      "least_pair_length": 0.946284519762705,
+      "independent_pair_length": 0.9731422598813525,
+      "error_bound": 0.03399016215198101
+     },
+     "3-7": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 0.08229179720377658
+     },
+     "3-8": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 3.055684255802067
+     },
+     "4-5": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 3.092291797203777
+     },
+     "4-6": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 3.092291797203777
+     },
+     "4-7": {
+      "worst_case_angle_change": 0.031103784299395885,
+      "least_pair_length": 0.9396783891814044,
+      "independent_pair_length": 0.9698391945907022,
+      "error_bound": 3.0604888692903973
+     },
+     "4-8": {
+      "worst_case_angle_change": 0.027502473430921843,
+      "least_pair_length": 0.9462871811203721,
+      "independent_pair_length": 0.9730449505209134,
+      "error_bound": 0
+     },
+     "5-6": {
+      "worst_case_angle_change": 0.027602491437811825,
+      "least_pair_length": 0.946284519762705,
+      "independent_pair_length": 0.9731422598813525,
+      "error_bound": 3.0839901621519816
+     },
+     "5-7": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 3.0722917972037767
+     },
+     "5-8": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 0.005684255802066501
+     },
+     "6-7": {
+      "worst_case_angle_change": 0.029300856386016524,
+      "least_pair_length": 0.9430279272371543,
+      "independent_pair_length": 0.9714893234336169,
+      "error_bound": 3.052291797203777
+     },
+     "6-8": {
+      "worst_case_angle_change": 0.025908397787726526,
+      "least_pair_length": 0.949450429686579,
+      "independent_pair_length": 0.9747005337838529,
+      "error_bound": 0
+     },
+     "7-8": {
+      "worst_case_angle_change": 0.027502473430921843,
+      "least_pair_length": 0.9462871811203721,
+      "independent_pair_length": 0.9730449505209134,
+      "error_bound": 0.03409018015887099
+     }
+    }
+   }
+  ]
+ }
+}

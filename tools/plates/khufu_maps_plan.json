@@ -1,0 +1,186 @@
+{
+  "question": "Can the colored fields used to label the model be linked back to the ten main images, and does the connector have a metric scale?",
+  "basis": "After visually inspecting the original article, reading its text and seeing contact sheets. The original print file, the panel widths and some apparent matches are known. No numerical texture comparisons between these 29 panels have been made for this test. It is possible that different illustrations reuse one display. Reuse in itself is expected when labeling the same result.",
+  "source": "https://www.mdpi.com/2072-4292/14/20/5231",
+  "sha256": "29d7be57ed9522e916ca347724f1f427e74a63a8eb349d8016dd384e7977c79d",
+  "bounds_xyxy_exclusive": {
+    "24": [
+      1572,
+      180,
+      2581,
+      1081
+    ],
+    "29": [
+      1497,
+      92,
+      2472,
+      892
+    ],
+    "30": [
+      1500,
+      118,
+      2375,
+      930
+    ],
+    "31": [
+      1452,
+      109,
+      2435,
+      945
+    ],
+    "32": [
+      1486,
+      65,
+      2492,
+      913
+    ],
+    "33": [
+      1524,
+      123,
+      2547,
+      924
+    ],
+    "34": [
+      1422,
+      47,
+      2360,
+      873
+    ],
+    "35": [
+      1447,
+      102,
+      2344,
+      922
+    ],
+    "36": [
+      1487,
+      78,
+      2362,
+      904
+    ],
+    "37": [
+      1137,
+      94,
+      2566,
+      847
+    ],
+    "38": [
+      1408,
+      74,
+      2324,
+      901
+    ],
+    "39": [
+      2071,
+      145,
+      4699,
+      1869
+    ],
+    "40": [
+      2568,
+      108,
+      5842,
+      1972
+    ],
+    "41": [
+      2086,
+      132,
+      4909,
+      1851
+    ],
+    "42": [
+      2457,
+      81,
+      4823,
+      1737
+    ],
+    "43": [
+      1881,
+      83,
+      4851,
+      1885
+    ],
+    "44": [
+      2003,
+      133,
+      4599,
+      1836
+    ],
+    "45": [
+      1783,
+      170,
+      4968,
+      1824
+    ],
+    "46": [
+      2042,
+      108,
+      4448,
+      1592
+    ],
+    "47": [
+      2552,
+      114,
+      4528,
+      1779
+    ],
+    "48": [
+      1308,
+      41,
+      2843,
+      928
+    ],
+    "49": [
+      2845,
+      144,
+      5653,
+      1826
+    ],
+    "50": [
+      2845,
+      144,
+      5653,
+      1826
+    ],
+    "51": [
+      2114,
+      160,
+      5227,
+      1772
+    ],
+    "52": [
+      2784,
+      686,
+      4330,
+      1709
+    ],
+    "53": [
+      1185,
+      100,
+      2614,
+      861
+    ],
+    "54": [
+      2157,
+      190,
+      4195,
+      1779
+    ],
+    "55": [
+      2605,
+      802,
+      4474,
+      1593
+    ],
+    "56": [
+      1709,
+      203,
+      4109,
+      1966
+    ]
+  },
+  "panels": "Original journal figures. Select the color area, using the right map in 24, 29 through 47, the middle field in 48, annotated maps in 49 through 56. Bounds estimated from color coverage. Some include overlays and margins. No external plot titles or axes. Compare every pair of these 29 displayed fields, including two controls 49 versus 50 and 51 versus 53, which look the same. Treat 29 through 38 as the source set for links to Table 5. Report the rest too.",
+  "resizing": "Convert RGB to floating HSV with hue in degrees. At hue above 300 set hue to zero. Scale from blue to red as 1 minus clipped hue over 240. Add half of one minus value near red (hue up to 10 degrees) and subtract at blue (230 degrees and above). Clip each increment to 0.25. Fill gray or nearly gray samples of saturation below 0.14 by the median. Reduce each map to 192 by 192 using area averaging. Fine texture is Gaussian sigma 0.85 minus Gaussian sigma 3.0 pixels with reflected edges.",
+  "decision": "Keep the first map fixed. For the second try unchanged and mirrored left to right, followed by 0, 1, 2 and 3 counterclockwise quarter turns. Use 8 by 8 equal cells and the central 16 by 16 pixels in each. Maximize fine texture Pearson correlation over even cells (row plus column even, pooled). Evaluate on odd cells. Require pooled raw correlation at least 0.75, fine texture at least 0.40 and at least 20 of the 32 odd cells with fine texture correlation above 0.20. Require held fine texture correlation to exceed by 0.15 every other orientation and all four cyclic shifts of 24 pixels along either axis. Constant patches have zero correlation. Do not search for a translation or crop. Both control pairs must pass to support a positive identification. Report one failed gate even if a follow-up finds a different alignment.",
+  "limits": "Spatial cells are correlated. A high similarity supports a common graphic, including its display direction. It does not identify a common physical section without registration, a subsurface reflection or height. No global absence follows from a miss."
+}

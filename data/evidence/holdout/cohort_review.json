@@ -1,0 +1,1675 @@
+{
+ "plan": "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7685134424",
+ "source": [
+  "holdout/main/review.json",
+  "holdout/cohort_contrast.json",
+  "validation/key.json",
+  "validation/original",
+  "validation/finer",
+  "holdout/main",
+  "holdout/supplement"
+ ],
+ "methods": [
+  "The four field variants and the literal-only intermediate edit are included. The original roster and the two resolution choices are crossed with both omission choices.",
+  "The 34 paired or single contrasts share random within-building assignments. For an excluded shaft the order is restricted to remaining labels. All building weights stay equal.",
+  "Two-sided comparisons use the absolute difference from zero. The family check uses the maximum absolute score divided by its own exact shuffle SD across these 34 choices.",
+  "The supplement uses different heights, is separate and has two variants. These are reference fractions after reveal. Spatial dependence and survey errors can compromise label exchange."
+ ],
+ "omitted_buildings": [
+  "G 6034",
+  "G 6031"
+ ],
+ "omitted_ids": [
+  "U23FFB0233B131C27",
+  "U5B542FB0790AF0A5",
+  "U80D5B7BBE6D8E0FA",
+  "U9BEF630960969B92",
+  "UA09CFE402E643C6E"
+ ],
+ "draws": 99999,
+ "seed": 841225,
+ "finer_profile_inputs": [
+  {
+   "file": "20240916_profiles.npz",
+   "sha256": "6dd7bae0d166ae14ad93a2bb617fa36bf59ded1770e2d6ffed534e28e8020e16",
+   "rows": 80,
+   "npz_fields": 31
+  },
+  {
+   "file": "20241004_profiles.npz",
+   "sha256": "d13b19a204134e83ed076517f63503df364224f32542e66a33d2e126a9579dcc",
+   "rows": 80,
+   "npz_fields": 31
+  },
+  {
+   "file": "20250602_profiles.npz",
+   "sha256": "a038763a3956810bcab4ad84a574818214aa096ef0712377b288bbcd5e482420",
+   "rows": 80,
+   "npz_fields": 31
+  }
+ ],
+ "main": {
+  "original + original": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.017709435156478003,
+    "geometric_support_ratio": 0.9824464552899079,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.030180498771378284,
+     "20241004": -0.01680207117903177,
+     "20250602": -0.006145735519023951
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.016858095275578435,
+     "north": 0.010080379104165635,
+     "south": -0.0083776993423665
+    },
+    "center_minus_north": -0.02693847437974407,
+    "center_minus_south": -0.008480395933211935,
+    "sign_counts_among_buildings": {
+     "positive": 12,
+     "tied": 0,
+     "negative": 19
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.011673849129038329,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008992100128888304,
+   "z_descriptive": -1.969443723116929,
+   "positive_tail": 0.98075,
+   "negative_tail": 0.01926,
+   "two_sided": 0.03961,
+   "one_building_removed_range": [
+    -0.02053893032926517,
+    -0.012085554985627623
+   ],
+   "across_family": 0.12872
+  },
+  "original + field_and_literal": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.016129690023337345,
+    "geometric_support_ratio": 0.9839996968360882,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.030376512537112894,
+     "20241004": -0.016553196550928104,
+     "20250602": -0.0014593609819710327
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.015813364819445813,
+     "north": 0.010072739360349635,
+     "south": -0.009440088952566572
+    },
+    "center_minus_north": -0.02588610417979545,
+    "center_minus_south": -0.006373275866879241,
+    "sign_counts_among_buildings": {
+     "positive": 12,
+     "tied": 0,
+     "negative": 19
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.00962563627226324,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008894785847676572,
+   "z_descriptive": -1.8133871123553371,
+   "positive_tail": 0.96892,
+   "negative_tail": 0.03109,
+   "two_sided": 0.06319,
+   "one_building_removed_range": [
+    -0.018906527025019826,
+    -0.010453151681382278
+   ],
+   "across_family": 0.19324
+  },
+  "original + include_section_midpoints": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.01684168428157465,
+    "geometric_support_ratio": 0.9832993440549993,
+    "median_within_building_depth_span_m": 2.35,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.030589041183877085,
+     "20241004": -0.01950308096875011,
+     "20250602": -0.0004329306920967637
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.016807882901387836,
+     "north": 0.009126278105320669,
+     "south": -0.009058675344947049
+    },
+    "center_minus_north": -0.025934161006708506,
+    "center_minus_south": -0.007749207556440787,
+    "sign_counts_among_buildings": {
+     "positive": 12,
+     "tied": 0,
+     "negative": 19
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009340626378429124,
+     "positive_pairs": 16,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008937566271823679,
+   "z_descriptive": -1.8843702826203668,
+   "positive_tail": 0.97449,
+   "negative_tail": 0.02552,
+   "two_sided": 0.05178,
+   "one_building_removed_range": [
+    -0.019642254425198378,
+    -0.011188879081560828
+   ],
+   "across_family": 0.16158
+  },
+  "original + exclude_endpoint_and_incomplete_group": {
+   "summary": {
+    "buildings": 28,
+    "shafts": 72,
+    "mean_log_support_interaction": -0.016531496427508573,
+    "geometric_support_ratio": 0.9836043988781409,
+    "median_within_building_depth_span_m": 2.055,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03499581668685374,
+     "20241004": -0.014352361394291224,
+     "20250602": -0.0002463112013807569
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.017030550690706116,
+     "north": 0.01198007682664374,
+     "south": -0.012978185353038848
+    },
+    "center_minus_north": -0.029010627517349855,
+    "center_minus_south": -0.004052365337667268,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 17
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009364772410071387,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009822837011905011,
+   "z_descriptive": -1.6829655635610001,
+   "positive_tail": 0.95509,
+   "negative_tail": 0.04492,
+   "two_sided": 0.0913,
+   "one_building_removed_range": [
+    -0.019631752592495447,
+    -0.010239113321787062
+   ],
+   "across_family": 0.26646
+  },
+  "original + exclude_their_buildings": {
+   "summary": {
+    "buildings": 26,
+    "shafts": 68,
+    "mean_log_support_interaction": -0.01733071254445385,
+    "geometric_support_ratio": 0.9828186004430733,
+    "median_within_building_depth_span_m": 2.1100000000000003,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03814770919455894,
+     "20241004": -0.015261361130828691,
+     "20250602": 0.001416932692026078
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.018340799245003734,
+     "north": 0.012819001643470265,
+     "south": -0.014839175044570064
+    },
+    "center_minus_north": -0.031159800888473997,
+    "center_minus_south": -0.0035016242004336697,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 15
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009612702064136879,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.010573006470652752,
+   "z_descriptive": -1.6391470668781198,
+   "positive_tail": 0.9499,
+   "negative_tail": 0.05011,
+   "two_sided": 0.1022,
+   "one_building_removed_range": [
+    -0.020710957847317486,
+    -0.010566907434952429
+   ],
+   "across_family": 0.29428
+  },
+  "original + correct_literal": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.017728676865207696,
+    "geometric_support_ratio": 0.9824275515232437,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03025338324337301,
+     "20241004": -0.016785951081663187,
+     "20250602": -0.006146696270586885
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.016872244043036402,
+     "north": 0.010056021376190494,
+     "south": -0.008343155731847914
+    },
+    "center_minus_north": -0.026928265419226896,
+    "center_minus_south": -0.008529088311188489,
+    "sign_counts_among_buildings": {
+     "positive": 12,
+     "tied": 0,
+     "negative": 19
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.011693090837768021,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008992292841246542,
+   "z_descriptive": -1.971541316346864,
+   "positive_tail": 0.98092,
+   "negative_tail": 0.01909,
+   "two_sided": 0.03928,
+   "one_building_removed_range": [
+    -0.020558813428285853,
+    -0.012105438084648305
+   ],
+   "across_family": 0.12812
+  },
+  "original_omit + original": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.01819971145136713,
+    "geometric_support_ratio": 0.9819649031383296,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.031977816697129735,
+     "20241004": -0.017730429155847872,
+     "20250602": -0.004890888501123804
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.017151113641584063,
+     "north": 0.010051999340703204,
+     "south": -0.00795480372113706
+    },
+    "center_minus_north": -0.027203112982287267,
+    "center_minus_south": -0.009196309920447003,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.011748194604362851,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009584400521769147,
+   "z_descriptive": -1.8988888673871605,
+   "positive_tail": 0.97582,
+   "negative_tail": 0.02419,
+   "two_sided": 0.04943,
+   "one_building_removed_range": [
+    -0.02124882328988514,
+    -0.012191635421702053
+   ],
+   "across_family": 0.15538
+  },
+  "original_omit + field_and_literal": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.016511018378009883,
+    "geometric_support_ratio": 0.9836245413839471,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03218734865360466,
+     "20241004": -0.01746439076028877,
+     "20250602": 0.00011868427986379606
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01603433280916643,
+     "north": 0.010043832718003342,
+     "south": -0.009090461580316449
+    },
+    "center_minus_north": -0.026078165527169773,
+    "center_minus_south": -0.006943871228849981,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009558725688499824,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009480069376284504,
+   "z_descriptive": -1.7416558595355962,
+   "positive_tail": 0.96176,
+   "negative_tail": 0.03825,
+   "two_sided": 0.07763,
+   "one_building_removed_range": [
+    -0.019499819749622272,
+    -0.010442631881439183
+   ],
+   "across_family": 0.23225
+  },
+  "original_omit + include_section_midpoints": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.017272115688539414,
+    "geometric_support_ratio": 0.9828761922103253,
+    "median_within_building_depth_span_m": 2.35,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03241453444842156,
+     "20241004": -0.02061771548278816,
+     "20250602": 0.0012159028655914653
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01709743834503549,
+     "north": 0.009032098272972381,
+     "south": -0.008682743585964544
+    },
+    "center_minus_north": -0.02612953661800787,
+    "center_minus_south": -0.008414694759070945,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009254059939918527,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009525935314007136,
+   "z_descriptive": -1.8131674338730939,
+   "positive_tail": 0.96873,
+   "negative_tail": 0.03128,
+   "two_sided": 0.06353,
+   "one_building_removed_range": [
+    -0.020288099106956427,
+    -0.011230911238773341
+   ],
+   "across_family": 0.19334
+  },
+  "original_omit + exclude_endpoint_and_incomplete_group": {
+   "summary": {
+    "buildings": 26,
+    "shafts": 67,
+    "mean_log_support_interaction": -0.0169877323926565,
+    "geometric_support_ratio": 0.983155745529574,
+    "median_within_building_depth_span_m": 2.055,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.037370926520613086,
+     "20241004": -0.01519939838499067,
+     "20250602": 0.0016071277276342685
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.0173706446693376,
+     "north": 0.01209455306912627,
+     "south": -0.012860377622488501
+    },
+    "center_minus_north": -0.029465197738463872,
+    "center_minus_south": -0.004510267046849099,
+    "sign_counts_among_buildings": {
+     "positive": 10,
+     "tied": 0,
+     "negative": 16
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009270074923397436,
+     "positive_pairs": 13,
+     "pair_separations_min_median_max_m": [
+      1.3558961736261372,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.01054696178048831,
+   "z_descriptive": -1.6106754481734717,
+   "positive_tail": 0.94634,
+   "negative_tail": 0.05367,
+   "two_sided": 0.10882,
+   "one_building_removed_range": [
+    -0.020354258489448232,
+    -0.010210208077083179
+   ],
+   "across_family": 0.31265
+  },
+  "original_omit + exclude_their_buildings": {
+   "summary": {
+    "buildings": 24,
+    "shafts": 63,
+    "mean_log_support_interaction": -0.017891569516442874,
+    "geometric_support_ratio": 0.9822675343278959,
+    "median_within_building_depth_span_m": 2.1100000000000003,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.040983402556773664,
+     "20241004": -0.016254734515464546,
+     "20250602": 0.003563428522909591
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.018818421768045976,
+     "north": 0.013012927974228547,
+     "south": -0.014866632477434789
+    },
+    "center_minus_north": -0.03183134974227452,
+    "center_minus_south": -0.003951789290611187,
+    "sign_counts_among_buildings": {
+     "positive": 10,
+     "tied": 0,
+     "negative": 14
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.00953077392474556,
+     "positive_pairs": 13,
+     "pair_separations_min_median_max_m": [
+      1.3558961736261372,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.011419971514794363,
+   "z_descriptive": -1.566691256039007,
+   "positive_tail": 0.94013,
+   "negative_tail": 0.05988,
+   "two_sided": 0.12105,
+   "one_building_removed_range": [
+    -0.021590134279207217,
+    -0.010563992526636501
+   ],
+   "across_family": 0.34088
+  },
+  "original_omit + correct_literal": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.01822028017449198,
+    "geometric_support_ratio": 0.9819447055818384,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.032055727684434446,
+     "20241004": -0.017713197327626277,
+     "20250602": -0.004891915511415216
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.017166238186108098,
+     "north": 0.010025961769419434,
+     "south": -0.007917877792651674
+    },
+    "center_minus_north": -0.027192199955527532,
+    "center_minus_south": -0.009248360393456424,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.011768763327487696,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009584607123098124,
+   "z_descriptive": -1.9009939521237738,
+   "positive_tail": 0.97597,
+   "negative_tail": 0.02404,
+   "two_sided": 0.0491,
+   "one_building_removed_range": [
+    -0.021270126610264443,
+    -0.012212938742081356
+   ],
+   "across_family": 0.15454
+  },
+  "finer + original": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.01759572584938201,
+    "geometric_support_ratio": 0.9825581749472598,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.030055181540550244,
+     "20241004": -0.016737199940507014,
+     "20250602": -0.005994796067088776
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.016774379171836017,
+     "north": 0.010155785385243882,
+     "south": -0.0085130920301519
+    },
+    "center_minus_north": -0.0269301645570799,
+    "center_minus_south": -0.008261287141684117,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 20
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.011534086395626829,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008957401108262064,
+   "z_descriptive": -1.9643784661102404,
+   "positive_tail": 0.98023,
+   "negative_tail": 0.01978,
+   "two_sided": 0.04072,
+   "one_building_removed_range": [
+    -0.020421430711932642,
+    -0.012023433419513282
+   ],
+   "across_family": 0.13049
+  },
+  "finer + field_and_literal": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.016015980716241354,
+    "geometric_support_ratio": 0.9841115931215021,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03025119530628486,
+     "20241004": -0.016488325312403344,
+     "20250602": -0.0013084215300358598
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.015729648715703405,
+     "north": 0.010148145641427882,
+     "south": -0.009575481640351973
+    },
+    "center_minus_north": -0.025877794357131285,
+    "center_minus_south": -0.006154167075351432,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 20
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009485873538851738,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008859705704049592,
+   "z_descriptive": -1.8077328131701669,
+   "positive_tail": 0.96828,
+   "negative_tail": 0.03173,
+   "two_sided": 0.06462,
+   "one_building_removed_range": [
+    -0.018789027407687297,
+    -0.01039103011526794
+   ],
+   "across_family": 0.1959
+  },
+  "finer + include_section_midpoints": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.016727974974478664,
+    "geometric_support_ratio": 0.9834111606992558,
+    "median_within_building_depth_span_m": 2.35,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.030463723953049048,
+     "20241004": -0.019438209730225354,
+     "20250602": -0.0002819912401615907
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.016724166797645417,
+     "north": 0.00920168438639892,
+     "south": -0.00919406803273245
+    },
+    "center_minus_north": -0.025925851184044335,
+    "center_minus_south": -0.007530098764912967,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 20
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009200863645017623,
+     "positive_pairs": 16,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008902654702367245,
+   "z_descriptive": -1.878987283425766,
+   "positive_tail": 0.97402,
+   "negative_tail": 0.02599,
+   "two_sided": 0.05292,
+   "one_building_removed_range": [
+    -0.01952475480786585,
+    -0.011126757515446487
+   ],
+   "across_family": 0.16383
+  },
+  "finer + exclude_endpoint_and_incomplete_group": {
+   "summary": {
+    "buildings": 28,
+    "shafts": 72,
+    "mean_log_support_interaction": -0.016405603980366584,
+    "geometric_support_ratio": 0.9837282350377903,
+    "median_within_building_depth_span_m": 2.055,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03485707260986556,
+     "20241004": -0.014280539665924527,
+     "20250602": -7.919966530967049e-05
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.016937865004419878,
+     "north": 0.012063562352123232,
+     "south": -0.013128084400229825
+    },
+    "center_minus_north": -0.02900142735654311,
+    "center_minus_south": -0.0038097806041900526,
+    "sign_counts_among_buildings": {
+     "positive": 10,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009210035098080086,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009783899192935297,
+   "z_descriptive": -1.6767960970215883,
+   "positive_tail": 0.95426,
+   "negative_tail": 0.04575,
+   "two_sided": 0.09292,
+   "one_building_removed_range": [
+    -0.019501197462125974,
+    -0.010170089359437796
+   ],
+   "across_family": 0.27025
+  },
+  "finer + exclude_their_buildings": {
+   "summary": {
+    "buildings": 26,
+    "shafts": 68,
+    "mean_log_support_interaction": -0.01719513606291632,
+    "geometric_support_ratio": 0.9829518565639049,
+    "median_within_building_depth_span_m": 2.1100000000000003,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03799829249626397,
+     "20241004": -0.015184014654126094,
+     "20250602": 0.001596898961641092
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.018240983890541636,
+     "north": 0.012908909132448177,
+     "south": -0.01500060478769881
+    },
+    "center_minus_north": -0.031149893022989813,
+    "center_minus_south": -0.003240379102842826,
+    "sign_counts_among_buildings": {
+     "positive": 10,
+     "tied": 0,
+     "negative": 16
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009446061881992398,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.010531051799941071,
+   "z_descriptive": -1.6328032934955774,
+   "positive_tail": 0.94891,
+   "negative_tail": 0.0511,
+   "two_sided": 0.104,
+   "one_building_removed_range": [
+    -0.020569958306518452,
+    -0.010492361555615224
+   ],
+   "across_family": 0.2987
+  },
+  "finer + correct_literal": {
+   "summary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.0176149675581117,
+    "geometric_support_ratio": 0.9825392690309392,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03012806601254497,
+     "20241004": -0.01672107984313843,
+     "20250602": -0.0059957568186517094
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.016788527939293987,
+     "north": 0.010131427657268743,
+     "south": -0.008478548419633315
+    },
+    "center_minus_north": -0.026919955596562732,
+    "center_minus_south": -0.008309979519660672,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 20
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.011553328104356522,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.008957594567129907,
+   "z_descriptive": -1.9664841298745768,
+   "positive_tail": 0.98035,
+   "negative_tail": 0.01966,
+   "two_sided": 0.04046,
+   "one_building_removed_range": [
+    -0.020441313810953328,
+    -0.012043316518533968
+   ],
+   "across_family": 0.12983
+  },
+  "finer_omit + original": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.018089000988872367,
+    "geometric_support_ratio": 0.9820736229450088,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03183650391279449,
+     "20241004": -0.017690289428961153,
+     "20250602": -0.0047402096248614555
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01706829545096281,
+     "north": 0.010119906704881642,
+     "south": -0.008078495629062526
+    },
+    "center_minus_north": -0.02718820215584445,
+    "center_minus_south": -0.008989799821900284,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.01160968035355446,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009548027869851181,
+   "z_descriptive": -1.8945274600622102,
+   "positive_tail": 0.97521,
+   "negative_tail": 0.0248,
+   "two_sided": 0.05061,
+   "one_building_removed_range": [
+    -0.021134158882301274,
+    -0.012136304640423387
+   ],
+   "across_family": 0.15724
+  },
+  "finer_omit + field_and_literal": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.016400307915515108,
+    "geometric_support_ratio": 0.9837334449401153,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03204603586926942,
+     "20241004": -0.017424251033402057,
+     "20250602": 0.0002693631561261441
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.015951514618545184,
+     "north": 0.010111740082181778,
+     "south": -0.009214153488241913
+    },
+    "center_minus_north": -0.026063254700726964,
+    "center_minus_south": -0.006737361130303271,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009420211437691433,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.00944329488160427,
+   "z_descriptive": -1.7367145812065274,
+   "positive_tail": 0.96115,
+   "negative_tail": 0.03886,
+   "two_sided": 0.07901,
+   "one_building_removed_range": [
+    -0.019385155342038402,
+    -0.010387301100160519
+   ],
+   "across_family": 0.23526
+  },
+  "finer_omit + include_section_midpoints": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.017161405226044646,
+    "geometric_support_ratio": 0.9829850129118239,
+    "median_within_building_depth_span_m": 2.35,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03227322166408631,
+     "20241004": -0.020577575755901443,
+     "20250602": 0.001366581741853811
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01701462015441424,
+     "north": 0.009100005637150816,
+     "south": -0.008806435493890007
+    },
+    "center_minus_north": -0.026114625791565056,
+    "center_minus_south": -0.008208184660524233,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009115545689110138,
+     "positive_pairs": 15,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009489338567487956,
+   "z_descriptive": -1.8084933005596882,
+   "positive_tail": 0.96826,
+   "negative_tail": 0.03175,
+   "two_sided": 0.06456,
+   "one_building_removed_range": [
+    -0.02017343469937256,
+    -0.011175580457494675
+   ],
+   "across_family": 0.19554
+  },
+  "finer_omit + exclude_endpoint_and_incomplete_group": {
+   "summary": {
+    "buildings": 26,
+    "shafts": 67,
+    "mean_log_support_interaction": -0.016864247646027713,
+    "geometric_support_ratio": 0.9832771577638325,
+    "median_within_building_depth_span_m": 2.055,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.03721330841500839,
+     "20241004": -0.01515462715115549,
+     "20250602": 0.001775192628080733
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01727827053364467,
+     "north": 0.012170295898402217,
+     "south": -0.012998341673636135
+    },
+    "center_minus_north": -0.029448566432046887,
+    "center_minus_south": -0.004279928860008534,
+    "sign_counts_among_buildings": {
+     "positive": 10,
+     "tied": 0,
+     "negative": 16
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009115578259034234,
+     "positive_pairs": 13,
+     "pair_separations_min_median_max_m": [
+      1.3558961736261372,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.010505838809250451,
+   "z_descriptive": -1.6052261939502288,
+   "positive_tail": 0.94569,
+   "negative_tail": 0.05432,
+   "two_sided": 0.11022,
+   "one_building_removed_range": [
+    -0.020225834352954303,
+    -0.010148237602051071
+   ],
+   "across_family": 0.316
+  },
+  "finer_omit + exclude_their_buildings": {
+   "summary": {
+    "buildings": 24,
+    "shafts": 63,
+    "mean_log_support_interaction": -0.017757794374261695,
+    "geometric_support_ratio": 0.9823989460965787,
+    "median_within_building_depth_span_m": 2.1100000000000003,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.04081264960903524,
+     "20241004": -0.016206232345476433,
+     "20250602": 0.0037454988317265924
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01871834978771197,
+     "north": 0.013094982705944157,
+     "south": -0.015016093532844728
+    },
+    "center_minus_north": -0.03181333249365613,
+    "center_minus_south": -0.003702256254867243,
+    "sign_counts_among_buildings": {
+     "positive": 10,
+     "tied": 0,
+     "negative": 14
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.009363402538352087,
+     "positive_pairs": 13,
+     "pair_separations_min_median_max_m": [
+      1.3558961736261372,
+      2.0437281560103173,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.011375398508250235,
+   "z_descriptive": -1.5610700901056334,
+   "positive_tail": 0.93929,
+   "negative_tail": 0.06072,
+   "two_sided": 0.12262,
+   "one_building_removed_range": [
+    -0.021450542826496416,
+    -0.01049663331464508
+   ],
+   "across_family": 0.34442
+  },
+  "finer_omit + correct_literal": {
+   "summary": {
+    "buildings": 29,
+    "shafts": 76,
+    "mean_log_support_interaction": -0.01810956971199721,
+    "geometric_support_ratio": 0.9820534231523128,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.0319144149000992,
+     "20241004": -0.01767305760073956,
+     "20250602": -0.004741236635152867
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.017083419995486845,
+     "north": 0.010093869133597867,
+     "south": -0.00804156970057714
+    },
+    "center_minus_north": -0.027177289129084712,
+    "center_minus_south": -0.009041850294909705,
+    "sign_counts_among_buildings": {
+     "positive": 11,
+     "tied": 0,
+     "negative": 18
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.011630249076679306,
+     "positive_pairs": 14,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.009548235258198734,
+   "z_descriptive": -1.8966405018610275,
+   "positive_tail": 0.97546,
+   "negative_tail": 0.02455,
+   "two_sided": 0.05018,
+   "one_building_removed_range": [
+    -0.021155462202680577,
+    -0.01215760796080269
+   ],
+   "across_family": 0.15635
+  },
+  "second original": {
+   "summary": {
+    "buildings": 15,
+    "shafts": 42,
+    "mean_log_support_interaction": -0.031351734832092124,
+    "geometric_support_ratio": 0.9691346347115768,
+    "median_within_building_depth_span_m": 2.4749999999999996,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.04829300011287276,
+     "20241004": -0.04002713986918893,
+     "20250602": -0.005735064514214672
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.020251877618335603,
+     "north": 0.043920610767303726,
+     "south": -0.021720896339790706
+    },
+    "center_minus_north": -0.06417248838563933,
+    "center_minus_south": 0.001469018721455103,
+    "sign_counts_among_buildings": {
+     "positive": 5,
+     "tied": 0,
+     "negative": 10
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.020888430929590508,
+     "positive_pairs": 7,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0598356132637714,
+      8.133842556595564
+     ]
+    }
+   },
+   "sd_null": 0.01741948704454254,
+   "z_descriptive": -1.79980815462155,
+   "positive_tail": 0.9701,
+   "negative_tail": 0.02991,
+   "two_sided": 0.06155,
+   "one_building_removed_range": [
+    -0.03529928497345435,
+    -0.02027501301424232
+   ],
+   "across_family": 0.19993
+  },
+  "second original_omit": {
+   "summary": {
+    "buildings": 13,
+    "shafts": 37,
+    "mean_log_support_interaction": -0.034544243440016206,
+    "geometric_support_ratio": 0.9660455975605207,
+    "median_within_building_depth_span_m": 2.4749999999999996,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.05508894030747129,
+     "20241004": -0.04567117976980285,
+     "20250602": -0.0028726102427744575
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.02142765433369542,
+     "north": 0.04906349155083187,
+     "south": -0.022830313338190293
+    },
+    "center_minus_north": -0.07049114588452729,
+    "center_minus_south": 0.0014026590044948738,
+    "sign_counts_among_buildings": {
+     "positive": 4,
+     "tied": 0,
+     "negative": 9
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.022471906497707087,
+     "positive_pairs": 6,
+     "pair_separations_min_median_max_m": [
+      1.4022493867032426,
+      2.0598356132637714,
+      8.133842556595564
+     ]
+    }
+   },
+   "sd_null": 0.020033129034308657,
+   "z_descriptive": -1.724355859778862,
+   "positive_tail": 0.96192,
+   "negative_tail": 0.03809,
+   "two_sided": 0.07829,
+   "one_building_removed_range": [
+    -0.03941576098893247,
+    -0.021887443703185103
+   ],
+   "across_family": 0.24215
+  },
+  "second finer": {
+   "summary": {
+    "buildings": 15,
+    "shafts": 42,
+    "mean_log_support_interaction": -0.031116735597427073,
+    "geometric_support_ratio": 0.9693624073711735,
+    "median_within_building_depth_span_m": 2.4749999999999996,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.048034011169161485,
+     "20241004": -0.03989307264290443,
+     "20250602": -0.005423122980215315
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.02007886433726794,
+     "north": 0.04407645041486543,
+     "south": -0.0220007078945472
+    },
+    "center_minus_north": -0.06415531475213337,
+    "center_minus_south": 0.0019218435572792604,
+    "sign_counts_among_buildings": {
+     "positive": 4,
+     "tied": 0,
+     "negative": 11
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.02059958794720674,
+     "positive_pairs": 7,
+     "pair_separations_min_median_max_m": [
+      1.2232904650606742,
+      2.0598356132637714,
+      8.133842556595564
+     ]
+    }
+   },
+   "sd_null": 0.01734296261531471,
+   "z_descriptive": -1.7941995429286928,
+   "positive_tail": 0.96935,
+   "negative_tail": 0.03066,
+   "two_sided": 0.063,
+   "one_building_removed_range": [
+    -0.03507082037566725,
+    -0.020141895372568736
+   ],
+   "across_family": 0.20314
+  },
+  "second finer_omit": {
+   "summary": {
+    "buildings": 13,
+    "shafts": 37,
+    "mean_log_support_interaction": -0.03429727394675864,
+    "geometric_support_ratio": 0.9662842108160984,
+    "median_within_building_depth_span_m": 2.4749999999999996,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.05477370409626191,
+     "20241004": -0.045581637302132494,
+     "20250602": -0.0025364804418815303
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.021242906062309535,
+     "north": 0.049214977209383746,
+     "south": -0.023106241440485568
+    },
+    "center_minus_north": -0.07045788327169328,
+    "center_minus_south": 0.0018633353781760328,
+    "sign_counts_among_buildings": {
+     "positive": 4,
+     "tied": 0,
+     "negative": 9
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.022162913168980673,
+     "positive_pairs": 6,
+     "pair_separations_min_median_max_m": [
+      1.4022493867032426,
+      2.0598356132637714,
+      8.133842556595564
+     ]
+    }
+   },
+   "sd_null": 0.01994650957066794,
+   "z_descriptive": -1.7194624365354627,
+   "positive_tail": 0.96109,
+   "negative_tail": 0.03892,
+   "two_sided": 0.07977,
+   "one_building_removed_range": [
+    -0.03917541771714982,
+    -0.021758338546868223
+   ],
+   "across_family": 0.24517
+  },
+  "third original": {
+   "summary": {
+    "buildings": 16,
+    "shafts": 39,
+    "mean_log_support_interaction": -0.004919779210589765,
+    "geometric_support_ratio": 0.9950923030809611,
+    "median_within_building_depth_span_m": 1.545,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.013200028763727218,
+     "20241004": 0.0049714307179905635,
+     "20250602": -0.006530739586032645
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.013676424329243582,
+     "north": -0.021644838080026322,
+     "south": 0.0041315478427186945
+    },
+    "center_minus_north": 0.00796841375078274,
+    "center_minus_south": -0.017807972171962276,
+    "sign_counts_among_buildings": {
+     "positive": 7,
+     "tied": 0,
+     "negative": 9
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.003035178691020662,
+     "positive_pairs": 8,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      1.9981814002051177,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.006069499503856088,
+   "z_descriptive": -0.8105741185849207,
+   "positive_tail": 0.77286,
+   "negative_tail": 0.22715,
+   "two_sided": 0.45416,
+   "one_building_removed_range": [
+    -0.009726125826438229,
+    -0.001481227581907559
+   ],
+   "across_family": 0.83598
+  },
+  "third field_and_literal": {
+   "summary": {
+    "buildings": 16,
+    "shafts": 39,
+    "mean_log_support_interaction": -0.00185902301512974,
+    "geometric_support_ratio": 0.9981427038978662,
+    "median_within_building_depth_span_m": 1.545,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.013579805434838025,
+     "20241004": 0.005453625309941423,
+     "20250602": 0.0025491110795073796
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01165225907048664,
+     "north": -0.021659640083669825,
+     "south": 0.002073167972956053
+    },
+    "center_minus_north": 0.010007381013183185,
+    "center_minus_south": -0.013725427043442694,
+    "sign_counts_among_buildings": {
+     "positive": 7,
+     "tied": 0,
+     "negative": 9
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": 0.0009332337189810755,
+     "positive_pairs": 8,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      1.9981814002051177,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.0055049604331608645,
+   "z_descriptive": -0.3376996143208095,
+   "positive_tail": 0.60642,
+   "negative_tail": 0.39359,
+   "two_sided": 0.78398,
+   "one_building_removed_range": [
+    -0.00646131921794754,
+    -0.0003703476680994964
+   ],
+   "across_family": 0.99046
+  },
+  "third include_section_midpoints": {
+   "summary": {
+    "buildings": 16,
+    "shafts": 39,
+    "mean_log_support_interaction": -0.0032385118904645254,
+    "geometric_support_ratio": 0.9967667264328512,
+    "median_within_building_depth_span_m": 2.055,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.01399157968794364,
+     "20241004": -0.0002617757495887163,
+     "20250602": 0.004537819766138778
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.013579137854249296,
+     "north": -0.02349340876528844,
+     "south": 0.0028121568377188814
+    },
+    "center_minus_north": 0.009914270911039144,
+    "center_minus_south": -0.016391294691968178,
+    "sign_counts_among_buildings": {
+     "positive": 7,
+     "tied": 0,
+     "negative": 9
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": 0.0014854403882846733,
+     "positive_pairs": 9,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      1.9981814002051177,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.0057591972362020264,
+   "z_descriptive": -0.5623200174683017,
+   "positive_tail": 0.68887,
+   "negative_tail": 0.31114,
+   "two_sided": 0.62295,
+   "one_building_removed_range": [
+    -0.007932774018304637,
+    -0.0008594238678346818
+   ],
+   "across_family": 0.94196
+  },
+  "third exclude_endpoint_and_incomplete_group": {
+   "summary": {
+    "buildings": 13,
+    "shafts": 30,
+    "mean_log_support_interaction": 0.0005687786547032124,
+    "geometric_support_ratio": 1.000568940439954,
+    "median_within_building_depth_span_m": 1.0499999999999998,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.019652912733754878,
+     "20241004": 0.015272382999821517,
+     "20250602": 0.006086865698042996
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.013313635004979795,
+     "north": -0.024874385412579317,
+     "south": -0.0028904419067867057
+    },
+    "center_minus_north": 0.011560750407599522,
+    "center_minus_south": -0.01042319309819309,
+    "sign_counts_among_buildings": {
+     "positive": 6,
+     "tied": 0,
+     "negative": 7
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": 0.003931756650912209,
+     "positive_pairs": 7,
+     "pair_separations_min_median_max_m": [
+      1.3558961736261372,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.006605100475470766,
+   "z_descriptive": 0.08611203672305646,
+   "positive_tail": 0.46226,
+   "negative_tail": 0.53775,
+   "two_sided": 0.941,
+   "one_building_removed_range": [
+    -0.0049817747929996195,
+    0.0026319396443104347
+   ],
+   "across_family": 0.99999
+  },
+  "third exclude_their_buildings": {
+   "summary": {
+    "buildings": 11,
+    "shafts": 26,
+    "mean_log_support_interaction": 0.00178886330232561,
+    "geometric_support_ratio": 1.0017904642727795,
+    "median_within_building_depth_span_m": 1.0499999999999998,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.024313221578676457,
+     "20241004": 0.01851015533057164,
+     "20250602": 0.011169656155081647
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.01573478328136938,
+     "north": -0.029592283525393538,
+     "south": -0.005455009641996463
+    },
+    "center_minus_north": 0.013857500244024157,
+    "center_minus_south": -0.010279773639372918,
+    "sign_counts_among_buildings": {
+     "positive": 6,
+     "tied": 0,
+     "negative": 5
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": 0.005763291843299879,
+     "positive_pairs": 7,
+     "pair_separations_min_median_max_m": [
+      1.3558961736261372,
+      2.0276206987568632,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.0077647933450603,
+   "z_descriptive": 0.23038131510140347,
+   "positive_tail": 0.42165,
+   "negative_tail": 0.57836,
+   "two_sided": 0.84898,
+   "one_building_removed_range": [
+    -0.004749792370155546,
+    0.004386664954616519
+   ],
+   "across_family": 0.998
+  },
+  "third correct_literal": {
+   "summary": {
+    "buildings": 16,
+    "shafts": 39,
+    "mean_log_support_interaction": -0.004957060021253544,
+    "geometric_support_ratio": 0.9950552059247272,
+    "median_within_building_depth_span_m": 1.545,
+    "mean_within_building_log_support_by_date": {
+     "20240916": -0.013341242428217001,
+     "20241004": 0.005002663406642198,
+     "20250602": -0.0065326010421858285
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": -0.013703837566193396,
+     "north": -0.021692031177978157,
+     "south": 0.004198476088098456
+    },
+    "center_minus_north": 0.007988193611784761,
+    "center_minus_south": -0.017902313654291853,
+    "sign_counts_among_buildings": {
+     "positive": 7,
+     "tied": 0,
+     "negative": 9
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": -0.0030724595016844427,
+     "positive_pairs": 8,
+     "pair_separations_min_median_max_m": [
+      1.2758831112417175,
+      1.9981814002051177,
+      8.556309849732465
+     ]
+    }
+   },
+   "sd_null": 0.00607057118985323,
+   "z_descriptive": -0.8165722575725847,
+   "positive_tail": 0.77453,
+   "negative_tail": 0.22548,
+   "two_sided": 0.45068,
+   "one_building_removed_range": [
+    -0.009765892024479595,
+    -0.001520993779948926
+   ],
+   "across_family": 0.83266
+  }
+ },
+ "other_datum": {
+  "supplement": {
+   "summary": {
+    "buildings": 9,
+    "shafts": 26,
+    "mean_log_support_interaction": 0.009654630400396026,
+    "geometric_support_ratio": 1.009701386694921,
+    "median_within_building_depth_span_m": 1.58,
+    "mean_within_building_log_support_by_date": {
+     "20240916": 0.022842364842817826,
+     "20241004": 0.017409476955262116,
+     "20250602": -0.011287950596891867
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": 0.009433119714703156,
+     "north": 0.009726452677425022,
+     "south": -0.010169474048810825
+    },
+    "center_minus_north": -0.0002933329627218661,
+    "center_minus_south": 0.019602593763513983,
+    "sign_counts_among_buildings": {
+     "positive": 6,
+     "tied": 0,
+     "negative": 3
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": 0.01565574842418667,
+     "positive_pairs": 5,
+     "pair_separations_min_median_max_m": [
+      1.468225604983092,
+      2.1579584982342426,
+      6.310329992432886
+     ]
+    }
+   },
+   "sd_null": 0.009183397185975974,
+   "z_descriptive": 1.0513136048541702,
+   "positive_tail": 0.15373,
+   "negative_tail": 0.84628,
+   "two_sided": 0.30502,
+   "one_building_removed_range": [
+    0.00306661961885454,
+    0.013304830552739937
+   ],
+   "across_family": 0.50869
+  },
+  "supplement_derived_rock": {
+   "summary": {
+    "buildings": 8,
+    "shafts": 21,
+    "mean_log_support_interaction": 0.008503186155509799,
+    "geometric_support_ratio": 1.008539440930417,
+    "median_within_building_depth_span_m": 0.725,
+    "mean_within_building_log_support_by_date": {
+     "20240916": 0.004796452449481433,
+     "20241004": 0.015524701946394107,
+     "20250602": 0.005188404070653856
+    },
+    "mean_within_building_log_support_by_position": {
+     "center": 0.00853331370423032,
+     "north": 0.007468322802168154,
+     "south": -0.007408067704727129
+    },
+    "center_minus_north": 0.0010649909020621663,
+    "center_minus_south": 0.01594138140895745,
+    "sign_counts_among_buildings": {
+     "positive": 5,
+     "tied": 0,
+     "negative": 3
+    },
+    "shortest_distinct_depth_pair_per_building": {
+     "mean_log_support_interaction": 0.010042944745451539,
+     "positive_pairs": 4,
+     "pair_separations_min_median_max_m": [
+      1.468225604983092,
+      2.21296229205491,
+      6.310329992432886
+     ]
+    }
+   },
+   "sd_null": 0.007267454112565623,
+   "z_descriptive": 1.1700364424465448,
+   "positive_tail": 0.13402,
+   "negative_tail": 0.86599,
+   "two_sided": 0.26728,
+   "one_building_removed_range": [
+    0.0019812385706584235,
+    0.010748874396108497
+   ],
+   "across_family": 0.43204
+  }
+ }
+}

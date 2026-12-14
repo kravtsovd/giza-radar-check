@@ -1,0 +1,116 @@
+{
+  "sources": {
+    "publisher": "https://www.spaziointeriore.com/casaeditrice/catalogo/giza-la-citta-svelata/",
+    "preview": "https://www.macrolibrarsi.it/libri/__giza-la-citta-svelata.php",
+    "book": "Giza - La citta svelata. Spazio Interiore, June 2026. ISBN 9791281798304",
+    "first": {
+      "url": "https://www.macrolibrarsi.it/data/cop/zoom/g/giza-la-citta-svelata-744854-1.jpg",
+      "sha256": "b453e3db1b687ab1edbc0227c766eb9583c24d2201384e6ef571f4c02bb63e3d",
+      "dimensions": [
+        1600,
+        1176
+      ],
+      "locator": "pp. 134-135. The discussion at the top concerns a particular section. The shaft ends cannot be seen in that framing. This is not a claim that no other section could show them."
+    },
+    "second": {
+      "url": "https://www.macrolibrarsi.it/data/cop/zoom/g/giza-la-citta-svelata-744854-2.jpg",
+      "sha256": "50a500a6df2a9e34d8e9eb9f9ce57711a6e324136757f39d6f4965fd15e97114",
+      "dimensions": [
+        1600,
+        1175
+      ],
+      "locator": "pp. 156-157, figure 36a top view above figures 37 and 38. The visible cylinders in 38b are cut off around the water plane."
+    },
+    "plan": "../khafre/protocol.json#/coordinates/unit_square_uv",
+    "side": "khafre_views.json#/drawing/contacts",
+    "guides": "lateral32/geometry.json#/panes/3460_b",
+    "ruler": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=3399s"
+  },
+  "readout": {
+    "convention": "Manual estimate in the 3x zoom of the top left image of the second spread. Rectangle [178,98,276,220] in original pixels. x right and y down. First pair at left, upper first. White spiral rings are a visual aid. Caps partly obscured in the middle and at the left.",
+    "zoom": 3,
+    "crop": [
+      178,
+      98,
+      276,
+      220
+    ],
+    "corners": [
+      [
+        162,
+        66
+      ],
+      [
+        657,
+        69
+      ],
+      [
+        661,
+        563
+      ],
+      [
+        156,
+        562
+      ]
+    ],
+    "caps": [
+      [
+        183,
+        295
+      ],
+      [
+        182,
+        417
+      ],
+      [
+        319,
+        293
+      ],
+      [
+        320,
+        420
+      ],
+      [
+        477,
+        289
+      ],
+      [
+        472,
+        419
+      ],
+      [
+        622,
+        290
+      ],
+      [
+        622,
+        418
+      ]
+    ],
+    "apex": [
+      363,
+      302
+    ],
+    "alternative_inset_left": [
+      [
+        194,
+        296
+      ],
+      [
+        194,
+        418
+      ]
+    ],
+    "jitter_zoom_px": {
+      "caps": 14,
+      "corners": 5
+    },
+    "draws": 1024,
+    "seed": 66115
+  },
+  "limits": [
+    "Exploratory. I have inspected the candidate figures and measured the side views and the guides. The top view is a new view of a model, not a new ground observation. Cap positions and base contacts need not agree, especially if perspective or inclination changes.",
+    "Rectify the four wire corners to a square. Distances and pair spacing ratios are conditional on the eight caps being on a common parallel plane. At another level the rectified pattern could have a different scale and shift. Check both fixed and fitted shift and scale. Minimize RMS over eight symmetries with pair order intact. A free assignment is a sensitivity check for fixed and centered layouts only.",
+    "For the four vertical guides use all linear combinations of the two coordinates with a free offset and scale. Allow either end to be first. Look for a projection of eight centers onto four repeated columns, of a single row or of row averages. Also try a projective mapping of equally spaced centers. Report the error when one line is held out. The guides could be editorial or show different features."
+  ]
+}

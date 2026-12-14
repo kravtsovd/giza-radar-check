@@ -1,0 +1,628 @@
+{
+  "condition": "Identical site, number, name and method. Both reported p values below 0.05. Pooled row zero excluded.",
+  "source_files": [
+    {
+      "date": "20240916",
+      "site": "khafre",
+      "source": "https://raw.githubusercontent.com/gabriele-marc69/Piramidi/4167c9c5a557470424ee003d0634979fcd8daec8/capella/confronto/confronto_20240916_khafre.json",
+      "sha256": "e0d8b88bef8696c22f22b1ad1ed41458c0d6478058ad0f88b8f6d54e0ab869a7",
+      "individuals": 4,
+      "total_cells": 13856242,
+      "profile": 0.7105,
+      "rho_median": 0.0419,
+      "top_percent_joint": 0.0192,
+      "pooled_top": 0.1602,
+      "maximum_readable_m": 361.51
+    },
+    {
+      "date": "20240916",
+      "site": "khufu",
+      "source": "https://raw.githubusercontent.com/gabriele-marc69/Piramidi/4167c9c5a557470424ee003d0634979fcd8daec8/capella/confronto/confronto_20240916_khufu.json",
+      "sha256": "1eb511aaed2035dca7a9c6583dfde49c5659911ff04b12a0792d73e936bd993f",
+      "individuals": 26,
+      "total_cells": 16000004,
+      "profile": 0.6463,
+      "rho_median": 0.0138,
+      "top_percent_joint": 0.0126,
+      "pooled_top": 0.164,
+      "maximum_readable_m": 380.98
+    },
+    {
+      "date": "20240916",
+      "site": "menkaure",
+      "source": "https://raw.githubusercontent.com/gabriele-marc69/Piramidi/4167c9c5a557470424ee003d0634979fcd8daec8/capella/confronto/confronto_20240916_menkaure.json",
+      "sha256": "828082603f1ab69ec08b2a49fdee6015c3b154a70b8834d52dce07ee08287e25",
+      "individuals": 0,
+      "total_cells": 2038608,
+      "profile": 0.6763,
+      "rho_median": 0.0484,
+      "top_percent_joint": 0.006,
+      "pooled_top": 0.0891,
+      "maximum_readable_m": 216.4
+    },
+    {
+      "date": "20241004",
+      "site": "khafre",
+      "source": "https://raw.githubusercontent.com/gabriele-marc69/Piramidi/4167c9c5a557470424ee003d0634979fcd8daec8/capella/confronto/confronto_20241004_khafre.json",
+      "sha256": "edb3115976484aaeb39122df1407caa22451ff45d7343390f9c241de40b36f99",
+      "individuals": 4,
+      "total_cells": 14030295,
+      "profile": 0.6509,
+      "rho_median": 0.0175,
+      "top_percent_joint": 0.009,
+      "pooled_top": 0.0425,
+      "maximum_readable_m": 315.64
+    },
+    {
+      "date": "20241004",
+      "site": "khufu",
+      "source": "https://raw.githubusercontent.com/gabriele-marc69/Piramidi/4167c9c5a557470424ee003d0634979fcd8daec8/capella/confronto/confronto_20241004_khufu.json",
+      "sha256": "a104428f6f7dd2123cb925d55834d7d2a570db462b291a78e148a443cec315f8",
+      "individuals": 26,
+      "total_cells": 16713172,
+      "profile": 0.7144,
+      "rho_median": 0.0258,
+      "top_percent_joint": 0.0128,
+      "pooled_top": 0.145,
+      "maximum_readable_m": 332.78
+    },
+    {
+      "date": "20241004",
+      "site": "menkaure",
+      "source": "https://raw.githubusercontent.com/gabriele-marc69/Piramidi/4167c9c5a557470424ee003d0634979fcd8daec8/capella/confronto/confronto_20241004_menkaure.json",
+      "sha256": "bf655fcc5e3b6797e0ad3935daa3df152e6c58403218f16d57c70398517ad60f",
+      "individuals": 0,
+      "total_cells": 1945548,
+      "profile": 0.7111,
+      "rho_median": 0.0292,
+      "top_percent_joint": 0.0195,
+      "pooled_top": 0.1047,
+      "maximum_readable_m": 188.62
+    }
+  ],
+  "check": [
+    {
+      "site": "khafre",
+      "method": "paper",
+      "n": 4,
+      "below_by_date": {
+        "20240916": [
+          3,
+          4
+        ],
+        "20241004": []
+      },
+      "same_below_both": [],
+      "minimum_worse_day": 0.2777
+    },
+    {
+      "site": "khafre",
+      "method": "bp19",
+      "n": 4,
+      "below_by_date": {
+        "20240916": [],
+        "20241004": []
+      },
+      "same_below_both": [],
+      "minimum_worse_day": 0.7293
+    },
+    {
+      "site": "khufu",
+      "method": "paper",
+      "n": 26,
+      "below_by_date": {
+        "20240916": [
+          7,
+          12,
+          21,
+          23
+        ],
+        "20241004": []
+      },
+      "same_below_both": [],
+      "minimum_worse_day": 0.1788
+    },
+    {
+      "site": "khufu",
+      "method": "bp19",
+      "n": 26,
+      "below_by_date": {
+        "20240916": [
+          1,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          21,
+          26
+        ],
+        "20241004": [
+          18,
+          19,
+          20
+        ]
+      },
+      "same_below_both": [],
+      "minimum_worse_day": 0.0879
+    },
+    {
+      "site": "menkaure",
+      "method": "paper",
+      "n": 0,
+      "below_by_date": {
+        "20240916": [],
+        "20241004": []
+      },
+      "same_below_both": [],
+      "minimum_worse_day": null
+    },
+    {
+      "site": "menkaure",
+      "method": "bp19",
+      "n": 0,
+      "below_by_date": {
+        "20240916": [],
+        "20241004": []
+      },
+      "same_below_both": [],
+      "minimum_worse_day": null
+    }
+  ],
+  "individuals": {
+    "khafre_1": {
+      "site": "khafre",
+      "order": 1,
+      "name": "Corridoio discendente superiore (rivestito di granito)",
+      "dates": {
+        "20240916": {
+          "paper": 0.95,
+          "bp19": 0.8042
+        },
+        "20241004": {
+          "paper": 0.6643,
+          "bp19": 0.5075
+        }
+      }
+    },
+    "khafre_2": {
+      "site": "khafre",
+      "order": 2,
+      "name": "Ingresso inferiore e corridoio nella roccia",
+      "dates": {
+        "20240916": {
+          "paper": 0.9031,
+          "bp19": 0.8482
+        },
+        "20241004": {
+          "paper": 0.6484,
+          "bp19": 0.1209
+        }
+      }
+    },
+    "khafre_3": {
+      "site": "khafre",
+      "order": 3,
+      "name": "Corridoio orizzontale con saracinesca di granito",
+      "dates": {
+        "20240916": {
+          "paper": 0.032,
+          "bp19": 0.7293
+        },
+        "20241004": {
+          "paper": 0.6394,
+          "bp19": 0.3397
+        }
+      }
+    },
+    "khafre_4": {
+      "site": "khafre",
+      "order": 4,
+      "name": "Camera funeraria (scavata nella roccia, tetto a capanna)",
+      "dates": {
+        "20240916": {
+          "paper": 0.015,
+          "bp19": 1.0
+        },
+        "20241004": {
+          "paper": 0.2777,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_1": {
+      "site": "khufu",
+      "order": 1,
+      "name": "Corridoio discendente (ingresso originale)",
+      "dates": {
+        "20240916": {
+          "paper": 0.1209,
+          "bp19": 0.008
+        },
+        "20241004": {
+          "paper": 0.3526,
+          "bp19": 0.1978
+        }
+      }
+    },
+    "khufu_2": {
+      "site": "khufu",
+      "order": 2,
+      "name": "Corridoio orizzontale verso la camera sotterranea",
+      "dates": {
+        "20240916": {
+          "paper": 0.0999,
+          "bp19": 1.0
+        },
+        "20241004": {
+          "paper": 0.7532,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_3": {
+      "site": "khufu",
+      "order": 3,
+      "name": "Camera sotterranea (incompiuta)",
+      "dates": {
+        "20240916": {
+          "paper": 0.0619,
+          "bp19": 1.0
+        },
+        "20241004": {
+          "paper": 0.2238,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_4": {
+      "site": "khufu",
+      "order": 4,
+      "name": "Corridoio cieco sud (sotterraneo)",
+      "dates": {
+        "20240916": {
+          "paper": 0.1339,
+          "bp19": 1.0
+        },
+        "20241004": {
+          "paper": 0.4046,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_5": {
+      "site": "khufu",
+      "order": 5,
+      "name": "Corridoio ascendente",
+      "dates": {
+        "20240916": {
+          "paper": 0.1339,
+          "bp19": 0.4655
+        },
+        "20241004": {
+          "paper": 0.2767,
+          "bp19": 0.3926
+        }
+      }
+    },
+    "khufu_6": {
+      "site": "khufu",
+      "order": 6,
+      "name": "Grande Galleria",
+      "dates": {
+        "20240916": {
+          "paper": 0.0799,
+          "bp19": 0.0659
+        },
+        "20241004": {
+          "paper": 0.3576,
+          "bp19": 0.0899
+        }
+      }
+    },
+    "khufu_7": {
+      "site": "khufu",
+      "order": 7,
+      "name": "Gran Gradino e corridoio dell'anticamera",
+      "dates": {
+        "20240916": {
+          "paper": 0.049,
+          "bp19": 0.003
+        },
+        "20241004": {
+          "paper": 0.6014,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_8": {
+      "site": "khufu",
+      "order": 8,
+      "name": "Anticamera",
+      "dates": {
+        "20240916": {
+          "paper": 0.1039,
+          "bp19": 0.011
+        },
+        "20241004": {
+          "paper": 0.7473,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_9": {
+      "site": "khufu",
+      "order": 9,
+      "name": "Corridoio all'ingresso della Camera del Re",
+      "dates": {
+        "20240916": {
+          "paper": 0.1598,
+          "bp19": 0.033
+        },
+        "20241004": {
+          "paper": 0.9051,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_10": {
+      "site": "khufu",
+      "order": 10,
+      "name": "Camera del Re",
+      "dates": {
+        "20240916": {
+          "paper": 0.0569,
+          "bp19": 0.048
+        },
+        "20241004": {
+          "paper": 0.7992,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_11": {
+      "site": "khufu",
+      "order": 11,
+      "name": "Camera di scarico di Davison",
+      "dates": {
+        "20240916": {
+          "paper": 0.0589,
+          "bp19": 0.022
+        },
+        "20241004": {
+          "paper": 0.7782,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_12": {
+      "site": "khufu",
+      "order": 12,
+      "name": "Camera di scarico di Wellington",
+      "dates": {
+        "20240916": {
+          "paper": 0.049,
+          "bp19": 0.008
+        },
+        "20241004": {
+          "paper": 0.7702,
+          "bp19": 0.3387
+        }
+      }
+    },
+    "khufu_13": {
+      "site": "khufu",
+      "order": 13,
+      "name": "Camera di scarico di Nelson",
+      "dates": {
+        "20240916": {
+          "paper": 0.0589,
+          "bp19": 0.013
+        },
+        "20241004": {
+          "paper": 0.7712,
+          "bp19": 0.1429
+        }
+      }
+    },
+    "khufu_14": {
+      "site": "khufu",
+      "order": 14,
+      "name": "Camera di scarico di Lady Arbuthnot",
+      "dates": {
+        "20240916": {
+          "paper": 0.0539,
+          "bp19": 0.046
+        },
+        "20241004": {
+          "paper": 0.7812,
+          "bp19": 0.0879
+        }
+      }
+    },
+    "khufu_15": {
+      "site": "khufu",
+      "order": 15,
+      "name": "Camera di scarico di Campbell",
+      "dates": {
+        "20240916": {
+          "paper": 0.0509,
+          "bp19": 0.033
+        },
+        "20241004": {
+          "paper": 0.7672,
+          "bp19": 0.1049
+        }
+      }
+    },
+    "khufu_16": {
+      "site": "khufu",
+      "order": 16,
+      "name": "Camera della Regina",
+      "dates": {
+        "20240916": {
+          "paper": 0.0759,
+          "bp19": 0.1119
+        },
+        "20241004": {
+          "paper": 0.5165,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_17": {
+      "site": "khufu",
+      "order": 17,
+      "name": "Nicchia della Camera della Regina",
+      "dates": {
+        "20240916": {
+          "paper": 0.0549,
+          "bp19": 1.0
+        },
+        "20241004": {
+          "paper": 0.8691,
+          "bp19": 1.0
+        }
+      }
+    },
+    "khufu_18": {
+      "site": "khufu",
+      "order": 18,
+      "name": "Corridoio orizzontale verso la Camera della Regina",
+      "dates": {
+        "20240916": {
+          "paper": 0.0799,
+          "bp19": 0.1898
+        },
+        "20241004": {
+          "paper": 0.3976,
+          "bp19": 0.042
+        }
+      }
+    },
+    "khufu_19": {
+      "site": "khufu",
+      "order": 19,
+      "name": "Pozzo (dalla Grande Galleria al corridoio discendente)",
+      "dates": {
+        "20240916": {
+          "paper": 0.0829,
+          "bp19": 0.4535
+        },
+        "20241004": {
+          "paper": 0.1788,
+          "bp19": 0.016
+        }
+      }
+    },
+    "khufu_20": {
+      "site": "khufu",
+      "order": 20,
+      "name": "Grotta (cavità naturale lungo il Pozzo)",
+      "dates": {
+        "20240916": {
+          "paper": 0.0649,
+          "bp19": 1.0
+        },
+        "20241004": {
+          "paper": 0.2138,
+          "bp19": 0.035
+        }
+      }
+    },
+    "khufu_21": {
+      "site": "khufu",
+      "order": 21,
+      "name": "Canale nord della Camera del Re",
+      "dates": {
+        "20240916": {
+          "paper": 0.019,
+          "bp19": 0.026
+        },
+        "20241004": {
+          "paper": 0.4386,
+          "bp19": 0.7992
+        }
+      }
+    },
+    "khufu_22": {
+      "site": "khufu",
+      "order": 22,
+      "name": "Canale sud della Camera del Re",
+      "dates": {
+        "20240916": {
+          "paper": 0.3437,
+          "bp19": 0.4006
+        },
+        "20241004": {
+          "paper": 0.1309,
+          "bp19": 0.8601
+        }
+      }
+    },
+    "khufu_23": {
+      "site": "khufu",
+      "order": 23,
+      "name": "Canale nord della Camera della Regina",
+      "dates": {
+        "20240916": {
+          "paper": 0.043,
+          "bp19": 0.1219
+        },
+        "20241004": {
+          "paper": 0.3237,
+          "bp19": 0.3377
+        }
+      }
+    },
+    "khufu_24": {
+      "site": "khufu",
+      "order": 24,
+      "name": "Canale sud della Camera della Regina",
+      "dates": {
+        "20240916": {
+          "paper": 0.2138,
+          "bp19": 0.1968
+        },
+        "20241004": {
+          "paper": 0.1588,
+          "bp19": 0.8771
+        }
+      }
+    },
+    "khufu_25": {
+      "site": "khufu",
+      "order": 25,
+      "name": "ScanPyramids North Face Corridor",
+      "dates": {
+        "20240916": {
+          "paper": 0.1758,
+          "bp19": 0.0679
+        },
+        "20241004": {
+          "paper": 0.5784,
+          "bp19": 0.6693
+        }
+      }
+    },
+    "khufu_26": {
+      "site": "khufu",
+      "order": 26,
+      "name": "ScanPyramids Big Void (schematico)",
+      "dates": {
+        "20240916": {
+          "paper": 0.0609,
+          "bp19": 0.024
+        },
+        "20241004": {
+          "paper": 0.2358,
+          "bp19": 0.4076
+        }
+      }
+    }
+  }
+}

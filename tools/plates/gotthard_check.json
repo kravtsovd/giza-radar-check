@@ -1,0 +1,319 @@
+{
+  "status": "Exploratory after the two-axis fit.",
+  "sources": [
+    [
+      "https://web.archive.org/web/20251004064309id_/https://www.harmonicsar.com/HarmonicSAR/San_Gottardo/San_Gottardo_1.png",
+      "a1763f33d56f3955a587d1016298940cb62f14c0bdc4e8e68e7f7674517c2783"
+    ],
+    [
+      "https://web.archive.org/web/20251004064200id_/https://www.harmonicsar.com/HarmonicSAR/San_Gottardo/San_Gottardo_2.png",
+      "55a60dfae085382f2da8e4b3d631bee3a1312497bdb43bbc5f889b677622c476"
+    ]
+  ],
+  "control": "https://github.com/Enoch72/SVD/blob/main/sar5.py",
+  "blob": "fa345947010bd8c640449f38dab2924451b041b1",
+  "frame": "https://www.youtube.com/watch?v=oXF4Y6q8bX0&t=3500s",
+  "illustration_size": [
+    1280,
+    720
+  ],
+  "illustration_crop_xywh": [
+    0,
+    95,
+    1280,
+    530
+  ],
+  "global_brightness_peaks": [
+    [
+      0.793300449848175,
+      0.08000000000000002,
+      2164.7999999999997,
+      1008.6058823529412
+    ],
+    [
+      0.779459536075592,
+      0.065,
+      2127.759160305344,
+      974.2073529411765
+    ],
+    [
+      0.7532132863998413,
+      0.10000000000000003,
+      358.8961832061069,
+      957.3161764705883
+    ],
+    [
+      0.7330344319343567,
+      0.13500000000000006,
+      2300.6164122137407,
+      872.5500000000001
+    ],
+    [
+      0.7326642274856567,
+      0.12500000000000006,
+      404.63702290076344,
+      964.0735294117648
+    ],
+    [
+      0.7234364151954651,
+      0.1700000000000001,
+      2223.1076335877865,
+      835.6955882352942
+    ]
+  ],
+  "shared_brightness_fit": [
+    0.7636734054009868,
+    [
+      2164.1648898903118,
+      1008.5477021953975,
+      13.114201441528845,
+      13.114201441528845
+    ]
+  ],
+  "shared_brightness_test": {
+    "train_texture": 0.024857007938380533,
+    "test_texture": 0.07327269348696341,
+    "quadrants": [
+      0.0949965358272564,
+      0.09365222857716493,
+      0.006582605756038627,
+      0.01356839396113336
+    ],
+    "test_brightness": 0.7958332925501456,
+    "reflected": -0.01258731114442506,
+    "only_vertical_changes": 0.018448453057608973,
+    "only_horizontal_changes": 0.04056387206603576,
+    "channels": {
+      "R": {
+        "train_texture": 0.03743311277659958,
+        "test_texture": 0.03692545786168927,
+        "quadrants": [
+          0.034928025647441234,
+          0.05856471736180036,
+          -0.03584994172590208,
+          0.03890227172054355
+        ],
+        "test_brightness": 0.7787710609904722,
+        "reflected": -0.002107179516011507,
+        "only_vertical_changes": 0.01896162368030467,
+        "only_horizontal_changes": 0.010647982454074664
+      },
+      "G": {
+        "train_texture": 0.014158936014728856,
+        "test_texture": 0.05128889144682865,
+        "quadrants": [
+          0.07612089602576418,
+          0.06478368323006538,
+          -0.002814535660870259,
+          -0.0029249935178394756
+        ],
+        "test_brightness": 0.7737060950804113,
+        "reflected": -0.014932916974820054,
+        "only_vertical_changes": 0.006815882132710505,
+        "only_horizontal_changes": 0.014175563297943212
+      },
+      "B": {
+        "train_texture": 0.014522454162617892,
+        "test_texture": 0.06177591294168458,
+        "quadrants": [
+          0.04234110089319752,
+          0.11592764596571584,
+          -0.02758453410969249,
+          -0.002352464856917669
+        ],
+        "test_brightness": 0.779411562347544,
+        "reflected": -0.0032274845574841887,
+        "only_vertical_changes": -0.020137553896651676,
+        "only_horizontal_changes": 0.043793305823305026
+      }
+    },
+    "fitted_overview_xy_zoom_xy": [
+      2164.1648898903118,
+      1008.5477021953975,
+      13.114201441528845,
+      13.114201441528845
+    ],
+    "ratio": 1.0,
+    "bbox_overview_xyxy": [
+      2097.8245943047214,
+      975.7588204691862,
+      2297.5317599813434,
+      1058.7223165578325
+    ]
+  },
+  "separate_brightness_fit": [
+    0.9802647851518881,
+    [
+      1606.9955463335393,
+      717.6871175005026,
+      7.293955423997403,
+      2.995664381296176
+    ]
+  ],
+  "separate_brightness_test": {
+    "train_texture": 0.8603931497338723,
+    "test_texture": 0.8368367080459995,
+    "quadrants": [
+      0.8242091064621238,
+      0.8321754866191792,
+      0.901615407315013,
+      0.8272333151425383
+    ],
+    "test_brightness": 0.9825911025105022,
+    "reflected": 0.006179061262865861,
+    "only_vertical_changes": 0.8095824671983696,
+    "only_horizontal_changes": 0.7141785968171775,
+    "channels": {
+      "R": {
+        "train_texture": 0.8768336049283859,
+        "test_texture": 0.8354079497403206,
+        "quadrants": [
+          0.8232968501383789,
+          0.8353787923640401,
+          0.908794798448914,
+          0.7944531784517153
+        ],
+        "test_brightness": 0.9773441531083242,
+        "reflected": 0.014028244957294198,
+        "only_vertical_changes": 0.8000662652559015,
+        "only_horizontal_changes": 0.7238182102293484
+      },
+      "G": {
+        "train_texture": 0.8701763386858805,
+        "test_texture": 0.8338204035067864,
+        "quadrants": [
+          0.8266198236949923,
+          0.8134481493929762,
+          0.9200639331103398,
+          0.8359909498769926
+        ],
+        "test_brightness": 0.976206090546127,
+        "reflected": 0.0005284657966597749,
+        "only_vertical_changes": 0.827094923632786,
+        "only_horizontal_changes": 0.7041624376040891
+      },
+      "B": {
+        "train_texture": 0.8786393068927139,
+        "test_texture": 0.8531489232761704,
+        "quadrants": [
+          0.823629517585467,
+          0.8314055586087656,
+          0.939053102115801,
+          0.8713857947699458
+        ],
+        "test_brightness": 0.9776990152825784,
+        "reflected": -0.017915161009015124,
+        "only_vertical_changes": 0.8222143959570093,
+        "only_horizontal_changes": 0.7343339204147723
+      }
+    },
+    "fitted_overview_xy_zoom_xy": [
+      1606.9955463335393,
+      717.6871175005026,
+      7.293955423997403,
+      2.995664381296176
+    ],
+    "ratio": 2.4348373167362043,
+    "bbox_overview_xyxy": [
+      1487.718700037267,
+      574.146338137914,
+      1846.7831373360455,
+      937.3378915018592
+    ]
+  },
+  "reverse_comparison": {
+    "grid_shape": [
+      340,
+      337
+    ],
+    "untouched": {
+      "raw": {
+        "brightness": 0.9760177555867426,
+        "texture": 0.8869018729997359
+      },
+      "channels_centered": 0.9820146310431314,
+      "detrended_texture": 0.902143728473996,
+      "top_bottom": [
+        0.8873496425038171,
+        0.8861622956601393
+      ]
+    },
+    "neighbor_gains": {
+      "raw": {
+        "brightness": 0.9646227495855232,
+        "texture": 0.7496943912224838
+      },
+      "channels_centered": 0.978109687731067,
+      "detrended_texture": 0.8719097692243984,
+      "top_bottom": [
+        0.7462023197493701,
+        0.7572176115328699
+      ]
+    },
+    "note": "Neighbor adjustment inspired by Sar Vertical Destriper, using float precision. Column means are per screenshot."
+  },
+  "arrows": [
+    {
+      "arrow": [
+        720,
+        392
+      ],
+      "in_detail": false,
+      "detail_xy": [
+        -101.80499102843021,
+        104.66886614388648
+      ],
+      "min_margin_source_video_px": -6.788696847418623
+    },
+    {
+      "arrow": [
+        776,
+        426
+      ],
+      "in_detail": true,
+      "detail_xy": [
+        733.8604724764334,
+        313.2300359009155
+      ],
+      "min_margin_source_video_px": 49.21130315258136
+    },
+    {
+      "arrow": [
+        800,
+        471
+      ],
+      "in_detail": true,
+      "detail_xy": [
+        1092.0028139785181,
+        589.2668782263953
+      ],
+      "min_margin_source_video_px": 73.21130315258138
+    },
+    {
+      "arrow": [
+        850,
+        478
+      ],
+      "in_detail": true,
+      "detail_xy": [
+        1838.132692107861,
+        632.2059425881364
+      ],
+      "min_margin_source_video_px": 52.36134691798844
+    },
+    {
+      "arrow": [
+        902,
+        540
+      ],
+      "in_detail": true,
+      "detail_xy": [
+        2614.107765362377,
+        1012.5233697921303
+      ],
+      "min_margin_source_video_px": 0.36134691798846935
+    }
+  ],
+  "displayed_diagonal_angle_after_zoom_deg": 22.316691178422953,
+  "warning": "The diagonal angle is a scale example for a 45 degree mark. It does not assign a physical inclination to a line."
+}

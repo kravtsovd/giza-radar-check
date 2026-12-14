@@ -1,0 +1,797 @@
+{
+ "plan": "https://github.com/kravtsovd/giza-radar-check/issues/37#issuecomment-7698961813",
+ "q": 13,
+ "intervals": 256,
+ "steps": 75,
+ "source_hash": {
+  "joint180a.json": "7438162d83ff02fd85ecdcf2274fbf8994cfa9b8caf8d85f8859262c93af4fd8",
+  "joint180b.json": "ca2511da5a485d9e2c2be1152862ceb41822ec6b395e7abd64535ef7a32cd17e"
+ },
+ "notes": "Printed B greater than 30. Past 35 degrees the extrapolated calibration is not clipped. Compare inner predictions including migration. Joint shape optimization uses the same quadratic freedom for both hypotheses throughout the union. Weights fixed to printed B. Every comparison reuses known counts.",
+ "observed": 648332,
+ "prediction": 647456,
+ "inner": 432,
+ "rest": 318,
+ "inner_observed": 552849,
+ "rest_observed": 95483,
+ "null": {
+  "0.05": {
+   "inner": 489.7595300742371,
+   "outer": 402.88191452651535,
+   "raw_outer": 398.06181398325583,
+   "raw_total": 905.0844491611073,
+   "refit": 884.0291784935051,
+   "extrapolated_min": -0.013887084862967195,
+   "extrapolated_max": 0.035056960007140155,
+   "at_limit_outside": 0,
+   "smallest_relative_rate": 0.9861129151370328,
+   "all_bin_refit_peak": 0.02709708862576974,
+   "inner_peak": 0.01831597783607279,
+   "outer_extra": 0.0
+  },
+  "0.1": {
+   "inner": 489.7595300742371,
+   "outer": 402.88191452651535,
+   "raw_outer": 398.06181398325583,
+   "raw_total": 905.0844491611073,
+   "refit": 884.0291784935051,
+   "extrapolated_min": -0.013887084862967195,
+   "extrapolated_max": 0.035056960007140155,
+   "at_limit_outside": 0,
+   "smallest_relative_rate": 0.9861129151370328,
+   "all_bin_refit_peak": 0.02709708862576974,
+   "inner_peak": 0.01831597783607279,
+   "outer_extra": 0.0
+  },
+  "0.15": {
+   "inner": 489.7595300742371,
+   "outer": 402.88191452651535,
+   "raw_outer": 398.06181398325583,
+   "raw_total": 905.0844491611073,
+   "refit": 884.0291784935051,
+   "extrapolated_min": -0.013887084862967195,
+   "extrapolated_max": 0.035056960007140155,
+   "at_limit_outside": 0,
+   "smallest_relative_rate": 0.9861129151370328,
+   "all_bin_refit_peak": 0.02709708862576974,
+   "inner_peak": 0.01831597783607279,
+   "outer_extra": 0.0
+  },
+  "0.2": {
+   "inner": 489.7595300742371,
+   "outer": 402.88191452651535,
+   "raw_outer": 398.06181398325583,
+   "raw_total": 905.0844491611073,
+   "refit": 884.0291784935051,
+   "extrapolated_min": -0.013887084862967195,
+   "extrapolated_max": 0.035056960007140155,
+   "at_limit_outside": 0,
+   "smallest_relative_rate": 0.9861129151370328,
+   "all_bin_refit_peak": 0.02709708862576974,
+   "inner_peak": 0.01831597783607279,
+   "outer_extra": 0.0
+  },
+  "0.25": {
+   "inner": 489.7595300742371,
+   "outer": 402.88191452651535,
+   "raw_outer": 398.06181398325583,
+   "raw_total": 905.0844491611073,
+   "refit": 884.0291784935051,
+   "extrapolated_min": -0.013887084862967195,
+   "extrapolated_max": 0.035056960007140155,
+   "at_limit_outside": 0,
+   "smallest_relative_rate": 0.9861129151370328,
+   "all_bin_refit_peak": 0.02709708862576974,
+   "inner_peak": 0.01831597783607279,
+   "outer_extra": 0.0
+  },
+  "None": {
+   "inner": 489.7595300742371,
+   "outer": 402.88191452651535,
+   "raw_outer": 398.06181398325583,
+   "raw_total": 905.0844491611073,
+   "refit": 884.0291784935051,
+   "extrapolated_min": -0.013887084862967195,
+   "extrapolated_max": 0.035056960007140155,
+   "at_limit_outside": 0,
+   "smallest_relative_rate": 0.9861129151370328,
+   "all_bin_refit_peak": 0.02709708862576974,
+   "inner_peak": 0.01831597783607279,
+   "outer_extra": 0.0
+  }
+ },
+ "sites": {
+  "casing_base": {
+   "rays": 526221,
+   "extra": 111033,
+   "extrapolation": 5.703245496969983e-06,
+   "min_energy": 38.85236933334014,
+   "low_support_rays": 102,
+   "smallest_den": 0.012971964251385961,
+   "cases": {
+    "cut/0.15/any": {
+     "fit": {
+      "inner": 582.5209776604115,
+      "outer": 647.3262422420595,
+      "raw_outer": 952.8767417087672,
+      "raw_total": 7340.407840136131,
+      "refit": 1166.3977958002001,
+      "extrapolated_min": -0.1370211718341477,
+      "extrapolated_max": 0.13458095546475118,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.9428468611149313,
+      "all_bin_refit_peak": 0.14999999999999997,
+      "inner_peak": 0.15,
+      "outer_extra": 4052.045105211326
+     },
+     "change": {
+      "inner": 92.76144758617443,
+      "outer": 244.44432771554415,
+      "raw_outer": 554.8149277255113,
+      "raw_total": 6435.323390975024,
+      "refit": 282.368617306695,
+      "combined": 337.2057753017186
+     }
+    },
+    "cut/0.05/any": {
+     "fit": {
+      "inner": 2695.698520636547,
+      "outer": 769.6365900262788,
+      "raw_outer": 943.4009739070273,
+      "raw_total": 6621.941129071962,
+      "refit": 3457.0718666344164,
+      "extrapolated_min": -0.04999607798620788,
+      "extrapolated_max": 0.018088518716789362,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.9500080976671381,
+      "all_bin_refit_peak": 0.04999999999999998,
+      "inner_peak": 0.05000000000000006,
+      "outer_extra": 4080.9113603460514
+     },
+     "change": {
+      "inner": 2205.93899056231,
+      "outer": 366.75467549976344,
+      "raw_outer": 545.3391599237714,
+      "raw_total": 5716.856679910855,
+      "refit": 2573.042688140911,
+      "combined": 2572.6936660620736
+     }
+    },
+    "cut/0.1/any": {
+     "fit": {
+      "inner": 1220.700545222353,
+      "outer": 671.6656968624523,
+      "raw_outer": 953.6269258459484,
+      "raw_total": 6924.507363305774,
+      "refit": 1849.3386036169256,
+      "extrapolated_min": -0.08939509033066957,
+      "extrapolated_max": 0.07088720110437748,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.9469125332485349,
+      "all_bin_refit_peak": 0.10000000000000005,
+      "inner_peak": 0.09999999999999998,
+      "outer_extra": 4120.467450085469
+     },
+     "change": {
+      "inner": 730.9410151481159,
+      "outer": 268.7837823359369,
+      "raw_outer": 555.5651118626927,
+      "raw_total": 6019.422914144667,
+      "refit": 965.3094251234205,
+      "combined": 999.7247974840527
+     }
+    },
+    "cut/0.2/any": {
+     "fit": {
+      "inner": 469.3135687782526,
+      "outer": 692.0021529719692,
+      "raw_outer": 1012.0819576373631,
+      "raw_total": 8160.074090691254,
+      "refit": 1090.394193750656,
+      "extrapolated_min": -0.20379616001472384,
+      "extrapolated_max": 0.15912628897338446,
+      "at_limit_outside": 14,
+      "smallest_relative_rate": 0.86957999360364,
+      "all_bin_refit_peak": 0.19999999999999998,
+      "inner_peak": 0.2,
+      "outer_extra": 4175.724734205974
+     },
+     "change": {
+      "inner": -20.44596129598449,
+      "outer": 289.1202384454538,
+      "raw_outer": 614.0201436541072,
+      "raw_total": 7254.989641530147,
+      "refit": 206.36501525715096,
+      "combined": 268.67427714946933
+     }
+    },
+    "cut/None/any": {
+     "fit": {
+      "inner": 452.537183401429,
+      "outer": 731.9352105183142,
+      "raw_outer": 1031.3185584304915,
+      "raw_total": 8431.187057941414,
+      "refit": 1098.2795779546332,
+      "extrapolated_min": -0.25372217001042063,
+      "extrapolated_max": 0.15555899284894723,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.8184158150116619,
+      "all_bin_refit_peak": 0.22903442845602787,
+      "inner_peak": 0.23284810404322703,
+      "outer_extra": 4228.960569310388
+     },
+     "change": {
+      "inner": -37.2223466728081,
+      "outer": 329.05329599179885,
+      "raw_outer": 633.2567444472356,
+      "raw_total": 7526.102608780307,
+      "refit": 214.25039946112804,
+      "combined": 291.83094931899075
+     }
+    },
+    "cut/None/equal": {
+     "fit": {
+      "inner": 495.79135164835947,
+      "outer": 832.1280444971524,
+      "raw_outer": 1036.8969822631047,
+      "raw_total": 10076.13668452324,
+      "refit": 1206.6580805856524,
+      "extrapolated_min": -0.2652135629693942,
+      "extrapolated_max": 0.17958545024418623,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.8130035601017684,
+      "all_bin_refit_peak": 0.2373651047964233,
+      "inner_peak": 0.24977489292461413,
+      "outer_extra": 4245.427082307845
+     },
+     "change": {
+      "inner": 6.031821574122375,
+      "outer": 429.246129970637,
+      "raw_outer": 638.8351682798489,
+      "raw_total": 9171.052235362133,
+      "refit": 322.6289020921473,
+      "combined": 435.2779515447594
+     }
+    },
+    "cut/None/floor": {
+     "fit": {
+      "inner": 528.107520415902,
+      "outer": 804.9083259598561,
+      "raw_outer": 938.2005995234592,
+      "raw_total": 9372.927201536044,
+      "refit": 1212.114401714647,
+      "extrapolated_min": -0.24198536706361337,
+      "extrapolated_max": 0.18037865561057578,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.8320446163793468,
+      "all_bin_refit_peak": 0.21606913694077537,
+      "inner_peak": 0.23155717710630153,
+      "outer_extra": 3987.3198656111513
+     },
+     "change": {
+      "inner": 38.347990341664854,
+      "outer": 402.0264114333408,
+      "raw_outer": 540.1387855402033,
+      "raw_total": 8467.842752374936,
+      "refit": 328.085223221142,
+      "combined": 440.37440177500565
+     }
+    },
+    "extended/0.15/any": {
+     "fit": {
+      "inner": 577.1046999584448,
+      "outer": 633.541073176604,
+      "raw_outer": 914.0112708198856,
+      "raw_total": 7292.371950651123,
+      "refit": 1152.0111317388637,
+      "extrapolated_min": -0.1370225697880077,
+      "extrapolated_max": 0.13360345528451006,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.9428631611720311,
+      "all_bin_refit_peak": 0.15000000000000002,
+      "inner_peak": 0.15000000000000002,
+      "outer_extra": 3922.526244810395
+     },
+     "change": {
+      "inner": 87.34516988420773,
+      "outer": 230.6591586500886,
+      "raw_outer": 515.9494568366297,
+      "raw_total": 6387.287501490016,
+      "refit": 267.98195324535857,
+      "combined": 318.00432853429635
+     }
+    },
+    "extended/0.05/any": {
+     "fit": {
+      "inner": 2689.66328113087,
+      "outer": 753.328552763067,
+      "raw_outer": 914.0433714512934,
+      "raw_total": 6571.1925956374125,
+      "refit": 3433.532211422568,
+      "extrapolated_min": -0.05000471312097173,
+      "extrapolated_max": 0.0184284203792233,
+      "at_limit_outside": 3,
+      "smallest_relative_rate": 0.9500283188840322,
+      "all_bin_refit_peak": 0.049999999999999996,
+      "inner_peak": 0.05000000000000007,
+      "outer_extra": 3962.613255996665
+     },
+     "change": {
+      "inner": 2199.903751056633,
+      "outer": 350.4466382365517,
+      "raw_outer": 515.9815574680376,
+      "raw_total": 5666.108146476306,
+      "refit": 2549.5030329290626,
+      "combined": 2550.350389293185
+     }
+    },
+    "extended/0.1/any": {
+     "fit": {
+      "inner": 1213.346393710588,
+      "outer": 655.5372517413969,
+      "raw_outer": 914.8698244533509,
+      "raw_total": 6894.2242857539895,
+      "refit": 1827.1537718365003,
+      "extrapolated_min": -0.0894071620782967,
+      "extrapolated_max": 0.0719193226354361,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.9452348689959206,
+      "all_bin_refit_peak": 0.10000000000000003,
+      "inner_peak": 0.10000000000000005,
+      "outer_extra": 4001.2112435767085
+     },
+     "change": {
+      "inner": 723.5868636363509,
+      "outer": 252.6553372148815,
+      "raw_outer": 516.808010470095,
+      "raw_total": 5989.139836592883,
+      "refit": 943.1245933429951,
+      "combined": 976.2422008512324
+     }
+    },
+    "extended/0.2/any": {
+     "fit": {
+      "inner": 462.88375523168105,
+      "outer": 690.1230216378262,
+      "raw_outer": 972.5337363791156,
+      "raw_total": 8018.746033885482,
+      "refit": 1079.2266303412107,
+      "extrapolated_min": -0.20392360335714232,
+      "extrapolated_max": 0.15958599187818528,
+      "at_limit_outside": 14,
+      "smallest_relative_rate": 0.8681256892268829,
+      "all_bin_refit_peak": 0.2,
+      "inner_peak": 0.2,
+      "outer_extra": 4050.1989090532443
+     },
+     "change": {
+      "inner": -26.87577484255604,
+      "outer": 287.2411071113109,
+      "raw_outer": 574.4719223958598,
+      "raw_total": 7113.661584724375,
+      "refit": 195.19745184770557,
+      "combined": 260.36533226875486
+     }
+    },
+    "extended/None/any": {
+     "fit": {
+      "inner": 445.6767710162779,
+      "outer": 784.4787656974977,
+      "raw_outer": 1028.5465353184031,
+      "raw_total": 8715.73825179601,
+      "refit": 1125.9081107944708,
+      "extrapolated_min": -0.28059630806442937,
+      "extrapolated_max": 0.15306291352292384,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.7912446959908923,
+      "all_bin_refit_peak": 0.24328592935375667,
+      "inner_peak": 0.24991129165851986,
+      "outer_extra": 4218.724899227902
+     },
+     "change": {
+      "inner": -44.08275905795921,
+      "outer": 381.59685117098235,
+      "raw_outer": 630.4847213351472,
+      "raw_total": 7810.6538026349035,
+      "refit": 241.87893230096563,
+      "combined": 337.51409211302314
+     }
+    },
+    "extended/None/equal": {
+     "fit": {
+      "inner": 490.06903580451143,
+      "outer": 881.9344277050077,
+      "raw_outer": 1033.6138362406853,
+      "raw_total": 10323.424968935087,
+      "refit": 1234.3132115619244,
+      "extrapolated_min": -0.2899895717379592,
+      "extrapolated_max": 0.1759372102139441,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.7862468261638748,
+      "all_bin_refit_peak": 0.24986959769626763,
+      "inner_peak": 0.2649716654571079,
+      "outer_extra": 4242.444376854562
+     },
+     "change": {
+      "inner": 0.3095057302743385,
+      "outer": 479.05251317849235,
+      "raw_outer": 635.5520222574294,
+      "raw_total": 9418.34051977398,
+      "refit": 350.28403306841926,
+      "combined": 479.3620189087667
+     }
+    },
+    "extended/None/floor": {
+     "fit": {
+      "inner": 529.5168528423658,
+      "outer": 814.9757721490859,
+      "raw_outer": 923.1310568595612,
+      "raw_total": 9488.300608161604,
+      "refit": 1221.921844066705,
+      "extrapolated_min": -0.24930791464704244,
+      "extrapolated_max": 0.17690901240160548,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.8236128124761527,
+      "all_bin_refit_peak": 0.21914994318324935,
+      "inner_peak": 0.23661051923385548,
+      "outer_extra": 3934.125160051224
+     },
+     "change": {
+      "inner": 39.75732276812869,
+      "outer": 412.0938576225705,
+      "raw_outer": 525.0692428763055,
+      "raw_total": 8583.216159000496,
+      "refit": 337.8926655731999,
+      "combined": 451.8511803906992
+     }
+    }
+   }
+  },
+  "lower_mouth_tip": {
+   "rays": 163142,
+   "extra": 55784,
+   "extrapolation": 5.703245496969983e-06,
+   "min_energy": 41.73756836001881,
+   "low_support_rays": 0,
+   "smallest_den": 0.012971964251385961,
+   "cases": {
+    "cut/0.15/any": {
+     "fit": {
+      "inner": 850.4012302937286,
+      "outer": 640.8270690686574,
+      "raw_outer": 1010.2057510869807,
+      "raw_total": 3042.096899583252,
+      "refit": 1582.1632584890854,
+      "extrapolated_min": -0.20645424461045583,
+      "extrapolated_max": 0.05397788057653251,
+      "at_limit_outside": 46,
+      "smallest_relative_rate": 0.8534493661406884,
+      "all_bin_refit_peak": 0.15,
+      "inner_peak": 0.14999999999999997,
+      "outer_extra": 2804.406582944943
+     },
+     "change": {
+      "inner": 360.64170021949155,
+      "outer": 237.945154542142,
+      "raw_outer": 612.143937103725,
+      "raw_total": 2137.0124504221444,
+      "refit": 698.1340799955802,
+      "combined": 598.5868547616335
+     }
+    },
+    "cut/0.05/any": {
+     "fit": {
+      "inner": 1214.0534547988232,
+      "outer": 822.5128230639749,
+      "raw_outer": 978.8109629767946,
+      "raw_total": 2906.5967547168184,
+      "refit": 2022.448035149625,
+      "extrapolated_min": -0.049790227294274444,
+      "extrapolated_max": 0.060497987040584275,
+      "at_limit_outside": 14,
+      "smallest_relative_rate": 0.9662499052036857,
+      "all_bin_refit_peak": 0.04999999999999999,
+      "inner_peak": 0.04999999999999998,
+      "outer_extra": 2729.1145450771382
+     },
+     "change": {
+      "inner": 724.2939247245861,
+      "outer": 419.63090853745956,
+      "raw_outer": 580.7491489935387,
+      "raw_total": 2001.512305555711,
+      "refit": 1138.4188566561197,
+      "combined": 1143.9248332620457
+     }
+    },
+    "cut/0.1/any": {
+     "fit": {
+      "inner": 968.3109135478585,
+      "outer": 668.3168533238961,
+      "raw_outer": 992.0166836334873,
+      "raw_total": 2944.461118849798,
+      "refit": 1735.9699893298189,
+      "extrapolated_min": -0.12610441863591962,
+      "extrapolated_max": 0.0486751784259037,
+      "at_limit_outside": 41,
+      "smallest_relative_rate": 0.9268825779512512,
+      "all_bin_refit_peak": 0.09999999999999998,
+      "inner_peak": 0.09999999999999999,
+      "outer_extra": 2761.2377430108536
+     },
+     "change": {
+      "inner": 478.5513834736214,
+      "outer": 265.43493879738077,
+      "raw_outer": 593.9548696502316,
+      "raw_total": 2039.3766696886905,
+      "refit": 851.9408108363137,
+      "combined": 743.9863222710021
+     }
+    },
+    "cut/0.2/any": {
+     "fit": {
+      "inner": 832.8554116530818,
+      "outer": 688.9898286690341,
+      "raw_outer": 1022.4805876618977,
+      "raw_total": 3101.412000319583,
+      "refit": 1501.4035232597942,
+      "extrapolated_min": -0.2562244601612352,
+      "extrapolated_max": 0.05945241358280135,
+      "at_limit_outside": 31,
+      "smallest_relative_rate": 0.8061491134456337,
+      "all_bin_refit_peak": 0.2,
+      "inner_peak": 0.1802322732372496,
+      "outer_extra": 2831.1954777580668
+     },
+     "change": {
+      "inner": 343.0958815788447,
+      "outer": 286.1079141425187,
+      "raw_outer": 624.4187736786419,
+      "raw_total": 2196.3275511584757,
+      "refit": 617.374344766289,
+      "combined": 629.2037957213633
+     }
+    },
+    "cut/None/any": {
+     "fit": {
+      "inner": 832.8554116530818,
+      "outer": 688.9898286690341,
+      "raw_outer": 1022.4805876618977,
+      "raw_total": 3101.412000319583,
+      "refit": 1489.3827068680919,
+      "extrapolated_min": -0.2562244601612352,
+      "extrapolated_max": 0.05945241358280135,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.8061491134456337,
+      "all_bin_refit_peak": 0.22360506514257694,
+      "inner_peak": 0.1802322732372496,
+      "outer_extra": 2831.1954777580668
+     },
+     "change": {
+      "inner": 343.0958815788447,
+      "outer": 286.1079141425187,
+      "raw_outer": 624.4187736786419,
+      "raw_total": 2196.3275511584757,
+      "refit": 605.3535283745867,
+      "combined": 629.2037957213633
+     }
+    },
+    "cut/None/equal": {
+     "fit": {
+      "inner": 891.8732598805564,
+      "outer": 704.341857782655,
+      "raw_outer": 931.8115923530092,
+      "raw_total": 3300.032409006565,
+      "refit": 1539.5752420006806,
+      "extrapolated_min": -0.27657496262806236,
+      "extrapolated_max": 0.06793686385318136,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.7881880920309511,
+      "all_bin_refit_peak": 0.22945419055679375,
+      "inner_peak": 0.19538492914753625,
+      "outer_extra": 2649.213749879582
+     },
+     "change": {
+      "inner": 402.11372980631927,
+      "outer": 301.45994325613964,
+      "raw_outer": 533.7497783697534,
+      "raw_total": 2394.9479598454577,
+      "refit": 655.5460635071755,
+      "combined": 703.573673062459
+     }
+    },
+    "cut/None/floor": {
+     "fit": {
+      "inner": 938.6054384048732,
+      "outer": 729.4806812092199,
+      "raw_outer": 928.7602656899845,
+      "raw_total": 3417.1604195028785,
+      "refit": 1601.856390151495,
+      "extrapolated_min": -0.2840826963484576,
+      "extrapolated_max": 0.07053840795750524,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.7811031838040702,
+      "all_bin_refit_peak": 0.23247430143879239,
+      "inner_peak": 0.20052768390345452,
+      "outer_extra": 2621.5770736163445
+     },
+     "change": {
+      "inner": 448.8459083306361,
+      "outer": 326.5987666827046,
+      "raw_outer": 530.6984517067287,
+      "raw_total": 2512.075970341771,
+      "refit": 717.8272116579898,
+      "combined": 775.4446750133407
+     }
+    },
+    "extended/0.15/any": {
+     "fit": {
+      "inner": 840.6196952377605,
+      "outer": 623.483831291901,
+      "raw_outer": 956.2946979793012,
+      "raw_total": 2943.0908569786375,
+      "refit": 1535.587158197256,
+      "extrapolated_min": -0.206190713824155,
+      "extrapolated_max": 0.05598670209187238,
+      "at_limit_outside": 46,
+      "smallest_relative_rate": 0.8533319374778371,
+      "all_bin_refit_peak": 0.14999999999999997,
+      "inner_peak": 0.15,
+      "outer_extra": 2692.0752061152566
+     },
+     "change": {
+      "inner": 350.86016516352345,
+      "outer": 220.60191676538562,
+      "raw_outer": 558.2328839960453,
+      "raw_total": 2038.00640781753,
+      "refit": 651.5579797037509,
+      "combined": 571.4620819289091
+     }
+    },
+    "extended/0.05/any": {
+     "fit": {
+      "inner": 1203.9653562351743,
+      "outer": 781.1310115756716,
+      "raw_outer": 926.4738120259594,
+      "raw_total": 2846.137407614071,
+      "refit": 1971.3460273429207,
+      "extrapolated_min": -0.04976997806400427,
+      "extrapolated_max": 0.06056478496401368,
+      "at_limit_outside": 15,
+      "smallest_relative_rate": 0.9661911325738947,
+      "all_bin_refit_peak": 0.04999999999999998,
+      "inner_peak": 0.04999999999999994,
+      "outer_extra": 2614.5117644227266
+     },
+     "change": {
+      "inner": 714.2058261609372,
+      "outer": 378.2490970491562,
+      "raw_outer": 528.4119980427035,
+      "raw_total": 1941.0529584529636,
+      "refit": 1087.3168488494157,
+      "combined": 1092.4549232100935
+     }
+    },
+    "extended/0.1/any": {
+     "fit": {
+      "inner": 958.5698030243398,
+      "outer": 638.6466116125594,
+      "raw_outer": 935.10473611866,
+      "raw_total": 2867.375417784272,
+      "refit": 1686.4712426407332,
+      "extrapolated_min": -0.12545280016056592,
+      "extrapolated_max": 0.049870680078146185,
+      "at_limit_outside": 38,
+      "smallest_relative_rate": 0.927055364168784,
+      "all_bin_refit_peak": 0.1,
+      "inner_peak": 0.09999999999999998,
+      "outer_extra": 2640.896064126329
+     },
+     "change": {
+      "inner": 468.81027295010267,
+      "outer": 235.764697086044,
+      "raw_outer": 537.0429221354041,
+      "raw_total": 1962.2909686231646,
+      "refit": 802.442064147228,
+      "combined": 704.5749700361466
+     }
+    },
+    "extended/0.2/any": {
+     "fit": {
+      "inner": 824.2859513200704,
+      "outer": 667.7524872097297,
+      "raw_outer": 964.7518817576142,
+      "raw_total": 3014.6776888799996,
+      "refit": 1465.2887575197296,
+      "extrapolated_min": -0.2510382622640623,
+      "extrapolated_max": 0.059990309369767285,
+      "at_limit_outside": 29,
+      "smallest_relative_rate": 0.8109288965771547,
+      "all_bin_refit_peak": 0.2,
+      "inner_peak": 0.17735931107327735,
+      "outer_extra": 2715.985182821107
+     },
+     "change": {
+      "inner": 334.52642124583326,
+      "outer": 264.87057268321433,
+      "raw_outer": 566.6900677743583,
+      "raw_total": 2109.593239718892,
+      "refit": 581.2595790262245,
+      "combined": 599.3969939290475
+     }
+    },
+    "extended/None/any": {
+     "fit": {
+      "inner": 824.2859513200704,
+      "outer": 667.7524872097297,
+      "raw_outer": 964.7518817576142,
+      "raw_total": 3014.6776888799996,
+      "refit": 1458.718018105813,
+      "extrapolated_min": -0.2510382622640623,
+      "extrapolated_max": 0.059990309369767285,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.8109288965771547,
+      "all_bin_refit_peak": 0.21745200559118336,
+      "inner_peak": 0.17735931107327735,
+      "outer_extra": 2715.985182821107
+     },
+     "change": {
+      "inner": 334.52642124583326,
+      "outer": 264.87057268321433,
+      "raw_outer": 566.6900677743583,
+      "raw_total": 2109.593239718892,
+      "refit": 574.6888396123078,
+      "combined": 599.3969939290475
+     }
+    },
+    "extended/None/equal": {
+     "fit": {
+      "inner": 889.6790430679741,
+      "outer": 705.8195432472171,
+      "raw_outer": 918.7918883609909,
+      "raw_total": 3294.036401547346,
+      "refit": 1536.6313538437385,
+      "extrapolated_min": -0.2769299990914773,
+      "extrapolated_max": 0.06809955342663886,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.7877732779225575,
+      "all_bin_refit_peak": 0.22863449942847225,
+      "inner_peak": 0.19573665454975425,
+      "outer_extra": 2615.1827411875274
+     },
+     "change": {
+      "inner": 399.91951299373704,
+      "outer": 302.93762872070175,
+      "raw_outer": 520.730074377735,
+      "raw_total": 2388.9519523862386,
+      "refit": 652.6021753502333,
+      "combined": 702.8571417144387
+     }
+    },
+    "extended/None/floor": {
+     "fit": {
+      "inner": 934.4045489385255,
+      "outer": 717.5965855083406,
+      "raw_outer": 897.0599130022492,
+      "raw_total": 3362.6627575254784,
+      "refit": 1585.4570070909467,
+      "extrapolated_min": -0.2804731305916877,
+      "extrapolated_max": 0.07068282176308756,
+      "at_limit_outside": 0,
+      "smallest_relative_rate": 0.78447712138271,
+      "all_bin_refit_peak": 0.22865159997730283,
+      "inner_peak": 0.1984754001507301,
+      "outer_extra": 2556.2307734787096
+     },
+     "change": {
+      "inner": 444.64501886428843,
+      "outer": 314.71467098182524,
+      "raw_outer": 498.9980990189934,
+      "raw_total": 2457.578308364371,
+      "refit": 701.4278285974416,
+      "combined": 759.3596898461137
+     }
+    }
+   }
+  }
+ }
+}

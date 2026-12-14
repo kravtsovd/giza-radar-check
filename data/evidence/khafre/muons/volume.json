@@ -1,0 +1,6150 @@
+{
+ "plan": "https://github.com/kravtsovd/giza-radar-check/issues/37#issuecomment-7686493038",
+ "explanation": "For 70% air within each specified box, at least max(0, visible box volume - 30% of its volume) is in view. Aggregate simultaneous values before minimizing over rotation. Bounds ignore the extra loss due to scattering or absorption. Middle alone and all five are separate hypotheses. Orientations use degrees CCW from east. An interval integrates geometry only.",
+ "rows": {
+  "137_movie": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     15848.941656,
+     11522.387968,
+     14124.49158,
+     12842.11192,
+     13800.47925
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.03042743,
+       0.04557788
+      ],
+      "angle_near_min_deg": 315.0,
+      "angle_near_max_deg": 255.0,
+      "at_origin_angle": [
+       0.02395799,
+       0.02959565,
+       0.03599533
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.02132502,
+       0.03378202
+      ],
+      "angle_near_min_deg": 3.0,
+      "angle_near_max_deg": 317.0,
+      "at_origin_angle": [
+       5.095e-05,
+       0.00022666,
+       0.00057538
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.54463228,
+       0.59187436
+      ],
+      "angle_near_min_deg": 318.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.01878734,
+       0.0233973,
+       0.0286883
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.63552934,
+       0.68538487
+      ],
+      "angle_near_min_deg": 166.0,
+      "angle_near_max_deg": 36.0,
+      "at_origin_angle": [
+       0.0014016,
+       0.0024039,
+       0.00379192
+      ]
+     },
+     {
+      "min_range": [
+       0.02915711,
+       0.04373877
+      ],
+      "max_range": [
+       0.83371392,
+       0.87878633
+      ],
+      "angle_near_min_deg": 103.0,
+      "angle_near_max_deg": 283.0,
+      "at_origin_angle": [
+       0.81325098,
+       0.83408651,
+       0.85374715
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      346.48133274,
+      677.7908745
+     ],
+     "max_range": [
+      8161.5389393,
+      8801.78916696
+     ],
+     "angle_near_min_deg": 288.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      663.65693724,
+      833.0175278,
+      1031.0216074
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      7365.50791609,
+      7987.52872831
+     ],
+     "angle_near_min_deg": 7.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      7083.10950871,
+      7370.64985071,
+      7641.97609721
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      7365.50791609,
+      7987.52872831
+     ],
+     "angle_near_min_deg": 87.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      7083.10950871,
+      7370.64985071,
+      7641.97609721
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4308.9053633,
+      4949.15559096
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4308.9053633,
+      4949.15559096
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     15848.941656,
+     11522.387968,
+     14124.49158,
+     12842.11192,
+     13800.47925
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.02816101,
+       0.02963986,
+       0.03116773
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00017993,
+       0.00023828,
+       0.00030781
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.02223346,
+       0.02344858,
+       0.02470593
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00214563,
+       0.00243152,
+       0.00274157
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.8287367,
+       0.83384019,
+       0.83886998
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      789.98615591,
+      834.93099478,
+      881.68847828
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      7296.81987249,
+      7367.2504657,
+      7436.66403948
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      7296.81987249,
+      7367.2504657,
+      7436.66403948
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     15848.941656,
+     11522.387968,
+     14124.49158,
+     12842.11192,
+     13800.47925
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.18252063,
+       0.18732348,
+       0.19219091
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0010812,
+       0.00127071,
+       0.00148061
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.02554723,
+       0.02684967,
+       0.02819442
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.79929533,
+       0.80373513,
+       0.80812286
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      3266.05842977,
+      3362.75840302,
+      3461.31457955
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      6890.51481157,
+      6951.78624236,
+      7012.33891752
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      6890.51481157,
+      6951.78624236,
+      7012.33891752
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "137_half_width": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     3962.235414,
+     2880.596992,
+     3531.122895,
+     3210.52798,
+     3450.1198125
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00574448,
+       0.01067196
+      ],
+      "angle_near_min_deg": 287.0,
+      "angle_near_max_deg": 254.0,
+      "at_origin_angle": [
+       0.00240149,
+       0.00346422,
+       0.00479801
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00186606,
+       0.00447674
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 318.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.58285752,
+       0.60908552
+      ],
+      "angle_near_min_deg": 281.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.00141297,
+       0.00213799,
+       0.00307341
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.68636722,
+       0.71648331
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 35.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.00606387,
+       0.01125635
+      ],
+      "max_range": [
+       0.96704145,
+       0.98278852
+      ],
+      "angle_near_min_deg": 103.0,
+      "angle_near_max_deg": 283.0,
+      "at_origin_angle": [
+       0.92796855,
+       0.9357137,
+       0.94296843
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      0.27277362
+     ],
+     "max_range": [
+      2203.6011669,
+      2300.28970212
+     ],
+     "angle_near_min_deg": 287.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      14.50461954,
+      21.27556984,
+      29.86343692
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2301.37292682,
+      2355.70221659
+     ],
+     "angle_near_min_deg": 9.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      2166.56672241,
+      2193.28842424,
+      2218.31813216
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2301.37292682,
+      2355.70221659
+     ],
+     "angle_near_min_deg": 88.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      2166.56672241,
+      2193.28842424,
+      2218.31813216
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1240.4427729,
+      1337.13130812
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1240.4427729,
+      1337.13130812
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     3962.235414,
+     2880.596992,
+     3531.122895,
+     3210.52798,
+     3450.1198125
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.00318705,
+       0.00347765,
+       0.00378523
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00195261,
+       0.00215324,
+       0.00236702
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.9337515,
+       0.93564185,
+       0.93749977
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      19.52275642,
+      21.38258963,
+      23.35624066
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      2186.51859569,
+      2193.04052578,
+      2199.45059479
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      2186.51859569,
+      2193.04052578,
+      2199.45059479
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     3962.235414,
+     2880.596992,
+     3531.122895,
+     3210.52798,
+     3450.1198125
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.17741339,
+       0.18056868,
+       0.18373699
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00354011,
+       0.00383131,
+       0.00413801
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.86481739,
+       0.86732992,
+       0.86982359
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      715.45417522,
+      728.98442905,
+      742.62103734
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1948.68765154,
+      1957.35620201,
+      1965.95966746
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1948.68765154,
+      1957.35620201,
+      1965.95966746
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "137_h20_base": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.20199921,
+       0.25932628
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 174.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.37937314,
+       0.44985145
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 37.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.67782073,
+       0.76514851
+      ],
+      "angle_near_min_deg": 47.0,
+      "angle_near_max_deg": 283.0,
+      "at_origin_angle": [
+       0.63817378,
+       0.67854262,
+       0.71663511
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2673.95844199,
+      3170.7149544
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2691.15204109,
+      3313.17285331
+     ],
+     "angle_near_min_deg": 331.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      2408.75363371,
+      2696.29397571,
+      2967.62022221
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2691.15204109,
+      3313.17285331
+     ],
+     "angle_near_min_deg": 331.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      2408.75363371,
+      2696.29397571,
+      2967.62022221
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      559.45044199,
+      1056.2069544
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      559.45044199,
+      1056.2069544
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.66817736,
+       0.67806537,
+       0.68781059
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      2622.46399749,
+      2692.8945907,
+      2762.30816448
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      2622.46399749,
+      2692.8945907,
+      2762.30816448
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0130157,
+       0.01411523,
+       0.0152721
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.61237863,
+       0.62074696,
+       0.62904598
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      108.03096482,
+      117.15712554,
+      126.75916285
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      2225.01924956,
+      2284.6254428,
+      2343.73793029
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      2225.01924956,
+      2284.6254428,
+      2343.73793029
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "137_h20_scaled_base": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.17344299,
+       0.21309875
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.42248643,
+       0.4813274
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 35.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.92905515,
+       0.96180105
+      ],
+      "angle_near_min_deg": 18.0,
+      "angle_near_max_deg": 283.0,
+      "at_origin_angle": [
+       0.85496356,
+       0.87061302,
+       0.88525611
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      897.02406414,
+      1021.95534933
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1193.59709664,
+      1255.73063118
+     ],
+     "angle_near_min_deg": 330.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      1053.01243879,
+      1082.70641682,
+      1110.49085868
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1193.59709664,
+      1255.73063118
+     ],
+     "angle_near_min_deg": 330.0,
+     "angle_near_max_deg": 283.0,
+     "at_origin_angle": [
+      1053.01243879,
+      1082.70641682,
+      1110.49085868
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      260.06343745,
+      384.99472264
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      260.06343745,
+      384.99472264
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.86664339,
+       0.87046313,
+       0.87421387
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1075.1742751,
+      1082.42200749,
+      1089.53883732
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1075.1742751,
+      1082.42200749,
+      1089.53883732
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.73487413,
+       0.73985581,
+       0.74479508
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      825.14942924,
+      834.6018955,
+      843.97388141
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      825.14942924,
+      834.6018955,
+      843.97388141
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "137_h20_mid": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00265712,
+       0.00755549
+      ],
+      "angle_near_min_deg": 290.0,
+      "angle_near_max_deg": 258.0,
+      "at_origin_angle": [
+       0.00154858,
+       0.00290452,
+       0.00485187
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00108705,
+       0.00414353
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 315.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.56408391,
+       0.6366414
+      ],
+      "angle_near_min_deg": 275.0,
+      "angle_near_max_deg": 174.0,
+      "at_origin_angle": [
+       5.9e-05,
+       0.00028866,
+       0.00079685
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.68125856,
+       0.74684421
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 35.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.9771872,
+       0.99436774
+      ],
+      "angle_near_min_deg": 91.0,
+      "angle_near_max_deg": 282.0,
+      "at_origin_angle": [
+       0.94297021,
+       0.95625974,
+       0.96732122
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      6.38995408
+     ],
+     "max_range": [
+      4801.75555976,
+      5264.02685364
+     ],
+     "angle_near_min_deg": 287.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      13.25868436,
+      26.09118028,
+      45.74631954
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4823.48795619,
+      4945.86195199
+     ],
+     "angle_near_min_deg": 359.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      4579.76624414,
+      4674.42524388,
+      4753.2142748
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4823.48795619,
+      4945.86195199
+     ],
+     "angle_near_min_deg": 83.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      4579.76624414,
+      4674.42524388,
+      4753.2142748
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2687.24755976,
+      3149.51885364
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2687.24755976,
+      3149.51885364
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.00255494,
+       0.00294717,
+       0.00337692
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00021645,
+       0.00029655,
+       0.00039411
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.95289712,
+       0.95600915,
+       0.95897907
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      22.69347465,
+      26.49943693,
+      30.7367681
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      4650.47388046,
+      4672.64033467,
+      4693.79456321
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      4650.47388046,
+      4672.64033467,
+      4693.79456321
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.10495919,
+       0.10922622,
+       0.11360223
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00020564,
+       0.00028249,
+       0.00037587
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.89944858,
+       0.90385436,
+       0.90813437
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      872.5793785,
+      908.52400567,
+      945.48675953
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      4269.76915038,
+      4301.15076111,
+      4331.63654511
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      4269.76915038,
+      4301.15076111,
+      4331.63654511
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "137_h20_scaled_mid": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.66986899,
+       0.71876492
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.79958213,
+       0.84038645
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 35.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       1.0,
+       1.0
+      ],
+      "angle_near_min_deg": 55.0,
+      "angle_near_max_deg": 271.0,
+      "at_origin_angle": [
+       0.99990389,
+       0.99999279,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1697.67445216,
+      1784.31027555
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1328.2110064,
+      1328.2110064
+     ],
+     "angle_near_min_deg": 357.0,
+     "angle_near_max_deg": 271.0,
+     "at_origin_angle": [
+      1328.02864361,
+      1328.1973303,
+      1328.2110064
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1328.2110064,
+      1328.2110064
+     ],
+     "angle_near_min_deg": 80.0,
+     "angle_near_max_deg": 271.0,
+     "at_origin_angle": [
+      1328.02864361,
+      1328.1973303,
+      1328.2110064
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1060.71382547,
+      1147.34964886
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1060.71382547,
+      1147.34964886
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.99997094,
+       0.99998436,
+       0.99999285
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1328.15585985,
+      1328.18132696,
+      1328.19744517
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1328.15585985,
+      1328.18132696,
+      1328.19744517
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.04314355,
+       0.04514918,
+       0.04721448
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.98626757,
+       0.98731137,
+       0.98830419
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      98.21033381,
+      102.77586999,
+      107.47723783
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1302.15449367,
+      1304.13504104,
+      1306.01886228
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1302.15449367,
+      1304.13504104,
+      1306.01886228
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "137_h20_top": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.05810118,
+       0.08703097
+      ],
+      "angle_near_min_deg": 315.0,
+      "angle_near_max_deg": 255.0,
+      "at_origin_angle": [
+       0.04574779,
+       0.05651289,
+       0.06873308
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.03821443,
+       0.06053738
+      ],
+      "angle_near_min_deg": 3.0,
+      "angle_near_max_deg": 317.0,
+      "at_origin_angle": [
+       9.13e-05,
+       0.00040617,
+       0.00103109
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.88636107,
+       0.92233953
+      ],
+      "angle_near_min_deg": 318.0,
+      "angle_near_max_deg": 177.0,
+      "at_origin_angle": [
+       0.03861737,
+       0.04809315,
+       0.0589688
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.90292799,
+       0.93625568
+      ],
+      "angle_near_min_deg": 166.0,
+      "angle_near_max_deg": 33.0,
+      "at_origin_angle": [
+       0.00255371,
+       0.00437991,
+       0.00690889
+      ]
+     },
+     {
+      "min_range": [
+       0.0564919,
+       0.08474386
+      ],
+      "max_range": [
+       1.0,
+       1.0
+      ],
+      "angle_near_min_deg": 103.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.9999458,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      346.48133274,
+      677.7908745
+     ],
+     "max_range": [
+      6364.16151113,
+      6599.06708277
+     ],
+     "angle_near_min_deg": 288.0,
+     "angle_near_max_deg": 33.0,
+     "at_origin_angle": [
+      663.65693724,
+      833.0175278,
+      1031.0216074
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4985.9796,
+      4985.9796
+     ],
+     "angle_near_min_deg": 32.0,
+     "angle_near_max_deg": 270.0,
+     "at_origin_angle": [
+      4985.593567,
+      4985.9796,
+      4985.9796
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      5124.18621339,
+      6112.96031815
+     ],
+     "angle_near_min_deg": 104.0,
+     "angle_near_max_deg": 209.0,
+     "at_origin_angle": [
+      4985.593567,
+      4985.9796,
+      4985.9796
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4249.65351113,
+      4484.55908277
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 33.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4249.65351113,
+      4484.55908277
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 33.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.05377346,
+       0.0565973,
+       0.05951478
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00032243,
+       0.000427,
+       0.0005516
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.04570087,
+       0.04819855,
+       0.05078304
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00390934,
+       0.00443023,
+       0.00499514
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.9999929,
+       0.99999834,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      789.98615591,
+      834.93099478,
+      881.68847828
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      4985.92905483,
+      4985.96778623,
+      4985.9796
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      4985.92905483,
+      4985.96778623,
+      4985.9796
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8300.048,
+     6429.904,
+     6871.56,
+     7048.36,
+     7122.828
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.34195809,
+       0.35042267,
+       0.35896372
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00193751,
+       0.00227711,
+       0.00265326
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.05251233,
+       0.0551895,
+       0.05795362
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.99688948,
+       0.99733703,
+       0.99773858
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      3211.56819416,
+      3302.40449485,
+      3394.70813636
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      4963.82390887,
+      4967.01174522,
+      4969.87192476
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      5312.07805416,
+      5385.52232998,
+      5459.27365217
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      348.25414529,
+      418.51058476,
+      489.4017274
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      348.25414529,
+      418.51058476,
+      489.4017274
+     ]
+    }
+   }
+  },
+  "137_h20_scaled_top": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.01279304,
+       0.02319291
+      ],
+      "angle_near_min_deg": 289.0,
+      "angle_near_max_deg": 254.0,
+      "at_origin_angle": [
+       0.0057963,
+       0.00819107,
+       0.01115656
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00594593,
+       0.01257659
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 318.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.98444493,
+       0.99320881
+      ],
+      "angle_near_min_deg": 280.0,
+      "angle_near_max_deg": 176.0,
+      "at_origin_angle": [
+       0.00242204,
+       0.00374423,
+       0.00546945
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.98556146,
+       0.99413282
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 34.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.01303169,
+       0.02375148
+      ],
+      "max_range": [
+       1.0,
+       1.0
+      ],
+      "angle_near_min_deg": 103.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      1.66431585
+     ],
+     "max_range": [
+      2092.54615208,
+      2110.74489022
+     ],
+     "angle_near_min_deg": 286.0,
+     "angle_near_max_deg": 34.0,
+     "at_origin_angle": [
+      17.13360302,
+      24.73534602,
+      34.29175414
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1328.2110064,
+      1328.2110064
+     ],
+     "angle_near_min_deg": 30.0,
+     "angle_near_max_deg": 270.0,
+     "at_origin_angle": [
+      1328.2110064,
+      1328.2110064,
+      1328.2110064
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1817.46268263,
+      2009.18668697
+     ],
+     "angle_near_min_deg": 101.0,
+     "angle_near_max_deg": 0.0,
+     "at_origin_angle": [
+      1328.2110064,
+      1328.2110064,
+      1328.2110064
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1455.58552538,
+      1473.78426352
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 34.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1455.58552538,
+      1473.78426352
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 34.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.00759522,
+       0.00824608,
+       0.00893262
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00340139,
+       0.00376828,
+       0.00416041
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      22.82138606,
+      24.89968394,
+      27.10025952
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1328.2110064,
+      1328.2110064,
+      1328.2110064
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1328.2110064,
+      1328.2110064,
+      1328.2110064
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.19,
+     -4.36,
+     3.22
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2276.36174623,
+     2002.29691377,
+     1626.37384275,
+     2123.20208899,
+     1897.44429486
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.33838764,
+       0.34461872,
+       0.3508788
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00644522,
+       0.00699341,
+       0.00757165
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      780.77502719,
+      795.85075652,
+      811.04141648
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1328.2110064,
+      1328.2110064,
+      1328.2110064
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1415.59517273,
+      1429.77934428,
+      1444.02957083
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      87.38416633,
+      101.56833788,
+      115.81856443
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      87.38416633,
+      101.56833788,
+      115.81856443
+     ]
+    }
+   }
+  },
+  "143.5_movie": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     16161.425264,
+     11775.3307,
+     14448.25137,
+     13005.76294,
+     14051.15424
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.04568774,
+       0.06513942
+      ],
+      "angle_near_min_deg": 321.0,
+      "angle_near_max_deg": 255.0,
+      "at_origin_angle": [
+       0.03676536,
+       0.04413246,
+       0.05239022
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.03353236,
+       0.04979001
+      ],
+      "angle_near_min_deg": 8.0,
+      "angle_near_max_deg": 318.0,
+      "at_origin_angle": [
+       0.00065088,
+       0.00127695,
+       0.00221568
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.59075821,
+       0.63744922
+      ],
+      "angle_near_min_deg": 332.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.02992332,
+       0.03611576,
+       0.04307923
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       1.75e-06
+      ],
+      "max_range": [
+       0.6887973,
+       0.73569919
+      ],
+      "angle_near_min_deg": 181.0,
+      "angle_near_max_deg": 36.0,
+      "at_origin_angle": [
+       0.00427908,
+       0.00625825,
+       0.00875344
+      ]
+     },
+     {
+      "min_range": [
+       0.05033303,
+       0.06908854
+      ],
+      "max_range": [
+       0.88016298,
+       0.92006711
+      ],
+      "angle_near_min_deg": 102.0,
+      "angle_near_max_deg": 282.0,
+      "at_origin_angle": [
+       0.8601442,
+       0.87880054,
+       0.89608791
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      683.29595395,
+      1181.90361243
+     ],
+     "max_range": [
+      8958.33444281,
+      9570.18104153
+     ],
+     "angle_near_min_deg": 288.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      1089.83728074,
+      1331.48288968,
+      1609.05563085
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      8151.9595305,
+      8712.65854589
+     ],
+     "angle_near_min_deg": 15.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      7870.672502,
+      8132.81571792,
+      8375.72320422
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      8151.9595305,
+      8712.65854589
+     ],
+     "angle_near_min_deg": 93.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      7870.672502,
+      8132.81571792,
+      8375.72320422
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      5056.60556081,
+      5666.60039083
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      5056.60556081,
+      5666.60039083
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     16161.425264,
+     11775.3307,
+     14448.25137,
+     13005.76294,
+     14051.15424
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0422604,
+       0.04418428,
+       0.04616354
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0011164,
+       0.00130198,
+       0.00150697
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.03455681,
+       0.03617513,
+       0.03784211
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00575857,
+       0.00630013,
+       0.00687404
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.87403745,
+       0.8785768,
+       0.88302723
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      1270.31422316,
+      1334.01743074,
+      1399.96804725
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      8065.88873322,
+      8129.67178893,
+      8192.20557255
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      8065.88873322,
+      8129.67178893,
+      8192.20557255
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     16161.425264,
+     11775.3307,
+     14448.25137,
+     13005.76294,
+     14051.15424
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.19682046,
+       0.20181413,
+       0.2068675
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00259146,
+       0.00292076,
+       0.00327564
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.03112407,
+       0.03260761,
+       0.03413611
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       6.58e-06,
+       1.44e-05,
+       2.687e-05
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.82822352,
+       0.83241135,
+       0.83654312
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      3661.18842344,
+      3767.30726569,
+      3875.40194896
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      7422.1501783,
+      7480.99400918,
+      7539.05017973
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      7422.1501783,
+      7480.99400918,
+      7539.05017973
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "143.5_half_width": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     4040.356316,
+     2943.832675,
+     3612.0628425,
+     3251.440735,
+     3512.78856
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.01623933,
+       0.02539997
+      ],
+      "angle_near_min_deg": 294.0,
+      "angle_near_max_deg": 253.0,
+      "at_origin_angle": [
+       0.00876024,
+       0.01115282,
+       0.01393904
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00780776,
+       0.01376208
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 318.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.62852531,
+       0.6547303
+      ],
+      "angle_near_min_deg": 288.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.00632577,
+       0.00817067,
+       0.01034023
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.74383819,
+       0.7737978
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 36.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.02323365,
+       0.03270547
+      ],
+      "max_range": [
+       0.99224133,
+       0.99799755
+      ],
+      "angle_near_min_deg": 102.0,
+      "angle_near_max_deg": 282.0,
+      "at_origin_angle": [
+       0.96099579,
+       0.96660046,
+       0.97166326
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      2.40834827,
+      10.73631717
+     ],
+     "max_range": [
+      2418.54579521,
+      2515.95768996
+     ],
+     "angle_near_min_deg": 287.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      58.2435824,
+      74.57431694,
+      93.66823429
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2431.69740997,
+      2451.91781089
+     ],
+     "angle_near_min_deg": 17.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      2321.93846256,
+      2341.62648133,
+      2359.41101443
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      2431.69740997,
+      2451.91781089
+     ],
+     "angle_near_min_deg": 94.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      2321.93846256,
+      2341.62648133,
+      2359.41101443
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1443.11357471,
+      1540.52546946
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1443.11357471,
+      1540.52546946
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     4040.356316,
+     2943.832675,
+     3612.0628425,
+     3251.440735,
+     3512.78856
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.01054483,
+       0.01117896,
+       0.01183758
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00770517,
+       0.00819665,
+       0.00870843
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.96518223,
+       0.96653275,
+       0.96784917
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      70.43640743,
+      74.773822,
+      79.28344143
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      2336.64452068,
+      2341.38862091,
+      2346.01293471
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      2336.64452068,
+      2341.38862091,
+      2346.01293471
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     4040.356316,
+     2943.832675,
+     3612.0628425,
+     3251.440735,
+     3512.78856
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.19523628,
+       0.19845529,
+       0.20168428
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00629797,
+       0.00672253,
+       0.0071654
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.89740327,
+       0.89966864,
+       0.90191007
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      811.5728078,
+      826.11230296,
+      840.75824677
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      2098.55137189,
+      2106.50914575,
+      2114.38282425
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      2098.55137189,
+      2106.50914575,
+      2114.38282425
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "143.5_h20_base": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.25429833,
+       0.31754723
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 173.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.45331131,
+       0.52555714
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 37.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.76703684,
+       0.84461045
+      ],
+      "angle_near_min_deg": 55.0,
+      "angle_near_max_deg": 282.0,
+      "at_origin_angle": [
+       0.72812032,
+       0.76438826,
+       0.7979949
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      3223.43327786,
+      3737.16321719
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      3375.7235625,
+      3936.42257789
+     ],
+     "angle_near_min_deg": 337.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      3094.436534,
+      3356.57974992,
+      3599.48723622
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      3375.7235625,
+      3936.42257789
+     ],
+     "angle_near_min_deg": 337.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      3094.436534,
+      3356.57974992,
+      3599.48723622
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1090.17527786,
+      1603.90521719
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1090.17527786,
+      1603.90521719
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.7551288,
+       0.76395329,
+       0.77260494
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      3289.65276522,
+      3353.43582093,
+      3415.96960455
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      3289.65276522,
+      3353.43582093,
+      3415.96960455
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.01559127,
+       0.01683351,
+       0.01813814
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.6663394,
+       0.67440068,
+       0.68237008
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      130.76137723,
+      141.17982664,
+      152.12154921
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      2647.88653531,
+      2706.15314577,
+      2763.75564171
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      2647.88653531,
+      2706.15314577,
+      2763.75564171
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "143.5_h20_scaled_base": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.2417215,
+       0.28822278
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.5254399,
+       0.58355959
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 36.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.98144001,
+       0.9948177
+      ],
+      "angle_near_min_deg": 25.0,
+      "angle_near_max_deg": 282.0,
+      "at_origin_angle": [
+       0.92002429,
+       0.93145125,
+       0.94179126
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1116.90893788,
+      1240.45190161
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1303.31935795,
+      1328.90548721
+     ],
+     "angle_near_min_deg": 336.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      1185.85591432,
+      1207.71106306,
+      1227.48732309
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1303.31935795,
+      1328.90548721
+     ],
+     "angle_near_min_deg": 336.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      1185.85591432,
+      1207.71106306,
+      1227.48732309
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      479.20959108,
+      602.75255482
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      479.20959108,
+      602.75255482
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 36.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.92855109,
+       0.93130599,
+       0.93399377
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1202.16424304,
+      1207.43324049,
+      1212.57388986
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1202.16424304,
+      1207.43324049,
+      1212.57388986
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.79726793,
+       0.80176823,
+       0.8062228
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      951.07260702,
+      959.67986052,
+      968.19964458
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      951.07260702,
+      959.67986052,
+      968.19964458
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "143.5_h20_mid": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00739857,
+       0.01604257
+      ],
+      "angle_near_min_deg": 296.0,
+      "angle_near_max_deg": 257.0,
+      "at_origin_angle": [
+       0.00491355,
+       0.00761643,
+       0.0111316
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.00354668,
+       0.00924256
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 316.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.63562437,
+       0.70435251
+      ],
+      "angle_near_min_deg": 282.0,
+      "angle_near_max_deg": 174.0,
+      "at_origin_angle": [
+       0.00088613,
+       0.00184166,
+       0.0033004
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.75116438,
+       0.80887757
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 35.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.00062341,
+       0.00464584
+      ],
+      "max_range": [
+       0.99414964,
+       0.99942498
+      ],
+      "angle_near_min_deg": 104.0,
+      "angle_near_max_deg": 282.0,
+      "at_origin_angle": [
+       0.97066579,
+       0.9793918,
+       0.98633121
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      5.62110622,
+      37.88855424
+     ],
+     "max_range": [
+      5341.42477602,
+      5751.81513639
+     ],
+     "angle_near_min_deg": 286.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      47.38668122,
+      76.71667688,
+      116.367305
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      5017.28581671,
+      5055.41578447
+     ],
+     "angle_near_min_deg": 5.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      4847.54552893,
+      4910.61672491,
+      4960.77452353
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      5017.28581671,
+      5055.41578447
+     ],
+     "angle_near_min_deg": 89.0,
+     "angle_near_max_deg": 282.0,
+     "at_origin_angle": [
+      4847.54552893,
+      4910.61672491,
+      4960.77452353
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      3208.16677602,
+      3618.55713639
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      3208.16677602,
+      3618.55713639
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.00693049,
+       0.00767895,
+       0.00847831
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00157545,
+       0.00185822,
+       0.0021726
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.97718617,
+       0.97919425,
+       0.98109571
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      69.108032,
+      77.35646835,
+      86.25225484
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      4894.67451474,
+      4909.18890044,
+      4922.93257529
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      4894.67451474,
+      4909.18890044,
+      4922.93257529
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.11704805,
+       0.12165144,
+       0.12636847
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00062782,
+       0.00078317,
+       0.0009617
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.92774765,
+       0.93140462,
+       0.93494856
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      986.03908656,
+      1025.73001314,
+      1066.53555808
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      4537.3349073,
+      4563.76735078,
+      4589.38278667
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      4537.3349073,
+      4563.76735078,
+      4589.38278667
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "143.5_h20_scaled_mid": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0,
+       0.0
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.75712333,
+       0.80012908
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 175.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.86987622,
+       0.90200519
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 35.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       1.0,
+       1.0
+      ],
+      "angle_near_min_deg": 67.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1849.06499988,
+      1917.36040961
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1338.81712604,
+      1338.81712604
+     ],
+     "angle_near_min_deg": 4.0,
+     "angle_near_max_deg": 270.0,
+     "at_origin_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1338.81712604,
+      1338.81712604
+     ],
+     "angle_near_min_deg": 86.0,
+     "angle_near_max_deg": 270.0,
+     "at_origin_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1211.36565309,
+      1279.66106282
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1211.36565309,
+      1279.66106282
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 35.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.05276069,
+       0.05504965,
+       0.05740257
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.99626717,
+       0.99668176,
+       0.99706335
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      119.16396837,
+      124.33375322,
+      129.64800545
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1331.67772167,
+      1332.47067118,
+      1333.20049517
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1331.67772167,
+      1332.47067118,
+      1333.20049517
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "143.5_h20_top": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.08804027,
+       0.12552367
+      ],
+      "angle_near_min_deg": 321.0,
+      "angle_near_max_deg": 255.0,
+      "at_origin_angle": [
+       0.07084684,
+       0.08504326,
+       0.10095595
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.06119655,
+       0.09086676
+      ],
+      "angle_near_min_deg": 8.0,
+      "angle_near_max_deg": 318.0,
+      "at_origin_angle": [
+       0.00118786,
+       0.00233043,
+       0.00404362
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.92392965,
+       0.95250566
+      ],
+      "angle_near_min_deg": 332.0,
+      "angle_near_max_deg": 177.0,
+      "at_origin_angle": [
+       0.06201608,
+       0.07484991,
+       0.08928171
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       3.21e-06
+      ],
+      "max_range": [
+       0.93895402,
+       0.96427858
+      ],
+      "angle_near_min_deg": 181.0,
+      "angle_near_max_deg": 33.0,
+      "at_origin_angle": [
+       0.00782644,
+       0.01144635,
+       0.01601003
+      ]
+     },
+     {
+      "min_range": [
+       0.09784742,
+       0.13430811
+      ],
+      "max_range": [
+       1.0,
+       1.0
+      ],
+      "angle_near_min_deg": 102.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      683.29595395,
+      1181.90361243
+     ],
+     "max_range": [
+      6676.7705594,
+      6856.84995378
+     ],
+     "angle_near_min_deg": 288.0,
+     "angle_near_max_deg": 33.0,
+     "at_origin_angle": [
+      1089.83728074,
+      1331.48288968,
+      1609.05563085
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      5059.572,
+      5059.572
+     ],
+     "angle_near_min_deg": 42.0,
+     "angle_near_max_deg": 270.0,
+     "at_origin_angle": [
+      5059.572,
+      5059.572,
+      5059.572
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      117.64591598,
+      1011.13267454
+     ],
+     "max_range": [
+      6246.74238392,
+      7151.57515373
+     ],
+     "angle_near_min_deg": 106.0,
+     "angle_near_max_deg": 209.0,
+     "at_origin_angle": [
+      5059.572,
+      5059.572,
+      5059.572
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4543.5125594,
+      4723.59195378
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 33.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      4543.5125594,
+      4723.59195378
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 33.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.08143579,
+       0.0851431,
+       0.08895714
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00203742,
+       0.00237612,
+       0.00275022
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.07161898,
+       0.07497295,
+       0.07842777
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.01053242,
+       0.01152293,
+       0.01257261
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      1270.31422316,
+      1334.01743074,
+      1399.96804725
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      5059.572,
+      5059.572,
+      5059.572
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      5059.572,
+      5059.572,
+      5059.572
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     8386.832,
+     6452.236,
+     6971.412,
+     7110.86,
+     7227.96
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.36980998,
+       0.37853368,
+       0.38731869
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.00472942,
+       0.00533039,
+       0.00597804
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.06450464,
+       0.06757928,
+       0.07074709
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       1.203e-05,
+       2.633e-05,
+       4.914e-05
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.99905582,
+       0.99924772,
+       0.99941197
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      3581.82346369,
+      3680.40154843,
+      3780.50504139
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      5052.74748851,
+      5054.1345844,
+      5055.32172173
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      5638.23209118,
+      5712.78332554,
+      5787.64887921
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      585.48460267,
+      658.64874114,
+      732.32715748
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      585.48460267,
+      658.64874114,
+      732.32715748
+     ]
+    }
+   }
+  },
+  "143.5_h20_scaled_top": {
+   "full_turn": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 360,
+    "order": 20,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.0334498,
+       0.0519222
+      ],
+      "angle_near_min_deg": 295.0,
+      "angle_near_max_deg": 253.0,
+      "at_origin_angle": [
+       0.01865467,
+       0.02363197,
+       0.02940603
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.01824467,
+       0.03096811
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 318.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.99793284,
+       0.99969274
+      ],
+      "angle_near_min_deg": 287.0,
+      "angle_near_max_deg": 173.0,
+      "at_origin_angle": [
+       0.01170341,
+       0.01522608,
+       0.01938535
+      ]
+     },
+     {
+      "min_range": [
+       0.0,
+       0.0
+      ],
+      "max_range": [
+       0.99798266,
+       0.9997187
+      ],
+      "angle_near_min_deg": 270.0,
+      "angle_near_max_deg": 37.0,
+      "at_origin_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "min_range": [
+       0.04683393,
+       0.06574364
+      ],
+      "max_range": [
+       1.0,
+       1.0
+      ],
+      "angle_near_min_deg": 102.0,
+      "angle_near_max_deg": 270.0,
+      "at_origin_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "min_range": [
+      5.56389703,
+      19.62178978
+     ],
+     "max_range": [
+      2121.3762918,
+      2125.06653462
+     ],
+     "angle_near_min_deg": 286.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      61.12818355,
+      78.08725403,
+      97.87909508
+     ]
+    },
+    "mid_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1338.81712604,
+      1338.81712604
+     ],
+     "angle_near_min_deg": 40.0,
+     "angle_near_max_deg": 270.0,
+     "at_origin_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "all_required_air_m3": {
+     "min_range": [
+      0.0,
+      77.46950592
+     ],
+     "max_range": [
+      2164.8280368,
+      2325.32086267
+     ],
+     "angle_near_min_deg": 106.0,
+     "angle_near_max_deg": 359.0,
+     "at_origin_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1483.676945,
+      1487.36718782
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "min_range": [
+      0.0,
+      0.0
+     ],
+     "max_range": [
+      1483.676945,
+      1487.36718782
+     ],
+     "angle_near_min_deg": 270.0,
+     "angle_near_max_deg": 37.0,
+     "at_origin_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "base": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.02239008,
+       0.02370711,
+       0.02507424
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.01435205,
+       0.01529117,
+       0.01626998
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      73.86376369,
+      78.36260831,
+      83.03901689
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "tip": {
+    "detector": [
+     15.5,
+     4.0,
+     0.0
+    ],
+    "translation": [
+     -5.16,
+     -4.03,
+     2.24
+    ],
+    "angle_origin_deg": 270,
+    "angles": 1,
+    "order": 80,
+    "volumes": [
+     2258.57498673,
+     1937.24481033,
+     1623.04914926,
+     2125.66448932,
+     1912.59589434
+    ],
+    "fraction_inside": [
+     {
+      "range_at_fixed_angle": [
+       0.37561048,
+       0.38199384,
+       0.38839944
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.01161187,
+       0.01241776,
+       0.01325957
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "range_at_fixed_angle": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ],
+    "outer_visible_volume_m3": {
+     "range_at_fixed_angle": [
+      867.19107359,
+      882.91636879,
+      898.75018475
+     ]
+    },
+    "mid_required_air_m3": {
+     "range_at_fixed_angle": [
+      1338.81712604,
+      1338.81712604,
+      1338.81712604
+     ]
+    },
+    "all_required_air_m3": {
+     "range_at_fixed_angle": [
+      1509.58905979,
+      1524.00636444,
+      1538.47388606
+     ]
+    },
+    "outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      170.77193375,
+      185.1892384,
+      199.65676002
+     ]
+    },
+    "any_single_outer_required_air_m3": {
+     "range_at_fixed_angle": [
+      170.77193375,
+      185.1892384,
+      199.65676002
+     ]
+    }
+   }
+  }
+ }
+}

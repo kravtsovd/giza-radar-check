@@ -1,0 +1,198 @@
+{
+  "raw": {
+    "source_file": "bgr-SL-2aS_raw-ffid1000.sgy",
+    "sha256": "e1262de92c688dd0172e5ca57c2a86ce4055ac662bd8fa3974e7386c8702da10",
+    "text_header_rows": [
+      "Bundesanstalt fuer Geowissenschaften und Rohstoffe.............................",
+      "Stilleweg 2, 30655 Hannover....................................................",
+      "...............................................................................",
+      "Seismic survey in Schaeftlarn..................................................",
+      "Project Chatseis, ICDP project DOVE............................................",
+      "Profile SL-2aS.................................................................",
+      "...............................................................................",
+      "Coordinate System: EPSG 4647 - ETRS89/UTM zone 32N.............................",
+      "Coordinate offset North 5300000.0..............................................",
+      "Coordinate offset East 32600000.0..............................................",
+      "...............................................................................",
+      "Seismic source: ELVIS-7........................................................",
+      "Sweep 20-20 Hz, 12000 s........................................................",
+      "...............................................................................",
+      "Data channels: 1-120...........................................................",
+      "Auxillary channels.............................................................",
+      "Sweep: 121.....................................................................",
+      "Mass: 122......................................................................",
+      "Baseplate: 123.................................................................",
+      "sou_sloc at byte 189-192rec_sloc at byte 193-196...............................",
+      "uncorrelated data.............................................................."
+    ],
+    "trace_count": 123
+  },
+  "correlated": {
+    "source_file": "bgr-SL-2aS_corr-ffid1000.sgy",
+    "sha256": "30e00e3307ae8291d4687dbc4ee80ec2be67f1ffaa50a327e1f5179483eb0db0",
+    "text_header_rows": [
+      "Bundesanstalt fuer Geowissenschaften und Rohstoffe.............................",
+      "Stilleweg 2, 30655 Hannover....................................................",
+      "...............................................................................",
+      "Seismic survey in Schaeftlarn..................................................",
+      "Project Chatseis, ICDP project DOVE............................................",
+      "Profile SL-2aS.................................................................",
+      "...............................................................................",
+      "Coordinate System: EPSG 4647 - ETRS89/UTM zone 32N.............................",
+      "Coordinate offset North 5300000.0..............................................",
+      "Coordinate offset East 32600000.0..............................................",
+      "...............................................................................",
+      "Seismic source: ELVIS-7........................................................",
+      "Sweep 20-20 Hz, 12000 s........................................................",
+      "...............................................................................",
+      "Data channels: 1-120...........................................................",
+      "Auxillary channels.............................................................",
+      "Sweep: 121.....................................................................",
+      "Mass: 122......................................................................",
+      "Baseplate: 123.................................................................",
+      "sou_sloc at byte 189-192rec_sloc at byte 193-196...............................",
+      "Data correlated with sweep channel............................................."
+    ],
+    "trace_count": 123
+  },
+  "source_fits": {
+    "121": {
+      "role": "Pilot reference",
+      "slope_hz_per_s": 8.32904128556657,
+      "intercept_hz_at_0_s": 20.000821437786204,
+      "extrapolated_hz_at_12_s": 119.94931686458504,
+      "fit_interval_s": [
+        1,
+        11
+      ],
+      "median_absolute_residual_hz": 0.004773586428541421,
+      "strongest_polarity_agnostic_lag_ms": 0.0,
+      "signed_normalized_correlation": 1.0
+    },
+    "122": {
+      "role": "Mass",
+      "slope_hz_per_s": 8.261080533363618,
+      "intercept_hz_at_0_s": 20.483700769669884,
+      "extrapolated_hz_at_12_s": 119.6166671700333,
+      "fit_interval_s": [
+        1,
+        11
+      ],
+      "median_absolute_residual_hz": 0.17513067459050546,
+      "strongest_polarity_agnostic_lag_ms": 5.0,
+      "signed_normalized_correlation": -0.8781019406539985
+    },
+    "123": {
+      "role": "Baseplate",
+      "slope_hz_per_s": 8.32773317631978,
+      "intercept_hz_at_0_s": 19.978825244816022,
+      "extrapolated_hz_at_12_s": 119.91162336065338,
+      "fit_interval_s": [
+        1,
+        11
+      ],
+      "median_absolute_residual_hz": 0.00948881349739139,
+      "strongest_polarity_agnostic_lag_ms": 2.0,
+      "signed_normalized_correlation": 0.8956317396558205
+    }
+  },
+  "receivers": [
+    {
+      "dt_s": 0.001,
+      "delay_s": 0.0,
+      "source_station": 1362,
+      "receiver_station": 1363,
+      "time_header": "2023-09-16T09:41:42",
+      "time_basis_code": 0,
+      "source_xyz_m": [
+        32684525.05,
+        5316741.81,
+        555.66
+      ],
+      "receiver_xyz_m": [
+        32684524.04,
+        5316741.7,
+        555.61
+      ],
+      "channel": 1,
+      "straight_line_distance_m": 1.0172020463899507,
+      "calculated_peak_ms": 11.0,
+      "archive_peak_ms": 11.0,
+      "calculated_envelope_peak_ms": 8.0,
+      "trace_correlation_0_to_125_ms": 0.9999999999999872
+    },
+    {
+      "dt_s": 0.001,
+      "delay_s": 0.0,
+      "source_station": 1362,
+      "receiver_station": 1372,
+      "time_header": "2023-09-16T09:41:42",
+      "time_basis_code": 0,
+      "source_xyz_m": [
+        32684525.05,
+        5316741.81,
+        555.66
+      ],
+      "receiver_xyz_m": [
+        32684515.16,
+        5316740.11,
+        555.25
+      ],
+      "channel": 10,
+      "straight_line_distance_m": 10.04341575407772,
+      "calculated_peak_ms": 53.0,
+      "archive_peak_ms": 53.0,
+      "calculated_envelope_peak_ms": 53.0,
+      "trace_correlation_0_to_125_ms": 0.9999999999999907
+    },
+    {
+      "dt_s": 0.001,
+      "delay_s": 0.0,
+      "source_station": 1362,
+      "receiver_station": 1387,
+      "time_header": "2023-09-16T09:41:42",
+      "time_basis_code": 0,
+      "source_xyz_m": [
+        32684525.05,
+        5316741.81,
+        555.66
+      ],
+      "receiver_xyz_m": [
+        32684501.18,
+        5316735.55,
+        554.96
+      ],
+      "channel": 25,
+      "straight_line_distance_m": 24.687132276694232,
+      "calculated_peak_ms": 119.00000000000001,
+      "archive_peak_ms": 119.00000000000001,
+      "calculated_envelope_peak_ms": 116.0,
+      "trace_correlation_0_to_125_ms": 0.9999999999999918
+    },
+    {
+      "dt_s": 0.001,
+      "delay_s": 0.0,
+      "source_station": 1362,
+      "receiver_station": 1412,
+      "time_header": "2023-09-16T09:41:42",
+      "time_basis_code": 0,
+      "source_xyz_m": [
+        32684525.05,
+        5316741.81,
+        555.66
+      ],
+      "receiver_xyz_m": [
+        32684479.3,
+        5316724.4,
+        555.07
+      ],
+      "channel": 50,
+      "straight_line_distance_m": 48.95425109194052,
+      "calculated_peak_ms": 114.0,
+      "archive_peak_ms": 114.0,
+      "calculated_envelope_peak_ms": 122.0,
+      "trace_correlation_0_to_125_ms": 0.9999999999998543
+    }
+  ],
+  "warning": "Lag peaks describe these source/receiver records. They are not independently calibrated first arrivals."
+}

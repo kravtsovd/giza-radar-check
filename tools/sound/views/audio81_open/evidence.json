@@ -1,0 +1,174 @@
+{
+  "as_of_utc": "2026-12-13",
+  "scope": "Independent public field audio and measurement material from the King's Chamber of Khufu. Existing project checks for commercial collections, prior field reports, and EVA recordings were reviewed before searching.",
+  "conclusion": "Two newly checked distributor sources serve actual encoded media tied to King's Chamber recordings. Neither supplies a calibrated sweep or dry excitation, recorded source and microphone coordinates, or an independently measured impulse response. A third publisher lists full MP3 and AIFF field recordings that could not be retrieved from this environment. The candidate thesis exposes field-voice spectral results, but identifies the recording site in its figure captions only as the Great Pyramid.",
+  "sources": [
+    {
+      "id": "lee-1972",
+      "status": "verified_anonymous_encoded_audio",
+      "session": "Edward Lee in the King's Chamber, 1972, as identified by the AMORC institutional retrospective and the photograph of the recording session beside the coffer.",
+      "urls": {
+        "publisher": "https://rosicrucian-podcasts.org/vowel-sounds-in-the-great-pyramid-edward-lee-frc/",
+        "media": "https://1b42c19cdededc568f7a-da3de02c40b8b01b9925237888827896.ssl.cf5.rackcdn.com/2008_04_01_vowel_sounds.mp3",
+        "recording_photo_1979": "https://b45e1c3778bbf3ebb96c-637cca54df3fd347e9c3d5d35c2f839a.ssl.cf5.rackcdn.com/Rosicrucian_Digest_v57_n6_1979_OCR.pdf#page=42",
+        "recording_history_2015": "https://678d7c627720ddde2df2-c5b158543cb4b709e42fdf5583590d2f.ssl.cf5.rackcdn.com/00_FULL_AMORC_Digest_Spring_2015.pdf#page=33",
+        "cassette_catalogue_1980": "https://rosicrucian-files.sfo3.digitaloceanspaces.com/Digests/Rosicrucian_Digest_Archive/Rosicrucian_Digest_v58_n12_1980_OCR.pdf#page=41"
+      },
+      "access": {
+        "http_status": 206,
+        "total_bytes": 16224384,
+        "range_start_bytes": [
+          0,
+          2400000,
+          7400000,
+          12800000
+        ],
+        "each_range_bytes": 360000,
+        "codec": "MP3",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "bit_rate_bps": 128000
+      },
+      "measurement": "Four sampled parts of the published transfer at approximate offsets 0, 150, 462.5 and 800 s have strongest 25-300 Hz median spectral bins at 233, 59.5, 208 and 291 Hz, respectively. The strongest 126-130 Hz bins are 5.78, 23.28, 27.09 and 32.58 dB below the corresponding segment peaks.",
+      "evidence_file": "lee-spectral-check.json",
+      "reproduction": "Run verify_lee.py in this directory. Time offsets are approximate byte estimates. The analysis mixes stereo to mono and uses 2 s Hann windows with 1 s overlap.",
+      "limitation": "The peak of each sampled spectrum describes the public transfer. The field take boundaries, narration, original source waveform, microphone placement, gain, and processing are undocumented."
+    },
+    {
+      "id": "vranko-winiarski-2005",
+      "status": "verified_anonymous_30_second_encoded_previews",
+      "session": "Svemir Ayan Vranko and Tessa Winiarski, artist-reported December 2005 King's Chamber session on Sony MiniDisc with a stereo microphone. The artist describes switching off the local ventilation on the first visit and standing at the north wall on the second visit. The album release is dated 2013-09-01.",
+      "urls": {
+        "first_person_session": "https://medium.com/@svem.vranko/experiencing-silence-of-kings-chamber-in-the-great-pyramid-a5b16e6ab4fa",
+        "artist_album_video": "https://www.youtube.com/watch?v=DinBlehc0yY",
+        "publisher_api": "https://itunes.apple.com/lookup?id=705803027&entity=song&country=us",
+        "silence_track": "https://music.apple.com/us/album/silence-of-kings-chamber-feat-tessa/705803027?i=705803570",
+        "artist_link_other_edition": "https://insig.ht/wnOxC2raz0b",
+        "other_edition_canonical": "https://insighttimer.com/Svem/video-guided-meditations/silence-of-king-s-chamber"
+      },
+      "access": "Publisher API and 3 actual anonymous m4a transfers returned HTTP 200. All 3 are 30.000181 s AAC 44100 Hz stereo. Full album tracks were outside the open preview. The artist's other edition resolves to the listed Insight Timer canonical location, which returned HTTP 404 in the direct check.",
+      "measurement": "Peak frequencies in the median 20-300 Hz spectrum are 267 Hz for Reverberation, 96.5 Hz for Voices of Cheops, and 98 Hz for Silence of King's Chamber. The Silence excerpt level drops to -69.04 dBFS in its final roughly 5.6 s analysis block. The publisher previews have no verified start time within their album tracks.",
+      "evidence_file": "vranko-previews.json",
+      "limitation": "The API serves album edits in lossy previews. The originals, setup for each take, dry excitation and calibrated room response are unavailable within these previews."
+    },
+    {
+      "id": "hero-stearns-1984",
+      "status": "official_audio_listed_transfer_unverified",
+      "session": "Barbara Hero's firsthand catalogue describes a 1984 King's Chamber group session led by Donald Beaman, recorded quadraphonically by Michael Stearns. It lists an approximately 31:20 recording, a 1988 cassette, and voice, flute and cello.",
+      "urls": {
+        "rights_holder_catalogue": "https://ww.lambdoma.com/music-gift.html",
+        "mp3": "https://ww.lambdoma.com/2025-aiff-mp3/King%27s%20Chamber.mp3",
+        "aiff": "https://ww.lambdoma.com/2025-aiff-mp3/King%27s%20Chamber.aiff",
+        "wayback_availability_endpoint": "https://archive.org/wayback/available",
+        "archive_search_endpoint": "https://archive.org/advancedsearch.php"
+      },
+      "access": "Ordinary range requests to the two publisher-linked audio assets returned HTTP 465. The Wayback availability API returned no archived snapshots for either exact asset or catalogue URL. Internet Archive Advanced Search returned 0 for mediatype:audio AND (creator:\"Barbara Hero\" OR title:\"King's Chamber Vowels\").",
+      "limitation": "The catalogue describes 33, 66 and 60 Hz as geometry-derived target tones given to performers by a generator and frequency counter. Those numbers describe the input selection."
+    },
+    {
+      "id": "narang-gary-evans",
+      "status": "public_figure_captions_field_location_and_raw_audio_unresolved",
+      "doi": "10.13140/RG.2.2.32226.45769",
+      "urls": {
+        "author_thesis": "https://www.researchgate.net/publication/357661497_MSc_Dissertation_Physiological_and_emotional_effects_of_sound_interacting_with_megalith_acoustics",
+        "second_indexed_text": "https://www.academia.edu/67552976/Archaeoacoustics_Physiological_Effects_of_Sound_in_Ancient_Megaliths",
+        "field_recordist_interview": "https://www.wheredidtheroadgo.com/show-archive-2/2013/131-interview-with-gary-evans-acoustics-of-ancient-sites-june-22-2013"
+      },
+      "measurement": "The February 2016 Salford MSc dissertation attributes in situ vocal recordings to Gary Evans. The captions for Figs. 20-22 around printed pp. 40-41 identify the Great Pyramid and give peaks of 91 and 111 Hz plus harmonics, then 91, 120 and 133 Hz, then 115 Hz. No raw audio links or point log were located, and linked exact figure pixels were not retrieved.",
+      "limitation": "The King's Chamber visit and the figure-site descriptions come from different sources. The exact location within the pyramid of the three plotted recordings is unresolved. Figs. 11-18 and the 13.23 s reverb figure relate to a separate Salford listening experiment using the commercial Altiverb King's Chamber response. Table 7 gives computed modes."
+    },
+    {
+      "id": "ancientpresence-consumer-video",
+      "status": "public_performance_video_lead",
+      "urls": {
+        "video": "https://www.youtube.com/watch?v=kkw_XT3ZppY"
+      },
+      "limitation": "The uploader identifies an iPhone recording in the King's Chamber. The publicly described long version repeats the performance in a loop. No source file, controlled stimulus, or technical verification of the soundtrack was established in this audit."
+    }
+  ],
+  "closed_search_checks": [
+    {
+      "surface": "Existing project source inventories",
+      "checked": [
+        "field_modes75",
+        "ear79_field",
+        "sound_work",
+        "wave80_eva"
+      ],
+      "excluded_from_duplicate_search": [
+        "Danley and Said",
+        "Collins and Hale",
+        "Reid",
+        "Stellar and Audio Ease",
+        "Freesound 472820 and 723086",
+        "Smith and Beibin EVA",
+        "Maier and Schumacher ultrasound",
+        "ElGabry structural",
+        "Granogger",
+        "Dunn",
+        "Vawter and Mehler",
+        "Hurtak",
+        "Paul Horn",
+        "Nik Turner",
+        "Steven Halpern",
+        "Maes Howe"
+      ]
+    },
+    {
+      "surface": "Zenodo public records API",
+      "endpoint": "https://zenodo.org/api/records",
+      "query": "(Khufu OR Cheops OR \"Great Pyramid of Giza\") AND (acoustics OR archaeoacoustics OR \"impulse response\")",
+      "size": 20,
+      "http_status": 200,
+      "returned_record_ids": [
+        18917489,
+        16937956,
+        21062708,
+        17081322,
+        19342686,
+        21131629,
+        20172529,
+        19463687,
+        18947306,
+        23104657,
+        21965056
+      ],
+      "result": "No results listed an audio file. Read the central directory of the only candidate supplement ZIP through a 65536-byte HTTP range. Its 32 entries are historical geometry PDFs, illustrations, manifests or notes. No sound recordings or field acoustic arrays are listed inside it.",
+      "supplement_check": {
+        "asset_url": "https://zenodo.org/api/records/20172529/files/great_pyramid_acoustic_network_energy_concentration_hypothesis_supplement_v0_5.zip/content",
+        "http_status": 206,
+        "content_range": "bytes 11445711-11511246/11511247",
+        "zip_entry_count": 32,
+        "extension_counts": {
+          ".jpg": 1,
+          ".pdf": 12,
+          ".png": 11,
+          ".md": 8
+        }
+      }
+    },
+    {
+      "surface": "DataCite public metadata",
+      "endpoint": "https://api.datacite.org/dois",
+      "result": "The scoped literature query timed out after 7 s. No negative coverage claim is made for this API."
+    },
+    {
+      "surface": "Publisher Radio Waves and sitemap",
+      "endpoint": "https://www.archaeo-acoustics.com/radio-waves",
+      "http_status": 200,
+      "result": "Checked public collection HTML and sitemap. The Radio Waves HTML returned 1008229 bytes and no MP3, WAV, M4A, or audio player indicator. No explicitly identified Khufu King's Chamber audio file was linked on the checked collection."
+    },
+    {
+      "surface": "Web indexing search",
+      "exact_concepts": [
+        "King's Chamber Giza impulse response WAV",
+        "Khufu Cheops acoustics raw field recording",
+        "Gary Evans Great Pyramid audio",
+        "King's Chamber field recordings lossless AIFF MP3",
+        "site:zenodo.org OR site:figshare.com OR site:datadryad.org Khufu acoustic impulse response",
+        "site:bl.uk OR site:loc.gov King's Chamber Great Pyramid sound recording"
+      ],
+      "result": "No additional calibrated Khufu chamber recording or mic position log surfaced in the targeted search. This claim is limited to the listed probes."
+    }
+  ]
+}

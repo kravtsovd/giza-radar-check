@@ -1,0 +1,600 @@
+{
+  "checked_utc_date": "2026-12-14",
+  "bit_source": "https://api.bitchute.com/video/zZ18jdXxOJqX/",
+  "bit_media": "https://seed132.bitchute.com/FOKjzODQGbyN/zZ18jdXxOJqX.mp4",
+  "youtube_source": "https://www.youtube.com/watch?v=rUl0G7N2iGk",
+  "youtube_reference": "Public YouTube preview tiles, 160 by 90, as archived for this video. Nominal tiles are approximately ten seconds apart.",
+  "method": "Resize to 80 by 45 with Lanczos and convert to 8-bit luminance. For each BitChute keyframe, take the preview tile that minimizes mean absolute pixel error in the nearest nominal YouTube tile plus or minus two indices. Compute Pearson correlation on the selected luminance arrays. Black frames are checked separately.",
+  "video_duration_metadata_seconds": {
+    "bitchute": 11980.68,
+    "youtube_rounded": 11981
+  },
+  "main_sample_window_s": [
+    7600,
+    11740
+  ],
+  "all_bit_samples": 58,
+  "main_nonblack_samples": 51,
+  "main_correlation_ge_0_95": 46,
+  "main_median_correlation": 0.99427,
+  "post_show_black_matches": 2,
+  "audio_comparison": "No synchronized YouTube waveform comparison. BitChute excerpt decoded and sampled English speech compared with underlying captions and original Italian reporting.",
+  "matches": [
+    {
+      "requested_seconds": 1,
+      "bit_seconds": 0.0,
+      "yt_tile": 0,
+      "yt_nominal_seconds": 0,
+      "yt_index_estimate_seconds": 0.0,
+      "luma_correlation": 0.99054,
+      "mean_absolute_pixel_error_255": 4.21,
+      "byte_count": 57553
+    },
+    {
+      "requested_seconds": 300,
+      "bit_seconds": 298.72,
+      "yt_tile": 31,
+      "yt_nominal_seconds": 310,
+      "yt_index_estimate_seconds": 309.509,
+      "luma_correlation": 0.74249,
+      "mean_absolute_pixel_error_255": 18.24,
+      "byte_count": 33882
+    },
+    {
+      "requested_seconds": 390,
+      "bit_seconds": 389.12,
+      "yt_tile": 39,
+      "yt_nominal_seconds": 390,
+      "yt_index_estimate_seconds": 389.382,
+      "luma_correlation": 0.8804,
+      "mean_absolute_pixel_error_255": 22.38,
+      "byte_count": 19755
+    },
+    {
+      "requested_seconds": 6697,
+      "bit_seconds": 6695.6,
+      "yt_tile": 670,
+      "yt_nominal_seconds": 6700,
+      "yt_index_estimate_seconds": 6689.392,
+      "luma_correlation": 0.98852,
+      "mean_absolute_pixel_error_255": 4.47,
+      "byte_count": 30454
+    },
+    {
+      "requested_seconds": 6870,
+      "bit_seconds": 6871.12,
+      "yt_tile": 687,
+      "yt_nominal_seconds": 6870,
+      "yt_index_estimate_seconds": 6859.123,
+      "luma_correlation": 0.99111,
+      "mean_absolute_pixel_error_255": 2.88,
+      "byte_count": 31686
+    },
+    {
+      "requested_seconds": 7690,
+      "bit_seconds": 7687.8,
+      "yt_tile": 769,
+      "yt_nominal_seconds": 7690,
+      "yt_index_estimate_seconds": 7677.824,
+      "luma_correlation": 0.99368,
+      "mean_absolute_pixel_error_255": 3.53,
+      "byte_count": 33005
+    },
+    {
+      "requested_seconds": 7800,
+      "bit_seconds": 7799.76,
+      "yt_tile": 780,
+      "yt_nominal_seconds": 7800,
+      "yt_index_estimate_seconds": 7787.65,
+      "luma_correlation": 0.9983,
+      "mean_absolute_pixel_error_255": 3.76,
+      "byte_count": 43301
+    },
+    {
+      "requested_seconds": 7950,
+      "bit_seconds": 7950.64,
+      "yt_tile": 795,
+      "yt_nominal_seconds": 7950,
+      "yt_index_estimate_seconds": 7937.413,
+      "luma_correlation": 0.99853,
+      "mean_absolute_pixel_error_255": 2.72,
+      "byte_count": 30707
+    },
+    {
+      "requested_seconds": 8040,
+      "bit_seconds": 8041.44,
+      "yt_tile": 803,
+      "yt_nominal_seconds": 8030,
+      "yt_index_estimate_seconds": 8017.286,
+      "luma_correlation": 0.99648,
+      "mean_absolute_pixel_error_255": 3.65,
+      "byte_count": 58896
+    },
+    {
+      "requested_seconds": 8120,
+      "bit_seconds": 8118.24,
+      "yt_tile": 812,
+      "yt_nominal_seconds": 8120,
+      "yt_index_estimate_seconds": 8107.143,
+      "luma_correlation": 0.99735,
+      "mean_absolute_pixel_error_255": 3.45,
+      "byte_count": 59714
+    },
+    {
+      "requested_seconds": 8170,
+      "bit_seconds": 8171.04,
+      "yt_tile": 819,
+      "yt_nominal_seconds": 8190,
+      "yt_index_estimate_seconds": 8177.033,
+      "luma_correlation": 0.99761,
+      "mean_absolute_pixel_error_255": 3.83,
+      "byte_count": 31548
+    },
+    {
+      "requested_seconds": 8240,
+      "bit_seconds": 8238.68,
+      "yt_tile": 824,
+      "yt_nominal_seconds": 8240,
+      "yt_index_estimate_seconds": 8226.953,
+      "luma_correlation": 0.99814,
+      "mean_absolute_pixel_error_255": 3.6,
+      "byte_count": 32683
+    },
+    {
+      "requested_seconds": 8300,
+      "bit_seconds": 8297.72,
+      "yt_tile": 831,
+      "yt_nominal_seconds": 8310,
+      "yt_index_estimate_seconds": 8296.843,
+      "luma_correlation": 0.99827,
+      "mean_absolute_pixel_error_255": 3.41,
+      "byte_count": 30354
+    },
+    {
+      "requested_seconds": 8350,
+      "bit_seconds": 8352.16,
+      "yt_tile": 835,
+      "yt_nominal_seconds": 8350,
+      "yt_index_estimate_seconds": 8336.779,
+      "luma_correlation": 0.99838,
+      "mean_absolute_pixel_error_255": 3.38,
+      "byte_count": 30558
+    },
+    {
+      "requested_seconds": 8440,
+      "bit_seconds": 8440.72,
+      "yt_tile": 844,
+      "yt_nominal_seconds": 8440,
+      "yt_index_estimate_seconds": 8426.637,
+      "luma_correlation": 0.99695,
+      "mean_absolute_pixel_error_255": 2.4,
+      "byte_count": 32448
+    },
+    {
+      "requested_seconds": 8475,
+      "bit_seconds": 8474.04,
+      "yt_tile": 847,
+      "yt_nominal_seconds": 8470,
+      "yt_index_estimate_seconds": 8456.589,
+      "luma_correlation": 0.9638,
+      "mean_absolute_pixel_error_255": 4.54,
+      "byte_count": 38015
+    },
+    {
+      "requested_seconds": 8525,
+      "bit_seconds": 8525.16,
+      "yt_tile": 853,
+      "yt_nominal_seconds": 8530,
+      "yt_index_estimate_seconds": 8516.494,
+      "luma_correlation": 0.97393,
+      "mean_absolute_pixel_error_255": 4.91,
+      "byte_count": 41870
+    },
+    {
+      "requested_seconds": 8645,
+      "bit_seconds": 8645.48,
+      "yt_tile": 863,
+      "yt_nominal_seconds": 8630,
+      "yt_index_estimate_seconds": 8616.336,
+      "luma_correlation": 0.99661,
+      "mean_absolute_pixel_error_255": 5.29,
+      "byte_count": 56883
+    },
+    {
+      "requested_seconds": 8765,
+      "bit_seconds": 8763.96,
+      "yt_tile": 876,
+      "yt_nominal_seconds": 8760,
+      "yt_index_estimate_seconds": 8746.13,
+      "luma_correlation": 0.99568,
+      "mean_absolute_pixel_error_255": 5.1,
+      "byte_count": 73485
+    },
+    {
+      "requested_seconds": 8810,
+      "bit_seconds": 8808.04,
+      "yt_tile": 882,
+      "yt_nominal_seconds": 8820,
+      "yt_index_estimate_seconds": 8806.035,
+      "luma_correlation": 0.99334,
+      "mean_absolute_pixel_error_255": 5.55,
+      "byte_count": 72522
+    },
+    {
+      "requested_seconds": 8907,
+      "bit_seconds": 8906.88,
+      "yt_tile": 890,
+      "yt_nominal_seconds": 8900,
+      "yt_index_estimate_seconds": 8885.908,
+      "luma_correlation": 0.99706,
+      "mean_absolute_pixel_error_255": 5.19,
+      "byte_count": 80401
+    },
+    {
+      "requested_seconds": 8950,
+      "bit_seconds": 8949.44,
+      "yt_tile": 895,
+      "yt_nominal_seconds": 8950,
+      "yt_index_estimate_seconds": 8935.829,
+      "luma_correlation": 0.99763,
+      "mean_absolute_pixel_error_255": 5.04,
+      "byte_count": 77027
+    },
+    {
+      "requested_seconds": 9000,
+      "bit_seconds": 9001.6,
+      "yt_tile": 900,
+      "yt_nominal_seconds": 9000,
+      "yt_index_estimate_seconds": 8985.75,
+      "luma_correlation": 0.9921,
+      "mean_absolute_pixel_error_255": 6.4,
+      "byte_count": 79545
+    },
+    {
+      "requested_seconds": 9490,
+      "bit_seconds": 9488.76,
+      "yt_tile": 948,
+      "yt_nominal_seconds": 9480,
+      "yt_index_estimate_seconds": 9464.99,
+      "luma_correlation": 0.99287,
+      "mean_absolute_pixel_error_255": 3.06,
+      "byte_count": 32887
+    },
+    {
+      "requested_seconds": 9715,
+      "bit_seconds": 9715.04,
+      "yt_tile": 974,
+      "yt_nominal_seconds": 9740,
+      "yt_index_estimate_seconds": 9724.578,
+      "luma_correlation": 0.97593,
+      "mean_absolute_pixel_error_255": 9.59,
+      "byte_count": 57610
+    },
+    {
+      "requested_seconds": 9750,
+      "bit_seconds": 9749.0,
+      "yt_tile": 975,
+      "yt_nominal_seconds": 9750,
+      "yt_index_estimate_seconds": 9734.562,
+      "luma_correlation": 0.9976,
+      "mean_absolute_pixel_error_255": 4.3,
+      "byte_count": 61491
+    },
+    {
+      "requested_seconds": 9800,
+      "bit_seconds": 9799.52,
+      "yt_tile": 980,
+      "yt_nominal_seconds": 9800,
+      "yt_index_estimate_seconds": 9784.483,
+      "luma_correlation": 0.99696,
+      "mean_absolute_pixel_error_255": 2.75,
+      "byte_count": 32168
+    },
+    {
+      "requested_seconds": 9840,
+      "bit_seconds": 9841.92,
+      "yt_tile": 984,
+      "yt_nominal_seconds": 9840,
+      "yt_index_estimate_seconds": 9824.42,
+      "luma_correlation": 0.99867,
+      "mean_absolute_pixel_error_255": 2.61,
+      "byte_count": 39054
+    },
+    {
+      "requested_seconds": 9900,
+      "bit_seconds": 9898.96,
+      "yt_tile": 990,
+      "yt_nominal_seconds": 9900,
+      "yt_index_estimate_seconds": 9884.325,
+      "luma_correlation": 0.99847,
+      "mean_absolute_pixel_error_255": 3.5,
+      "byte_count": 32394
+    },
+    {
+      "requested_seconds": 9913,
+      "bit_seconds": 9913.36,
+      "yt_tile": 991,
+      "yt_nominal_seconds": 9910,
+      "yt_index_estimate_seconds": 9894.309,
+      "luma_correlation": 0.99781,
+      "mean_absolute_pixel_error_255": 3.86,
+      "byte_count": 35170
+    },
+    {
+      "requested_seconds": 10035,
+      "bit_seconds": 10034.08,
+      "yt_tile": 1003,
+      "yt_nominal_seconds": 10030,
+      "yt_index_estimate_seconds": 10014.119,
+      "luma_correlation": 0.98924,
+      "mean_absolute_pixel_error_255": 3.21,
+      "byte_count": 35567
+    },
+    {
+      "requested_seconds": 10115,
+      "bit_seconds": 10114.28,
+      "yt_tile": 1012,
+      "yt_nominal_seconds": 10120,
+      "yt_index_estimate_seconds": 10103.977,
+      "luma_correlation": 0.18826,
+      "mean_absolute_pixel_error_255": 62.02,
+      "byte_count": 61728
+    },
+    {
+      "requested_seconds": 10250,
+      "bit_seconds": 10248.6,
+      "yt_tile": 1024,
+      "yt_nominal_seconds": 10240,
+      "yt_index_estimate_seconds": 10223.787,
+      "luma_correlation": 0.98278,
+      "mean_absolute_pixel_error_255": 9.9,
+      "byte_count": 31790
+    },
+    {
+      "requested_seconds": 10315,
+      "bit_seconds": 10315.6,
+      "yt_tile": 1032,
+      "yt_nominal_seconds": 10320,
+      "yt_index_estimate_seconds": 10303.66,
+      "luma_correlation": 0.98786,
+      "mean_absolute_pixel_error_255": 5.12,
+      "byte_count": 69529
+    },
+    {
+      "requested_seconds": 10332,
+      "bit_seconds": 10330.0,
+      "yt_tile": 1033,
+      "yt_nominal_seconds": 10330,
+      "yt_index_estimate_seconds": 10313.644,
+      "luma_correlation": 0.99514,
+      "mean_absolute_pixel_error_255": 4.52,
+      "byte_count": 69427
+    },
+    {
+      "requested_seconds": 10347,
+      "bit_seconds": 10345.48,
+      "yt_tile": 1035,
+      "yt_nominal_seconds": 10350,
+      "yt_index_estimate_seconds": 10333.612,
+      "luma_correlation": 0.99392,
+      "mean_absolute_pixel_error_255": 2.5,
+      "byte_count": 37295
+    },
+    {
+      "requested_seconds": 10362,
+      "bit_seconds": 10359.88,
+      "yt_tile": 1036,
+      "yt_nominal_seconds": 10360,
+      "yt_index_estimate_seconds": 10343.597,
+      "luma_correlation": 0.99549,
+      "mean_absolute_pixel_error_255": 2.51,
+      "byte_count": 37784
+    },
+    {
+      "requested_seconds": 10375,
+      "bit_seconds": 10374.8,
+      "yt_tile": 1035,
+      "yt_nominal_seconds": 10350,
+      "yt_index_estimate_seconds": 10333.612,
+      "luma_correlation": 0.98342,
+      "mean_absolute_pixel_error_255": 3.31,
+      "byte_count": 38863
+    },
+    {
+      "requested_seconds": 10392,
+      "bit_seconds": 10394.0,
+      "yt_tile": 1039,
+      "yt_nominal_seconds": 10390,
+      "yt_index_estimate_seconds": 10373.549,
+      "luma_correlation": 0.99554,
+      "mean_absolute_pixel_error_255": 2.4,
+      "byte_count": 41596
+    },
+    {
+      "requested_seconds": 10408,
+      "bit_seconds": 10405.72,
+      "yt_tile": 1041,
+      "yt_nominal_seconds": 10410,
+      "yt_index_estimate_seconds": 10393.517,
+      "luma_correlation": 0.98783,
+      "mean_absolute_pixel_error_255": 5.44,
+      "byte_count": 87071
+    },
+    {
+      "requested_seconds": 10423,
+      "bit_seconds": 10424.92,
+      "yt_tile": 1041,
+      "yt_nominal_seconds": 10410,
+      "yt_index_estimate_seconds": 10393.517,
+      "luma_correlation": 0.26925,
+      "mean_absolute_pixel_error_255": 34.69,
+      "byte_count": 85620
+    },
+    {
+      "requested_seconds": 10441,
+      "bit_seconds": 10442.56,
+      "yt_tile": 1044,
+      "yt_nominal_seconds": 10440,
+      "yt_index_estimate_seconds": 10423.47,
+      "luma_correlation": 0.98133,
+      "mean_absolute_pixel_error_255": 5.21,
+      "byte_count": 71761
+    },
+    {
+      "requested_seconds": 10454,
+      "bit_seconds": 10452.16,
+      "yt_tile": 1045,
+      "yt_nominal_seconds": 10450,
+      "yt_index_estimate_seconds": 10433.454,
+      "luma_correlation": 0.98146,
+      "mean_absolute_pixel_error_255": 5.29,
+      "byte_count": 72297
+    },
+    {
+      "requested_seconds": 10575,
+      "bit_seconds": 10576.0,
+      "yt_tile": 1056,
+      "yt_nominal_seconds": 10560,
+      "yt_index_estimate_seconds": 10543.28,
+      "luma_correlation": 0.97097,
+      "mean_absolute_pixel_error_255": 4.39,
+      "byte_count": 35568
+    },
+    {
+      "requested_seconds": 10935,
+      "bit_seconds": 10933.92,
+      "yt_tile": 1091,
+      "yt_nominal_seconds": 10910,
+      "yt_index_estimate_seconds": 10892.726,
+      "luma_correlation": 0.99471,
+      "mean_absolute_pixel_error_255": 6.49,
+      "byte_count": 55051
+    },
+    {
+      "requested_seconds": 11040,
+      "bit_seconds": 11039.72,
+      "yt_tile": 1104,
+      "yt_nominal_seconds": 11040,
+      "yt_index_estimate_seconds": 11022.52,
+      "luma_correlation": 0.98967,
+      "mean_absolute_pixel_error_255": 6.73,
+      "byte_count": 45517
+    },
+    {
+      "requested_seconds": 11110,
+      "bit_seconds": 11111.44,
+      "yt_tile": 1111,
+      "yt_nominal_seconds": 11110,
+      "yt_index_estimate_seconds": 11092.409,
+      "luma_correlation": 0.96939,
+      "mean_absolute_pixel_error_255": 4.8,
+      "byte_count": 36144
+    },
+    {
+      "requested_seconds": 11185,
+      "bit_seconds": 11186.88,
+      "yt_tile": 1118,
+      "yt_nominal_seconds": 11180,
+      "yt_index_estimate_seconds": 11162.298,
+      "luma_correlation": 0.98799,
+      "mean_absolute_pixel_error_255": 6.57,
+      "byte_count": 69353
+    },
+    {
+      "requested_seconds": 11304,
+      "bit_seconds": 11304.24,
+      "yt_tile": 1129,
+      "yt_nominal_seconds": 11290,
+      "yt_index_estimate_seconds": 11272.124,
+      "luma_correlation": 0.93702,
+      "mean_absolute_pixel_error_255": 11.11,
+      "byte_count": 34937
+    },
+    {
+      "requested_seconds": 11353,
+      "bit_seconds": 11352.84,
+      "yt_tile": 1133,
+      "yt_nominal_seconds": 11330,
+      "yt_index_estimate_seconds": 11312.061,
+      "luma_correlation": 0.83089,
+      "mean_absolute_pixel_error_255": 25.82,
+      "byte_count": 43994
+    },
+    {
+      "requested_seconds": 11422,
+      "bit_seconds": 11422.04,
+      "yt_tile": 1142,
+      "yt_nominal_seconds": 11420,
+      "yt_index_estimate_seconds": 11401.918,
+      "luma_correlation": 0.99466,
+      "mean_absolute_pixel_error_255": 6.24,
+      "byte_count": 50047
+    },
+    {
+      "requested_seconds": 11444,
+      "bit_seconds": 11443.36,
+      "yt_tile": 1145,
+      "yt_nominal_seconds": 11450,
+      "yt_index_estimate_seconds": 11431.871,
+      "luma_correlation": 0.99554,
+      "mean_absolute_pixel_error_255": 4.95,
+      "byte_count": 36831
+    },
+    {
+      "requested_seconds": 11455,
+      "bit_seconds": 11455.04,
+      "yt_tile": 1146,
+      "yt_nominal_seconds": 11460,
+      "yt_index_estimate_seconds": 11441.855,
+      "luma_correlation": 0.99214,
+      "mean_absolute_pixel_error_255": 6.41,
+      "byte_count": 35991
+    },
+    {
+      "requested_seconds": 11470,
+      "bit_seconds": 11469.92,
+      "yt_tile": 1147,
+      "yt_nominal_seconds": 11470,
+      "yt_index_estimate_seconds": 11451.839,
+      "luma_correlation": 0.99427,
+      "mean_absolute_pixel_error_255": 6.62,
+      "byte_count": 45842
+    },
+    {
+      "requested_seconds": 11690,
+      "bit_seconds": 11691.28,
+      "yt_tile": 1169,
+      "yt_nominal_seconds": 11690,
+      "yt_index_estimate_seconds": 11671.491,
+      "luma_correlation": 0.99782,
+      "mean_absolute_pixel_error_255": 2.24,
+      "byte_count": 35067
+    },
+    {
+      "requested_seconds": 11739,
+      "bit_seconds": 11738.72,
+      "yt_tile": 1174,
+      "yt_nominal_seconds": 11740,
+      "yt_index_estimate_seconds": 11721.412,
+      "luma_correlation": 0.71266,
+      "mean_absolute_pixel_error_255": 20.48,
+      "byte_count": 39189
+    },
+    {
+      "requested_seconds": 11760,
+      "bit_seconds": 11757.92,
+      "yt_nominal_seconds": 11760,
+      "black_bit_frame": true,
+      "black_nearest_yt_tile": true,
+      "byte_count": 130
+    },
+    {
+      "requested_seconds": 11880,
+      "bit_seconds": 11877.92,
+      "yt_nominal_seconds": 11880,
+      "black_bit_frame": true,
+      "black_nearest_yt_tile": true,
+      "byte_count": 130
+    }
+  ]
+}

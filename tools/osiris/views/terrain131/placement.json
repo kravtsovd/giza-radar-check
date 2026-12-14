@@ -1,0 +1,1028 @@
+{
+  "as_of_utc": "2026-12-14",
+  "sources": {
+    "frozen_line": "https://github.com/kravtsovd/giza-radar-check/blob/main/tools/osiris/design.json",
+    "canini_protocol_package": "https://www.accadradinuovo.com/Lab/giza_sar/sette_filtri/linea_intera/line_test_3dec_en.zip",
+    "canini_trace_history": "https://www.accadradinuovo.com/Lab/giza_sar_verifica.html",
+    "author_x50": "https://live.staticflickr.com/65535/55674462159_8f3d9ea5d6_h.jpg",
+    "author_x50_2hz": "https://www.flickr.com/photos/manu_seyfzadeh/55689472546/",
+    "author_x33_shifted_overlay": "https://www.flickr.com/photos/manu_seyfzadeh/55672882447/",
+    "author_side": "https://live.staticflickr.com/65535/55673968501_bcedd8fc41_o.jpg",
+    "author_overhead": "https://live.staticflickr.com/65535/55674148774_0c839ab5a6_o.jpg",
+    "arf_pins": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Osiris-Shaft-Line-1-1024x599.jpg",
+    "arf_model": "https://archaeologicalrescue.org/wp-content/uploads/2026/11/Osiris_Shaft_Interactive_3D.html",
+    "arf_overview": "https://archaeologicalrescue.org/biondi-validation/#osiris",
+    "optical_tiles": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{row}/{column}",
+    "goodman_table": "https://www.academia.edu/36669448/Giza_Reports_Vol_1_Project_History_Survey_Ceramics_and_the_Main_Street_and_Gallery_III_4_Operations",
+    "aera": "https://irp.cdn-website.com/ef20729f/files/uploaded/Aeragram12-2_Alignmments.pdf#page=3",
+    "aera_ll_tie": "https://www.aeraweb.org/wp-content/uploads/2019/10/AG19_1.pdf#page=19",
+    "hirayama_moriya": "https://tamagawa.repo.nii.ac.jp/record/226/files/5_2017_153-171.pdf#page=4",
+    "castel_hawass": "https://www.gizapyramids.org/static/pdf%20library/hawass_fs_oconnor.pdf#page=11",
+    "philpott_photo": "https://www.bibliotecapleyades.net/piramides/tumba_osiris/v11.jpg",
+    "philpott_captions": "https://www.bibliotecapleyades.net/piramides/tumba_osiris/shafted.htm",
+    "abbas_causeway_plan": "https://www.jofamericanscience.org/journals/am-sci/am0802/026_8148am0802_168_174.pdf#page=3"
+  },
+  "nominal_P": {
+    "0": {
+      "lon_lat": [
+        31.13380073,
+        29.97589267
+      ],
+      "ellipsoid_height_m": 75.855,
+      "radar_azimuth_range_px": [
+        40164,
+        14140
+      ],
+      "optical_mosaic_xy_px": [
+        -285.78337405622005,
+        196.59618619829416
+      ],
+      "author_X50_range_only_axis_x_px": 266.83333333333314,
+      "nominal_minus_148_equal_intervals_m": 0.0,
+      "position_if_equal_intervals_lon_lat": [
+        31.13380073,
+        29.97589267
+      ]
+    },
+    "120": {
+      "lon_lat": [
+        31.13500048623794,
+        29.975608386558893
+      ],
+      "ellipsoid_height_m": 64.52006415682025,
+      "radar_azimuth_range_px": [
+        40322,
+        13523
+      ],
+      "optical_mosaic_xy_px": [
+        161.51817153394222,
+        318.95133359730244
+      ],
+      "author_X50_range_only_axis_x_px": 978.6547619047617,
+      "nominal_minus_148_equal_intervals_m": 0.2554054054053978,
+      "position_if_equal_intervals_lon_lat": [
+        31.134997932702703,
+        29.97560899162162
+      ]
+    },
+    "143": {
+      "lon_lat": [
+        31.135230439516878,
+        29.975553898899346
+      ],
+      "ellipsoid_height_m": 62.347534786877475,
+      "radar_azimuth_range_px": [
+        40353,
+        13405
+      ],
+      "optical_mosaic_xy_px": [
+        247.2509677708149,
+        342.4026968628168
+      ],
+      "author_X50_range_only_axis_x_px": 1115.087202380952,
+      "nominal_minus_148_equal_intervals_m": 0.30435810810809905,
+      "position_if_equal_intervals_lon_lat": [
+        31.135227396554054,
+        29.97555461993243
+      ]
+    },
+    "148": {
+      "lon_lat": [
+        31.135280429360126,
+        29.975542053755966
+      ],
+      "ellipsoid_height_m": 61.87524579341165,
+      "radar_azimuth_range_px": [
+        40359,
+        13379
+      ],
+      "optical_mosaic_xy_px": [
+        265.8885321766138,
+        347.50081761181355
+      ],
+      "author_X50_range_only_axis_x_px": 1144.7464285714282,
+      "nominal_minus_148_equal_intervals_m": 0.3149999999999906,
+      "position_if_equal_intervals_lon_lat": [
+        31.13527728,
+        29.9755428
+      ]
+    }
+  },
+  "note": "Latitude and longitude use local affine interpolation over 148 m. Exact 3D Earth-centred chord interpolation changes plan coordinates by under 1 mm.",
+  "line_azimuth_deg": 105.2257971865374,
+  "author_x50_axis_ticks_m_x_px": [
+    [
+      0,
+      267.0
+    ],
+    [
+      20,
+      385.5
+    ],
+    [
+      40,
+      504.0
+    ],
+    [
+      60,
+      622.5
+    ],
+    [
+      80,
+      741.5
+    ],
+    [
+      100,
+      860.0
+    ],
+    [
+      120,
+      978.5
+    ],
+    [
+      140,
+      1097.5
+    ]
+  ],
+  "GPMP_minus_author_EN_m": [
+    [
+      0.056508419226179996,
+      0.2942052710219656
+    ],
+    [
+      0.06205066917784663,
+      0.2879945110872626
+    ]
+  ],
+  "existing_map_and_mesh_reference": {
+    "AERA_cross_track_causeway_edges_S_N_by_P_m": {
+      "0": [
+        -17.5364,
+        -7.7054
+      ],
+      "120": [
+        -12.7966,
+        -3.5127
+      ],
+      "143": [
+        -12.3275,
+        -2.9643
+      ],
+      "148": [
+        -12.2414,
+        -2.8489
+      ]
+    },
+    "HD3D_cross_track_slope_break_by_P_m": {
+      "120": -2.5,
+      "128": 0.5,
+      "134": -0.5,
+      "140": -1.5,
+      "148": 1.5
+    },
+    "worst_native_image_residual_azimuth_range_px": [
+      0.6595855,
+      0.9220653
+    ]
+  },
+  "arf_image_tie": {
+    "pick_pairs_arf_then_esri_px": {
+      "north rectangular cut": [
+        [
+          554,
+          228
+        ],
+        [
+          47,
+          242
+        ]
+      ],
+      "southwest cut": [
+        [
+          562,
+          476
+        ],
+        [
+          28,
+          452
+        ]
+      ],
+      "southeast cut": [
+        [
+          737,
+          455
+        ],
+        [
+          180,
+          460
+        ]
+      ],
+      "small pale square on strip west": [
+        [
+          682.5,
+          324.5
+        ],
+        [
+          148,
+          347.5
+        ]
+      ],
+      "small square on strip east": [
+        [
+          899,
+          361
+        ],
+        [
+          331.5,
+          406
+        ]
+      ]
+    },
+    "author_pin_tips_px": {
+      "GCF5": [
+        141.0,
+        216.0
+      ],
+      "GCF6": [
+        821.0,
+        300.5
+      ]
+    },
+    "scale": 0.8678590473699366,
+    "clockwise_deg": 8.904746928419893,
+    "fit_residual_m": {
+      "north rectangular cut": 1.2752857435012133,
+      "southwest cut": 1.346430079290757,
+      "southeast cut": 0.6881618530459711,
+      "small pale square on strip west": 1.2326204413994732,
+      "small square on strip east": 0.8372705248719282
+    },
+    "leave_one_out_m": {
+      "north rectangular cut": 2.5954430277091647,
+      "southwest cut": 2.332341268773283,
+      "southeast cut": 0.9579624714829624,
+      "small pale square on strip west": 1.5729783560746489,
+      "small square on strip east": 1.949972938544436
+    },
+    "pins": {
+      "GCF5": {
+        "lon_lat": [
+          31.133760951863536,
+          29.975938040649627
+        ],
+        "mosaic_xy_px": [
+          -300.61373822391033,
+          177.0686973258853
+        ],
+        "P": -5.025118885269881,
+        "cross_track_N_m": 3.844729260794319,
+        "pin_minus_author_endpoint_EN_m": [
+          -3.838789059527681,
+          5.029427252410002
+        ]
+      },
+      "GCF6": {
+        "lon_lat": [
+          31.135294316102744,
+          29.97555746320512
+        ],
+        "mosaic_xy_px": [
+          271.0658850669861,
+          340.86862825602293
+        ],
+        "P": 148.84453243295647,
+        "cross_track_N_m": 2.0001612075541786,
+        "pin_minus_author_endpoint_EN_m": [
+          1.64406909527278,
+          1.6254456140978846
+        ]
+      }
+    }
+  },
+  "physical_route": {
+    "optical_portal": {
+      "lon_lat": [
+        31.135193556547165,
+        29.97536431284052
+      ],
+      "mosaic_xy_px": [
+        233.5,
+        424.0
+      ],
+      "P": 145.08494234578293,
+      "cross_track_N_m": -21.213077915543877
+    },
+    "optical_outer_trench_end": {
+      "lon_lat": [
+        31.13519087433815,
+        29.975322490955453
+      ],
+      "mosaic_xy_px": [
+        232.5,
+        442.0
+      ],
+      "P": 146.05275985142606,
+      "cross_track_N_m": -25.75436409882913
+    },
+    "optical_adjacent_enclosure": {
+      "lon_lat": [
+        31.135202944278717,
+        29.975395679242773
+      ],
+      "mosaic_xy_px": [
+        237.0,
+        410.5
+      ],
+      "P": 145.0459529017562,
+      "cross_track_N_m": -17.620171622137043
+    },
+    "optical_uncertainty_m_heuristic": 3,
+    "Hirayama_Fig_2_picks_px": {
+      "page_width": 921,
+      "bar_50m": [
+        [
+          216,
+          487
+        ],
+        [
+          332,
+          487
+        ]
+      ],
+      "south_arrow_tip": [
+        252.5,
+        212.2
+      ],
+      "shaft_symbol": [
+        251.8,
+        190.4
+      ]
+    },
+    "Hirayama_Fig_2_portal_to_shaft_EN_m": [
+      -0.3017241379310296,
+      9.396551724137924
+    ],
+    "Hirayama_Fig_2_tied_shaft": {
+      "lon_lat": [
+        31.135190430034157,
+        29.975449079481844
+      ],
+      "mosaic_xy_px": [
+        232.334351465106,
+        387.51669673621655
+      ],
+      "P": 142.3259256367277,
+      "cross_track_N_m": -12.225600582001547,
+      "delta_from_author_shaft_P_and_cross_m": [
+        0.7665365130206965,
+        -10.485827554588205
+      ]
+    },
+    "Castel_Fig_1_picks_px": {
+      "page_width": 1400,
+      "north_arrow": [
+        [
+          513,
+          427
+        ],
+        [
+          599,
+          412
+        ]
+      ],
+      "passage_axis_parallel": [
+        [
+          318,
+          534
+        ],
+        [
+          728,
+          532
+        ]
+      ]
+    },
+    "Castel_true_bearing_deg": 9.614431279190669,
+    "Castel_text_portal_to_opening_m": 10.3,
+    "Castel_Hawass_tied_shaft": {
+      "lon_lat": [
+        31.135211382317866,
+        29.97545592441462
+      ],
+      "mosaic_xy_px": [
+        240.1459290087223,
+        384.5706572383642
+      ],
+      "P": 144.07775868511627,
+      "cross_track_N_m": -10.962435282286947,
+      "delta_from_author_shaft_P_and_cross_m": [
+        2.5183695614092585,
+        -9.222662254873605
+      ]
+    },
+    "conditional_shaft_uncertainty_m_heuristic": 4
+  },
+  "author_model": {
+    "frame_note": "Provisional GPS placement; north corner and transverse passage placement approximate",
+    "origin_GPMP_EN_m": [
+      500095.677,
+      99576.572
+    ],
+    "registration": {
+      "south": {
+        "point": 35355,
+        "EN_m": [
+          0.0,
+          0.0
+        ],
+        "elevation_m": 44.799
+      },
+      "north": {
+        "point": 35160,
+        "EN_m": [
+          4.12599999998929,
+          22.555999999996857
+        ],
+        "elevation_m": 46.613,
+        "is_passage_floor": false
+      },
+      "length_between_anchors_m": 22.930264106629252,
+      "shaft_A_north_setback_m": 0.75,
+      "estimated_passage_width_m": 1.3,
+      "shaft_A_center_EN_m": [
+        1.8144684241175266,
+        20.47858739146974
+      ],
+      "causeway_axis_bearing_deg": 104,
+      "causeway_width_m": null,
+      "vertical_assumption": "Passage floor44.799m is depth0; Shaft A mouth-to-Level A floor9.62m. All deeper geometry translated with Level A; existing B floor step and C junction approximation retained.",
+      "vertical_correction_m": -3.8699999999999903
+    },
+    "point_35355_floor": {
+      "lon_lat": [
+        31.1351925,
+        29.97535743
+      ],
+      "mosaic_xy_px": [
+        233.1060906648636,
+        426.9623521491885
+      ],
+      "P": 145.18693969763322,
+      "cross_track_N_m": -21.976050466124995
+    },
+    "point_35160_edge": {
+      "lon_lat": [
+        31.135235254261435,
+        29.975560908511888
+      ],
+      "mosaic_xy_px": [
+        249.04603464901447,
+        339.3857764825225
+      ],
+      "P": 143.24428194558635,
+      "cross_track_N_m": 0.8717818166854769
+    },
+    "shaft_A_center": {
+      "lon_lat": [
+        31.13521130180741,
+        29.97554216809576
+      ],
+      "mosaic_xy_px": [
+        240.11591252684593,
+        347.4516060426831
+      ],
+      "P": 141.559389123707,
+      "cross_track_N_m": -1.7397730274133423
+    },
+    "meshes": {
+      "Shaft A": {
+        "level": 0,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13521130180741,
+            29.97554216809576
+          ],
+          "mosaic_xy_px": [
+            240.11591252684593,
+            347.4516060426831
+          ],
+          "P": 141.559389123707,
+          "cross_track_N_m": -1.7397730274133423
+        },
+        "P_range": [
+          139.91100998175452,
+          143.20776826565952
+        ],
+        "cross_track_N_range_m": [
+          -3.5285312887865388,
+          0.04898523395986132
+        ]
+      },
+      "Chamber A": {
+        "level": 1,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13521285613102,
+            29.9755944901107
+          ],
+          "mosaic_xy_px": [
+            240.69540637731552,
+            324.9323341399431
+          ],
+          "P": 140.1808433156099,
+          "cross_track_N_m": 3.896030932866438
+        },
+        "P_range": [
+          137.19399493032557,
+          143.16769170099766
+        ],
+        "cross_track_N_range_m": [
+          -0.7585824796461225,
+          8.550644344998997
+        ]
+      },
+      "Shaft B": {
+        "level": 0,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13521185079451,
+            29.97561146878497
+          ],
+          "mosaic_xy_px": [
+            240.32058976590633,
+            317.6247502118349
+          ],
+          "P": 139.59291261693653,
+          "cross_track_N_m": 5.686605663556048
+        },
+        "P_range": [
+          138.42671308085522,
+          140.75911215268695
+        ],
+        "cross_track_N_range_m": [
+          4.52045976946081,
+          6.852751557561245
+        ]
+      },
+      "Shaft B niche": {
+        "level": 0,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13521185079451,
+            29.975623196133146
+          ],
+          "mosaic_xy_px": [
+            240.32058976590633,
+            312.57732470333576
+          ],
+          "P": 139.25148617153897,
+          "cross_track_N_m": 6.9409735148652345
+        },
+        "P_range": [
+          138.2911152085234,
+          140.21185713465792
+        ],
+        "cross_track_N_range_m": [
+          6.366897811170002,
+          7.515049218180465
+        ]
+      },
+      "Chamber B": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13521544667037,
+            29.975650710296172
+          ],
+          "mosaic_xy_px": [
+            241.66122944653034,
+            300.73528560996056
+          ],
+          "P": 138.7853016302575,
+          "cross_track_N_m": 9.975049131077252
+        },
+        "P_range": [
+          136.13131967248577,
+          141.4392835880293
+        ],
+        "cross_track_N_range_m": [
+          6.215106595827937,
+          13.73499166632659
+        ]
+      },
+      "Chamber C": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135182052804765,
+            29.97562400793627
+          ],
+          "mosaic_xy_px": [
+            229.2110939770937,
+            312.2279263585806
+          ],
+          "P": 136.45300919131077,
+          "cross_track_N_m": 6.272589714023162
+        },
+        "P_range": [
+          134.45634641858922,
+          138.4496719643632
+        ],
+        "cross_track_N_range_m": [
+          4.323098324839876,
+          8.22208110367649
+        ]
+      },
+      "Portal C": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135197584020766,
+            29.97562400793627
+          ],
+          "mosaic_xy_px": [
+            235.00155098736286,
+            312.2279263585806
+          ],
+          "P": 137.899303955362,
+          "cross_track_N_m": 6.666220540697168
+        },
+        "P_range": [
+          137.68349944653502,
+          138.11510846408555
+        ],
+        "cross_track_N_range_m": [
+          6.2054479633437865,
+          7.1269931184305655
+        ]
+      },
+      "Chamber D": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135183780849946,
+            29.975654231026517
+          ],
+          "mosaic_xy_px": [
+            229.85535591840744,
+            299.2199702858925
+          ],
+          "P": 135.7340220155416,
+          "cross_track_N_m": 9.54907543001633
+        },
+        "P_range": [
+          134.09191700700873,
+          137.3761270241779
+        ],
+        "cross_track_N_range_m": [
+          8.275740170951476,
+          10.822410688701193
+        ]
+      },
+      "Portal D": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135197670855646,
+            29.975654231026517
+          ],
+          "mosaic_xy_px": [
+            235.0339253693819,
+            299.2199702858925
+          ],
+          "P": 137.02748432502577,
+          "cross_track_N_m": 9.901110610402213
+        },
+        "P_range": [
+          136.80359359606203,
+          137.25137505376208
+        ],
+        "cross_track_N_range_m": [
+          9.438137246468859,
+          10.36408397386553
+        ]
+      },
+      "Chamber E": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135184883487113,
+            29.975680496587806
+          ],
+          "mosaic_xy_px": [
+            230.26644884049892,
+            287.91532334685326
+          ],
+          "P": 135.07201401449572,
+          "cross_track_N_m": 12.386409590541614
+        },
+        "P_range": [
+          133.7412295095289,
+          136.40279851979332
+        ],
+        "cross_track_N_range_m": [
+          11.354153045366562,
+          13.418666135806703
+        ]
+      },
+      "Portal E": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135196797377585,
+            29.975680496587806
+          ],
+          "mosaic_xy_px": [
+            234.70826914906502,
+            287.91532334685326
+          ],
+          "P": 136.18145692018805,
+          "cross_track_N_m": 12.688361128340194
+        },
+        "P_range": [
+          136.03890603909824,
+          136.3240078016088
+        ],
+        "cross_track_N_range_m": [
+          12.247525625170464,
+          13.129196631599967
+        ]
+      },
+      "Chamber F": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135219850587266,
+            29.97569288364442
+          ],
+          "mosaic_xy_px": [
+            243.30312867462635,
+            282.58395702391863
+          ],
+          "P": 137.9675802666615,
+          "cross_track_N_m": 14.59756395355766
+        },
+        "P_range": [
+          136.61952984614274,
+          139.31563068718032
+        ],
+        "cross_track_N_range_m": [
+          13.0915637318971,
+          16.103564175218217
+        ]
+      },
+      "Chamber G": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135253600237544,
+            29.975675814940203
+          ],
+          "mosaic_xy_px": [
+            255.88591028749943,
+            289.9302956610918
+          ],
+          "P": 141.60734145263066,
+          "cross_track_N_m": 13.627247634786517
+        },
+        "P_range": [
+          140.32723584804964,
+          142.88744705688094
+        ],
+        "cross_track_N_range_m": [
+          12.20674597154914,
+          15.047749297933866
+        ]
+      },
+      "Portal G": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135238797843883,
+            29.975675814940203
+          ],
+          "mosaic_xy_px": [
+            250.36717794835567,
+            289.9302956610918
+          ],
+          "P": 140.22891593547718,
+          "cross_track_N_m": 13.252088442267674
+        },
+        "P_range": [
+          139.69724707304468,
+          140.7605847979097
+        ],
+        "cross_track_N_range_m": [
+          12.705348640419171,
+          13.798828244116184
+        ]
+      },
+      "Chamber H": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13524902213278,
+            29.97564895435131
+          ],
+          "mosaic_xy_px": [
+            254.17906911671162,
+            301.4910407587886
+          ],
+          "P": 141.96303111357435,
+          "cross_track_N_m": 10.638184808086919
+        },
+        "P_range": [
+          140.59499125414675,
+          143.33107097343617
+        ],
+        "cross_track_N_range_m": [
+          9.551117754342496,
+          11.725251861541377
+        ]
+      },
+      "Portal H": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13523547257576,
+            29.97564895435131
+          ],
+          "mosaic_xy_px": [
+            249.12742812931538,
+            301.4910407587886
+          ],
+          "P": 140.7012719976475,
+          "cross_track_N_m": 10.294778127643355
+        },
+        "P_range": [
+          140.47925808256636,
+          140.92328591305954
+        ],
+        "cross_track_N_range_m": [
+          9.832315567156193,
+          10.75724068822056
+        ]
+      },
+      "Shaft C vestibule": {
+        "level": 2,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135243197408673,
+            29.97562131161595
+          ],
+          "mosaic_xy_px": [
+            252.00745457410812,
+            313.3884169012308
+          ],
+          "P": 142.22540451387854,
+          "cross_track_N_m": 7.533867944447586
+        },
+        "P_range": [
+          140.37319303243422,
+          144.07761730840005
+        ],
+        "cross_track_N_range_m": [
+          5.992670611429901,
+          9.075070102344231
+        ]
+      },
+      "Shaft C": {
+        "level": 0,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13524186478342,
+            29.975622008130223
+          ],
+          "mosaic_xy_px": [
+            251.51061587035656,
+            313.0886386409402
+          ],
+          "P": 142.0810299492788,
+          "cross_track_N_m": 7.574593032004124
+        },
+        "P_range": [
+          141.02904456526582,
+          143.13301402011118
+        ],
+        "cross_track_N_range_m": [
+          6.43628992695848,
+          8.712891312170807
+        ]
+      },
+      "Chamber I": {
+        "level": 3,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13518702482694,
+            29.975645932664737
+          ],
+          "mosaic_xy_px": [
+            231.06479819118977,
+            302.7915685772896
+          ],
+          "P": 136.27770296611837,
+          "cross_track_N_m": 8.7436920482054
+        },
+        "P_range": [
+          131.09533457779708,
+          141.7305879002777
+        ],
+        "cross_track_N_range_m": [
+          3.614309959006505,
+          14.054584683567459
+        ]
+      },
+      "Level 3 entrance bridge": {
+        "level": 3,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135227650312668,
+            29.975629437495503
+          ],
+          "mosaic_xy_px": [
+            246.21107706427574,
+            309.8910554870963
+          ],
+          "P": 140.54105659116044,
+          "cross_track_N_m": 8.00898613138974
+        },
+        "P_range": [
+          138.74315422833587,
+          142.338965092168
+        ],
+        "cross_track_N_range_m": [
+          6.660275052353416,
+          9.357700721376379
+        ]
+      },
+      "Lower trench envelope": {
+        "level": 3,
+        "vertex_mean": {
+          "lon_lat": [
+            31.13518702482694,
+            29.975645932664737
+          ],
+          "mosaic_xy_px": [
+            231.06479819118977,
+            302.7915685772896
+          ],
+          "P": 136.27770296611837,
+          "cross_track_N_m": 8.7436920482054
+        },
+        "P_range": [
+          131.09533457779708,
+          141.7305879002777
+        ],
+        "cross_track_N_range_m": [
+          3.614309959006505,
+          14.054584683567459
+        ]
+      },
+      "Central bedrock platform": {
+        "level": 3,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135186262249874,
+            29.97564658064583
+          ],
+          "mosaic_xy_px": [
+            230.78048886358738,
+            302.51267881691456
+          ],
+          "P": 136.18782529402873,
+          "cross_track_N_m": 8.7936735659034
+        },
+        "P_range": [
+          132.67088225283456,
+          139.37186616480196
+        ],
+        "cross_track_N_range_m": [
+          5.66339665036595,
+          12.189360781670903
+        ]
+      },
+      "Passage under causeway": {
+        "level": 0,
+        "vertex_mean": {
+          "lon_lat": [
+            31.135207251662568,
+            29.975460224347117
+          ],
+          "mosaic_xy_px": [
+            238.60590909421444,
+            382.71997848153114
+          ],
+          "P": 143.56791770955246,
+          "cross_track_N_m": -10.607199955563281
+        },
+        "P_range": [
+          141.94889572136825,
+          145.18693969763322
+        ],
+        "cross_track_N_range_m": [
+          -22.086181727522074,
+          0.8717818166854769
+        ]
+      }
+    }
+  }
+}

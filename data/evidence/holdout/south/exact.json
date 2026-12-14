@@ -1,0 +1,112 @@
+{
+  "inputs": {
+    "plan_sha256": "4f8bbd3732e215f7a7c3ba4a06815c342f31dbe3fbf71444c8330fbaaca8b17c",
+    "forecast_sha256": "ffc0258bcffbf972fb41099c5e55e7e5b5e49ae338fa209c448d284acf62c88f",
+    "key_sha256": "3899e77373442708b00534875978da36ebcf52cf1bf43b57002070971f3d911a",
+    "targets_sha256": "9dba9a12a5700fa7670add348b812aeb51bcfebcba7ff507629060c392c1f1a7"
+  },
+  "replication_plan": "https://github.com/kravtsovd/giza-radar-check/issues/35",
+  "plan_frozen": "2026-12-14 02:05:47 UTC",
+  "coverage": {
+    "shafts": 23,
+    "buildings": 16,
+    "scenes": 3,
+    "regions": 1,
+    "strata": [
+      {
+        "pool": "J",
+        "shafts_per_building": 1,
+        "buildings": 10,
+        "assignments": 3628800,
+        "distinct_costs": 388
+      },
+      {
+        "pool": "J",
+        "shafts_per_building": 2,
+        "buildings": 5,
+        "assignments": 3840,
+        "distinct_costs": 273
+      },
+      {
+        "pool": "J",
+        "shafts_per_building": 3,
+        "buildings": 1,
+        "assignments": 6,
+        "distinct_costs": 3
+      }
+    ],
+    "depth_limits_m": [
+      1.8,
+      14.4
+    ],
+    "out_of_grid": 0,
+    "observed_two_shift_forecasts_available": true,
+    "rotating_recovery_within_3m": 23,
+    "open_recovery_within_3m": 23,
+    "scoreable_quality_pass": true
+  },
+  "association": {
+    "building_weighted_mae_m": {
+      "center": 11.3171875,
+      "north": 16.7015625,
+      "south": 10.330729166666666,
+      "shifted_average": 13.516145833333333
+    },
+    "center_minus_avg_shift_m": -2.198958333333333,
+    "rank": {
+      "tick_m": "1/1920",
+      "observed_ticks": 21729,
+      "assignments": 83607552000,
+      "strictly_better": 17998804320,
+      "tied": 78846912,
+      "equal_or_better": 18077651232,
+      "strictly_worse": 65529900768,
+      "exact_lower_tail": 0.2162203150260876,
+      "simplified_fraction": "188308867/870912000"
+    },
+    "spearman": 0.13550941320907964,
+    "association_pass_when_exact_replaces_mc": false
+  },
+  "scale": {
+    "center_unweighted_mae_m": 11.595652173913043,
+    "lobo_median_unweighted_mae_m": 2.5293478260869566,
+    "lobo_relative_mae_reduction_pct": -358.44434894714226,
+    "within_3m": 7,
+    "passes": false
+  },
+  "distribution": {
+    "crps_m": {
+      "prior": 2.4255398162674022,
+      "center": 2.536133005801305,
+      "north": 2.3876305070433888,
+      "south": 2.60122652701187,
+      "shifted_average": 2.4944285170276297
+    },
+    "median_mae_m": {
+      "prior": 3.7213541666666665,
+      "center": 3.9479166666666665,
+      "north": 3.4078125,
+      "south": 3.7994791666666665,
+      "shifted_average": 3.603645833333333
+    },
+    "prior_median_m": 7.5,
+    "difference_to_prior_m": 0.11059318953390296,
+    "difference_to_shift_m": 0.0417044887736755,
+    "passes": false,
+    "maximum_check_error": {
+      "mass_difference": 1.3877787807814457e-17,
+      "crps_formula_difference": 5.329070518200751e-15
+    }
+  },
+  "score_comparison": {
+    "score_sha256": "6f85ab2c92da83f2a9237a472402b27f878282711147f296c338feb09adb1ae2",
+    "compared_aggregate_values": 17,
+    "max_aggregate_difference": 3.552713678800501e-15,
+    "draws": 19999,
+    "monte_carlo_add_one": 0.2169,
+    "fraction_minus_exact": 0.0006796849739124089,
+    "monte_carlo_standard_error": 0.002910992650920994,
+    "recorded_association": "failed",
+    "recorded_scale": "failed"
+  }
+}

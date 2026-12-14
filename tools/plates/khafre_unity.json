@@ -1,0 +1,46 @@
+{
+  "coordinate_convention": "[x,y] in 1920 x 1080 source pixels, origin upper left. Integers are visual reads using read-only, enlarged source crops. Tolerances are visual ambiguity estimates in pixels, not fit-derived.",
+  "source": "Project Unity footage of the Malta presentation, supplied source frames only.",
+  "inputs": {
+    "a2": {"relative_path": "../kviews/a2.png", "sha256": "72a3d624bc3f171f30e0623a862d8764c144054e19a5ced102062d1b3064cab4"},
+    "b2": {"relative_path": "../kviews/b2.png", "sha256": "62e231e3039ac076fb118696658d1c668550237704e7fe6759e8e03aae6dd157"}
+  },
+  "selection": {
+    "primary": "Distinct wireframe feet on the terrain, identifiable contacts along the Khafre floor frame, and the top rear corners of the supporting plate. Use the center of the thin stroke or the extrapolated intersection of the two adjacent edges across at most two pixels of blur.",
+    "texture": "Texture joins where an approximate common pattern is visually plausible but one projected frame is too oblique or partly occludes the precise point. Keep a separate sensitivity set decided before any fit.",
+    "icon": "Visible blue graphic center. Uncertain whether the icon geometry is placed directly on the plane or at a small offset. Reserved for independent checking, as are the text-like features.",
+    "excluded": "A2 near-left photo corner is at the screen boundary. The B2 near-right photo corner and far-right other plate corners are off frame. Several rear pyramid feet are covered by raised colored blocks, the narrator, or image-feature blends. I did not substitute an apex, a block corner or a projected shadow for a surface corner.",
+    "lower_blocks": "Footprints of visible blocks are identified by associated shaft group. For block top-corner candidates, the same physical vertex is ambiguous in perspective and the B2 front edge can be partly off frame. Keep them out of the surface fit."
+  },
+  "ground": [
+    {"id":"G01","group":"plate","description":"Red plate surface, rear-left vertex","a2":[463,95],"b2":[349,331],"tier":"primary","reading_tolerance_px_a_b":[3,4]},
+    {"id":"G02","group":"plate","description":"Red plate surface, far-right rear turn","a2":[1493,152],"b2":[1546,77],"tier":"primary","reading_tolerance_px_a_b":[4,11]},
+    {"id":"G03","group":"menkaure","description":"Small outline, near left foot where black edge meets texture","a2":[345,441],"b2":[335,464],"tier":"primary","reading_tolerance_px_a_b":[4,3]},
+    {"id":"G04","group":"menkaure","description":"Small outline, near right foot along same foreground edge","a2":[434,460],"b2":[410,459],"tier":"primary","reading_tolerance_px_a_b":[5,4]},
+    {"id":"G05","group":"menkaure","description":"Small outline, receding right foot. A2 right leg blends into blue badge.","a2":[465,411],"b2":[438,429],"tier":"texture","reading_tolerance_px_a_b":[13,6]},
+    {"id":"G06","group":"khafre","description":"Central floor frame, near left outer foot","a2":[672,293],"b2":[563,355],"tier":"primary","reading_tolerance_px_a_b":[4,3]},
+    {"id":"G07","group":"khafre","description":"Central floor frame, near right black leg and blue/pale frame contact","a2":[819,322],"b2":[725,340],"tier":"primary","reading_tolerance_px_a_b":[3,3]},
+    {"id":"G08","group":"khafre","description":"Central floor frame, receding right outer corner above G07","a2":[876,248],"b2":[748,296],"tier":"primary","reading_tolerance_px_a_b":[4,4]},
+    {"id":"G09","group":"khafre","description":"Central floor frame, first pale divider from the left at foreground rail","a2":[738,305],"b2":[635,348],"tier":"primary","reading_tolerance_px_a_b":[4,4]},
+    {"id":"G10","group":"khafre","description":"Central floor frame, second pale divider from the left at foreground rail","a2":[769,312],"b2":[668,344],"tier":"primary","reading_tolerance_px_a_b":[4,4]},
+    {"id":"G11","group":"khafre","description":"Central floor frame, upper pale divider junction along receding right rail","a2":[849,285],"b2":[736,319],"tier":"texture","reading_tolerance_px_a_b":[7,8]},
+    {"id":"G12","group":"khafre","description":"Central floor frame, lower pale divider junction along receding right rail","a2":[835,301],"b2":[730,328],"tier":"texture","reading_tolerance_px_a_b":[7,8]},
+    {"id":"G13","group":"khufu","description":"Largest outline, near left black foot at dark base edge","a2":[972,221],"b2":[844,261],"tier":"primary","reading_tolerance_px_a_b":[6,5]},
+    {"id":"G14","group":"khufu","description":"Largest outline, near right black foot at pale base road","a2":[1120,235],"b2":[1026,234],"tier":"primary","reading_tolerance_px_a_b":[5,5]},
+    {"id":"G15","group":"west-texture","description":"Aerial texture's rear-left start where border changes red saturation. B2 edge is soft.","a2":[559,109],"b2":[399,331],"tier":"texture","reading_tolerance_px_a_b":[6,14]},
+    {"id":"G16","group":"southeast-texture","description":"Pale hook-shaped track near front edge, contact with the edge of the aerial photo","a2":[940,482],"b2":[1097,381],"tier":"texture","reading_tolerance_px_a_b":[6,16]},
+    {"id":"G17","group":"southeast-texture","description":"Same hook-shaped track, most pronounced bend before the front-edge contact","a2":[917,445],"b2":[927,362],"tier":"texture","reading_tolerance_px_a_b":[8,12]},
+    {"id":"G18","group":"footpath","description":"Pale straight path near the front left of largest pyramid, near sudden gain of brightness adjacent to red patch","a2":[980,309],"b2":[877,301],"tier":"texture","reading_tolerance_px_a_b":[9,18]},
+    {"id":"I01","group":"icons","description":"Blue badge centre beside the small pyramid","a2":[464,412],"b2":[419,436],"tier":"icon","reading_tolerance_px_a_b":[3,4]},
+    {"id":"I02","group":"icons","description":"Blue badge centre between central and largest pyramids","a2":[941,231],"b2":[802,281],"tier":"icon","reading_tolerance_px_a_b":[3,4]},
+    {"id":"I03","group":"icons","description":"Blue badge centre on far-right midground texture below grey label","a2":[1263,373],"b2":[1416,237],"tier":"icon","reading_tolerance_px_a_b":[4,9]}
+  ],
+  "off_plane": [
+    {"id":"V01","description":"Small pyramid top, centre of bright bead","a2":[402,358],"b2":[386,354],"reading_tolerance_px_a_b":[4,3]},
+    {"id":"V02","description":"Central pyramid top, centre of bright bead","a2":[770,146],"b2":[659,158],"reading_tolerance_px_a_b":[3,3]},
+    {"id":"V03","description":"Largest pyramid top, dim blue wireframe apex in A2 and bright bead in B2","a2":[1076,86],"b2":[938,77],"reading_tolerance_px_a_b":[5,3]},
+    {"id":"Y01","description":"Left shaft group's lower solid block. Approximate block silhouette center in A2 and centroid of visible top face in B2. Visible points are not the same physical vertex.","a2":[509,814],"b2":[401,1006],"same_vertex":false},
+    {"id":"Y02","description":"Central shaft group's lower block. A2 body is occluded by presenter and marked at visible upper sector; B2 point on block body.","a2":[839,584],"b2":[649,890],"same_vertex":false},
+    {"id":"Y03","description":"Right single shaft group's lower solid block. Nominal top-face/shaft contact, blur and lighting differ.","a2":[1238,681],"b2":[1378,954],"same_vertex":true,"reading_tolerance_px_a_b":[5,7]}
+  ]
+}

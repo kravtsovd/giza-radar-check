@@ -1,0 +1,224 @@
+{
+ "product": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2023/3/8/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831.cphd",
+ "phase_origin": "2023-03-08T21:28:31.000000Z",
+ "time_variable": "PVP RefTime, relative only",
+ "dwell_s": 24.545222326399315,
+ "n_rows": 249857,
+ "bands_hz": [
+  9399992059.5,
+  9899984247.0
+ ],
+ "valid": 249857,
+ "group_size": 128,
+ "complete_groups": 1952,
+ "unused_end_rows": 1,
+ "seconds": [
+  0.008569751952786826,
+  24.541095843561756
+ ],
+ "max_within_group_clock_deviation_s": 0.0007523331002335905,
+ "direct_groups": 89,
+ "fft_bins_hz": [
+  64.50286986009594,
+  79.83668414680717
+ ],
+ "interval_m": 0.49965409666666666,
+ "frequency_origin_hz": 9649999872.0,
+ "bases": [
+  {
+   "label": "WT1",
+   "rivm": 1106,
+   "lat": 51.86633234608552,
+   "lon": 4.275030468218315
+  },
+  {
+   "label": "WT2",
+   "rivm": 1105,
+   "lat": 51.86612471149301,
+   "lon": 4.270440302218842
+  },
+  {
+   "label": "WT3",
+   "rivm": 1108,
+   "lat": 51.86696420588157,
+   "lon": 4.2620262919345
+  },
+  {
+   "label": "WT4",
+   "rivm": 1110,
+   "lat": 51.86859249830391,
+   "lon": 4.2569559915556185
+  },
+  {
+   "label": "WT5",
+   "rivm": 1115,
+   "lat": 51.87085159835233,
+   "lon": 4.250543348127282
+  },
+  {
+   "label": "WT6",
+   "rivm": 1116,
+   "lat": 51.87285812559355,
+   "lon": 4.244800549254168
+  },
+  {
+   "label": "WT7",
+   "rivm": 1117,
+   "lat": 51.875263330934565,
+   "lon": 4.239567261171818
+  },
+  {
+   "label": "WT8",
+   "rivm": 1119,
+   "lat": 51.87888572037463,
+   "lon": 4.2366791381628275
+  }
+ ],
+ "hub_hae": 145.68,
+ "design_sha256": "caa63840153ae9108beb49086f33f27e405d58a66fc76f7401624b209bb03b33",
+ "code_sha256": "43ec0cf7ccb014f78903a61e7b4c932a4b635164f8450b181ecfabe23104bf6f",
+ "applied_grid": {
+  "header_interval_hz": 23437.5,
+  "interval_hz": 19531.25,
+  "first_hz": 9399999872.0,
+  "last_hz": 9899999872.0,
+  "transform_length": 61440,
+  "alignment": "d7a71f9ba7465e155a705fb36c9d104d643aa7fc2ee92d387e35cac3a9bcf192",
+  "driver": "65c71eaff22f61d9cff5c59cae09049adfbdca821cfa6cbd91318587c9ea7819"
+ },
+ "object": {
+  "source": "https://capella-open-data.s3.us-west-2.amazonaws.com/data/2023/3/8/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831/CAPELLA_C08_SP_CPHD_HH_20230308212807_20230308212831.cphd",
+  "bytes": 25656328580,
+  "sha256": "b2bd47c91cf5f5753893de5dd6db8ba26d1d10d28921b6a9adab25dde8987f7f",
+  "multipart_bytes": 8388608,
+  "parts": 3059,
+  "etag": "\"448f28a1923ea8a4bbce6ce158d9184b-3059\""
+ },
+ "self_sha256": "4fa1cc35145082397ea4364fed74cc05af99b3fd957f04b13abd3c154f2f5b0f",
+ "settings": {
+  "range_samples": 883,
+  "grid_first_m": -220.34745662999998,
+  "step_m": 0.49965409666666666,
+  "shifts_m": [
+   -12.0,
+   -10.0,
+   -8.0,
+   -6.0,
+   -4.0,
+   -2.0,
+   0.0,
+   2.0,
+   4.0,
+   6.0,
+   8.0,
+   10.0,
+   12.0,
+   -172.0,
+   -170.0,
+   -168.0,
+   -166.0,
+   -164.0,
+   -162.0,
+   -160.0,
+   -158.0,
+   -156.0,
+   -154.0,
+   -152.0,
+   -150.0,
+   -148.0,
+   -92.0,
+   -90.0,
+   -88.0,
+   -86.0,
+   -84.0,
+   -82.0,
+   -80.0,
+   -78.0,
+   -76.0,
+   -74.0,
+   -72.0,
+   -70.0,
+   -68.0,
+   68.0,
+   70.0,
+   72.0,
+   74.0,
+   76.0,
+   78.0,
+   80.0,
+   82.0,
+   84.0,
+   86.0,
+   88.0,
+   90.0,
+   92.0,
+   148.0,
+   150.0,
+   152.0,
+   154.0,
+   156.0,
+   158.0,
+   160.0,
+   162.0,
+   164.0,
+   166.0,
+   168.0,
+   170.0,
+   172.0
+  ],
+  "operator": "Positive range transform, 8 taps. Spectrum of consecutive pulse groups, actual time for nonuniform samples. Bin spacing rounded to .01 Hz for the third and sixth moments.",
+  "normalized_taper_extremes": [
+   0.0,
+   7.812622061464936e-05
+  ],
+  "checked_groups": [
+   0,
+   479,
+   976,
+   1312,
+   1893,
+   1951
+  ]
+ },
+ "completed": 1952,
+ "checks": [
+  {
+   "index": 0,
+   "range_relative": 5.5931877044049246e-05,
+   "doppler_relative": 6.479848911414448e-07,
+   "round_relative": 0.0013105905381962657
+  },
+  {
+   "index": 479,
+   "range_relative": 3.3755572662597265e-05,
+   "doppler_relative": 4.1146227861606296e-07,
+   "round_relative": 0.0009570034453645349
+  },
+  {
+   "index": 976,
+   "range_relative": 7.234241729203488e-05,
+   "doppler_relative": 5.004948523477126e-07,
+   "round_relative": 0.0009564454667270184
+  },
+  {
+   "index": 1312,
+   "range_relative": 6.0352427670926594e-05,
+   "doppler_relative": 3.314816738188798e-07,
+   "round_relative": 0.0005531283677555621
+  },
+  {
+   "index": 1893,
+   "range_relative": 7.006126581267658e-05,
+   "doppler_relative": 8.128001245526055e-07,
+   "round_relative": 0.001230846275575459
+  },
+  {
+   "index": 1951,
+   "range_relative": 5.185573185003921e-05,
+   "doppler_relative": 3.9283249563780724e-07,
+   "round_relative": 0.0006017705309204757
+  }
+ ],
+ "time_sha256": "8d52ce1c3a682fa83dceba93d6f7b2455dec06d98fbd20d2f727b395203ca919",
+ "moments_sha256": "2395e40ab46e3703b7f89e1dc7004ca740f076160a9126303724baa978b48d4c"
+}

@@ -1,0 +1,164 @@
+{
+  "as_of_utc_date": "2026-12-14",
+  "pyramid": {
+    "base_center_lat_lon_deg": [
+      29.979177,
+      31.134201
+    ],
+    "base_side_m": 230.363,
+    "pyramid_axes_north_clockwise_deg": -0.065,
+    "pavement_msl_m": 60.4,
+    "egm2008_m": 15.34,
+    "egm96_m": 15.4133,
+    "current_top_pavement_m": 138.5,
+    "virtual_original_apex_pavement_m": 146.6,
+    "sources": {
+      "dash_kmz": "https://dashfoundation.com/downloads/archaeology/survey/Giza-Corner-Points-2v17.kmz",
+      "dash_kmz_sha256": "02bded8e81b5fabbf41dba0668207c4ffe85efba7eaef552b39640dc8903c439",
+      "dash_table": "https://www.dashfoundation.org/downloads/archaeology/as-published/AERAGRAM16_2_GDash.pdf#page=4",
+      "egm": "https://geographiclib.sourceforge.io/cgi-bin/GeoidEval?input=29.979177+31.134201&option=Submit",
+      "height": "https://www.nature.com/articles/s41598-026-49962-6.pdf#page=1",
+      "height_notes": "The scientific field report gives about 137 m current and 146.59 m original; common 138.5 m current is the working envelope, and 137–138.8 m are checked in sensitivity."
+    },
+    "uncertainty": "The physical envelope idealizes the step/core geometry as four sloped faces and a centred top. Check the original-slope truncated envelope at 137.0, 138.5 and 138.8 m plus a 138.5 m pointed envelope. Independently vary base HAE by −3, 0, +3 m and center by ±2 m east and north. These are stress tests, not confidence intervals or an optical survey of the current masonry."
+  },
+  "features": {
+    "original_north_entrance_floor_reconstructed": {
+      "enu_pyramid_axes_m": [
+        7.29,
+        101.853,
+        16.972
+      ],
+      "source": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=91",
+      "note": "Petrie §32, floor at reconstructed original outer casing plane."
+    },
+    "present_chevron_underside_reference": {
+      "enu_pyramid_axes_m": [
+        7.192,
+        91.186,
+        19.781
+      ],
+      "source": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav.pdf#page=3",
+      "crosscheck": "https://www.nature.com/articles/s41467-023-36351-0.pdf#page=4",
+      "note": "The surviving lower chevron datum above the actual Descending Corridor from the project's prior architectural survey. This is a different point than the reconstructed casing entrance."
+    },
+    "grand_gallery_lower_floor": {
+      "enu_pyramid_axes_m": [
+        7.2898,
+        41.32072,
+        21.65604
+      ],
+      "source": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=104",
+      "note": "Petrie, printed p. 65 and summary p. 95. 287 in east, 1626.8 in north, 852.6 in above pavement where the ascending-passage floor intersects the north end. The easting is an approximation to gallery axis there.",
+      "secondary_index": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=134"
+    },
+    "grand_gallery_upper_floor_at_south_door": {
+      "enu_pyramid_axes_m": [
+        7.22376,
+        -1.56718,
+        43.00728
+      ],
+      "source": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=114",
+      "note": "Petrie §§45-47: E 284.4 in by section axis, N −61.7 in at south wall, U 1693.2 in at the actual step surface at the east edge of the south doorway. Do not substitute 1689.0 in virtual sloping floor."
+    }
+  },
+  "windows": {
+    "source_v3": "https://github.com/phantomsc2/sar-tomography-reproduction/blob/98973a7f85d3937656f3e1a2ea2f0e4a671e6307/scripts/khufu_v3.py",
+    "source_v2": "https://github.com/phantomsc2/sar-tomography-reproduction/blob/98973a7f85d3937656f3e1a2ea2f0e4a671e6307/scripts/sweep_v2.py",
+    "readme": "https://github.com/phantomsc2/sar-tomography-reproduction/blob/98973a7f85d3937656f3e1a2ea2f0e4a671e6307/README.md",
+    "source_v3_sha256": "b5e20e1ff7c5b95ac1b5d6a40243076e7a6e734ceb920d0bcbdb4b1c46d2b2de",
+    "readme_sha256": "fc0f84888ed0217d0c2ee17408234f7a21ace953bd61f59e7954d4bcfd64773c",
+    "v3_target_lat_lon_deg": [
+      29.9792,
+      31.1342
+    ],
+    "v3_target_hae": "Each product's own scene centre HAE by default.",
+    "v3_size_px": 1200,
+    "v3_control_delta_cols": [
+      -6000,
+      -4000,
+      -2000,
+      2000,
+      4000,
+      6000
+    ],
+    "v3_guard_cols": 1024,
+    "v2_size_px": 800,
+    "v2_fixed_center_row_col": [
+      5251,
+      10136
+    ],
+    "march_author_rc": [
+      5776.419756,
+      12112.868431
+    ],
+    "notes": "Only March is reported by the pinned v3 source. Feb windows are independent counterfactuals. Bounds represent actual pixel support, from first pixel centre minus 0.5 to last pixel centre plus 0.5, not inclusive centre coordinates.",
+    "issue34": "https://github.com/kravtsovd/giza-radar-check/issues/34",
+    "issue34_reference_row_col_ss_m": [
+      0.2314488856463521,
+      0.2092313096458752
+    ],
+    "issue34_rule": "March 1200-pixel row and column lengths converted separately to image-plane metres and then to each product pixel spacing; round each dimension to the nearest even integer. Convert the March 2000-column control increment and 1024-column guard to metres and round each to the nearest integer per scene. Compute both SCP HAE and 75.74 m HAE centres at the author latitude and longitude.",
+    "source_v2_sha256": "a6c3a1ea0aac2dd07abfb5114b095187a762a4da4b4d514bd07ec27a249484e9"
+  },
+  "projection": {
+    "standard": "https://nsgreg.nga.mil/doc/view?i=5442",
+    "reference_code_read_not_executed": "https://github.com/ngageoint/sarpy/blob/master/sarpy/geometry/point_projection.py",
+    "method": "SICD 1.2.1 PFA, TimeCOAPoly constant on these three scenes. Equate exact ECF range and range-rate to their PFA expressions at COA. Invert the resulting 2x2 system directly for row/col metres, then divide by Grid SS and add SCPPixel minus FirstRow/Col. Single range-equivalent plan displacement is an inverse projection to the pavement plane, not an orbit or interferometric estimate.",
+    "geometry_model": "Intersect projected convex facets with the pixel rectangle. Physical facet fraction uses the local affine approximation on each face, checked against exact PFA mid-edge points. Projected shape union and facet area sum answer different questions in layover. These are geometrical locations, without any assumption about radar reflectivity.",
+    "registration_window": "Geometry alone. Native coverage is measured before the published factor-two averaging and Hann taper. The optional point Hann weights are evaluated in the reduced array and do not estimate an actual feature signal or motion contribution.",
+    "area_definition": "Projected silhouette is convex projected envelope with range and Doppler layover, in the scene image plane. Physical modeled face fractions use a piecewise-linear near-affine projection calibrated by actual PFA projections at vertices; the largest measured midpoint discrepancy is reported. Four planar slopes represent the casing envelope for areas. The summit is a separate polygon. Step surfaces and height departures are not resolved."
+  },
+  "scene_transport": {
+    "s3_prefix": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/sar-data/tasks/ad%20hoc/Pyramids%20of%20Giza/",
+    "method": "Request Range: bytes=-196608, require HTTP 206, save only final <SICD ...></SICD> XML. SHA-256 is for XML, ETag is multipart transport identity of original NITF, not full SHA-256.",
+    "scenes": {
+      "2023-02-07": {
+        "task_id": "7e7cd796-3842-4923-8b48-4c0950ece945",
+        "name": "2023-02-07-07-58-27_UMBRA-05",
+        "stac": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-02/2023-02-07/949856bc-2b56-4b0e-9f63-c87ca8d5e0f0/949856bc-2b56-4b0e-9f63-c87ca8d5e0f0.json",
+        "nitf_size_bytes": 242922921,
+        "nitf_etag": "bdcbbab971c16206afe68f9ae3f38904-15",
+        "xml_sha256": "a6c1bae8e2a7bd059e8de05631c233b16dbad8e0dbd59be78db9350deb2acca6",
+        "local_size_and_xml_match_public": true
+      },
+      "2023-02-08": {
+        "task_id": "44da7805-2129-4105-add8-2403bf671f40",
+        "name": "2023-02-08-07-54-55_UMBRA-04",
+        "stac": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-02/2023-02-08/157096f7-fa91-47ea-bf99-af86b869b909/157096f7-fa91-47ea-bf99-af86b869b909.json",
+        "nitf_size_bytes": 252646181,
+        "nitf_etag": "2b521add27f881169ec7b1b0f6d3a554-16",
+        "xml_sha256": "6cc3ea01fb66e39620ecf08ff9e16e6cb854f45ab5b4ad29e3131a2762ab438b",
+        "local_size_and_xml_match_public": true
+      },
+      "2023-03-08": {
+        "task_id": "5aa49658-ecf9-4504-afee-281f43fb076e",
+        "name": "2023-03-08-07-57-53_UMBRA-04",
+        "stac": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-03/2023-03-08/c3ee4fb8-700d-4f16-b629-3e0ae307f3c1/c3ee4fb8-700d-4f16-b629-3e0ae307f3c1.json",
+        "nitf_size_bytes": 1703201865,
+        "nitf_etag": "a3c06593d9262423b2661af662f18bec-102",
+        "xml_sha256": "3bdfa8fd4f54fbf71b2d0d06a0849915275d58de959db418b1aeaf80310f2cf9",
+        "local_size_and_xml_match_public": true
+      }
+    },
+    "local_receipt": "For each named input, its full byte size and SHA-256 of the XML extracted from its final 65,000 bytes matched the public object. The gigabyte-scale raster was not read or hashed."
+  },
+  "grand_gallery_envelope": {
+    "east_half_width_m": 1.15,
+    "vertical_clearance_m": 8.9,
+    "sources": [
+      "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=110",
+      "https://www.touregypt.net/petrie/c21.htm"
+    ],
+    "notes": "Conservative rectangular prism around the measured endpoints. Full width of about 2.1 m and height about 8.75 m, with extra room for floor and ceiling differences. It bounds the corbelled void rather than reconstructing the cross section."
+  },
+  "reproduction": {
+    "command": "python3 footprint.py > results.json",
+    "requirements": "Python 3. Supply the three named SICD XML files alongside inputs.json or allow the script to fetch the last 196608 bytes from each public file. No external packages, raster samples or other code execution.",
+    "xml_files": [
+      "2023-02-07.xml",
+      "2023-02-08.xml",
+      "2023-03-08.xml"
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "plan": "https://github.com/kravtsovd/giza-radar-check/issues/37#issuecomment-7698749106",
+  "joint_sha256": "ca2511da5a485d9e2c2be1152862ceb41822ec6b395e7abd64535ef7a32cd17e",
+  "check": "Different slab and angular integration, constrained least squares with a linear program for the dual bound, a global price for the layer constraint, monotone secant supports. Original spatial and angular grid. No inference beyond this finite model.",
+  "intervals": 256,
+  "scores": {
+    "casing_base": {
+      "0.15/any": {
+        "binary_delta": 86.68611528169151,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.15,
+        "max_correction": 0.056456696787836366,
+        "dual_gap": 3.942438377180224e-05,
+        "components": [
+          2800
+        ],
+        "dual_residual_difference": 3.4781274889838713e-07,
+        "dual_size": 2974.5049460959885,
+        "actual_extra": 46589.96021852456,
+        "initial_dual_size": 2974.5049461959993,
+        "cell_bound": 1360.091325192295,
+        "second_lower": 68.94496205530208,
+        "first_lower": 76.42643533236583
+      },
+      "0.05/any": {
+        "binary_delta": 2197.376281990597,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.04999999999999999,
+        "max_correction": 0.0032200955499637404,
+        "dual_gap": 1.000444171950221e-11,
+        "components": [
+          2798,
+          1,
+          1
+        ],
+        "dual_residual_difference": 9.75544685185855e-08,
+        "dual_size": 20605.35014393252,
+        "actual_extra": 41932.21987332425,
+        "initial_dual_size": 20605.35014403269,
+        "cell_bound": 7140.736231472102,
+        "second_lower": 2127.377707445363,
+        "first_lower": 2161.1842323646897
+      },
+      "0.1/any": {
+        "binary_delta": 721.7350045388973,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.1,
+        "max_correction": 0.03588280643283717,
+        "dual_gap": 2.1517446612051572e-05,
+        "components": [
+          2800
+        ],
+        "dual_residual_difference": 8.381015186272451e-07,
+        "dual_size": 10032.248476666025,
+        "actual_extra": 44762.964932580595,
+        "initial_dual_size": 10032.248476765946,
+        "cell_bound": 3895.1445241727133,
+        "second_lower": 681.55562136242,
+        "first_lower": 700.5857309850617
+      },
+      "0.2/any": {
+        "binary_delta": -27.265826272211825,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.2,
+        "max_correction": 0.057545572199831,
+        "dual_gap": 3.335370831791806e-05,
+        "components": [
+          2799,
+          1
+        ],
+        "dual_residual_difference": 3.552668923330662e-08,
+        "dual_size": 380.5368220996528,
+        "actual_extra": 48273.16923957921,
+        "initial_dual_size": 380.53682219941436,
+        "cell_bound": 339.7371049949029,
+        "second_lower": -38.0084150117753,
+        "first_lower": -34.90152869330916
+      },
+      "None/any": {
+        "binary_delta": -44.301910061268075,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.24989991244922538,
+        "max_correction": 0.055981861997938115,
+        "dual_gap": 4.597211500367848e-12,
+        "components": [
+          2800
+        ],
+        "dual_residual_difference": 1.3992056144740292e-13,
+        "dual_size": 6.761614469426248e-13,
+        "actual_extra": 49383.52322843268,
+        "initial_dual_size": 0.0,
+        "cell_bound": 139.93895939050702,
+        "second_lower": -54.81562711935226,
+        "first_lower": -52.17475873306802
+      },
+      "None/equal": {
+        "binary_delta": -0.12428767526864704,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.26495744933255094,
+        "max_correction": 0.0634832581738685,
+        "dual_gap": 3.5456082514429e-12,
+        "components": [
+          2800
+        ],
+        "dual_residual_difference": 1.5507832453926517e-13,
+        "dual_size": 1.5907903245263144e-12,
+        "actual_extra": 54804.03976420102,
+        "initial_dual_size": 0.0,
+        "cell_bound": 253.6374110793309,
+        "second_lower": -11.590977931029329,
+        "first_lower": -8.213987494097523
+      },
+      "None/floor": {
+        "binary_delta": 39.5081004074176,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.23661437604372865,
+        "max_correction": 0.06382676561613482,
+        "dual_gap": 3.907985046680551e-14,
+        "components": [
+          700,
+          655,
+          528,
+          409,
+          346,
+          103,
+          25,
+          18,
+          8,
+          7,
+          1
+        ],
+        "dual_residual_difference": 1.5574671462384892e-13,
+        "dual_size": 1.7611119345164452e-12,
+        "actual_extra": 53005.05881864104,
+        "initial_dual_size": 0.0,
+        "cell_bound": 297.0613299489148,
+        "second_lower": 13.940009466166828,
+        "first_lower": 18.00018274101558
+      }
+    },
+    "lower_mouth_tip": {
+      "0.15/any": {
+        "binary_delta": 350.93192972978864,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.15,
+        "max_correction": 0.03200917214167456,
+        "dual_gap": 5.314859663485549e-12,
+        "components": [
+          2799,
+          1
+        ],
+        "dual_residual_difference": 8.807972406225918e-14,
+        "dual_size": 600.9552293070528,
+        "actual_extra": 11989.313315886575,
+        "initial_dual_size": 600.9552294070213,
+        "cell_bound": 959.2172443709921,
+        "second_lower": 340.49346216528954,
+        "first_lower": 345.3478218595801
+      },
+      "0.05/any": {
+        "binary_delta": 715.076047035154,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.049999999999999975,
+        "max_correction": 0.030213047973903943,
+        "dual_gap": 1.4616051089433313e-06,
+        "components": [
+          2800
+        ],
+        "dual_residual_difference": 9.588843131791816e-07,
+        "dual_size": 3532.54314187801,
+        "actual_extra": 11833.513174387695,
+        "initial_dual_size": 3532.5431419779975,
+        "cell_bound": 2020.9121847898375,
+        "second_lower": 695.2707531786616,
+        "first_lower": 704.9798391500344
+      },
+      "0.1/any": {
+        "binary_delta": 469.34353882107314,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.1,
+        "max_correction": 0.029705279696761393,
+        "dual_gap": 1.5063505998114124e-11,
+        "components": [
+          2800
+        ],
+        "dual_residual_difference": 8.524767536752411e-14,
+        "dual_size": 1787.298868207054,
+        "actual_extra": 11858.827063127272,
+        "initial_dual_size": 1787.2988683069818,
+        "cell_bound": 1450.812873613413,
+        "second_lower": 454.7462124743396,
+        "first_lower": 461.83413144567146
+      },
+      "0.2/any": {
+        "binary_delta": 334.5096684920478,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.17737030053192435,
+        "max_correction": 0.03394849889459912,
+        "dual_gap": 3.212015253284881e-12,
+        "components": [
+          2799,
+          1
+        ],
+        "dual_residual_difference": 7.065784487842756e-14,
+        "dual_size": 8.952311228738421e-12,
+        "actual_extra": 12191.837487255165,
+        "initial_dual_size": 1.0000853412454863e-07,
+        "cell_bound": 709.3307654650786,
+        "second_lower": 326.05160271297257,
+        "first_lower": 329.8124977267662
+      },
+      "None/any": {
+        "binary_delta": 334.5096684920478,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.17737030053192435,
+        "max_correction": 0.03394849889459912,
+        "dual_gap": -3.517186542012496e-13,
+        "components": [
+          2799,
+          1
+        ],
+        "dual_residual_difference": 6.907902938707574e-14,
+        "dual_size": 1.3259869941943686e-12,
+        "actual_extra": 12191.837487255165,
+        "initial_dual_size": 0.0,
+        "cell_bound": 709.3302274055872,
+        "second_lower": 326.051554750155,
+        "first_lower": 329.81242272031807
+      },
+      "None/equal": {
+        "binary_delta": 399.57474834591403,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.1956649704049806,
+        "max_correction": 0.03780770701246386,
+        "dual_gap": -8.029132914089132e-13,
+        "components": [
+          2800
+        ],
+        "dual_residual_difference": 7.692033399782189e-14,
+        "dual_size": 3.488884232569013e-12,
+        "actual_extra": 13398.75709782489,
+        "initial_dual_size": 0.0,
+        "cell_bound": 870.0037088020931,
+        "second_lower": 389.89537820511043,
+        "first_lower": 394.1143964760996
+      },
+      "None/floor": {
+        "binary_delta": 445.5778243172772,
+        "baseline": 489.7595300742371,
+        "min_correction": -0.19851940173508542,
+        "max_correction": 0.03908586813999647,
+        "dual_gap": -9.130474154517287e-13,
+        "components": [
+          700,
+          633,
+          554,
+          466,
+          445,
+          1,
+          1
+        ],
+        "dual_residual_difference": 8.242953895199171e-14,
+        "dual_size": 2.155661549381649e-12,
+        "actual_extra": 13613.164676495246,
+        "initial_dual_size": 0.0,
+        "cell_bound": 947.2113452991862,
+        "second_lower": 434.809667460584,
+        "first_lower": 439.4131931850518
+      }
+    }
+  }
+}

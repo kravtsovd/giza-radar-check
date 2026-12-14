@@ -1,0 +1,2703 @@
+{
+ "checked_utc": "2026-12-14",
+ "scope": "Search for a new, independent moving target in openly readable complex airborne or satellite SAR. Only catalogue objects, publications, headers, XML and the in situ buoy time series were inspected. No radar samples were processed.",
+ "result": "No new controlled single-tone scene was verified. Three Capella spotlight images coincide with directional buoy displacement records. The best option is a measured, quasi-periodic 18.31 s surface-motion control in September 2023. The presence of a detectable buoy echo in the image is untested.",
+ "umbra": {
+  "paper": {
+   "doi": "https://doi.org/10.1109/ACCESS.2026.3652346",
+   "url": "https://strathprints.strath.ac.uk/95237/7/Vattulainen-etal-IEEE-Access-2026-Assessment-of-spaceborne-SAR-micro-motion-measurement.pdf#page=10",
+   "sha256": "f664ee0900ece2dace5d29329507463ce9c01e64b9a7976640d467a945fd3c77",
+   "locator": "PDF pages 8-10, Figs. 7-8 and Tables 1-2. Plotted ground velocities in Figs. 9, 14 and 15.",
+   "inspected": "The two tables were read from the original typeset PDF. The sites are Glasgow Green and Villa Gherta, Trento. Both site boxes were checked on each date."
+  },
+  "target_tests": [
+   {
+    "test": 1,
+    "start_utc": "2023-11-18T20:46:27Z",
+    "platform": "Umbra-05",
+    "dwell_s": 6.04,
+    "command_hz": 1,
+    "radial_peak_mm": 13.96,
+    "peak_radial_velocity_mm_s": 95.52,
+    "figure": 9,
+    "static_items": 24,
+    "dynamic_items": 42,
+    "closest_same_platform_name_utc": "2023-11-18T18:00:54Z"
+   },
+   {
+    "test": 6,
+    "start_utc": "2025-01-30T10:46:27Z",
+    "platform": "Umbra-09",
+    "dwell_s": 14.7,
+    "command_hz": 1,
+    "am_frequency_hz": 0.2,
+    "radial_peak_mm": 0.43,
+    "peak_radial_velocity_mm_s": 3.13,
+    "figure": 14,
+    "static_items": 8,
+    "dynamic_items": 20,
+    "closest_same_platform_name_utc": "2025-01-30T17:12:18Z"
+   },
+   {
+    "test": 7,
+    "start_utc": "2025-01-31T10:46:52Z",
+    "platform": "Umbra-09",
+    "dwell_s": 14.79,
+    "command_hz": 1,
+    "am_frequency_hz": 0.2,
+    "radial_peak_mm": 0.19,
+    "peak_radial_velocity_mm_s": 1.42,
+    "figure": 15,
+    "static_items": 4,
+    "dynamic_items": 13,
+    "closest_same_platform_name_utc": null
+   }
+  ],
+  "registry": "https://registry.opendata.aws/umbra-open-data/",
+  "root": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&delimiter=%2F",
+  "bucket_observation": "Open-data, sar-data and stac were the three substantive top-level prefixes. sar-data split into task-data and tasks. The root also lists a slash prefix and web assets. The four enumerated data branches below cover 104317 keys, including all product types and previews stored there.",
+  "key_count": 104317,
+  "xml_download_bytes_full_listing": 41842727,
+  "method": "Parse all object key strings with YYYY-MM-DD-hh-mm-ss_UMBRA-NN, preserve old and new timestamp conventions, inspect same-day platform and starting minute, and check raw names containing the date outside that pattern. No such unmatched date key occurred in the three imagery branches. Static STAC uses UUID paths. The keys digest hashes each decoded UTF-8 object key followed by a newline in listing order. A directory key may appear as an object. Counts across branches overlap.",
+  "s3": {
+   "open-data/": {
+    "first_page": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&prefix=open-data%2F&max-keys=1000",
+    "pagination": "start-after equal to the preceding final Key",
+    "pages": 1,
+    "complete": true,
+    "keys": 537,
+    "keys_with_scene_id": 536,
+    "unique_scene_ids": 134,
+    "file_extension_counts": {
+     "nitf": 268,
+     "json": 134,
+     "tif": 134
+    },
+    "same_day_scenes": {
+     "2023-11-18": [],
+     "2025-01-30": [],
+     "2025-01-31": []
+    },
+    "bytes_list_xml": 222142,
+    "keys_sha256_utf8_lf": "57316309bba651c65165dcb5846dbf104160da950487eb9f021f81cfe7dc9691"
+   },
+   "sar-data/task-data/": {
+    "first_page": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&prefix=sar-data%2Ftask-data%2F&max-keys=1000",
+    "pagination": "start-after equal to the preceding final Key",
+    "pages": 56,
+    "complete": true,
+    "keys": 55197,
+    "keys_with_scene_id": 55196,
+    "unique_scene_ids": 9835,
+    "file_extension_counts": {
+     "nitf": 19655,
+     "tif": 16293,
+     "json": 9835,
+     "cphd": 9413
+    },
+    "same_day_scenes": {
+     "2023-11-18": [
+      "2023-11-18-00-41-00_UMBRA-04",
+      "2023-11-18-03-19-53_UMBRA-05",
+      "2023-11-18-03-20-26_UMBRA-05",
+      "2023-11-18-04-52-08_UMBRA-05",
+      "2023-11-18-07-45-45_UMBRA-04",
+      "2023-11-18-12-28-20_UMBRA-05",
+      "2023-11-18-14-08-04_UMBRA-04",
+      "2023-11-18-14-55-46_UMBRA-04",
+      "2023-11-18-14-58-49_UMBRA-05",
+      "2023-11-18-15-00-16_UMBRA-05",
+      "2023-11-18-15-29-26_UMBRA-04",
+      "2023-11-18-16-23-55_UMBRA-05",
+      "2023-11-18-16-27-34_UMBRA-05",
+      "2023-11-18-17-01-41_UMBRA-04",
+      "2023-11-18-17-02-05_UMBRA-04",
+      "2023-11-18-17-04-52_UMBRA-04",
+      "2023-11-18-19-36-44_UMBRA-04",
+      "2023-11-18-23-43-16_UMBRA-04"
+     ],
+     "2025-01-30": [
+      "2025-01-30-01-35-49_UMBRA-08",
+      "2025-01-30-02-43-34_UMBRA-08",
+      "2025-01-30-03-13-50_UMBRA-08",
+      "2025-01-30-03-56-11_UMBRA-09",
+      "2025-01-30-08-49-50_UMBRA-05",
+      "2025-01-30-15-04-15_UMBRA-08",
+      "2025-01-30-15-37-44_UMBRA-07",
+      "2025-01-30-17-06-33_UMBRA-10",
+      "2025-01-30-19-28-35_UMBRA-05",
+      "2025-01-30-21-29-05_UMBRA-08",
+      "2025-01-30-21-29-29_UMBRA-08",
+      "2025-01-30-21-40-48_UMBRA-08"
+     ],
+     "2025-01-31": [
+      "2025-01-31-02-17-11_UMBRA-08",
+      "2025-01-31-03-54-46_UMBRA-08",
+      "2025-01-31-03-55-10_UMBRA-08",
+      "2025-01-31-05-31-06_UMBRA-08",
+      "2025-01-31-07-03-44_UMBRA-05",
+      "2025-01-31-10-39-10_UMBRA-08",
+      "2025-01-31-14-10-48_UMBRA-08",
+      "2025-01-31-14-41-03_UMBRA-08",
+      "2025-01-31-15-34-15_UMBRA-08"
+     ]
+    },
+    "bytes_list_xml": 23400580,
+    "keys_sha256_utf8_lf": "4c19beacbf6b977c1cb9a75dc9c1dede5c71d9dfc3a26f56fb30c57036c0de45"
+   },
+   "sar-data/tasks/": {
+    "first_page": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&prefix=sar-data%2Ftasks%2F&max-keys=1000",
+    "pagination": "start-after equal to the preceding final Key",
+    "pages": 41,
+    "complete": true,
+    "keys": 40186,
+    "keys_with_scene_id": 39433,
+    "unique_scene_ids": 8040,
+    "file_extension_counts": {
+     "nitf": 16993,
+     "tif": 9876,
+     "json": 8386,
+     "cphd": 4154,
+     "none": 733,
+     "gif": 24,
+     "txt": 11
+    },
+    "same_day_scenes": {
+     "2023-11-18": [
+      "2023-11-18-00-40-57_UMBRA-04",
+      "2023-11-18-02-57-59_UMBRA-04",
+      "2023-11-18-03-15-48_UMBRA-05",
+      "2023-11-18-03-19-51_UMBRA-05",
+      "2023-11-18-03-20-25_UMBRA-05",
+      "2023-11-18-04-52-06_UMBRA-05",
+      "2023-11-18-07-45-42_UMBRA-04",
+      "2023-11-18-12-28-18_UMBRA-05",
+      "2023-11-18-12-36-49_UMBRA-05",
+      "2023-11-18-14-07-59_UMBRA-04",
+      "2023-11-18-14-55-43_UMBRA-04",
+      "2023-11-18-14-58-47_UMBRA-05",
+      "2023-11-18-15-00-15_UMBRA-05",
+      "2023-11-18-15-29-25_UMBRA-04",
+      "2023-11-18-16-23-54_UMBRA-05",
+      "2023-11-18-16-27-30_UMBRA-05",
+      "2023-11-18-17-01-39_UMBRA-04",
+      "2023-11-18-17-02-04_UMBRA-04",
+      "2023-11-18-17-02-30_UMBRA-04",
+      "2023-11-18-17-04-11_UMBRA-04",
+      "2023-11-18-17-04-51_UMBRA-04",
+      "2023-11-18-18-00-54_UMBRA-05",
+      "2023-11-18-19-36-41_UMBRA-04",
+      "2023-11-18-23-43-13_UMBRA-04"
+     ],
+     "2025-01-30": [
+      "2025-01-30-03-13-45_UMBRA-08",
+      "2025-01-30-15-37-37_UMBRA-07",
+      "2025-01-30-17-07-27_UMBRA-10",
+      "2025-01-30-17-12-18_UMBRA-09",
+      "2025-01-30-19-28-30_UMBRA-05",
+      "2025-01-30-20-00-00_UMBRA-08",
+      "2025-01-30-21-28-58_UMBRA-08",
+      "2025-01-30-21-29-23_UMBRA-08"
+     ],
+     "2025-01-31": [
+      "2025-01-31-05-31-00_UMBRA-08",
+      "2025-01-31-07-03-42_UMBRA-05",
+      "2025-01-31-14-10-46_UMBRA-08",
+      "2025-01-31-15-34-08_UMBRA-08"
+     ]
+    },
+    "bytes_list_xml": 15052512,
+    "keys_sha256_utf8_lf": "56128a614bf267ab098d4cb77efb64c1e61564325468df142b31f5e50d38d51a"
+   },
+   "stac/": {
+    "first_page": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&prefix=stac%2F&max-keys=1000",
+    "pagination": "start-after equal to the preceding final Key",
+    "pages": 9,
+    "complete": true,
+    "keys": 8397,
+    "keys_with_scene_id": 0,
+    "unique_scene_ids": 0,
+    "file_extension_counts": {
+     "json": 8397
+    },
+    "same_day_scenes": {
+     "2023-11-18": [],
+     "2025-01-30": [],
+     "2025-01-31": []
+    },
+    "bytes_list_xml": 3167493,
+    "keys_sha256_utf8_lf": "2a792db13f0b0d63b1de128e435d0903e7c65a111a41855731cf25f32c8580e8"
+   }
+  },
+  "stac_method": "Static STAC date folders were enumerated and every item on each day was read. Query the dynamic index globally on each date with a limit of 100. Every next-link check was negative. Intersect the two broad test boxes with item bounding boxes in both sources. There were zero hits for either site. The dynamic index can include multiple versions of one pass.",
+  "stac": {
+   "tests": {
+    "2023-11-18": {
+     "listing": {
+      "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&prefix=stac%2F2023%2F2023-11%2F2023-11-18%2F",
+      "http": 200,
+      "bytes": 9893,
+      "sha256": "d811f923d4a0eab0a277e92e99a9ce43551d8907d1029ad06909dbed9b6dc395",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "items": [
+      {
+       "utc": "2023-11-18T15:00:16Z",
+       "platform": "UMBRA_05",
+       "bbox": [-78.22785870833899,1.7540857538779595,-78.17710708832296,1.8051584507019462],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/06367e6c-c800-497b-bea8-13388dce4a5f/06367e6c-c800-497b-bea8-13388dce4a5f.json"
+      },
+      {
+       "utc": "2023-11-18T04:52:07Z",
+       "platform": "UMBRA_05",
+       "bbox": [-111.8520422413099,39.05502457859661,-111.78795365705291,39.10497584356107],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/160a5622-cb46-4181-a408-301ce0f8c209/160a5622-cb46-4181-a408-301ce0f8c209.json"
+      },
+      {
+       "utc": "2023-11-18T16:27:31Z",
+       "platform": "UMBRA_05",
+       "bbox": [-96.46084910508966,30.512354740641563,-96.40463399985187,30.561015649892624],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/1f6074e9-cd11-406a-bf1f-e35531f2df24/1f6074e9-cd11-406a-bf1f-e35531f2df24.json"
+      },
+      {
+       "utc": "2023-11-18T14:08:00Z",
+       "platform": "UMBRA_04",
+       "bbox": [-69.37406429824945,-12.480844932284924,-69.3271202426681,-12.43471465602334],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/473ef9fc-b69d-4f5e-8d6f-718a9bc0047c/473ef9fc-b69d-4f5e-8d6f-718a9bc0047c.json"
+      },
+      {
+       "utc": "2023-11-18T17:04:52Z",
+       "platform": "UMBRA_04",
+       "bbox": [-111.8435833817196,39.0616134142456,-111.79640554566429,39.09838741056963],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/4b4dc29d-b5e6-42cd-a0b6-aee035db42b0/4b4dc29d-b5e6-42cd-a0b6-aee035db42b0.json"
+      },
+      {
+       "utc": "2023-11-18T07:45:43Z",
+       "platform": "UMBRA_04",
+       "bbox": [29.335372783593265,-1.3669383396786434,29.385488085090817,-1.3165009503190732],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/5365e467-b4a7-43b0-b094-af075ea05829/5365e467-b4a7-43b0-b094-af075ea05829.json"
+      },
+      {
+       "utc": "2023-11-18T14:55:44Z",
+       "platform": "UMBRA_04",
+       "bbox": [100.72387945688574,13.665119807457655,100.77615620486783,13.71623921009621],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/6954232a-a1f5-4dec-b50c-e9c834168d9c/6954232a-a1f5-4dec-b50c-e9c834168d9c.json"
+      },
+      {
+       "utc": "2023-11-18T16:23:55Z",
+       "platform": "UMBRA_05",
+       "bbox": [-97.09611745389448,47.414106340569504,-97.02212534431123,47.464308107367685],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/69881d3e-0f0d-4603-a75c-d0889aa29c0e/69881d3e-0f0d-4603-a75c-d0889aa29c0e.json"
+      },
+      {
+       "utc": "2023-11-18T15:29:26Z",
+       "platform": "UMBRA_04",
+       "bbox": [-87.02784445070604,40.463321141420664,-86.96896006503535,40.508277946593005],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/713df2a5-5262-4961-b7d4-8092eb2a20c4/713df2a5-5262-4961-b7d4-8092eb2a20c4.json"
+      },
+      {
+       "utc": "2023-11-18T23:43:14Z",
+       "platform": "UMBRA_04",
+       "bbox": [144.88188233354845,-37.87067747732697,144.9441158450888,-37.82132501693077],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/83f1a203-2ad6-4659-9dfa-f07a9ec8fd90/83f1a203-2ad6-4659-9dfa-f07a9ec8fd90.json"
+      },
+      {
+       "utc": "2023-11-18T17:02:05Z",
+       "platform": "UMBRA_04",
+       "bbox": [-97.29912158831802,46.85152064182639,-97.22720653846334,46.900833650525186],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/85f6e52d-9189-4c5c-82eb-3e1dd66ff973/85f6e52d-9189-4c5c-82eb-3e1dd66ff973.json"
+      },
+      {
+       "utc": "2023-11-18T19:36:42Z",
+       "platform": "UMBRA_04",
+       "bbox": [29.337590952602792,-1.3647030866212373,29.38326700476737,-1.3187364713976364],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/88ebbaa9-a0e5-4966-b622-9c8bc0175790/88ebbaa9-a0e5-4966-b622-9c8bc0175790.json"
+      },
+      {
+       "utc": "2023-11-18T03:20:26Z",
+       "platform": "UMBRA_05",
+       "bbox": [-97.30427831273298,46.77554247849949,-97.23341725326146,46.82420009983561],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/8acfaff5-a221-4385-a68e-d70c31140fd6/8acfaff5-a221-4385-a68e-d70c31140fd6.json"
+      },
+      {
+       "utc": "2023-11-18T03:19:52Z",
+       "platform": "UMBRA_05",
+       "bbox": [-97.36122273663966,46.7983541029124,-97.2870881545884,46.84923876235743],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/8ddb273c-4842-4b4c-9370-d6ed1066f846/8ddb273c-4842-4b4c-9370-d6ed1066f846.json"
+      },
+      {
+       "utc": "2023-11-18T00:40:58Z",
+       "platform": "UMBRA_04",
+       "bbox": [-52.78798355007412,5.208919020470884,-52.74465241718309,5.252360954531853],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/95650cb1-7556-44b7-bf55-89d36af96e8b/95650cb1-7556-44b7-bf55-89d36af96e8b.json"
+      },
+      {
+       "utc": "2023-11-18T03:15:49Z",
+       "platform": "UMBRA_05",
+       "bbox": [-96.45520711377758,30.517233725320498,-96.41026593183842,30.556136787314273],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/a7b06446-9644-4164-aef3-9d6ec8cb0fc5/a7b06446-9644-4164-aef3-9d6ec8cb0fc5.json"
+      },
+      {
+       "utc": "2023-11-18T12:28:19Z",
+       "platform": "UMBRA_05",
+       "bbox": [144.88089430482117,-37.87145666255403,144.94509679999126,-37.82054699464387],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/a8d4feec-250c-47e4-ad1b-92e8730ed587/a8d4feec-250c-47e4-ad1b-92e8730ed587.json"
+      },
+      {
+       "utc": "2023-11-18T02:58:00Z",
+       "platform": "UMBRA_04",
+       "bbox": [100.72640195619206,13.667595576098519,100.77362531473115,13.713762547102508],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/ba4782e0-6291-49c9-9028-27ddff8c19af/ba4782e0-6291-49c9-9028-27ddff8c19af.json"
+      },
+      {
+       "utc": "2023-11-18T18:00:55Z",
+       "platform": "UMBRA_05",
+       "bbox": [-119.74997449972263,37.92411416373796,-119.69343913996536,37.96888367624587],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/c5107c8d-2c83-46de-9a57-afba19611f44/c5107c8d-2c83-46de-9a57-afba19611f44.json"
+      },
+      {
+       "utc": "2023-11-18T17:01:40Z",
+       "platform": "UMBRA_04",
+       "bbox": [-97.24592972285228,46.98413768230463,-97.17154533315322,47.03501571245464],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/dd9339ad-fb98-422b-a177-36827b8f2b2a/dd9339ad-fb98-422b-a177-36827b8f2b2a.json"
+      },
+      {
+       "utc": "2023-11-18T14:58:48Z",
+       "platform": "UMBRA_05",
+       "bbox": [-79.6068517115948,8.948345763347161,-79.55591156341706,8.998989723582085],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/ee42f0c9-8be3-4e2e-883b-f1f367af1a29/ee42f0c9-8be3-4e2e-883b-f1f367af1a29.json"
+      },
+      {
+       "utc": "2023-11-18T12:36:50Z",
+       "platform": "UMBRA_05",
+       "bbox": [137.08784447233154,-4.080916534903939,137.1382302048305,-4.030320139577455],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/f3b4d437-abe7-4860-8940-f7163aa4a16f/f3b4d437-abe7-4860-8940-f7163aa4a16f.json"
+      },
+      {
+       "utc": "2023-11-18T17:04:12Z",
+       "platform": "UMBRA_04",
+       "bbox": [-112.17477618916128,40.50049194076825,-112.11739959591044,40.54427616738183],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/f5cebba0-9b3c-4cba-a82a-03e98140596b/f5cebba0-9b3c-4cba-a82a-03e98140596b.json"
+      },
+      {
+       "utc": "2023-11-18T17:02:31Z",
+       "platform": "UMBRA_04",
+       "bbox": [-97.30026435106144,46.77828192888004,-97.23740931782415,46.82145684740647],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2023/2023-11/2023-11-18/fd83b091-9e1c-41f4-a2f6-9614705b62ff/fd83b091-9e1c-41f4-a2f6-9614705b62ff.json"
+      }
+     ],
+     "dynamic": {
+      "url": "https://api.umbra-py.space/search?collections=umbra-open-data&datetime=2023-11-18T00%3A00%3A00Z%2F2023-11-18T23%3A59%3A59Z&limit=100",
+      "http": 200,
+      "bytes": 228004,
+      "sha256": "771f09a5989b77f8df3630d513623cce8f9d8ae748915cc0bcbc966789f20847",
+      "last_modified": null,
+      "etag": null,
+      "content_length": "228004",
+      "content_range": null,
+      "count": 42,
+      "next": false,
+      "matches": [],
+      "ids": [
+       "fc8cdc4d-b484-4aac-a5c7-6fe375b0d14c",
+       "aad395c8-a97f-4712-b0de-34c09e327831",
+       "006123fa-899b-4b43-a1ae-fad1c096623f",
+       "b0c6388d-6a52-4183-aa3d-b5599e3851cf",
+       "f3170dbe-37eb-4ac7-80e2-f319b757b2d0",
+       "738b0e9a-701e-4c1a-8420-bff60ae1d84d",
+       "19881dcb-a0c9-47d2-8315-7eed1f021d31",
+       "38154cd5-caec-4065-a0fa-001c15cc9e3f",
+       "dcd7985e-442a-4023-b02a-407bd7f8a99f",
+       "5d3b2fa7-4794-5ff2-b233-dadc2c7c0c31",
+       "604c40a8-027b-59f6-a83c-bb2acb10debe",
+       "d1a7c6cf-fc50-5320-8f0a-5cd767ecbf29",
+       "23f32bfa-56f5-54e8-a3f7-3e923f92ccee",
+       "d9e055c3-329d-5d4b-969d-c03a730df64e",
+       "e689cd13-0107-546d-bc54-d523a9f2e70b",
+       "2b33e028-21de-569e-8580-b75ba2fcc043",
+       "66c0f0e9-d862-537d-8276-4846d8df06ea",
+       "944c2c1d-820c-585c-b88c-8b340a1b25cb",
+       "8616fa33-03a2-5646-bd3b-0eefc08f8673",
+       "67b2efd0-57ee-5c82-a9f1-6ffcdd378fac",
+       "4039566d-6352-5b1d-9334-1fe2d86ac5a3",
+       "11a69df2-927c-5ec5-9ff6-98623a000cb6",
+       "5e364513-b3c5-5ed0-9a48-52394930416a",
+       "f185e920-b476-5e8c-88cb-e442fc99b0ef",
+       "8916b150-261d-5d15-9030-e53f299099ba",
+       "d20ceee7-92b9-59bf-b42a-49aa9e74f783",
+       "b91a725f-bb6d-5162-9938-0c09aaaae39a",
+       "316ceebf-4431-54c3-a781-82b778d157f6",
+       "1c7053bc-b0c5-5840-b242-67e35cc930fa",
+       "492c1f50-c09d-50a0-9366-96caa1b129c1",
+       "3b91be70-26eb-5801-b93c-a61dcac9b551",
+       "0c016a7f-d2b3-540b-b702-9ad41f25fc0f",
+       "1fa80ae1-19bf-5218-baa1-e51a84dea466",
+       "c01e6cb9-465a-4e88-bf9c-27607512e9b1",
+       "b5a59d18-f328-46bc-8460-e00e49d6b5df",
+       "5e39ad73-55c2-488e-b6ec-26a42101a3c4",
+       "98a889e5-a07a-4f74-bc19-fea97caa421f",
+       "ff24b4c5-24bc-4aae-ba71-547d32703d71",
+       "9dad632e-6d04-411f-a7fc-1954e8e1c3b9",
+       "87a84920-d0e5-46a8-ae99-0b7cc53d6164",
+       "5f2b7229-6d82-4ed7-b057-e956be795972",
+       "64064882-14de-41b5-8b38-f603f122e195"
+      ]
+     }
+    },
+    "2025-01-30": {
+     "listing": {
+      "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&prefix=stac%2F2025%2F2025-01%2F2025-01-30%2F",
+      "http": 200,
+      "bytes": 3700,
+      "sha256": "d69cf2a53fd55088748858ab250517fe5722813a3e132ce4544f7d57ea077cc8",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "items": [
+      {
+       "utc": "2025-01-30T20:00:03.200000Z",
+       "platform": "Umbra-08",
+       "bbox": [36.92208426333516,25.47505076139924,36.987871843557016,25.53475321211808],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/11e2faae-2e1b-4316-ba10-a15bbde0a7d5/11e2faae-2e1b-4316-ba10-a15bbde0a7d5.json"
+      },
+      {
+       "utc": "2025-01-30T19:28:35.300001Z",
+       "platform": "Umbra-05",
+       "bbox": [9.898134902284053,53.4844455919924,9.979329442681035,53.5328471769148],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/8cc3d871-ee1e-4b10-acea-f7cb192fdf8a/8cc3d871-ee1e-4b10-acea-f7cb192fdf8a.json"
+      },
+      {
+       "utc": "2025-01-30T21:29:05.300000Z",
+       "platform": "Umbra-08",
+       "bbox": [9.915935062483241,2.5710328937640052,9.961473407745428,2.6168305335240967],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/98bf9168-3e5a-4508-9307-fd05379cb6d2/98bf9168-3e5a-4508-9307-fd05379cb6d2.json"
+      },
+      {
+       "utc": "2025-01-30T17:07:29.500000Z",
+       "platform": "Umbra-10",
+       "bbox": [-93.75147336596154,41.65640150658655,-93.67650805452668,41.712597389933705],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/b33ef44d-2f27-4e90-9c01-9c4ee7c14c52/b33ef44d-2f27-4e90-9c01-9c4ee7c14c52.json"
+      },
+      {
+       "utc": "2025-01-30T03:13:50Z",
+       "platform": "Umbra-08",
+       "bbox": [114.08876684264965,22.305957859626673,114.15373207061815,22.36639523277083],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/c020bcf4-d040-4cc1-b48f-bc6fefd6a74f/c020bcf4-d040-4cc1-b48f-bc6fefd6a74f.json"
+      },
+      {
+       "utc": "2025-01-30T15:37:44.700000Z",
+       "platform": "Umbra-07",
+       "bbox": [100.72523566087668,13.666451065753199,100.77479330576138,13.714906984605165],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/da8f7829-4e63-4cb5-9ea8-e31d3fd972e7/da8f7829-4e63-4cb5-9ea8-e31d3fd972e7.json"
+      },
+      {
+       "utc": "2025-01-30T17:12:31.500000Z",
+       "platform": "Umbra-09",
+       "bbox": [-87.03326715362641,40.45916932074044,-86.9635081233628,40.51243255920433],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/de645122-8ea8-45b9-9a8d-64797c6576d8/de645122-8ea8-45b9-9a8d-64797c6576d8.json"
+      },
+      {
+       "utc": "2025-01-30T21:29:29.800000Z",
+       "platform": "Umbra-08",
+       "bbox": [9.9400023067809,2.597522938127526,9.998710909541295,2.6565642545828454],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-30/f35f5b70-06ee-4d51-9642-8be3e521fe36/f35f5b70-06ee-4d51-9642-8be3e521fe36.json"
+      }
+     ],
+     "dynamic": {
+      "url": "https://api.umbra-py.space/search?collections=umbra-open-data&datetime=2025-01-30T00%3A00%3A00Z%2F2025-01-30T23%3A59%3A59Z&limit=100",
+      "http": 200,
+      "bytes": 106296,
+      "sha256": "749703061c3fd2938d02612aa22430736f83b0f36abc506483dd850310021428",
+      "last_modified": null,
+      "etag": null,
+      "content_length": "106296",
+      "content_range": null,
+      "count": 20,
+      "next": false,
+      "matches": [],
+      "ids": [
+       "f466705a-d1a0-4f76-9900-c2dceb290539",
+       "1ec48e4c-8fa8-430a-9740-35da3535f4f3",
+       "daeef22e-5b1b-4ec4-ba55-b5b0cf6b9553",
+       "010a453f-042d-4742-9cf0-4b0bc88cb73a",
+       "98bf9168-3e5a-4508-9307-fd05379cb6d2",
+       "f35f5b70-06ee-4d51-9642-8be3e521fe36",
+       "b33ef44d-2f27-4e90-9c01-9c4ee7c14c52",
+       "8cc3d871-ee1e-4b10-acea-f7cb192fdf8a",
+       "c020bcf4-d040-4cc1-b48f-bc6fefd6a74f",
+       "de645122-8ea8-45b9-9a8d-64797c6576d8",
+       "da8f7829-4e63-4cb5-9ea8-e31d3fd972e7",
+       "11e2faae-2e1b-4316-ba10-a15bbde0a7d5",
+       "bf5de45e-8371-4906-babb-d25c760515af",
+       "54b6505b-2111-4c90-b8c1-7bdc24b4add4",
+       "3b235a85-bddc-4ae4-9b02-dd9d9965bfd0",
+       "c5255b65-31af-46c7-b850-66bd2998ba22",
+       "e3cec598-eae0-4065-a0d9-519955b0765d",
+       "d92f403a-9d5b-492c-b108-41dc727d43f3",
+       "3e124a22-8a51-40ea-a69e-cba8b8a9328b",
+       "fc1edf43-20f8-409c-9601-0c2161437261"
+      ]
+     }
+    },
+    "2025-01-31": {
+     "listing": {
+      "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/?list-type=2&prefix=stac%2F2025%2F2025-01%2F2025-01-31%2F",
+      "http": 200,
+      "bytes": 2152,
+      "sha256": "2d2c554e557fd587dcc61d31366ec6a6da8a270b3866778cffcc384590243517",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "items": [
+      {
+       "utc": "2025-01-31T15:34:15Z",
+       "platform": "Umbra-08",
+       "bbox": [-79.6043931814738,8.950790411670136,-79.5583766270706,8.996542604662285],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-31/16e60011-11ff-4478-b068-0b43a676aece/16e60011-11ff-4478-b068-0b43a676aece.json"
+      },
+      {
+       "utc": "2025-01-31T07:03:44.300001Z",
+       "platform": "Umbra-05",
+       "bbox": [29.331287780080334,-1.3710493649209479,29.38956865957745,-1.3123921021363063],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-31/52e3485f-5182-4509-9c31-d618f8510f80/52e3485f-5182-4509-9c31-d618f8510f80.json"
+      },
+      {
+       "utc": "2025-01-31T14:10:48.900000Z",
+       "platform": "Umbra-08",
+       "bbox": [-58.418904350848145,-34.633920510361826,-58.345718754587196,-34.57340639432],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-31/d3c5e189-180a-466d-bb91-1bd7b28318db/d3c5e189-180a-466d-bb91-1bd7b28318db.json"
+      },
+      {
+       "utc": "2025-01-31T05:31:06.700000Z",
+       "platform": "Umbra-08",
+       "bbox": [-115.19987888003578,36.07540158725509,-115.14167683771075,36.12263572562452],
+       "match": [],
+       "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/stac/2025/2025-01/2025-01-31/dbda5934-96a5-49cf-bdae-0f4933517509/dbda5934-96a5-49cf-bdae-0f4933517509.json"
+      }
+     ],
+     "dynamic": {
+      "url": "https://api.umbra-py.space/search?collections=umbra-open-data&datetime=2025-01-31T00%3A00%3A00Z%2F2025-01-31T23%3A59%3A59Z&limit=100",
+      "http": 200,
+      "bytes": 65528,
+      "sha256": "ed44a4557ba77cc8c458e33db036aa37f25446d942ffd1a054d4334696e9597c",
+      "last_modified": null,
+      "etag": null,
+      "content_length": "65528",
+      "content_range": null,
+      "count": 13,
+      "next": false,
+      "matches": [],
+      "ids": [
+       "aa0e01ff-fc18-4ce8-bea0-da7438274a68",
+       "f9c20bee-babc-4a7a-bd07-975391f48b6c",
+       "2171a6a5-9dfc-4e56-a858-214cefb42854",
+       "d3c5e189-180a-466d-bb91-1bd7b28318db",
+       "dbda5934-96a5-49cf-bdae-0f4933517509",
+       "16e60011-11ff-4478-b068-0b43a676aece",
+       "52e3485f-5182-4509-9c31-d618f8510f80",
+       "0de7bf00-c3e9-48e0-941a-41248049b4f3",
+       "700c304b-ecaa-4a80-a43e-6dfd221adf3f",
+       "39d4974d-2306-427e-bb0a-cd0afaa39696",
+       "25a51f79-f748-491c-a6a4-bc8b845f129f",
+       "e19d2332-16f8-4f95-8671-397db816773d",
+       "bb305565-fc19-44ef-9516-6e6baf61acb2"
+      ]
+     }
+    }
+   },
+   "boxes": {
+    "Glasgow": [-4.32,55.78,-4.15,55.93],
+    "Trento": [11.03,46,11.22,46.12]
+   },
+   "bytes": 662356
+  },
+  "conclusion": "No candidate file for a target test was exposed by these public checks. Unknown filenames, later releases and non-public catalogues are outside this statement. No fabricated object URL was probed."
+ },
+ "publications": {
+  "other_records": [
+   {
+    "url": "https://iris.unitn.it/handle/11572/488451",
+    "http": 200,
+    "bytes": 63699,
+    "sha256": "f03f0fb1eeccf2b3bb61e78c31e33750ccaa914536cba124fea15c7e77700909",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "files": [
+     "https://iris.unitn.it/retrieve/ee40a8a4-aa1b-4db1-8c0a-aff63d6b0c30/Assessment_of_Spaceborne_SAR_Micro-Motion_Measurement_for_Vibration-Based_SHM.pdf"
+    ]
+   },
+   {
+    "url": "https://strathprints.strath.ac.uk/95237/",
+    "http": 200,
+    "bytes": 47291,
+    "sha256": "01834de34efce9f6188e5d19ec645cad076e1fbde12d3d63cd4f9df99561a789",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "files": [
+     "https://strathprints.strath.ac.uk/95237/7.haspreviewThumbnailVersion/Vattulainen-etal-IEEE-Access-2026-Assessment-of-spaceborne-SAR-micro-motion-measurement.pdf",
+     "https://strathprints.strath.ac.uk/95237/7/Vattulainen-etal-IEEE-Access-2026-Assessment-of-spaceborne-SAR-micro-motion-measurement.pdf"
+    ]
+   },
+   {
+    "url": "https://api.crossref.org/works/10.1109/ACCESS.2026.3652346",
+    "http": 200,
+    "bytes": 9696,
+    "sha256": "3aef6aa08d0ff980fdcd28da64fb34e4d9e6fc90719063df6c521a8034f646d5",
+    "last_modified": null,
+    "etag": null,
+    "content_length": "2565",
+    "content_range": null,
+    "relations": {}
+   },
+   {
+    "url": "https://api.datacite.org/dois?query=%2210.1109%2FACCESS.2026.3652346%22",
+    "http": 200,
+    "bytes": 145,
+    "sha256": "91534347de34764be4bde68cbc23112106633e0290b589d9609e83029286d99f",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "count": 0,
+    "results": []
+   },
+   {
+    "url": "https://api.datacite.org/dois?query=creators.name:%22Vattulainen%22%20AND%20titles.title:%22SAR%22",
+    "http": 200,
+    "bytes": 3780,
+    "sha256": "1d940f1edacfa80f400ddeb354f367ffad1155891108ad43733ff36a2deb72c9",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "count": 1,
+    "results": [
+     "Feasibility of micro-motion from SAR imagery for vibration-based SHM"
+    ]
+   },
+   {
+    "url": "https://zenodo.org/api/records?q=%22Vattulainen%22%20AND%20%22SAR%22&size=8",
+    "http": 200,
+    "bytes": 456,
+    "sha256": "9db7f58ac411d9e2276430088475f53d759e032949537c3e748fff460e430ff6",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "count": 0,
+    "results": []
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=Vattulainen+SAR",
+    "http": 200,
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "last_modified": null,
+    "etag": null,
+    "content_length": "72",
+    "content_range": null,
+    "count": 0,
+    "results": []
+   },
+   {
+    "url": "https://api.datacite.org/dois?query=%22SAR%20vibrometry%22",
+    "http": 200,
+    "bytes": 132,
+    "sha256": "7fcd347b956edf70d150de86a64727b1dc2f2daecbcf24f999009a4b684bb84d",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "count": 0,
+    "results": []
+   },
+   {
+    "url": "https://api.datacite.org/dois?query=%22vibrating%20corner%20reflector%22",
+    "http": 200,
+    "bytes": 3754,
+    "sha256": "441563d839c7ee514f902d628eafc33d6eefd47477ffc964322d409f590e1135",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "count": 1,
+    "results": [
+     "Feasibility of micro-motion from SAR imagery for vibration-based SHM"
+    ]
+   },
+   {
+    "url": "https://api.datacite.org/dois?query=%22Julian%22%20AND%20%22Lynx%22%20AND%20%22vibrating%22",
+    "http": 200,
+    "bytes": 165,
+    "sha256": "66eea582f76df62b7443b310d0611bfa248a6dea15e2e03683b18409f6e8f778",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null,
+    "count": 0,
+    "results": []
+   },
+   {
+    "url": "https://api.github.com/search/repositories?q=%22SAR+vibrometry%22",
+    "http": 200,
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "last_modified": null,
+    "etag": null,
+    "content_length": "72",
+    "content_range": null,
+    "count": 0,
+    "results": []
+   }
+  ],
+  "datacite_single_record": {
+   "url": "https://repository.tugraz.at/catalogue/x90s4-dk850",
+   "doi": "https://doi.org/10.3217/978-3-99161-057-1-142",
+   "type": "Text",
+   "finding": "The two nonzero DataCite queries refer to this same conference paper. Metadata only lists an ISBN relation and no content URL. The landing page did not expose a matching experimental archive link in its anchors."
+  },
+  "additional_paper_heads": [
+   {
+    "url": "https://bsanthan.unm.edu/PUB/Wang-SAR-2012.pdf",
+    "http": 200,
+    "bytes": 0,
+    "sha256": null,
+    "last_modified": "Thu, 09 Jul 2015 22:05:24 GMT",
+    "etag": null,
+    "content_length": "1536935",
+    "content_range": null
+   },
+   {
+    "url": "https://www.dpi-proceedings.com/index.php/shm2025/article/download/37524/36097",
+    "http": 200,
+    "bytes": 0,
+    "sha256": null,
+    "last_modified": null,
+    "etag": null,
+    "content_length": "896473",
+    "content_range": null
+   },
+   {
+    "url": "https://strathprints.strath.ac.uk/97090/1/Vattulainen-etal-eJNDT-2026-Experimental-validation-of-spaceborne-SAR.pdf",
+    "http": 200,
+    "bytes": 0,
+    "sha256": null,
+    "last_modified": "Mon, 24 Aug 2026 15:49:01 GMT",
+    "etag": "686843c4d3fbd664827e72c7c3b445bf",
+    "content_length": "1082048",
+    "content_range": null
+   }
+  ],
+  "airborne_control": {
+   "doi": "https://doi.org/10.1109/TGRS.2012.2187665",
+   "url": "https://bsanthan.unm.edu/PUB/Wang-SAR-2012.pdf#page=8",
+   "sha256": "18955a986c8d3141bce94a75f522ca745705693c117a00400d4a3d3a4b35b2cf",
+   "locator": "Wang et al., pp. 4152-4154, Figs. 15-24",
+   "settings": "Two controlled field tests near Julian, California, imaged by airborne Ku-band Lynx SAR. 1.0 Hz at 1.5 cm, and 5.0 Hz at 1.5 mm. Estimates reported as 0.9 and 5.2 Hz.",
+   "checks": [
+    {
+     "url": "https://api.crossref.org/works/10.1109/TGRS.2012.2187665",
+     "http": 200,
+     "relation": {}
+    },
+    {
+     "url": "https://api.datacite.org/dois?query=%2210.1109%2FTGRS.2012.2187665%22",
+     "http": 200,
+     "count": 0
+    },
+    {
+     "url": "https://bsanthan.unm.edu/publications/",
+     "http": 200,
+     "finding": "Academic publications page links a PDF. No corresponding SAR data attachment found."
+    }
+   ],
+   "finding": "Positive experiment and plots only. I did not locate the underlying complex scene in the listed public sources."
+  },
+  "iceye_control": {
+   "doi": "https://doi.org/10.1109/TAES.2026.3733933",
+   "url": "https://xplorestaging.ieee.org/document/11690844/",
+   "locator": "IV-B, Figs. 12-17",
+   "finding": "Previously checked controlled 0.5 Hz motion. No matching open scene identifier or in situ time series established. Excluded from new tests."
+  },
+  "indexed_public_search_terms": [
+   "\"vibrating\" \"corner reflector\" \"airborne\" synthetic aperture radar vibration controlled field experiment dataset freely available SAR",
+   "\"vibrating\" \"SAR\" \"data\" vibrating target doppler frequency vibrating reflector experimental field site:ece-research.unm.edu",
+   "\"Julian\" \"vibrating\" Lynx radar DFRFT datasets phase history sample files Hayat Wang \"download\" vibrometry",
+   "\"Vattulainen\" shaker dataset Umbra vibration data \"Test 1\" Clemente Tyne Bridge November 2023 Trento open access dataset article Strathclyde repository Vattulainen",
+   "\"Vattulainen\" \"micro-motion\" dataset vibration SAR site:researchdata.gla.ac.uk OR site:pureportal.strath.ac.uk OR site:zenodo.org OR site:data.mendeley.com OR site:iris.unitn.it"
+  ],
+  "limit": "An empty DOI relation does not preclude a separate release."
+ },
+ "search": {
+  "catalogue_url": "https://github.com/pmuguda/open-sar-triad/blob/9f0cac103d98612a72a85d3159ccdc7506f5a179/data/scenes.geojson",
+  "catalogue_immutable_tree": "https://api.github.com/repos/pmuguda/open-sar-triad/git/trees/9f0cac103d98612a72a85d3159ccdc7506f5a179?recursive=1",
+  "catalogue_blob_sha1": "d9b8fd8cda53f35cf6c89cda29969bdfb31d6327",
+  "catalogue_sha256": "4a3f5664749145a1c9c5b633332888c4962776a7a267f5e9313821b38c66a85e",
+  "generated_at": "2026-12-07T12:16:45.069627+00:00",
+  "catalogue_object_count": 15184,
+  "usable_features": 14924,
+  "stations": {
+   "url": "https://www.ndbc.noaa.gov/activestations.xml",
+   "http": 200,
+   "bytes": 273704,
+   "sha256": "8353eecfa2df70f04f67e4c4eaed61aceebc8e60ffb3dea2040d7f30c605469f",
+   "last_modified": "Mon, 14 Dec 2026 09:42:01 GMT",
+   "etag": "\"42d28-66294da8aad53-gzip\"",
+   "content_length": "41283",
+   "content_range": null
+  },
+  "station_type_buoy": 438,
+  "procedure": "Screen metadata only. Keep products marked SLC, SICD or CPHD with polygons. Point-in-ring test the current NDBC buoy coordinates against the catalogued lon-lat rings. Confirm historical location separately from deployment records for finalists. One scene can cover multiple stations. Duplicate catalogue versions are possible. Instrument type, historical mooring status, measured series availability and sail or hull movement are not established by a geographic hit.",
+  "candidate_intersections": [
+   {
+    "station": "46256",
+    "scene": "ICEYE_9Q5BJ8_20260827T082949Z_10397370_X52_SLEA",
+    "date": "2026-08-27",
+    "mode": "spotlight"
+   },
+   {
+    "station": "51205",
+    "scene": "ICEYE_8E8WKV_20250511T200343Z_4721537_X2_SM",
+    "date": "2025-05-11",
+    "mode": "stripmap"
+   },
+   {
+    "station": "46235",
+    "scene": "ICEYE_9MUC0E_20260826T220742Z_10395857_X72_SM",
+    "date": "2026-08-26",
+    "mode": "stripmap"
+   },
+   {
+    "station": "44064",
+    "scene": "ICEYE_DQ9FSC_20260818T033207Z_10334207_X50_SM",
+    "date": "2026-08-18",
+    "mode": "stripmap"
+   },
+   {
+    "station": "44087",
+    "scene": "ICEYE_DQ9FSC_20260818T033207Z_10334207_X50_SM",
+    "date": "2026-08-18",
+    "mode": "stripmap"
+   },
+   {
+    "station": "52213",
+    "scene": "ICEYE_X90WFU_20260422T113751Z_9547693_X58_SM",
+    "date": "2026-04-22",
+    "mode": "stripmap"
+   },
+   {
+    "station": "44080",
+    "scene": "a449ec59-ccf0-4b61-8544-efbb50b2fac2",
+    "date": "2024-03-28",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44080",
+    "scene": "0133b56d-f9bd-4aad-9b47-942828dda658",
+    "date": "2024-03-28",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44080",
+    "scene": "8c507e1d-499c-4824-b5dd-0ad86953f745",
+    "date": "2024-03-26",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "45177",
+    "scene": "c688a82e-a100-4ba2-980c-e9527317f28c",
+    "date": "2023-06-16",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44063",
+    "scene": "b4a7e455-37c9-4bb7-b022-6610f725e078",
+    "date": "2023-09-16",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44063",
+    "scene": "b582a251-e153-4db3-9089-5abe7f544d39",
+    "date": "2023-09-16",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44063",
+    "scene": "002d3d9f-ea58-4c2a-aef4-f6f7bdb5fa70",
+    "date": "2023-09-17",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44063",
+    "scene": "bf7f360e-db6e-4774-bdb4-d75da531e476",
+    "date": "2023-09-15",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44080",
+    "scene": "524e18b0-a42c-4dc3-8d40-dd171b300994",
+    "date": "2024-03-27",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "45177",
+    "scene": "69879dc2-a681-4bf8-bb06-a05318317457",
+    "date": "2026-02-05",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "46268",
+    "scene": "8038df2b-b812-4303-a314-c1648d6a52dd",
+    "date": "2025-11-15",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44080",
+    "scene": "6063fecb-1b3a-4bc4-920d-01e2e90677a1",
+    "date": "2024-03-26",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "44063",
+    "scene": "84a872b2-544d-42aa-b523-00f07f617feb",
+    "date": "2023-09-15",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "46268",
+    "scene": "fbabe067-40d1-461d-82ee-ba12fc11f8d4",
+    "date": "2025-11-15",
+    "mode": "SPOTLIGHT"
+   },
+   {
+    "station": "46275",
+    "scene": "CAPELLA_C13_SM_HH_20261115212208_20261115212217",
+    "date": "2026-11-15",
+    "mode": "stripmap"
+   },
+   {
+    "station": "46285",
+    "scene": "CAPELLA_C13_SM_HH_20261115212208_20261115212217",
+    "date": "2026-11-15",
+    "mode": "stripmap"
+   },
+   {
+    "station": "46275",
+    "scene": "CAPELLA_C13_SM_HH_20261112222523_20261112222533",
+    "date": "2026-11-12",
+    "mode": "stripmap"
+   },
+   {
+    "station": "46285",
+    "scene": "CAPELLA_C13_SM_HH_20261112222523_20261112222533",
+    "date": "2026-11-12",
+    "mode": "stripmap"
+   },
+   {
+    "station": "46275",
+    "scene": "CAPELLA_C13_SM_HH_20261109232839_20261109232848",
+    "date": "2026-11-09",
+    "mode": "stripmap"
+   },
+   {
+    "station": "46285",
+    "scene": "CAPELLA_C13_SM_HH_20261109232839_20261109232848",
+    "date": "2026-11-09",
+    "mode": "stripmap"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C17_SP_VV_20251207060126_20251207060155",
+    "date": "2025-12-07",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44056",
+    "scene": "CAPELLA_C15_SP_VV_20251205154030_20251205154058",
+    "date": "2025-12-05",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C15_SP_VV_20251205154030_20251205154058",
+    "date": "2025-12-05",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44056",
+    "scene": "CAPELLA_C17_SP_VV_20251201182232_20251201182259",
+    "date": "2025-12-01",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C17_SP_VV_20251201182232_20251201182259",
+    "date": "2025-12-01",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C15_SP_VV_20251123153846_20251123153916",
+    "date": "2025-11-23",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44056",
+    "scene": "CAPELLA_C13_SP_VV_20251120200937_20251120201009",
+    "date": "2025-11-20",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C13_SP_VV_20251120200937_20251120201009",
+    "date": "2025-11-20",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44056",
+    "scene": "CAPELLA_C13_SP_VV_20250821045054_20250821045126",
+    "date": "2025-08-21",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C13_SP_VV_20250821045054_20250821045126",
+    "date": "2025-08-21",
+    "mode": "spotlight"
+   },
+   {
+    "station": "46268",
+    "scene": "CAPELLA_C14_SS_HH_20250112081445_20250112081501",
+    "date": "2025-01-12",
+    "mode": "sliding_spotlight"
+   },
+   {
+    "station": "46268",
+    "scene": "CAPELLA_C15_SS_HH_20250111190504_20250111190518",
+    "date": "2025-01-11",
+    "mode": "sliding_spotlight"
+   },
+   {
+    "station": "46268",
+    "scene": "CAPELLA_C10_SS_HH_20250110101957_20250110102011",
+    "date": "2025-01-10",
+    "mode": "sliding_spotlight"
+   },
+   {
+    "station": "46268",
+    "scene": "CAPELLA_C10_SS_HH_20250109105033_20250109105048",
+    "date": "2025-01-09",
+    "mode": "sliding_spotlight"
+   },
+   {
+    "station": "52201",
+    "scene": "CAPELLA_C15_SP_HH_20241125104500_20241125104538",
+    "date": "2024-11-25",
+    "mode": "spotlight"
+   },
+   {
+    "station": "45177",
+    "scene": "CAPELLA_C14_SP_HH_20240705145359_20240705145427",
+    "date": "2024-07-05",
+    "mode": "spotlight"
+   },
+   {
+    "station": "45177",
+    "scene": "CAPELLA_C14_SP_HH_20240607030129_20240607030159",
+    "date": "2024-06-07",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44080",
+    "scene": "CAPELLA_C10_SP_HH_20240326102621_20240326102647",
+    "date": "2024-03-26",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C06_SP_VV_20230923065916_20230923065934",
+    "date": "2023-09-23",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44056",
+    "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+    "date": "2023-09-01",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+    "date": "2023-09-01",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44056",
+    "scene": "CAPELLA_C09_SP_HH_20230511175027_20230511175047",
+    "date": "2023-05-11",
+    "mode": "spotlight"
+   },
+   {
+    "station": "44056",
+    "scene": "CAPELLA_C08_SP_VV_20230723031747_20230723031804",
+    "date": "2023-07-23",
+    "mode": "spotlight"
+   },
+   {
+    "station": "frfn7",
+    "scene": "CAPELLA_C08_SP_VV_20230723031747_20230723031804",
+    "date": "2023-07-23",
+    "mode": "spotlight"
+   }
+  ],
+  "selection": "Examined Duck in detail because the directional buoy, seven spotlight passes and online displacement archives overlap. No claim that all other catalogue intersections have been ruled out. The 2024-11-25 Majuro image falls between deployments 8 and 9. The two Topanga Umbra identifiers are alternate paths to one pass of about 7.5 seconds.",
+  "excluded_majuro_placement": "https://cdip.ucsd.edu/a/stations/163p1/deployments/",
+  "topanga_xml": {
+   "url": "https://umbra-open-data-catalog.s3.us-west-2.amazonaws.com/sar-data/task-data/e0e5b2f2-250f-4394-af51-905e50da4178/2025-11-15-18-57-16_UMBRA-09/2025-11-15-18-57-16_UMBRA-09_CPHD.cphd",
+   "http": 206,
+   "bytes": 20363,
+   "sha256": "b8f52c95a295d9612ee9a77bbd74a0ded436fe0ce23bc137c3f275f1a874c782",
+   "last_modified": "Wed, 06 May 2026 22:56:45 GMT",
+   "etag": "\"2442332f274623517a5d28b2b9fe73a1-482\"",
+   "content_length": "20363",
+   "content_range": "bytes 1024-21386/25244351936"
+  }
+ },
+ "duck": {
+  "purpose": "A quasi-periodic field measurement for a moving point scatterer with a recorded displacement history. It is not a controlled millimetre-scale sinusoid. Confirm echo identity before testing any radar estimator.",
+  "provider": "Coastal Data Information Program (CDIP), Scripps Institution of Oceanography, UC San Diego. Field operator FRF/USACE.",
+  "cdip": "https://cdip.ucsd.edu/",
+  "station_page": "https://www.ndbc.noaa.gov/station_page.php?station=44056",
+  "station_id": "44056 = CDIP 433p1, Duck FRF 17 m, North Carolina",
+  "deployment_page": "https://cdip.ucsd.edu/a/stations/433p1/deployments/",
+  "deployment_lookup": "Indexed CDIP deployment history plus direct THREDDS metadata. Deployment 12: 2022-08-05 to 2023-10-11. Datawell DWR-M3, 0.9 m diameter, 18.1 m depth, 48 m mooring. No marker float listed.",
+  "observations": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.html",
+  "usage_terms": "https://cdip.ucsd.edu/a/documents/terms.html",
+  "data_access": "https://cdip.ucsd.edu/a/documents/data_access.html",
+  "axes": "https://cdip.ucsd.edu/m/products/xyz/",
+  "instrument": "https://datawell.nl/support/manuals/datawell_manual_dwr-mk3_dwr-g_wr-sg//#page=26",
+  "metadata_reads": [
+   {
+    "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzStartTime,xyzSampleRate,xyzFilterDelay,metaDeployLatitude,metaDeployLongitude",
+    "http": 200,
+    "bytes": 362,
+    "sha256": "c8f248e8349c594ea1187ebd5e782d8ed3ebd464b42d07914a6b6928f0487c62",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null
+   },
+   {
+    "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.dds",
+    "http": 200,
+    "bytes": 4699,
+    "sha256": "d25c3c0fda4f8c8d42a597f104d580e28030e15ac934a036b64cac87928c252b",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null
+   },
+   {
+    "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.das",
+    "http": 200,
+    "bytes": 30439,
+    "sha256": "af2ce637d5140f6a20779e77ae97e7b8c710ed297f6dbdcd4e898e519f8a19eb",
+    "last_modified": null,
+    "etag": null,
+    "content_length": null,
+    "content_range": null
+   }
+  ],
+  "time_reference": {
+   "xyzStartTime": 1659715200,
+   "xyzSampleRate": 1.28,
+   "xyzFilterDelay": 133.3,
+   "formula": "UTC Unix seconds = 1659715200 + zero_based_index/1.28 - 133.3. Use nominal decimal rate as returned by OPeNDAP ASCII. Direct binary float32 expansion of 1.28 to 1.2799999713897705 would add about 0.756 s at index 43285355. This is a calculation sensitivity, not a measured clock drift.",
+   "selection": "Include measurement times between SICD Timeline CollectStart and that time plus CollectDuration, inclusive. This is a whole-aperture window. Use target-specific sensing times in a later detailed projection. No UTC offset fitted to the radar.",
+   "convention": "CDIP labels X north, Y west, Z vertical in metres. CDIP reports magnetic declination -11.01 deg. Whether a further horizontal rotation applies should be checked before projecting raw X and Y. Only Z was used for the frequency check.",
+   "flags": "All selected XYZ primary flags were 2 (not evaluated) and secondary flags 0 (unspecified). All bracketing GPS status flags were 3 (module OK and new fix). CDIP does not guarantee GPS accuracy. The location fixes are half an hour apart."
+  },
+  "capella": "https://support.capellaspace.com/how-do-i-access-capellas-open-data",
+  "projection": {
+   "source": "https://github.com/ngageoint/sarpy/blob/78550aaca74a848e88f5d77d219ab52e2ac27b94/sarpy/io/complex/sicd_elements/SICD.py#L759-L797",
+   "procedure": "Sarpy 1.3.64 SICDType.from_xml_string on the SICD metadata. project_ground_to_image_geo for each bracketing GPS fix at the scene centre ellipsoidal height, then plus one metre. Pixel coordinates are zero-based row, column. The buoy height was not surveyed. Projection residuals describe a numerical solver, not geolocation error. Wave-driven movement of the buoy, sea level and radar motion effects are not corrected. The resulting locations are search seeds only."
+  },
+  "frequency_procedure": "For each in-aperture vertical sensor series, remove the arithmetic mean. Compute an unpadded rectangular DFT. Choose the greatest positive-frequency magnitude. Frequency equals k times 1.28 divided by sample count. Fit an intercept and sine and cosine at this frequency by least squares. Report 1 minus residual sum of squares divided by total centred sum of squares. This in-sample measure checks periodicity only. It is not a radar correlation or a prescribed frequency.",
+  "time_discrepancy": "The May CPHD CollectionStart is 17:50:47Z. The published CPHD STAC start is 17:50:27.675693Z. The SICD starts at 17:50:27.678003835Z. September CPHD CollectionStart rounds down to 01:29:10Z while the SICD start is 01:29:10.153561274Z. Use SICD time for this shortlist and reconcile independent pulse timing before phase comparisons.",
+  "sensor_spectra": "The half-hour wave summaries and raw motion have different support. Do not use the reported sea-state peak as a fixed frequency during an 18 s radar pass.",
+  "cases": [
+   {
+    "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+    "obs": {
+     "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzFlagPrimary%5B43285098:1:43285635%5D,xyzFlagSecondary%5B43285098:1:43285635%5D,xyzXDisplacement%5B43285098:1:43285635%5D,xyzYDisplacement%5B43285098:1:43285635%5D,xyzZDisplacement%5B43285098:1:43285635%5D",
+     "http": 200,
+     "bytes": 13996,
+     "sha256": "32a5268bc28d4f44a23a832b7caefaa72c318a0e60d9d2bf9f9b100b9bd6399f",
+     "last_modified": null,
+     "etag": null,
+     "content_length": null,
+     "content_range": null
+    },
+    "response_start_index": 43285098,
+    "response_end_index": 43285635,
+    "sicd_start_utc": "2023-09-01T01:29:10.153561274Z",
+    "sicd_duration_s": 18.312131413,
+    "first_index": 43285355,
+    "last_index": 43285378,
+    "start_offset_seconds": 0.140189,
+    "sample_count": 24,
+    "seq": {
+     "xyzFlagPrimary": [2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],
+     "xyzFlagSecondary": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+     "xyzZDisplacement": [1.3,0.24,-0.99,-1.24,-1.29,-0.1,0.77,0.65,0.74,-0.52,-0.81,-0.19,0.21,0.76,0.37,-0.49,-0.52,0.58,1.23,-0.03,-1.32,-1.16,-0.42,0.3],
+     "xyzXDisplacement": [-0.88,-1.16,-0.81,-0.18,0.78,1.18,0.55,0.18,-0.27,-0.33,0.27,0.56,0.69,0.43,-0.28,-0.35,0.22,0.48,-0.23,-1.12,-0.88,-0.27,-0.14,-0.2],
+     "xyzYDisplacement": [0.76,1.42,1.52,0.89,0.01,-0.13,0.02,0.17,0.18,-0.12,-0.41,-0.79,-0.57,-0.44,-0.35,-0.23,-0.46,-0.25,0.51,1.04,0.88,-0.04,-0.61,-0.65]
+    },
+    "ground_diagnostic": {
+     "positive_peak_bin": 4,
+     "buoy_vertical_dominant_hz": 0.21333333333333335,
+     "bin_width_hz": 0.05333333333333334,
+     "single_harmonic_r2": 0.6149802750195249,
+     "obs_vertical_range_m": [-1.32,1.3],
+     "cycles_first_to_last": 3.8333333333333335
+    },
+    "position_and_sea_state": {
+     "gps_probe": {
+      "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?metaDeclination,gpsTime%5B18780:1:18790%5D,gpsStatusFlags%5B18780:1:18790%5D,gpsLatitude%5B18780:1:18790%5D,gpsLongitude%5B18780:1:18790%5D,waveTime%5B18780:1:18790%5D,waveHs%5B18780:1:18790%5D,waveTp%5B18780:1:18790%5D,waveDp%5B18780:1:18790%5D",
+      "http": 200,
+      "bytes": 1365,
+      "sha256": "bdee50336eeeb651be598201fa93e4009e392ca1567761fe82ff1857f0458d75",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "gps": [
+      {
+       "utc": "2023-09-01T01:21:00.000Z",
+       "lat": 36.199406,
+       "lon": -75.714836,
+       "status": 3,
+       "offset_to_start_s": -490.153
+      },
+      {
+       "utc": "2023-09-01T01:51:00.000Z",
+       "lat": 36.199383,
+       "lon": -75.714836,
+       "status": 3,
+       "offset_to_start_s": 1309.847
+      }
+     ],
+     "wave_30min": [
+      {
+       "utc": "2023-09-01T01:00:00.000Z",
+       "Hs_m": 2.97,
+       "Tp_s": 10.526316,
+       "Dp_deg": 74.78125
+      },
+      {
+       "utc": "2023-09-01T01:30:00.000Z",
+       "Hs_m": 2.97,
+       "Tp_s": 8.333334,
+       "Dp_deg": 49.46875
+      }
+     ]
+    },
+    "static_projection": {
+     "sarpy": "1.3.64",
+     "hae_m": -40.51333236664194,
+     "nominal_rc": [
+      [8215.292,30119.751],
+      [8211.366,30098.574]
+     ],
+     "delta_per_metre_higher": [
+      [-3.219,-0.033],
+      [-3.219,-0.033]
+     ],
+     "residuals_m": [0.000103,0.000104,0.000103,0.000103]
+    },
+    "catalogue": [
+     {
+      "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+      "product": "SLC",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-09/capella-open-data-2023-09-01/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928.json",
+       "http": 200,
+       "bytes": 4617,
+       "sha256": "9eac3fce4336e039cc36ebd50f1340070b10ea68a129c4e9c4d3bc5e3724f6c4",
+       "last_modified": "Mon, 14 Dec 2026 07:13:21 GMT",
+       "etag": "\"1b3424456332b5cbaf36c77c5b292aea\"",
+       "content_length": "4617",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-09-01T01:29:19.309658Z",
+       "start_datetime": "2023-09-01T01:29:10.153599Z",
+       "end_datetime": "2023-09-01T01:29:28.465717Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "SLC",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-9",
+       "license": null
+      },
+      "bbox": [-75.77038688,36.15563125,-75.69350478,36.2180707],
+      "assets": {
+       "metadata": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928_extended.json",
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_thumb.png"
+      }
+     },
+     {
+      "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+      "product": "SICD",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-09/capella-open-data-2023-09-01/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928.json",
+       "http": 200,
+       "bytes": 4282,
+       "sha256": "1e7f008b0829d51bbbdc44e9ce9cca48da51e855b691b1e304ddfa7a74ab775c",
+       "last_modified": "Mon, 14 Dec 2026 07:13:21 GMT",
+       "etag": "\"d1cff031db729dcc954f922bcce87962\"",
+       "content_length": "4282",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-09-01T01:29:19.309658Z",
+       "start_datetime": "2023-09-01T01:29:10.153599Z",
+       "end_datetime": "2023-09-01T01:29:28.465717Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "SICD",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-9",
+       "license": null
+      },
+      "bbox": [-75.77038688,36.15563125,-75.69350478,36.2180707],
+      "assets": {
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_thumb.png"
+      }
+     },
+     {
+      "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+      "product": "CPHD",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-09/capella-open-data-2023-09-01/CAPELLA_C09_SP_CPHD_VV_20230901012910_20230901012928/CAPELLA_C09_SP_CPHD_VV_20230901012910_20230901012928.json",
+       "http": 200,
+       "bytes": 4210,
+       "sha256": "88ed7fca43264ca9f708e54a62ee7a5723407422379fcb0e913ed7e7bcaa121d",
+       "last_modified": "Mon, 14 Dec 2026 07:13:21 GMT",
+       "etag": "\"616ade740436112d2b79227eef3ac738\"",
+       "content_length": "4210",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-09-01T01:29:19.307466Z",
+       "start_datetime": "2023-09-01T01:29:10.151406Z",
+       "end_datetime": "2023-09-01T01:29:28.463526Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "CPHD",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-9",
+       "license": null
+      },
+      "bbox": [-75.76375439,36.15013002,-75.68683239,36.21249046],
+      "assets": {
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_thumb.png"
+      }
+     }
+    ],
+    "public_ranges": {
+     "SLC": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928.tif",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "a123301f3e47692fd2f868dbd41d5b00cc4a7cd009086cfb7859509721a59bca",
+      "last_modified": "Wed, 21 Oct 2026 07:08:56 GMT",
+      "etag": "\"b7087b4904aca6ae30f35d60f28278c4-263\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/2203681514",
+      "magic_hex": "49492a0028e457830d"
+     },
+     "SICD": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928.ntf",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "c2dc7a3f140212a58030fbaa901f032094423bd665d94173f92f31ba4c203c5d",
+      "last_modified": "Wed, 21 Oct 2026 07:10:23 GMT",
+      "etag": "\"38f04e9565efedbd098cdb4e595725f2-335\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/2803497263",
+      "magic_hex": "4e49544630322e3130"
+     },
+     "CPHD": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_CPHD_VV_20230901012910_20230901012928/CAPELLA_C09_SP_CPHD_VV_20230901012910_20230901012928.cphd",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "fa408a80b69a89313e0d663b28e0da3c2f4baf6fcbc0158df7d26ccc231bacfd",
+      "last_modified": "Wed, 21 Oct 2026 07:10:31 GMT",
+      "etag": "\"10edf67d5de3012ed20df152257f6169-1882\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/15782758816"
+     }
+    },
+    "sicd": {
+     "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+     "xml_range": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928.ntf",
+      "http": 206,
+      "bytes": 65536,
+      "sha256": "bf3b5e47e1099e8adec4ad87b3fb85be21404e01b175c8ce9ebd127f0d31f876",
+      "last_modified": "Wed, 21 Oct 2026 07:10:23 GMT",
+      "etag": "\"38f04e9565efedbd098cdb4e595725f2-335\"",
+      "content_length": "65536",
+      "content_range": "bytes 2803431727-2803497262/2803497263"
+     },
+     "extract": {
+      "Timeline": {
+       "CollectStart": "2023-09-01T01:29:10.153561274Z",
+       "CollectDuration": "18.312131412999999"
+      },
+      "Dims": {
+       "PixelType": "RE16I_IM16I",
+       "NumRows": "9133",
+       "NumCols": "76740",
+       "FirstRow": "0",
+       "FirstCol": "0"
+      },
+      "SCPPix": {
+       "Row": "4536",
+       "Col": "38298"
+      },
+      "SCP_LLH": {
+       "Lat": "36.186823365593085",
+       "Lon": "-75.731935997974517",
+       "HAE": "-40.51333236664194"
+      },
+      "SCP_ECF": {
+       "X": "1270188.3009636907",
+       "Y": "-4994777.4039853085",
+       "Z": "3744918.8296879684"
+      },
+      "corners": [
+       {
+        "Lat": "36.155631238503801",
+        "Lon": "-75.723737763214558"
+       },
+       {
+        "Lat": "36.18016540938924",
+        "Lon": "-75.770386883851842"
+       },
+       {
+        "Lat": "36.218070712026325",
+        "Lon": "-75.740343449901289"
+       },
+       {
+        "Lat": "36.193434436364385",
+        "Lon": "-75.693504777458642"
+       }
+      ],
+      "row": {
+       "SS": "0.26981325731932659",
+       "ImpRespWid": "0.28901215913148409",
+       "Sgn": "-1",
+       "ImpRespBW": "3.0603724171891273",
+       "KCtr": "64.240224765280502",
+       "DeltaK1": "-1.5301862085945637",
+       "DeltaK2": "1.5301862085945637"
+      },
+      "col": {
+       "SS": "0.065312464085814287",
+       "ImpRespWid": "0.070176740241023425",
+       "Sgn": "-1",
+       "ImpRespBW": "12.603675192100514",
+       "KCtr": "-1.226138152957909E-13",
+       "DeltaK1": "-6.3018375960502571",
+       "DeltaK2": "6.3018375960502571"
+      },
+      "ur": {
+       "X": "0.026751363788946946",
+       "Y": "0.98329807898677801",
+       "Z": "-0.18002569926636458"
+      },
+      "uc": {
+       "X": "-0.89346465810236086",
+       "Y": "0.10428885369648125",
+       "Z": "0.43685780262770352"
+      },
+      "SCPCOA": {
+       "SCPTime": "9.160654143831561",
+       "SideOfTrack": "L",
+       "SlantRange": "6.57473275554031366E+05",
+       "GroundRange": "2.95688363627204963E+05",
+       "DopplerConeAng": "89.837557973850792",
+       "GrazeAng": "60.470856098829408",
+       "IncidenceAng": "29.529143901170592",
+       "TwistAng": "0.1592074728882574",
+       "SlopeAng": "60.470981393052149",
+       "AzimAng": "212.97706469398281",
+       "LayoverAng": "212.7940898558484"
+      }
+     }
+    },
+    "cphd": {
+     "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+     "xml": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_CPHD_VV_20230901012910_20230901012928/CAPELLA_C09_SP_CPHD_VV_20230901012910_20230901012928.cphd",
+      "http": 206,
+      "bytes": 11187,
+      "sha256": "2410e2559107be7393c9033cf877912e30908b1f0d8c54cc848c24035b343ad9",
+      "last_modified": "Wed, 21 Oct 2026 07:10:31 GMT",
+      "etag": "\"10edf67d5de3012ed20df152257f6169-1882\"",
+      "content_length": "11187",
+      "content_range": "bytes 1024-12210/15782758816"
+     },
+     "timeline": {
+      "CollectionStart": "2023-09-01T01:29:10.000000Z",
+      "TxTime1": "-5.13688706605154186E-09",
+      "TxTime2": "1.83121216224332777E+01"
+     },
+     "channel": {
+      "Identifier": "0",
+      "NumVectors": "189660",
+      "NumSamples": "20738",
+      "SignalArrayByteOffset": "0",
+      "PVPArrayByteOffset": "0"
+     },
+     "c": {
+      "Identifier": "0",
+      "RefVectorIndex": "94830",
+      "FXFixed": "true",
+      "TOAFixed": "false",
+      "SRPFixed": "true",
+      "SignalNormal": "true",
+      "FxC": "9.64999826109335709E+09",
+      "FxBW": "5.00000083466678619E+08",
+      "TOASaved": "1.83618560007465248E-05"
+     },
+     "fx": {
+      "FxMin": "9.39999821936001778E+09",
+      "FxMax": "9.89999830282669640E+09"
+     },
+     "ref": {
+      "ReferenceTime": "9.16065373539465355E+00",
+      "SRPCODTime": "9.15826365210238258E+00",
+      "SRPDwellTime": "1.83121198167737553E+01"
+     },
+     "mono": {
+      "SideOfTrack": "L",
+      "SlantRange": "6.57347401394231478E+05",
+      "GroundRange": "2.95506068649153051E+05",
+      "DopplerConeAngle": "8.97649041413833970E+01",
+      "GrazeAngle": "6.04850570898293753E+01",
+      "IncidenceAngle": "2.95149429101706282E+01",
+      "AzimuthAngle": "2.13141776921333985E+02",
+      "TwistAngle": "3.02863183530930891E-01",
+      "SlopeAngle": "6.04855102425995312E+01",
+      "LayoverAngle": "2.12793750261970843E+02"
+     },
+     "irp": {
+      "Lat": "36.181310593680351",
+      "Lon": "-75.725296591467213",
+      "HAE": "-1.6838528793768386"
+     },
+     "recs": {
+      "SignalArrayFormat": "CI4",
+      "NumBytesPVP": "264",
+      "NumCPHDChannels": "1",
+      "NumSupportArrays": "0"
+     }
+    },
+    "preview_and_metadata_probes": {
+     "preview": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_preview.tif",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "1e074ffbee7ed8d69e8cb64e927eb031b30dd26d464a574de265c4c040c8691f",
+      "last_modified": "Tue, 20 Oct 2026 07:09:09 GMT",
+      "etag": "\"9b3cc3ca258ad6cd8a8f1503a8859c5f-15\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/118117402"
+     },
+     "thumbnail": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928/CAPELLA_C09_SP_GEO_VV_20230901012910_20230901012928_thumb.png",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "bb18d9c638dadb5ac37fd213813b6a403cc50685a1743976115b71c6d24e8ab4",
+      "last_modified": "Tue, 20 Oct 2026 07:10:20 GMT",
+      "etag": "\"112e9ea33e7fca2d6ffc35a449677eeb\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/180025"
+     },
+     "metadata": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SLC_VV_20230901012910_20230901012928_extended.json",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "c8b6bdc8c7c68e332f4d742c1d63dcd72a4d9bfd4d3d03370bca1ff13c95beb1",
+      "last_modified": "Wed, 21 Oct 2026 07:10:23 GMT",
+      "etag": "\"c329c2db4a28ee38cd48c399de12b2f2\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/96202"
+     }
+    },
+    "agency_wave_products": {
+     "scene": "CAPELLA_C09_SP_VV_20230901012910_20230901012928",
+     "probe": {
+      "url": "https://chldata.erdc.dren.mil/thredds/dodsC/frf/oceanography/waves/waverider-17m/2023/FRF-ocean_waves_waverider-17m_202309.nc.ascii?latitude,longitude,time%5B0:1:4%5D,waveHs%5B0:1:4%5D,waveTp%5B0:1:4%5D,waveTm%5B0:1:4%5D,spectralWidthParameter%5B0:1:4%5D,wavePeakDirectionPeakFrequency%5B0:1:4%5D",
+      "http": 200,
+      "bytes": 885,
+      "sha256": "7666807e105ea91baa08d2be0bf8227d556c3ae8d6a0300ac0a42acb90028912",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "lat": "36.1995",
+     "lon": "-75.71483333333333",
+     "rows": [
+      {
+       "time": 1693529999.9999967,
+       "waveHs": 2.920022,
+       "waveTp": 10.38961,
+       "waveTm": 7.084541,
+       "spectralWidthParameter": 0.7179275,
+       "wavePeakDirectionPeakFrequency": 80,
+       "index": 2
+      },
+      {
+       "time": 1693531800,
+       "waveHs": 2.9286938,
+       "waveTp": 8.247423,
+       "waveTm": 7.1346517,
+       "spectralWidthParameter": 0.7278576,
+       "wavePeakDirectionPeakFrequency": 35,
+       "index": 3
+      },
+      {
+       "time": 1693533600.0000033,
+       "waveHs": 2.7315762,
+       "waveTp": 8.826125,
+       "waveTm": 7.078476,
+       "spectralWidthParameter": 0.72998327,
+       "wavePeakDirectionPeakFrequency": 65,
+       "index": 4
+      }
+     ]
+    }
+   },
+   {
+    "scene": "CAPELLA_C09_SP_HH_20230511175027_20230511175047",
+    "obs": {
+     "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzFlagPrimary%5B30863590:1:30864128%5D,xyzFlagSecondary%5B30863590:1:30864128%5D,xyzXDisplacement%5B30863590:1:30864128%5D,xyzYDisplacement%5B30863590:1:30864128%5D,xyzZDisplacement%5B30863590:1:30864128%5D",
+     "http": 200,
+     "bytes": 13998,
+     "sha256": "b758283d4123d8f4e6ba57e374b219c63b8aa23d9c22fc5f486c0e51ec733c27",
+     "last_modified": null,
+     "etag": null,
+     "content_length": null,
+     "content_range": null
+    },
+    "response_start_index": 30863590,
+    "response_end_index": 30864128,
+    "sicd_start_utc": "2023-05-11T17:50:27.678003835Z",
+    "sicd_duration_s": 19.660012489,
+    "first_index": 30863823,
+    "last_index": 30863847,
+    "start_offset_seconds": 0.740746,
+    "sample_count": 25,
+    "seq": {
+     "xyzFlagPrimary": [2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],
+     "xyzFlagSecondary": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+     "xyzZDisplacement": [0.04,-0.47,-0.54,-0.45,-0.38,0.2,0.29,0.28,0.47,0.31,0.01,-0.24,-0.1,-0.23,-0.11,-0.05,-0.18,0.01,0.05,0.3,0.28,0.07,-0.01,-0.17,-0.16],
+     "xyzXDisplacement": [-0.01,0.22,0.18,0.27,0.18,-0.04,0.05,0.11,0.15,0.12,-0.1,-0.39,-0.34,-0.16,-0.1,0.03,0,0,-0.04,-0.07,0.02,0.05,0.02,0.07,0.07],
+     "xyzYDisplacement": [0.44,0.32,0,-0.33,-0.63,-0.64,-0.34,-0.21,0.06,0.34,0.47,0.33,0.18,0.05,-0.18,-0.14,-0.28,-0.38,-0.32,-0.21,0.05,0.16,0.19,0.2,0.13]
+    },
+    "ground_diagnostic": {
+     "positive_peak_bin": 2,
+     "buoy_vertical_dominant_hz": 0.1024,
+     "bin_width_hz": 0.0512,
+     "single_harmonic_r2": 0.6434489151809375,
+     "obs_vertical_range_m": [-0.54,0.47],
+     "cycles_first_to_last": 1.9200000000000002
+    },
+    "position_and_sea_state": {
+     "gps_probe": {
+      "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?metaDeclination,gpsTime%5B13390:1:13399%5D,gpsStatusFlags%5B13390:1:13399%5D,gpsLatitude%5B13390:1:13399%5D,gpsLongitude%5B13390:1:13399%5D,waveTime%5B13390:1:13399%5D,waveHs%5B13390:1:13399%5D,waveTp%5B13390:1:13399%5D,waveDp%5B13390:1:13399%5D",
+      "http": 200,
+      "bytes": 1291,
+      "sha256": "5e96c71d8cb73537594624153247f13c42d692e554cf1ec6e26d17de51be76eb",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "gps": [
+      {
+       "utc": "2023-05-11T17:21:00.000Z",
+       "lat": 36.19994,
+       "lon": -75.714966,
+       "status": 3,
+       "offset_to_start_s": -1767.678
+      },
+      {
+       "utc": "2023-05-11T17:51:00.000Z",
+       "lat": 36.19993,
+       "lon": -75.714966,
+       "status": 3,
+       "offset_to_start_s": 32.322
+      }
+     ],
+     "wave_30min": [
+      {
+       "utc": "2023-05-11T17:30:00.000Z",
+       "Hs_m": 1.02,
+       "Tp_s": 9.876543,
+       "Dp_deg": 67.75
+      },
+      {
+       "utc": "2023-05-11T18:00:00.000Z",
+       "Hs_m": 1.06,
+       "Tp_s": 11.111111,
+       "Dp_deg": 63.53125
+      }
+     ]
+    },
+    "static_projection": {
+     "sarpy": "1.3.64",
+     "hae_m": -40.504779814294174,
+     "nominal_rc": [
+      [7160.576,51959.71],
+      [7158.891,51969.095]
+     ],
+     "delta_per_metre_higher": [
+      [-2.724,0.035],
+      [-2.724,0.035]
+     ],
+     "residuals_m": [0.004892,0.004903,0.004884,0.004894]
+    },
+    "catalogue": [
+     {
+      "scene": "CAPELLA_C09_SP_HH_20230511175027_20230511175047",
+      "product": "SLC",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-05/capella-open-data-2023-05-11/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047.json",
+       "http": 200,
+       "bytes": 4622,
+       "sha256": "0612a4d6120d3c20baa381f4e60eaf20c60e5694a2032df3228b16a5f3acea3d",
+       "last_modified": "Mon, 14 Dec 2026 07:13:20 GMT",
+       "etag": "\"986c7cd74f3112efaaae29ff09a8cf9f\"",
+       "content_length": "4622",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-05-11T17:50:37.508025Z",
+       "start_datetime": "2023-05-11T17:50:27.678042Z",
+       "end_datetime": "2023-05-11T17:50:47.338009Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "SLC",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-9",
+       "license": null
+      },
+      "bbox": [-75.73644175,36.16234734,-75.65934293,36.2249145],
+      "assets": {
+       "metadata": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047_extended.json",
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_thumb.png"
+      }
+     },
+     {
+      "scene": "CAPELLA_C09_SP_HH_20230511175027_20230511175047",
+      "product": "SICD",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-05/capella-open-data-2023-05-11/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047.json",
+       "http": 200,
+       "bytes": 4286,
+       "sha256": "ddea87d48b0b52c004a0df910672c4bdd58302d002c6c3e80729c9dc397eb123",
+       "last_modified": "Mon, 14 Dec 2026 07:13:20 GMT",
+       "etag": "\"e6db5f156c718a7292e24ebf82c84b02\"",
+       "content_length": "4286",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-05-11T17:50:37.508025Z",
+       "start_datetime": "2023-05-11T17:50:27.678042Z",
+       "end_datetime": "2023-05-11T17:50:47.338009Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "SICD",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-9",
+       "license": null
+      },
+      "bbox": [-75.73644175,36.16234734,-75.65934293,36.2249145],
+      "assets": {
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_thumb.png"
+      }
+     },
+     {
+      "scene": "CAPELLA_C09_SP_HH_20230511175027_20230511175047",
+      "product": "CPHD",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-05/capella-open-data-2023-05-11/CAPELLA_C09_SP_CPHD_HH_20230511175027_20230511175047/CAPELLA_C09_SP_CPHD_HH_20230511175027_20230511175047.json",
+       "http": 200,
+       "bytes": 4214,
+       "sha256": "4a24c7ca597277a9e49fe5b002734bdc85835d99b9430f5beaa9e6cc57d35915",
+       "last_modified": "Mon, 14 Dec 2026 07:13:20 GMT",
+       "etag": "\"810e6f46b2c4c8f0c725afb9181e0d54\"",
+       "content_length": "4214",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-05-11T17:50:37.505677Z",
+       "start_datetime": "2023-05-11T17:50:27.675693Z",
+       "end_datetime": "2023-05-11T17:50:47.335662Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "CPHD",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-9",
+       "license": null
+      },
+      "bbox": [-75.73643786,36.16236199,-75.65935628,36.2248419],
+      "assets": {
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_thumb.png"
+      }
+     }
+    ],
+    "public_ranges": {
+     "SLC": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047.tif",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "6ce2f641ee318580a8934fdbea69be2de7b9a3f7f445a5f0e2f85ebcd67a3581",
+      "last_modified": "Sat, 17 Oct 2026 07:08:51 GMT",
+      "etag": "\"98ad5064fa02198f434b7d7853cb4674-318\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/2665347888",
+      "magic_hex": "49492a00cc54dc9e0d"
+     },
+     "SICD": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047.ntf",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "b5323fef9830de5b33a4920c2faff60acfbad83560a329fa64298a62f0ea4db2",
+      "last_modified": "Tue, 20 Oct 2026 07:10:56 GMT",
+      "etag": "\"fe3dcf32f3c57505b0cd2904ed2aff70-334\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/2793932647",
+      "magic_hex": "4e49544630322e3130"
+     },
+     "CPHD": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_CPHD_HH_20230511175027_20230511175047/CAPELLA_C09_SP_CPHD_HH_20230511175027_20230511175047.cphd",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "4df26815b51197366d1db13374f1f1020febcde486b29b60025e151fc7ae7fc6",
+      "last_modified": "Sat, 17 Oct 2026 07:09:49 GMT",
+      "etag": "\"c9fa671e112fb6a2e025cd8898a9c9c6-1891\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/15857795864"
+     }
+    },
+    "sicd": {
+     "scene": "CAPELLA_C09_SP_HH_20230511175027_20230511175047",
+     "xml_range": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047.ntf",
+      "http": 206,
+      "bytes": 65536,
+      "sha256": "6499e14b729918602fc1b830a0a994e8c8f1d2c55e6d8f4aa9ccf17ec58c80a8",
+      "last_modified": "Tue, 20 Oct 2026 07:10:56 GMT",
+      "etag": "\"fe3dcf32f3c57505b0cd2904ed2aff70-334\"",
+      "content_length": "65536",
+      "content_range": "bytes 2793867111-2793932646/2793932647"
+     },
+     "extract": {
+      "Timeline": {
+       "CollectStart": "2023-05-11T17:50:27.678003835Z",
+       "CollectDuration": "19.660012489"
+      },
+      "Dims": {
+       "PixelType": "RE16I_IM16I",
+       "NumRows": "9118",
+       "NumCols": "76604",
+       "FirstRow": "0",
+       "FirstCol": "0"
+      },
+      "SCPPix": {
+       "Row": "4535",
+       "Col": "38364"
+      },
+      "SCP_LLH": {
+       "Lat": "36.193602278483446",
+       "Lon": "-75.697894004728084",
+       "HAE": "-40.504779814294174"
+      },
+      "SCP_ECF": {
+       "X": "1273045.979170498",
+       "Y": "-4993591.4687565649",
+       "Z": "3745525.9065952385"
+      },
+      "corners": [
+       {
+        "Lat": "36.18732272467377",
+        "Lon": "-75.659342926361433"
+       },
+       {
+        "Lat": "36.162347337947381",
+        "Lon": "-75.705602493915649"
+       },
+       {
+        "Lat": "36.199829590026887",
+        "Lon": "-75.736441750551947"
+       },
+       {
+        "Lat": "36.224914509135097",
+        "Lon": "-75.689986268001036"
+       }
+      ],
+      "row": {
+       "SS": "0.30480169984422451",
+       "ImpRespWid": "0.33065266414086975",
+       "Sgn": "-1",
+       "ImpRespBW": "2.6749666219578585",
+       "KCtr": "64.239051442980525",
+       "DeltaK1": "-1.3374833109789293",
+       "DeltaK2": "1.3374833109789293"
+      },
+      "col": {
+       "SS": "0.065399739527412182",
+       "ImpRespWid": "0.069980586634140501",
+       "Sgn": "-1",
+       "ImpRespBW": "12.639002937519917",
+       "KCtr": "4.2214572412484425E-14",
+       "DeltaK1": "-6.3195014687599587",
+       "DeltaK2": "6.3195014687599587"
+      },
+      "ur": {
+       "X": "-0.53182058350984562",
+       "Y": "0.83865889525765303",
+       "Z": "-0.11755051833343931"
+      },
+      "uc": {
+       "X": "-0.72642478296814528",
+       "Y": "-0.52312123438022351",
+       "Z": "-0.44570305005709171"
+      },
+      "SCPCOA": {
+       "SCPTime": "9.8336502868799904",
+       "SideOfTrack": "L",
+       "SlantRange": "7.04642599771576701E+05",
+       "GroundRange": "3.56839209446641500E+05",
+       "DopplerConeAng": "90.111151415803633",
+       "GrazeAng": "56.230845487609663",
+       "IncidenceAng": "33.769154512390337",
+       "TwistAng": "-0.11038816282219389",
+       "SlopeAng": "56.230916592408803",
+       "AzimAng": "146.33089066657402",
+       "LayoverAng": "146.4636829780566"
+      }
+     }
+    },
+    "cphd": {
+     "scene": "CAPELLA_C09_SP_HH_20230511175027_20230511175047",
+     "xml": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_CPHD_HH_20230511175027_20230511175047/CAPELLA_C09_SP_CPHD_HH_20230511175027_20230511175047.cphd",
+      "http": 206,
+      "bytes": 11160,
+      "sha256": "74882e8e66e2114729fc6b3aa51763aa834e9e0c0f7c94f9018cc81e5dd3a0d2",
+      "last_modified": "Sat, 17 Oct 2026 07:09:49 GMT",
+      "etag": "\"c9fa671e112fb6a2e025cd8898a9c9c6-1891\"",
+      "content_length": "11160",
+      "content_range": "bytes 1024-12183/15857795864"
+     },
+     "timeline": {
+      "CollectionStart": "2023-05-11T17:50:47.000000Z",
+      "TxTime1": "1.50103842839168425E-09",
+      "TxTime2": "1.96599681081677069E+01"
+     },
+     "channel": {
+      "Identifier": "0",
+      "NumVectors": "198381",
+      "NumSamples": "19918",
+      "SignalArrayByteOffset": "0",
+      "PVPArrayByteOffset": "0"
+     },
+     "c": {
+      "Identifier": "0",
+      "RefVectorIndex": "99190",
+      "FXFixed": "true",
+      "TOAFixed": "false",
+      "SRPFixed": "true",
+      "SignalNormal": "true",
+      "FxC": "9.64999987200000000E+09",
+      "FxBW": "4.42619840000000000E+08",
+      "TOASaved": "2.30178506351548910E-05"
+     },
+     "fx": {
+      "FxMin": "9.42868995200000000E+09",
+      "FxMax": "9.87130979200000000E+09"
+     },
+     "ref": {
+      "ReferenceTime": "9.83365018266227331E+00",
+      "SRPCODTime": "9.83234523832785534E+00",
+      "SRPDwellTime": "1.96599690130230407E+01"
+     },
+     "mono": {
+      "SideOfTrack": "L",
+      "SlantRange": "7.04608928950771340E+05",
+      "GroundRange": "3.56841585591266223E+05",
+      "DopplerConeAngle": "9.01111505417100318E+01",
+      "GrazeAngle": "5.62290137467089721E+01",
+      "IncidenceAngle": "3.37709862532910279E+01",
+      "AzimuthAngle": "1.46330891739440773E+02",
+      "TwistAngle": "-1.10385611033328640E-01",
+      "SlopeAngle": "5.62290848531403000E+01",
+      "LayoverAngle": "1.46463683819995993E+02"
+     },
+     "irp": {
+      "Lat": "36.193602278483453",
+      "Lon": "-75.697894004728084",
+      "HAE": "0"
+     },
+     "recs": {
+      "SignalArrayFormat": "CI4",
+      "NumBytesPVP": "264",
+      "NumCPHDChannels": "1",
+      "NumSupportArrays": "0"
+     }
+    },
+    "preview_and_metadata_probes": {
+     "preview": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_preview.tif",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "1782eb6ba642d4fc82c082d26209d95e9c1bb12524c6db08db8b17a0e0a37d2c",
+      "last_modified": "Sat, 17 Oct 2026 07:09:07 GMT",
+      "etag": "\"6fc459538e782234701ee200b57c2521-15\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/118979876"
+     },
+     "thumbnail": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047/CAPELLA_C09_SP_GEO_HH_20230511175027_20230511175047_thumb.png",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "c8beaa1e19ca36eb20a45353a78c57991c3ec791e3f2e2751bd07568eb7cbcd4",
+      "last_modified": "Sat, 17 Oct 2026 07:09:47 GMT",
+      "etag": "\"4898735f43871e4a52490f6c0d834282\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/149954"
+     },
+     "metadata": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SLC_HH_20230511175027_20230511175047_extended.json",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "7b286f6b85a563c08f8a3f509e43cb01cb5734cb50305e7940d9a0e6b0b63fed",
+      "last_modified": "Sat, 17 Oct 2026 07:08:53 GMT",
+      "etag": "\"af77f99eb754a679c25a5b0954fa68b3\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/100057"
+     }
+    },
+    "agency_wave_products": {
+     "meta": {
+      "url": "https://chldata.erdc.dren.mil/thredds/dodsC/frf/oceanography/waves/waverider-17m/2023/FRF-ocean_waves_waverider-17m_202305.nc.ascii?time,waveTp,waveHs,spectralWidthParameter",
+      "http": 200,
+      "bytes": 73803,
+      "sha256": "34633e9746a853d15506c3c00aa80ec96f4165c146011551ce222d3ca995a308",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "rows": [
+      {
+       "time": 1683826199.9999967,
+       "waveTp": 9.950249,
+       "waveHs": 1.0075766,
+       "spectralWidthParameter": 0.78120804,
+       "index": 495,
+       "dt": -1227.00000333786
+      },
+      {
+       "time": 1683828000,
+       "waveTp": 11.049725,
+       "waveHs": 1.0380234,
+       "spectralWidthParameter": 0.78609455,
+       "index": 496,
+       "dt": 573
+      }
+     ],
+     "min_dt": 573
+    }
+   },
+   {
+    "scene": "CAPELLA_C08_SP_VV_20230723031747_20230723031804",
+    "obs": {
+     "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzFlagPrimary%5B38869759:1:38870293%5D,xyzFlagSecondary%5B38869759:1:38870293%5D,xyzXDisplacement%5B38869759:1:38870293%5D,xyzYDisplacement%5B38869759:1:38870293%5D,xyzZDisplacement%5B38869759:1:38870293%5D",
+     "http": 200,
+     "bytes": 13834,
+     "sha256": "5571a35ad8daa81717e6874973713f91fa7f4b4822d41fcf5532bcd86f97de56",
+     "last_modified": null,
+     "etag": null,
+     "content_length": null,
+     "content_range": null
+    },
+    "response_start_index": 38869759,
+    "response_end_index": 38870293,
+    "sicd_start_utc": "2023-07-23T03:17:46.556366587Z",
+    "sicd_duration_s": 16.261842889,
+    "first_index": 38870016,
+    "last_index": 38870036,
+    "start_offset_seconds": 0.143633,
+    "sample_count": 21,
+    "seq": {
+     "xyzFlagPrimary": [2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2],
+     "xyzFlagSecondary": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+     "xyzZDisplacement": [0.05,0.07,0.12,0.1,0.18,0.17,0.03,-0.15,-0.22,-0.16,-0.06,0,0.04,0.05,-0.12,0.08,0.28,0.01,-0.17,-0.08,0],
+     "xyzXDisplacement": [0.19,-0.06,-0.04,-0.17,-0.23,-0.24,-0.46,-0.53,-0.5,-0.36,-0.31,-0.36,-0.25,-0.12,0.04,0.28,0.33,0.17,0.23,0.25,0.19],
+     "xyzYDisplacement": [-0.23,-0.14,-0.06,0.09,0.25,0.42,0.48,0.47,0.34,0.34,0.38,0.3,0.22,0.19,0.14,0.01,0.06,0.11,-0.05,-0.29,-0.37]
+    },
+    "ground_diagnostic": {
+     "positive_peak_bin": 2,
+     "buoy_vertical_dominant_hz": 0.1219047619047619,
+     "bin_width_hz": 0.06095238095238095,
+     "single_harmonic_r2": 0.42434807442795297,
+     "obs_vertical_range_m": [-0.22,0.28],
+     "cycles_first_to_last": 1.9047619047619047
+    },
+    "position_and_sea_state": {
+     "gps_probe": {
+      "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?metaDeclination,gpsTime%5B16866:1:16874%5D,gpsStatusFlags%5B16866:1:16874%5D,gpsLatitude%5B16866:1:16874%5D,gpsLongitude%5B16866:1:16874%5D,waveTime%5B16866:1:16874%5D,waveHs%5B16866:1:16874%5D,waveTp%5B16866:1:16874%5D,waveDp%5B16866:1:16874%5D",
+      "http": 200,
+      "bytes": 1170,
+      "sha256": "a755a2cad674a892f7515b9bf625b1cf59cc3d4589108b13497ca5b76fcaa177",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "gps": [
+      {
+       "utc": "2023-07-23T02:51:00.000Z",
+       "lat": 36.1995,
+       "lon": -75.71481,
+       "status": 3,
+       "offset_to_start_s": -1606.556
+      },
+      {
+       "utc": "2023-07-23T03:21:00.000Z",
+       "lat": 36.199512,
+       "lon": -75.71481,
+       "status": 3,
+       "offset_to_start_s": 193.444
+      }
+     ],
+     "wave_30min": [
+      {
+       "utc": "2023-07-23T03:00:00.000Z",
+       "Hs_m": 0.57,
+       "Tp_s": 12.5,
+       "Dp_deg": 94.46875
+      },
+      {
+       "utc": "2023-07-23T03:30:00.000Z",
+       "Hs_m": 0.6,
+       "Tp_s": 12.5,
+       "Dp_deg": 101.5
+      }
+     ]
+    },
+    "static_projection": {
+     "sarpy": "1.3.64",
+     "hae_m": -40.51354217574655,
+     "nominal_rc": [
+      [13160.396,56024.378],
+      [13161.025,56044.27]
+     ],
+     "delta_per_metre_higher": [
+      [-2.244,0.04],
+      [-2.244,0.04]
+     ],
+     "residuals_m": [0.004307,0.004295,0.004315,0.004303]
+    },
+    "catalogue": [
+     {
+      "scene": "CAPELLA_C08_SP_VV_20230723031747_20230723031804",
+      "product": "SLC",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-07/capella-open-data-2023-07-23/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804.json",
+       "http": 200,
+       "bytes": 4621,
+       "sha256": "9c624bff271d0866273d96554401ac77f3a2a5790780e211432701841b4d3811",
+       "last_modified": "Mon, 14 Dec 2026 07:13:21 GMT",
+       "etag": "\"d7473df32dc16d3e6b698f9cb154a9c9\"",
+       "content_length": "4621",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-07-23T03:17:54.687308Z",
+       "start_datetime": "2023-07-23T03:17:46.556414Z",
+       "end_datetime": "2023-07-23T03:18:02.818203Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "SLC",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-8",
+       "license": null
+      },
+      "bbox": [-75.76664126,36.16026678,-75.70289628,36.2120108],
+      "assets": {
+       "metadata": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804_extended.json",
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804_thumb.png"
+      }
+     },
+     {
+      "scene": "CAPELLA_C08_SP_VV_20230723031747_20230723031804",
+      "product": "SICD",
+      "probe": {
+       "url": "https://capella-open-data.s3.amazonaws.com/stac/capella-open-data-by-datetime/capella-open-data-2023/capella-open-data-2023-07/capella-open-data-2023-07-23/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804.json",
+       "http": 200,
+       "bytes": 4285,
+       "sha256": "f49ee01622e4f9acf438f9d2f481e126536a302464328958b403af2e520506d3",
+       "last_modified": "Mon, 14 Dec 2026 07:13:21 GMT",
+       "etag": "\"6505624598f1bb43ca44cb8a49be4eb3\"",
+       "content_length": "4285",
+       "content_range": null
+      },
+      "dates": {
+       "datetime": "2023-07-23T03:17:54.687308Z",
+       "start_datetime": "2023-07-23T03:17:46.556414Z",
+       "end_datetime": "2023-07-23T03:18:02.818203Z",
+       "sar:instrument_mode": "spotlight",
+       "sar:product_type": "SICD",
+       "sar:center_frequency": 9.65,
+       "platform": "capella-8",
+       "license": null
+      },
+      "bbox": [-75.76664126,36.16026678,-75.70289628,36.2120108],
+      "assets": {
+       "preview": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804_preview.tif",
+       "thumbnail": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804_thumb.png"
+      }
+     }
+    ],
+    "public_ranges": {
+     "SLC": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804.tif",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "cd6a05569eff2161452518fc8918467f82efa64c7e49f824e7c8f5aed5f414a4",
+      "last_modified": "Sat, 17 Oct 2026 07:08:45 GMT",
+      "etag": "\"33201667efa47dc8eec2734fd595193f-359\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/3005787804",
+      "magic_hex": "49492b000800000050"
+     },
+     "SICD": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804.ntf",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "db7173ae5c366435e862c4fcf1619d250f32c85f3d5af8faf10678672f555200",
+      "last_modified": "Tue, 20 Oct 2026 07:09:23 GMT",
+      "etag": "\"96ad760bb321f18f06cd410c8aa1fe57-531\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/4447513520",
+      "magic_hex": "4e49544630322e3130"
+     }
+    },
+    "sicd": {
+     "scene": "CAPELLA_C08_SP_VV_20230723031747_20230723031804",
+     "xml_range": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804.ntf",
+      "http": 206,
+      "bytes": 65536,
+      "sha256": "bd8fe09479f2297d8b761e89465ec1f5e6c7647a95ee043c8ac6d8e06fc5050b",
+      "last_modified": "Tue, 20 Oct 2026 07:09:23 GMT",
+      "etag": "\"96ad760bb321f18f06cd410c8aa1fe57-531\"",
+      "content_length": "65536",
+      "content_range": "bytes 4447447984-4447513519/4447513520"
+     },
+     "extract": {
+      "Timeline": {
+       "CollectStart": "2023-07-23T03:17:46.556366587Z",
+       "CollectDuration": "16.261842889"
+      },
+      "Dims": {
+       "PixelType": "RE16I_IM16I",
+       "NumRows": "14612",
+       "NumCols": "76093",
+       "FirstRow": "0",
+       "FirstCol": "0"
+      },
+      "SCPPix": {
+       "Row": "7281",
+       "Col": "38086"
+      },
+      "SCP_LLH": {
+       "Lat": "36.18609537295719",
+       "Lon": "-75.734767999277722",
+       "HAE": "-40.513542175746551"
+      },
+      "SCP_ECF": {
+       "X": "1269953.1709345174",
+       "Y": "-4994886.402992202",
+       "Z": "3744853.6325698458"
+      },
+      "corners": [
+       {
+        "Lat": "36.160266778722594",
+        "Lon": "-75.757792044292501"
+       },
+       {
+        "Lat": "36.2047525206888",
+        "Lon": "-75.766641261276661"
+       },
+       {
+        "Lat": "36.212010803589919",
+        "Lon": "-75.711770687961078"
+       },
+       {
+        "Lat": "36.167238440771513",
+        "Lon": "-75.702896281311595"
+       }
+      ],
+      "row": {
+       "SS": "0.27108393231997091",
+       "ImpRespWid": "0.29018424439579804",
+       "Sgn": "-1",
+       "ImpRespBW": "3.0480112449932739",
+       "KCtr": "64.234080704403169",
+       "DeltaK1": "-1.524005622496637",
+       "DeltaK2": "1.524005622496637"
+      },
+      "col": {
+       "SS": "0.065917925671487493",
+       "ImpRespWid": "0.070045720663082053",
+       "Sgn": "-1",
+       "ImpRespBW": "12.627250196948021",
+       "KCtr": "4.0111616171928359E-13",
+       "DeltaK1": "-6.3136250984740103",
+       "DeltaK2": "6.3136250984740103"
+      },
+      "ur": {
+       "X": "0.61837167337477272",
+       "Y": "0.74210059973770492",
+       "Z": "-0.25865647766221145"
+      },
+      "uc": {
+       "X": "-0.29644047419849395",
+       "Y": "0.52507218436409853",
+       "Z": "0.79776077019623259"
+      },
+      "SCPCOA": {
+       "SCPTime": "8.1342600018757594",
+       "SideOfTrack": "R",
+       "SlantRange": "6.25637392728048144E+05",
+       "GroundRange": "4.66593493160883663E+05",
+       "DopplerConeAng": "90.000047576471104",
+       "GrazeAng": "37.605103428496463",
+       "IncidenceAng": "52.394896571503537",
+       "TwistAng": "-0.096157612528438893",
+       "SlopeAng": "37.605208185938224",
+       "AzimAng": "260.85534211807141",
+       "LayoverAng": "261.01292156959278"
+      }
+     }
+    },
+    "cphd": null,
+    "preview_and_metadata_probes": {
+     "preview": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804_preview.tif",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "01ad6f68deaece8d84cd4a26001b506a72ce9d6177203cb881e470bcc1e8b61c",
+      "last_modified": "Sat, 17 Oct 2026 07:08:47 GMT",
+      "etag": "\"95a71b2abadbedd73e7d7c8da95fe1f5-31\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/256427749"
+     },
+     "thumbnail": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804/CAPELLA_C08_SP_GEO_VV_20230723031747_20230723031804_thumb.png",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "d200426f6f6e6d10daf9f89f8506d59d06ad1ab8688f4b66dfd12ec86d0dbd2c",
+      "last_modified": "Sat, 17 Oct 2026 07:11:29 GMT",
+      "etag": "\"cf569bb09accd9a727b888312e8e5493\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/431287"
+     },
+     "metadata": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SLC_VV_20230723031747_20230723031804_extended.json",
+      "http": 206,
+      "bytes": 512,
+      "sha256": "45ba2a576fe87f92217cf75d4042eba569c2151eb18513bc550dbd0e3093a2dc",
+      "last_modified": "Sat, 17 Oct 2026 07:08:56 GMT",
+      "etag": "\"b63445ebd5cad63f4a5b250a8d63fcf4\"",
+      "content_length": "512",
+      "content_range": "bytes 0-511/132421"
+     }
+    },
+    "agency_wave_products": {
+     "meta": {
+      "url": "https://chldata.erdc.dren.mil/thredds/dodsC/frf/oceanography/waves/waverider-17m/2023/FRF-ocean_waves_waverider-17m_202307.nc.ascii?time,waveTp,waveHs,spectralWidthParameter",
+      "http": 200,
+      "bytes": 74394,
+      "sha256": "21a9cb79edd42b922d7101b0295d726f7835d150e5598a395dc0b990f3b7b48c",
+      "last_modified": null,
+      "etag": null,
+      "content_length": null,
+      "content_range": null
+     },
+     "rows": [
+      {
+       "time": 1690083000.0000033,
+       "waveTp": 12.5,
+       "waveHs": 0.59224707,
+       "spectralWidthParameter": 0.724121,
+       "index": 1015,
+       "dt": 733.0000033378601
+      }
+     ],
+     "min_dt": 733.0000033378601
+    }
+   }
+  ],
+  "deployment14": {
+   "purpose": "The longer 2025 passes did not produce a complete three-axis matched record in the live file at check time.",
+   "metadata_reads": [
+    {
+     "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/realtime/433p1_xy.nc.ascii?xyzStartTime,xyzSampleRate,xyzFilterDelay",
+     "http": 200,
+     "bytes": 231,
+     "sha256": "45d085bee8c9db5d4784e4c89cf1ac3a5714bc3c7ac7b6f21e632258f21b0ac4",
+     "last_modified": null,
+     "etag": null,
+     "content_length": null,
+     "content_range": null
+    },
+    {
+     "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/realtime/433p1_xy.nc.das",
+     "http": 200,
+     "bytes": 11413,
+     "sha256": "199d292cfc02cb098b789b7af7a91a7d54b75abc5aa6260d06075e9bcd392047",
+     "last_modified": null,
+     "etag": null,
+     "content_length": null,
+     "content_range": null
+    }
+   ],
+   "nominal": {
+    "xyzStartTime": 1754695800,
+    "xyzSampleRate": 2.56,
+    "xyzFilterDelay": 130
+   },
+   "observations": [
+    {
+     "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/realtime/433p1_xy.nc.ascii?xyzXDisplacement%5B26249114:1:26249186%5D,xyzYDisplacement%5B25389269:1:25389337%5D,xyzZDisplacement%5B2703832:1:2703912%5D",
+     "http": 200,
+     "bytes": 2290,
+     "sha256": "06d87c9823ce374edb4e1f45914b6279d9396720ffd0bbf25fd2f0cea2273e28",
+     "last_modified": null,
+     "etag": null,
+     "content_length": null,
+     "content_range": null
+    },
+    {
+     "url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/realtime/433p1_xy.nc.ascii?xyzFlagPrimary%5B22972433:1:22973027%5D,xyzFlagSecondary%5B22972433:1:22973027%5D,xyzXDisplacement%5B22972433:1:22973027%5D,xyzYDisplacement%5B22972433:1:22973027%5D,xyzZDisplacement%5B22972433:1:22973027%5D",
+     "http": 200,
+     "bytes": 20050,
+     "sha256": "498fd699a29b480d29d0d59cadafc238e15be687e1141c838df4a6f21dd76c2c",
+     "last_modified": null,
+     "etag": null,
+     "content_length": null,
+     "content_range": null
+    }
+   ],
+   "results": [
+    {
+     "scene": "CAPELLA_C15_SP_VV_20251205154030_20251205154058",
+     "sicd": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/12/5/CAPELLA_C15_SP_SICD_VV_20251205154030_20251205154058/CAPELLA_C15_SP_SICD_VV_20251205154030_20251205154058.ntf",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "657f4f34bc2ad0666eddc66a3104d64b96da2aaf956dda4fb5f4d9f716a8b20c",
+      "last_modified": "Tue, 20 Oct 2026 07:10:18 GMT",
+      "etag": "\"191e1dfed7717f5e2e53b535e976bbaf-593\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/4967335739",
+      "magic_hex": "4e49544630322e3130"
+     },
+     "cphd_xml": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/12/5/CAPELLA_C15_SP_CPHD_VV_20251205154030_20251205154058/CAPELLA_C15_SP_CPHD_VV_20251205154030_20251205154058.cphd",
+      "http": 206,
+      "bytes": 11186,
+      "sha256": "08dffe9918e1eb4372893b1a14982106f80ad075bc888c720dcefb6b61d2f201",
+      "last_modified": "Sat, 17 Oct 2026 07:08:59 GMT",
+      "etag": "\"b99c910b6527ce34d3a25d10cf28bee5-4083\"",
+      "content_length": "11186",
+      "content_range": "bytes 1024-12209/34247779456"
+     },
+     "cp_timeline": {
+      "CollectionStart": "2025-12-05T15:40:30.000000Z",
+      "TxTime1": "-5.78066576978397561E-09",
+      "TxTime2": "2.85168020988785678E+01"
+     },
+     "first": 26249114,
+     "last": 26249186,
+     "component_checked": "X",
+     "n_samples_per_axis": 73,
+     "outcome": "All requested in-window samples in the indicated component(s) have the -999.99 missing-value code. A single missing component rules out a complete 3D record for this test. The live file may be replaced after retrieval."
+    },
+    {
+     "scene": "CAPELLA_C17_SP_VV_20251201182232_20251201182259",
+     "sicd": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/12/1/CAPELLA_C17_SP_SICD_VV_20251201182232_20251201182259/CAPELLA_C17_SP_SICD_VV_20251201182232_20251201182259.ntf",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "8c2de597001c827fdf012204d1c44b10729d63b60a5909afce7513d796c81a08",
+      "last_modified": "Tue, 20 Oct 2026 07:08:43 GMT",
+      "etag": "\"9557d2cad6d3d277dba3287718a5382c-444\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/3722581368",
+      "magic_hex": "4e49544630322e3130"
+     },
+     "cphd_xml": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/12/1/CAPELLA_C17_SP_CPHD_VV_20251201182232_20251201182259/CAPELLA_C17_SP_CPHD_VV_20251201182232_20251201182259.cphd",
+      "http": 206,
+      "bytes": 11188,
+      "sha256": "f09060a6b44750bd678d36c397df2adce77a5b88872ef1b56754f4b800cedfc4",
+      "last_modified": "Sat, 17 Oct 2026 07:11:37 GMT",
+      "etag": "\"f32529a52f5828342904ebdb4f279e8d-3261\"",
+      "content_length": "11188",
+      "content_range": "bytes 1024-12211/27354579632"
+     },
+     "cp_timeline": {
+      "CollectionStart": "2025-12-01T18:22:33.000000Z",
+      "TxTime1": "-6.56320713711883956E-09",
+      "TxTime2": "2.68947668597488772E+01"
+     },
+     "first": 25389269,
+     "last": 25389337,
+     "component_checked": "Y",
+     "n_samples_per_axis": 69,
+     "outcome": "All requested in-window samples in the indicated component(s) have the -999.99 missing-value code. A single missing component rules out a complete 3D record for this test. The live file may be replaced after retrieval."
+    },
+    {
+     "scene": "CAPELLA_C13_SP_VV_20251120200937_20251120201009",
+     "sicd": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/11/20/CAPELLA_C13_SP_SICD_VV_20251120200937_20251120201009/CAPELLA_C13_SP_SICD_VV_20251120200937_20251120201009.ntf",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "55f843795fd5ff705dee92ed4e73a2e615c9231e7a2d4daba501b027831ba051",
+      "last_modified": "Tue, 20 Oct 2026 07:10:21 GMT",
+      "etag": "\"5b33f52910642e604b4d21eef44ba25e-649\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/5440016610",
+      "magic_hex": "4e49544630322e3130"
+     },
+     "cphd_xml": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/11/20/CAPELLA_C13_SP_CPHD_VV_20251120200937_20251120201009/CAPELLA_C13_SP_CPHD_VV_20251120200937_20251120201009.cphd",
+      "http": 206,
+      "bytes": 11174,
+      "sha256": "2d4b65109b4c8fe9ed0c92b0072f2d87404e4363fd5cb97bd85a7aab7a72fb4c",
+      "last_modified": "Sat, 17 Oct 2026 07:10:44 GMT",
+      "etag": "\"00e328b786730ad302c6008b9cc313a3-4248\"",
+      "content_length": "11174",
+      "content_range": "bytes 1024-12197/35629041088"
+     },
+     "cp_timeline": {
+      "CollectionStart": "2025-11-20T20:09:37.000000Z",
+      "TxTime1": "-6.33079702091771724E-09",
+      "TxTime2": "3.16667616041979052E+01"
+     },
+     "first": 22972690,
+     "last": 22972770,
+     "component_checked": "XYZ",
+     "n_samples_per_axis": 81,
+     "outcome": "All requested in-window samples in the indicated component(s) have the -999.99 missing-value code. A single missing component rules out a complete 3D record for this test. The live file may be replaced after retrieval."
+    },
+    {
+     "scene": "CAPELLA_C13_SP_VV_20250821045054_20250821045126",
+     "sicd": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/8/21/CAPELLA_C13_SP_SICD_VV_20250821045054_20250821045126/CAPELLA_C13_SP_SICD_VV_20250821045054_20250821045126.ntf",
+      "http": 206,
+      "bytes": 1024,
+      "sha256": "9b9001c4be101ac897428be4a97a11716723e6cb13fdbe5944d5bbbcc3b88c81",
+      "last_modified": "Tue, 20 Oct 2026 07:10:11 GMT",
+      "etag": "\"d1719e9641a41597c72b000119cd8a29-655\"",
+      "content_length": "1024",
+      "content_range": "bytes 0-1023/5487102102",
+      "magic_hex": "4e49544630322e3130"
+     },
+     "cphd_xml": {
+      "url": "https://capella-open-data.s3.amazonaws.com/data/2025/8/21/CAPELLA_C13_SP_CPHD_VV_20250821045054_20250821045126/CAPELLA_C13_SP_CPHD_VV_20250821045054_20250821045126.cphd",
+      "http": 206,
+      "bytes": 11192,
+      "sha256": "e8282bf6a6ada16a1991b44f67e62553431907bfe504286ccea574b593dea878",
+      "last_modified": "Sat, 17 Oct 2026 07:09:20 GMT",
+      "etag": "\"82952f2ff3fdabf37fc87d4d003fad65-4270\"",
+      "content_length": "11192",
+      "content_range": "bytes 1024-12215/35813075360"
+     },
+     "cp_timeline": {
+      "CollectionStart": "2025-08-21T04:50:54.000000Z",
+      "TxTime1": "-6.33079702091771724E-09",
+      "TxTime2": "3.16607669726360399E+01"
+     },
+     "first": 2703832,
+     "last": 2703912,
+     "component_checked": "Z",
+     "n_samples_per_axis": 81,
+     "outcome": "All requested in-window samples in the indicated component(s) have the -999.99 missing-value code. A single missing component rules out a complete 3D record for this test. The live file may be replaced after retrieval."
+    }
+   ],
+   "archive_warning": "The substantially longer 2025 passes are still useful to revisit if a recovered deployment 14 file replaces telemetry gaps."
+  }
+ },
+ "safety": "The geographic screen and static projection used headers and metadata only. A partial response hash refers to the returned byte range, never the full multigigabyte product. No unattended data acquisition or external publication was requested."
+}

@@ -1,0 +1,58 @@
+{
+  "question": "Where do the two labels 'Tag 3 (section)' actually land?",
+  "context": "The heights 90 m in print and about 100 m in a lecture, the film and three drawing results, the 24 to 54 transfer and the plates themselves are already known. Rough visual estimates from the two resized drawings are about 53 m and 67 m. These are cross-checks within the same material. No numeric tip detector or color sample at the new point has been run.",
+  "source": "https://www.mdpi.com/2072-4292/14/20/5231",
+  "prior": "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7675913947",
+  "overlay": "Separate horizontal and vertical calibrations in each published schematic. Axes use 230.4 by 146.6 m and the ideal dashed roof line. Image coordinates below are measured on the stated scaled crops from the native journal rasters. Origin at top left. For 54 the dashed apex is above the image crop, extrapolated from the sides. In 55 the arrow N is to the right. Increasing plotted x points north. Report distance from the north end toward the south. Also check the King's floor at 43 m as a vertical anchor.",
+  "points": {
+    "54": {
+      "crop": [
+        2110,
+        173,
+        4218,
+        1250
+      ],
+      "width": 905,
+      "left": 15,
+      "right": 848,
+      "base": 454,
+      "apex": -22,
+      "king": 317,
+      "tip": [
+        247,
+        287
+      ],
+      "other": [
+        225,
+        379
+      ],
+      "color": "yellow"
+    },
+    "55": {
+      "crop": [
+        2280,
+        100,
+        4818,
+        1654
+      ],
+      "width": 902,
+      "left": 70,
+      "right": 823,
+      "base": 537,
+      "apex": 9,
+      "king": 385,
+      "tip": [
+        282,
+        297
+      ],
+      "other": [
+        163,
+        210
+      ],
+      "color": "black"
+    }
+  },
+  "method": "Find the stroke near the tip. Accept native pixels within 7 scaled pixels of the expected endpoint and within 2 scaled pixels across the line. Take the median across the final 1.2 scaled pixels. Require RGB red and green above 190, blue below 135 on 54. On 55 require all channels below 75. Print both the manual and automatic readings. As a placement stress test vary each of apex, base, tip and floor by plus or minus 8 scaled pixels independently. This is a stress range, not an error estimate. Report how far one must extend the leader to reach 90 m, if possible, and the remaining width at that height.",
+  "field": "Transfer 54 into 24b only with the already calculated affine window transform. Use the earlier Figure 24 mask and primary color scale. Report the index at the point if valid. Report median and 90th percentile over disks of radii 2, 5 and 10 m. Compare with all same-radius disks centered every 2 m along the same height inside the straight frame with the same calibration. Exclude disks overlapping the target or lacking half their displayed pixels. Check against the alternate color bar. Compare the position against the old ideal overlay in Figure 24a with and without its prior shift. Do not turn the color rank into a test of physical presence.",
+  "shape": "The discussion in section 6.2 describes slope changes of about 14.5 and 6 degrees at about 20 and 100 m. Give this alternative a chance. Treat these as changes in the section slope, with either sign. For each case solve for the first angle that fits 230.4 m base and 146.6 m height. Report the width at 90 m and the highest elevation that could fit the annotated 126.086 m east-west bar even at the center. Also consider a centered diagonal of width 5.892 m and the actual offset shown in the model. This is a check of geometric assumptions. The paper supplies no surveyed registration of the overlays."
+}

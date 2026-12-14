@@ -1,0 +1,431 @@
+{
+  "checked_utc": "2026-12-14",
+  "question": "Can a public author example at Gran Sasso independently fix a depth scale in metres?",
+  "finding": "A dated public video, a repeatable match between numbered plots and two processing disclosures extend what can be checked. The sources below give no independent link from the plotted rows to a surveyed vertical datum.",
+  "scope": "Public case page, linked media, archive captures, July 2026 post and the interview windows listed here. No assertion about unpublished work or every presentation.",
+  "convention": "Pixel pairs are [x,y] from the upper left, zero-based, positive down. Frame numbers start at zero. Correlations are Pearson coefficients on paired grayscale values.",
+  "post": {
+    "url": "https://www.linkedin.com/posts/filippo-biondi-ph-d-52254b40_harmonicsar-geophysics-infn-activity-7487496955296903169-Rk63",
+    "published_utc": "2026-07-27T13:19:45.026Z",
+    "date_basis": "Public post metadata (JSON-LD).",
+    "claim": "Biondi presents the laboratory as a 1.4 km example. He separately describes software support for SEG-Y Rev 1 volumes, GOCAD TSurf, GeoTIFF and ASCII XYZ.",
+    "access": "The public post carried a playable clip. I found no linked site-specific cube, trace headers or georeferenced grid there. The post date alone does not date a radar acquisition.",
+    "video": {
+      "source": "Highest-bitrate rendition in the public video element at inspection. Use the post URL to obtain a current player rendition.",
+      "codec": "h264",
+      "bytes": 2862102,
+      "sha256": "413344e8791d4b0f8b028f45180ea73caac7c1b3fae0a10cbe28baf76ee7af13",
+      "width": 894,
+      "height": 720,
+      "fps": 30,
+      "n_frames": 1337,
+      "seconds": 44.566667,
+      "visual_inspection_frames": [
+        0,
+        60,
+        150,
+        240,
+        330,
+        420,
+        510,
+        600,
+        690,
+        780,
+        870,
+        960,
+        1050,
+        1140,
+        1230,
+        1336
+      ],
+      "visual_observation": "White traces over a dark blue background alternate with an illustration. No readable metric axes or section numbers were visible in the sampled frames."
+    }
+  },
+  "fade_check": {
+    "method": "Decode all frames with FFmpeg filter scale=112:90:flags=area,format=gray as 8-bit raw gray. Convert to float64 before arithmetic. Flatten each frame.",
+    "decoded_sha256": "c6cb48474b0c3e103b4e321ec539a718d145a94e29e0a08ea66a9561a52d45f9",
+    "frame_count": 1337,
+    "reference_frame_A": 120,
+    "reference_frame_B": 240,
+    "seconds_AB": [
+      4,
+      8
+    ],
+    "selection": "Pick the two extremes of the projections onto the line from frame 420 to frame 240. Both reference frames come from this video.",
+    "fit": "For frame I set V=B-A, D=I-A, c=dot(D,V)/dot(V,V), residual R=D-c*V. Fit one coefficient per frame. Do not clip c.",
+    "min_max_c": [
+      -0.00060523,
+      1
+    ],
+    "rmse_gray_levels_out_of_255": {
+      "median": 3.38549,
+      "p95": 7.72351,
+      "maximum": 8.97693,
+      "maximum_frame": 826
+    },
+    "sum_squared_R_divided_by_sum_squared_D": 0.01429084416,
+    "sample_columns": [
+      "frame",
+      "fitted_c",
+      "rmse_gray_levels"
+    ],
+    "samples": [
+      [
+        0,
+        0.17,
+        4.92
+      ],
+      [
+        60,
+        0.171,
+        4.9
+      ],
+      [
+        150,
+        0.396,
+        7.75
+      ],
+      [
+        240,
+        1,
+        0
+      ],
+      [
+        330,
+        0.26,
+        6.31
+      ],
+      [
+        420,
+        0.001,
+        0.86
+      ],
+      [
+        510,
+        0.656,
+        6.14
+      ],
+      [
+        600,
+        0,
+        0.76
+      ],
+      [
+        690,
+        0.876,
+        3.52
+      ],
+      [
+        780,
+        0,
+        0.75
+      ],
+      [
+        870,
+        0.982,
+        2.2
+      ],
+      [
+        960,
+        0,
+        0.75
+      ],
+      [
+        1050,
+        0.887,
+        3.34
+      ],
+      [
+        1140,
+        0,
+        0.76
+      ],
+      [
+        1230,
+        0,
+        0.74
+      ],
+      [
+        1336,
+        0.003,
+        1.45
+      ]
+    ],
+    "interpretation": "The residual holds 1.43% of squared change relative to frame 120. This is consistent with a repeated fade. Small motions, compression and fine details can survive. This test cannot rule out other data behind the rendering."
+  },
+  "artwork_check": {
+    "source": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Laboratory.png",
+    "sha256": "e587b67f4a92467926dba1108e1771592aca4c38463321c55f9d13b333f81731",
+    "source_width_height": [
+      632,
+      633
+    ],
+    "video_frame": 240,
+    "method": [
+      "Convert artwork and frame to grayscale using Pillow L. Use coordinates x in range(12,621,6), y in range(285,618,6). Retain points where x<218 or x>555 or y<381 or y>515.",
+      "Warp sampled artwork coordinates to the frame with u=tx+sx*(x-315) and v=ty+sy*(y-461). Use bilinear interpolation, zero outside.",
+      "Maximize correlation after Gaussian filtering both grayscale arrays at sigma 4.5 pixels and then 1.4. Use SciPy Nelder-Mead with xatol=0.0003, fatol=1e-9, maxiter=180 per stage. Start at [406,351,1.2,1.52] and carry the first fit forward.",
+      "Check unsmoothed central hall pixels independently of these fit coordinates. Use x in range(218,555,3) and y in range(383,516,3)."
+    ],
+    "tx_ty_sx_sy": [
+      397.75638015,
+      342.40336355,
+      1.15290734,
+      1.57388697
+    ],
+    "outside_correlation_sigma_1_4": 0.92617188,
+    "central_hall_correlation_unsmoothed": 0.87648897,
+    "display_stretch_y_over_x": 1.36514611,
+    "interpretation": "The frame closely matches the published illustration, with unequal display scales. This check only identifies a graphic. It cannot locate the real halls in radar data."
+  },
+  "archive": {
+    "url": "https://www.harmonicsar.com/Tomographic_Doppler_Imaging.html",
+    "archive_url": "https://web.archive.org/web/20231211020554id_/https://www.harmonicsar.com/Tomographic_Doppler_Imaging.html",
+    "capture_utc": "2023-12-11T02:05:54Z",
+    "live_and_archive_bytes": 6433,
+    "live_and_archive_sha256": "1d94ed40ca00dae309e037ff1ebeaee42e4127a1a64660c7f545ea28618c64c5",
+    "meaning": "Both pages give the same 1.4 km claim and ten media links. Equality of the HTML does not date every asset.",
+    "linked_media": [
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_5.mp4",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/08.07.2022_12.58.36_REC.mp4",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_4.png",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Laboratory.png",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Ingresso_Gran_Sasso_L%27Aquila.png",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Laboratorio_Gran_Sasso_5a.png",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_ICIEYE_5.png",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_ICIEYE_6.png",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_Azimuth_1.png",
+      "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_ICIEYE_3.png"
+    ],
+    "clips": [
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_5.mp4",
+        "archive_url": "https://web.archive.org/web/20250425031812id_/https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_5.mp4",
+        "live_and_archive_sha256": "d1c2fa4d1f2b889456e093b6b809f53bfc4b2fd93135e6e0625163daee1f89f6",
+        "bytes": 3413082,
+        "seconds": 31.143278,
+        "frames": 778,
+        "width_height": [
+          1280,
+          752
+        ]
+      },
+      {
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/08.07.2022_12.58.36_REC.mp4",
+        "live_sha256": "d2d12ace00cdf9cf7c724c22d98e7e43d82c8532993064cae4dfcd1cee67ee9b",
+        "bytes": 1574518,
+        "seconds": 18.983278,
+        "frames": 474,
+        "width_height": [
+          880,
+          616
+        ],
+        "archive_status": "Request timed out. The archive of the page confirms the link."
+      }
+    ],
+    "clip_check": "Both live clips showed varying illustration opacity and no readable depth scale at the sampled frames 24, 149, 299 and 390. Neither checked container supplied a creation time.",
+    "plots": [
+      {
+        "number": 3,
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_ICIEYE_3.png",
+        "width_height": [
+          1611,
+          848
+        ],
+        "sha256": "6bcac291560274a01eac08a983ecb8fd16e038502f486b019152a15fa860e9b9",
+        "xmp_save_local_time_zone_unspecified": "2022-07-08T12:00:54"
+      },
+      {
+        "number": 5,
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_ICIEYE_5.png",
+        "width_height": [
+          1598,
+          836
+        ],
+        "sha256": "99b995d0bcc9442d27c379297de0feeb566fb24e4e4202417e8a19f740f84f13",
+        "xmp_save_local_time_zone_unspecified": "2022-07-08T12:43:59"
+      },
+      {
+        "number": 6,
+        "url": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Gran_Sasso_ICIEYE_6.png",
+        "width_height": [
+          1427,
+          752
+        ],
+        "sha256": "d46553520b20d9aa4cc57ef02c7ec9d8a5bf1cb49ebad7cc73a93b8ceddc56bd",
+        "xmp_save_local_time_zone_unspecified": "2022-07-08T12:58:08"
+      }
+    ],
+    "dates": "The GIMP save tags describe edits. The second clip filename suggests 12:58:36 on the same day. These markers and the filename string ICIEYE identify no specific satellite acquisition."
+  },
+  "plot_match": {
+    "goal": "Test whether the two numbered images use the same plot coordinates after a left-right reflection. The test concerns displayed texture only.",
+    "source": "Use plots 3 and 5 in the archive section. The numbering follows their filenames.",
+    "ticks": "Each pair is [picked tick pixel, printed number]. All tick positions are approximate.",
+    "plot_3": {
+      "horizontal": [
+        [
+          149.5,
+          16000
+        ],
+        [
+          1374.5,
+          2000
+        ]
+      ],
+      "vertical": [
+        [
+          106.5,
+          100
+        ],
+        [
+          782.5,
+          1100
+        ]
+      ]
+    },
+    "plot_5": {
+      "horizontal": [
+        [
+          228.5,
+          3000
+        ],
+        [
+          1469.5,
+          5500
+        ]
+      ],
+      "vertical": [
+        [
+          101.5,
+          500
+        ],
+        [
+          765.5,
+          850
+        ]
+      ]
+    },
+    "plot_5_xy_to_plot_3_uv": [
+      "u = 1374.5 - (1225/14000)*(1000 + (x-228.5)/(1241/2500))",
+      "v = 106.5 + 0.676*(400 + (y-101.5)/(664/350))"
+    ],
+    "du_dx_dv_dy": [
+      -0.17626913779210313,
+      0.35632530120481926
+    ],
+    "method": [
+      "Use float32 RGB values. Form 0.299R+0.587G+0.114B and cast to float64. Apply a Gaussian filter with reflected edges at sigma 0.65 pixels for plot 3 and 2.9 for plot 5.",
+      "For row i and column j use bilinear samples of plot 5 at x=x0+j/(du/dx), y=y0+i/(dv/dy). Compare to plot 3 at the predicted top-left [u0+j,v0+i].",
+      "Scan every valid integer top-left placement of that same template inside plot 3 with x in [125,1543) and y in [47,782). Repeat with reversed template columns as an orientation check.",
+      "For a texture check subtract a Gaussian blur of sigma 8 from each predicted pair of sampled arrays before correlation."
+    ],
+    "large_crop": {
+      "x0_y0": [
+        1480,
+        43
+      ],
+      "rows_columns": [
+        262,
+        248
+      ],
+      "predicted_u0_v0": [
+        1066.39917405,
+        356.05496988
+      ],
+      "predicted_correlation": 0.78060729,
+      "predicted_correlation_without_reversal": 0.45427645,
+      "predicted_high_pass_correlation": 0.46548175,
+      "best_integer_u0_v0": [
+        1067,
+        355
+      ],
+      "best_integer_correlation": 0.77873119,
+      "integer_to_predicted_distance_pixels": 1.2141,
+      "other_orientation_best_integer_u0_v0": [
+        1124,
+        250
+      ],
+      "other_orientation_best_integer_correlation": 0.73057301
+    },
+    "smaller_overlapping_crop": {
+      "x0_y0": [
+        870,
+        95
+      ],
+      "rows_columns": [
+        199,
+        114
+      ],
+      "predicted_u0_v0": [
+        1173.92334811,
+        374.58388554
+      ],
+      "predicted_correlation": 0.80355055,
+      "predicted_correlation_without_reversal": 0.49513902,
+      "predicted_high_pass_correlation": 0.6006216,
+      "best_integer_u0_v0": [
+        1174,
+        374
+      ],
+      "best_integer_correlation": 0.80490283,
+      "other_orientation_best_integer_correlation": 0.66342885
+    },
+    "limit": "Only the printed plot coordinates transfer between these two images. A 1.21 pixel discrepancy concerns registration, with no physical accuracy implied. The figures lack a demonstrated link to surveyed coordinates, the later clip or a specific acquisition."
+  },
+  "statements": {
+    "transcript": "https://pod.wave.co/podcast/american-alchemy/breaking-new-scans-show-massive-structures-under-the-pyramids",
+    "timing": "YouTube caption windows include surrounding words. The podcast transcript uses a separate clock. Dates are public upload dates.",
+    "windows": [
+      {
+        "url": "https://www.youtube.com/watch?v=NvQXmtcwHA8&t=4656s",
+        "upload_date": "2026-03-15",
+        "youtube": "01:17:36-01:18:24",
+        "podcast": "01:17:43-01:18:27",
+        "speaker": "Biondi",
+        "claim": "He ordered several images and selected the most useful one because high relief caused radar layover. He did not specify a joint inversion of these scenes here."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NvQXmtcwHA8&t=10584s",
+        "upload_date": "2026-03-15",
+        "youtube": "02:56:24-02:57:36",
+        "podcast": "02:56:32-02:57:26",
+        "speaker": "Biondi",
+        "claim": "He describes experimental work across tomographic lines, averaging pixel by pixel to reduce vertical noise. He estimates at least two months of processing. The number and weights of lines are unspecified here."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wH792ihvbhk&t=8376s",
+        "upload_date": "2026-06-24",
+        "youtube": "02:19:36-02:20:24",
+        "speaker": "Biondi",
+        "claim": "At Bologna he refers to early version 1 software and says he would like to revisit the example. This does not identify the scene or processing version of the July post."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1VT4Sa8RdMA&t=3360s",
+        "upload_date": "2025-03-03",
+        "youtube": "00:56:00-00:56:48",
+        "speaker": "Biondi",
+        "claim": "He identifies internal spaces and the area of the interferometer. This is a potential location claim without a surveyed image tie."
+      }
+    ]
+  },
+  "retest": {
+    "requirements": [
+      "Name selected and rejected acquisitions, look and orbit geometry, selection rule and software version. Hold out at least one suitable scene.",
+      "Release a specific numbered section or volume with headers and the pre-average lines, positions, weights and registration. Identify the rendering transformation.",
+      "Define each axis, spacing, units, vertical zero and relation to terrain. Fix conversion and alignment before inspecting withheld surveys.",
+      "Predict coordinates and uncertainty for more than one identifiable feature. Compare against independent positions and a vertical reference at those locations. Avoid setting the scale from the claimed 1.4 km."
+    ],
+    "possible_external_checks": [
+      {
+        "url": "https://www.earth-prints.org/server/api/core/bitstreams/b31d9060-b046-49bc-bb92-9ee215b879f4/content#page=7",
+        "role": "OPERA geodetic points, tables 4 and 5."
+      },
+      {
+        "url": "https://arxiv.org/pdf/1207.6860#page=3",
+        "role": "Independent Borexino point."
+      }
+    ],
+    "warning": "These detector references need a defensible link to visible features. Both lie in one hall, so they offer little vertical leverage. Another surveyed depth would be needed to test a freely fitted vertical scale."
+  }
+}

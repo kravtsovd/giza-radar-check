@@ -1,0 +1,347 @@
+{
+  "as_of": "2026-12-13",
+  "scope": "Четыре известные точки Хефрена. Археологические обмеры и плановая привязка без радарных данных.",
+  "coordinates": "E, N и z в метрах. E и N от центра исходного основания. z положительна вверх от исторического уровня основания/мощения по Legon. Не высота над уровнем моря или эллипсоидом.",
+  "sources_and_transcriptions": "survey_inputs.json",
+  "sha256_frozen_file": "de29140d0770060028585bd01b89be18c9c23642c6fb992564a3e557393bea6c",
+  "sha256_sources": "b7b06053d3101287e5becb02d905a1571abf6a63cc4c76e1ec1a90913287843e",
+  "historical_base_frame": {
+    "north_edge_from_center_m": 107.65,
+    "approximation": "Uses the frozen 215.30 m nominal square for station conversion. Using Petrie's 215.26246 m moves each converted boundary 0.01877 m south.",
+    "cropping": "Band intersection is continuous with no radar sampling. It is a geometry check, not a read of the test outputs."
+  },
+  "geographic_shift": {
+    "frozen_origin_lat_lon": [
+      29.976128,
+      31.130589
+    ],
+    "dash_petrie_base_center_lat_lon": [
+      29.97598,
+      31.13074
+    ],
+    "osm_corner_mean_lat_lon": [
+      29.97598955,
+      31.13073655
+    ],
+    "physical_base_center_relative_to_frozen_origin_EN_dash_m": [
+      14.5729,
+      -16.4061
+    ],
+    "physical_base_center_relative_to_frozen_origin_EN_osm_m": [
+      14.24,
+      -15.3475
+    ],
+    "frozen_origin_distance_from_dash_m": 21.9438,
+    "osm_minus_dash_EN_m": [
+      -0.333,
+      1.0586
+    ],
+    "caution": "OSM is not cadastral. Dash is known here via its published transcription, which agrees with the independently fetched OSM way to roughly 1 m."
+  },
+  "points": [
+    {
+      "id": "kh_disc",
+      "frozen_ENz_m": [
+        12.45,
+        82.33,
+        4.122
+      ],
+      "reference_surveys": [
+        "Legon1989",
+        "Petrie1883",
+        "Holscher1912"
+      ],
+      "legon_segment_or_chamber": "KL",
+      "history_center_aligned_nominal": {
+        "d_south_of_north_base_m": 25.32,
+        "east_interval_m": [
+          11.9306,
+          12.9794
+        ],
+        "north_interval_m": [
+          64.88,
+          97.96
+        ],
+        "z_floor_m": 5.1381,
+        "z_roof_bound_m": [
+          6.3392,
+          6.4799
+        ],
+        "z_point_minus_floor_m": -1.0161,
+        "z_point_minus_highest_roof_m": -2.3579,
+        "z_min_translation_into_void_at_nominal_N_m": 1.0161,
+        "e_min_translation_into_void_m": 0,
+        "n_min_translation_into_void_m": 0,
+        "xy_if_frozen_offsets_are_true_east_north_m": [
+          12.5801,
+          82.3102
+        ],
+        "xy_in_void": true,
+        "z_in_void": false,
+        "frozen_z_window_m": [
+          2.122,
+          6.122
+        ],
+        "frozen_z_window_overlap_with_clear_height_m": [
+          5.1381,
+          6.122
+        ],
+        "frozen_z_window_miss_even_highest_roof_m": 0,
+        "local_assessment": "Below surveyed floor",
+        "illustrative_inner_ENz_for_new_control_m": [
+          12.455,
+          82.33,
+          5.7387
+        ]
+      },
+      "frozen_global_center_as_implemented": {
+        "EN_in_archaeological_axes_m": [
+          -1.9669,
+          98.7393
+        ],
+        "z": "No correction asserted for the unverified ellipsoid-to-physical-base tie.",
+        "miss_east_boundary_at_nominal_n_m": 13.8975,
+        "miss_north_boundary_m": 0.7793,
+        "xy_in_void": false,
+        "note": "A passage is straight in plan. East bounds use the nominal station, which affects the column by millimetres."
+      }
+    },
+    {
+      "id": "kh_ing_basso",
+      "frozen_ENz_m": [
+        12.45,
+        91.906,
+        -5.658
+      ],
+      "reference_surveys": [
+        "Legon1989",
+        "PerringVyse1840",
+        "Holscher1912",
+        "Becker2008"
+      ],
+      "legon_segment_or_chamber": "AB",
+      "history_center_aligned_nominal": {
+        "d_south_of_north_base_m": 15.744,
+        "east_interval_m": [
+          11.9274,
+          12.9815
+        ],
+        "north_interval_m": [
+          84.51,
+          116.98
+        ],
+        "z_floor_m": -9.9616,
+        "z_roof_bound_m": [
+          -8.7678,
+          -8.6771
+        ],
+        "z_point_minus_floor_m": 4.3036,
+        "z_point_minus_highest_roof_m": 3.0191,
+        "z_min_translation_into_void_at_nominal_N_m": 3.0191,
+        "e_min_translation_into_void_m": 0,
+        "n_min_translation_into_void_m": 0,
+        "xy_if_frozen_offsets_are_true_east_north_m": [
+          12.5952,
+          91.8862
+        ],
+        "xy_in_void": true,
+        "z_in_void": false,
+        "frozen_z_window_m": [
+          -7.658,
+          -3.658
+        ],
+        "frozen_z_window_overlap_with_clear_height_m": null,
+        "frozen_z_window_miss_even_highest_roof_m": 1.0191,
+        "local_assessment": "Above surveyed ceiling",
+        "illustrative_inner_ENz_for_new_control_m": [
+          12.4545,
+          91.906,
+          -9.3647
+        ]
+      },
+      "frozen_global_center_as_implemented": {
+        "EN_in_archaeological_axes_m": [
+          -1.9517,
+          108.3153
+        ],
+        "z": "No correction asserted for the unverified ellipsoid-to-physical-base tie.",
+        "miss_east_boundary_at_nominal_n_m": 13.8792,
+        "miss_north_boundary_m": 0,
+        "xy_in_void": false,
+        "note": "A passage is straight in plan. East bounds use the nominal station, which affects the column by millimetres."
+      }
+    },
+    {
+      "id": "kh_orizz",
+      "frozen_ENz_m": [
+        12.45,
+        34.846,
+        -4.11
+      ],
+      "reference_surveys": [
+        "Legon1989",
+        "Petrie1883",
+        "Holscher1912"
+      ],
+      "legon_segment_or_chamber": "GH",
+      "history_center_aligned_nominal": {
+        "d_south_of_north_base_m": 72.804,
+        "east_interval_m": [
+          11.9293,
+          12.9857
+        ],
+        "north_interval_m": [
+          6.91,
+          46.28
+        ],
+        "z_floor_m": -3.55,
+        "z_roof_bound_m": [
+          -1.7451,
+          -1.7451
+        ],
+        "z_point_minus_floor_m": -0.56,
+        "z_point_minus_highest_roof_m": -2.3649,
+        "z_min_translation_into_void_at_nominal_N_m": 0.56,
+        "e_min_translation_into_void_m": 0,
+        "n_min_translation_into_void_m": 0,
+        "xy_if_frozen_offsets_are_true_east_north_m": [
+          12.5051,
+          34.8263
+        ],
+        "xy_in_void": true,
+        "z_in_void": false,
+        "frozen_z_window_m": [
+          -6.11,
+          -2.11
+        ],
+        "frozen_z_window_overlap_with_clear_height_m": [
+          -3.55,
+          -2.11
+        ],
+        "frozen_z_window_miss_even_highest_roof_m": 0,
+        "local_assessment": "Below surveyed floor",
+        "illustrative_inner_ENz_for_new_control_m": [
+          12.4575,
+          34.846,
+          -2.6475
+        ]
+      },
+      "frozen_global_center_as_implemented": {
+        "EN_in_archaeological_axes_m": [
+          -2.0419,
+          51.2554
+        ],
+        "z": "No correction asserted for the unverified ellipsoid-to-physical-base tie.",
+        "miss_east_boundary_at_nominal_n_m": 13.9712,
+        "miss_north_boundary_m": 4.9754,
+        "xy_in_void": false,
+        "note": "A passage is straight in plan. East bounds use the nominal station, which affects the column by millimetres."
+      }
+    },
+    {
+      "id": "kh_camera",
+      "frozen_ENz_m": [
+        8.286,
+        1.515,
+        -2.135
+      ],
+      "reference_surveys": [
+        "Legon1989",
+        "Petrie1883",
+        "Holscher1912",
+        "PerringVyse1840"
+      ],
+      "legon_segment_or_chamber": "Main chamber, walls and spring line. The gable is higher than the quoted lower roof bound.",
+      "history_center_aligned_nominal": {
+        "d_south_of_north_base_m": 106.135,
+        "east_interval_m": [
+          1.1938,
+          15.3598
+        ],
+        "north_interval_m": [
+          1.935,
+          6.91
+        ],
+        "z_floor_m": -3.55,
+        "z_roof_bound_m": [
+          1.69,
+          3.2826
+        ],
+        "z_point_minus_floor_m": 1.415,
+        "z_point_minus_highest_roof_m": -5.4176,
+        "z_min_translation_into_void_at_nominal_N_m": 0,
+        "e_min_translation_into_void_m": 0,
+        "n_min_translation_into_void_m": 0.42,
+        "xy_if_frozen_offsets_are_true_east_north_m": [
+          8.2884,
+          1.5019
+        ],
+        "xy_in_void": false,
+        "z_in_void": true,
+        "frozen_z_window_m": [
+          -4.135,
+          -0.135
+        ],
+        "frozen_z_window_overlap_with_clear_height_m": [
+          -3.55,
+          -0.135
+        ],
+        "frozen_z_window_miss_even_highest_roof_m": 0,
+        "local_assessment": "Survey disagreement at south wall. Above floor under Legon, inside Perring plan if centered correctly.",
+        "illustrative_inner_ENz_for_new_control_m": [
+          8.2768,
+          4.42,
+          -0.93
+        ]
+      },
+      "frozen_global_center_as_implemented": {
+        "EN_in_archaeological_axes_m": [
+          -6.2586,
+          17.931
+        ],
+        "z": "No correction asserted for the unverified ellipsoid-to-physical-base tie.",
+        "miss_east_boundary_at_nominal_n_m": 7.4524,
+        "miss_north_boundary_m": 11.021,
+        "xy_in_void": false,
+        "note": "A passage is straight in plan. East bounds use the nominal station, which affects the column by millimetres."
+      }
+    }
+  ],
+  "perring_explicit_chamber_comparison": {
+    "read_as_nearest_walls": true,
+    "north_interval_m": [
+      1.1684,
+      6.096
+    ],
+    "east_interval_m": [
+      2.4384,
+      16.51
+    ],
+    "sources": [
+      "PerringVyse1840",
+      "Perring1840PlatesText"
+    ],
+    "caution": "Read the textual compass offsets as distances to the nearest walls, supported by the asymmetric room location independently established by Legon and Petrie. Historical center and datum are subject to survey differences."
+  },
+  "sill_sensitivity": {
+    "sources": [
+      "Legon1989",
+      "PerringVyse1840",
+      "Holscher1912"
+    ],
+    "lower_floor_at_request_using_extrapolated_sill_m": -9.9613,
+    "lower_floor_at_request_using_preserved_sill_m": -9.9606,
+    "upper_preserved_sill_d_from_legon_line_m": 12.4619,
+    "upper_floor_at_request_with_perring_angle_and_elevation_m": 5.2326,
+    "caution": "For the upper sensitivity, apply Perring's slope and sill elevation after assigning the sill to the inferred Legon station. This is a same-station sensitivity check, not a separately registered survey."
+  },
+  "limits": [
+    "Historical small passage dimensions can have mm-level repeatability without mm-level certainty for a modern absolute tie.",
+    "The chamber south wall differs between Perring and Legon by about 0.77 m. The locally aligned frozen point is between their alternatives. Do not claim a precise inside/outside decision in local coordinates.",
+    "Perring axis E+13.3604 differs by about 0.91 m from Petrie's tied E+12.4536. Hölscher gives E+12.45; his plan uses corrected Perring and checks portions of Petrie.",
+    "Alternative inclined passage heights conservatively span the reported height and its secant correction if measured normal to the floor. The larger roof bound favors overlap. The chamber gable roof bounds are the spring line and peak.",
+    "Using Legon's preserved sills instead of the extrapolated ends reproduces the reconstructed internal floors to rounding. Legon gives 11.54 m at the exposed upper sill vs Perring 11.48 m. Perring's 104 ft 10 in starts at the first covering stone. Its identity with the sill station is unverified.",
+    "The historical northing/height sections constrain the excavated geometry. The exact local top of rock is incompletely surveyed. Roof fill, tunnel blockage, and dispersed debris are not resolved by these envelopes.",
+    "No statistical or instrumental registration confidence interval is claimed. Reported survey disagreements are sensitivity scales. The conclusion on global XY is much larger than those discrepancies."
+  ]
+}

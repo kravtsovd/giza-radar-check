@@ -1,0 +1,590 @@
+{
+  "checked_utc": "2026-12-14",
+  "question": "Can the controlled 0.5 Hz satellite result be replayed from public primary data or validated from an independent contemporaneous motion trace?",
+  "finding": "A distinct ICEYE experiment is documented. No matching public complex product, unique date, exact ground position, synchronized logger record or authors’ executable was identified in the enumerated sources. The 2025 tower trace below is a separate observation.",
+  "journal": {
+    "doi": "https://doi.org/10.1109/TAES.2026.3733933",
+    "publisher": "https://ieeexplore.ieee.org/document/11690844/",
+    "indexed_primary_text": "https://xplorestaging.ieee.org/document/11690844/",
+    "pdf_listed_as_cc_by_4": "https://ieeexplore.ieee.org/ielx8/7/11316225/11690844.pdf?arnumber=11690844",
+    "pages": "IEEE TAES 62 (2026), 17647-17665",
+    "support": "ESA MIDAS 4000142310/23/I-DT",
+    "evidence_level": "Indexed IEEE article text and captions. Exact printed pages within the article and plot rasters were unavailable. Do not infer tick labels, sample arrays or scene coordinates from the captions.",
+    "search_terms": [
+      "site:xplorestaging.ieee.org/document/11690844/ \"PR\" \"0.5 Hz\" \"CFAR\" detection Fig. 13 subapertures detector mask",
+      "\"Microvibration Target Mapping in High-Resolution SAR\" \"0.5\" \"Fig. 17\" actuator",
+      "site:xplorestaging.ieee.org/document/11690844/ \"Fig. 6\" \"Fig. 17\" Hz \"water tower\" amplitude",
+      "site:xplorestaging.ieee.org/document/11690844/ \"Fig. 15\" \"Fig. 16\" marked \"Fig. 18\" range slice \"Fig. 17\""
+    ],
+    "experiment": {
+      "locator": "IV-B, Figs. 12-14",
+      "platform": "ICEYE, X band, ascending polar, Spotlight",
+      "dwell_s_approx": 4.88,
+      "location": "Near a water tower. Fig. 13(a) includes an optical image. No independently verified coordinates, acquisition date or product identifier found.",
+      "reflector_side_m_approx": 0.25,
+      "rail": "tilted SSW-NNE",
+      "frequency_hz": 0.5,
+      "peak_to_peak_rail_displacement_mm": 15,
+      "estimated_LOS_amplitude_mm": 5.4,
+      "instrument": "The text describes the mechanism and a check using the same SAR signal. A MEMS logger, sensor calibration, polarity, timing and raw time series remain unverified.",
+      "cross_check": "Fig. 14 tracks the time-frequency ridge over a +/-5 m azimuth interval at J0 and compares it with a track calculated using the same stated vibration parameters."
+    },
+    "figures": [
+      {
+        "locator": "III-C, Eqs. 24-34, Fig. 6",
+        "origin": "Calculated response of an equiripple FIR selector",
+        "frequency_sweep_hz": [
+          0.5,
+          10
+        ],
+        "amplitude_sweep_mm": [
+          0.5,
+          20
+        ],
+        "axes_note": "Frequencies and amplitudes are the stated sweep limits. The article text alone does not establish pixel orientation, spacing or colour ticks.",
+        "marker": [
+          0.5,
+          5.4
+        ],
+        "panels": {
+          "a,b": "J0, reference t=0",
+          "c,d": "first pair at t=+/-fv/Ka",
+          "e,f": "second pair at t=+/-2fv/Ka"
+        },
+        "quantities": "a,c,e amplitude of fundamental D1. b,d,f ratio of D1 to the dominant mode. Absolute amplitude is not uniquely invertible.",
+        "caution": "0.5 Hz is at the low end of this sweep. It is not a measured detection floor."
+      },
+      {
+        "locator": "IV-B, Figs. 15-17 and discussion following Fig. 17",
+        "origin": "Simulated comparison and spectra from the actual ICEYE scene",
+        "fig_15": "J0, a simulated, b measured. Fundamental missing at z about 2.18.",
+        "fig_16": "J+/-1, a,c simulated, b,d real. Fundamental plus a second harmonic.",
+        "fig_17": "J+/-2, a,c simulated, b,d real. Cleanest fundamental per authors. Vertical red line marks reference frequency. Neither sign assignment within a pair nor axis limits were independently read.",
+        "raw_arrays_recovered": false
+      },
+      {
+        "locator": "IV-B, Figs. 18 and 19",
+        "map": "The authors report purity above 0.7 for thresholded scatterers. Their local histogram covers 8.3 m in range and 11.2 m in azimuth with features around 0.5, 1 and 2 Hz.",
+        "caution": "The target affects surrounding clutter. Spatial neighbours cannot be counted as independent replications. The authors also report scene background below 1 Hz."
+      },
+      {
+        "locator": "V, Conclusion",
+        "caution": "A periodic arrangement of stationary scatterers can mimic motion. Separate confirmation is recommended. Unresolved mixtures with strong stationary clutter remain unvalidated."
+      }
+    ],
+    "processing_bounds": {
+      "locator": "III-A, Eqs. 17-21, Fig. 6, IV-B",
+      "N": 100,
+      "overlap": 0.95,
+      "reported_approx_sample_rate_hz": 24.37,
+      "reported_example_removed_total": 2,
+      "edge_criterion": "Fresnel remainder at least 10 dB below its edge value. A two-sample reduction is an example for ICEYE parameters. No public retained-time array for Fig. 17 was located.",
+      "unresolved": [
+        "Full Table I image",
+        "Exact native lag averaging support used for this run",
+        "Fig. 17 taper, padding, horizontal and vertical plotting limits and numeric samples",
+        "Actual instrument metadata and exact scene registration"
+      ]
+    }
+  },
+  "derived_control": {
+    "authority": "Independent arithmetic using the article parameters, not author data.",
+    "sources": [
+      "https://sar.iceye.com/latest/productspecification/introduction/",
+      "https://xplorestaging.ieee.org/document/11690844/"
+    ],
+    "locator": "ICEYE Table 1-1 and TAES Eqs. 6, 17-21, 24 with the Fig. 6 caption.",
+    "formulas": [
+      "lambda = 299792458 / 9.65e9",
+      "z = 4*pi*0.0054/lambda",
+      "peak_speed = 2*pi*fv*0.0054",
+      "peak_true_doppler = z*fv",
+      "Ideal sinusoid phase coefficients Jn(z). Pair power weights 2*Jn(z)^2 for n>0, J0(z)^2 for n=0. First zero amplitude 2.40482556*lambda/(4*pi).",
+      "D = 1+(100-1)*(1-0.95). Look duration T/D. dt = T*(1-0.95)/D. Span=(M-1)*dt. Native DFT grid k/(M*dt)."
+    ],
+    "carrier_Hz": 9650000000,
+    "wavelength_mm": 31.066575958549222,
+    "index_rad": 2.184289681878043,
+    "peak_speed_mm_per_s": 16.964600329384883,
+    "peak_true_doppler_hz": 1.0921448409390215,
+    "J_n_0_to_4": [
+      0.1191139464480472,
+      0.5581528398909792,
+      0.39194724156350075,
+      0.15960404888671456,
+      0.04646726969167582
+    ],
+    "zero_J0_mm": 5.9452086961248725,
+    "coherent_power_order0": 0.014188132238428255,
+    "coherent_power_abs1_pair": 0.6230691853567301,
+    "coherent_power_abs2_pair": 0.3072452803384744,
+    "subaperture_fraction": 0.16806722689075618,
+    "look_time_s": 0.8201680672268901,
+    "dt_s": 0.04100840336134454,
+    "fs_hz": 24.38524590163934,
+    "nyquist_hz": 12.19262295081967,
+    "full_first_last_s": 4.059831932773109,
+    "full_min_hz_eq19": 0.24631561516807418,
+    "trim_first_last_s": 3.977815126050421,
+    "trim_min_hz_first_last": 0.2513942876457664,
+    "cycles_trimmed_at_0p5": 1.9889075630252104,
+    "cycle_step_98_hz": 0.24882903981264634,
+    "bin2_98_hz": 0.4976580796252927,
+    "bin2_100_hz": 0.4877049180327868,
+    "f_range": "Eq 19 bounds refer to untrimmed support, example trimming reduces the count by two. A nearest bin near 0.5 Hz alone cannot measure accuracy to 0.002 Hz.",
+    "warning": "The ideal coefficients concern phase sidebands. They are neither measured powers nor a prediction of the centroid spectral heights. A finite aperture, rail orientation, windowing, nonlinearity, scene clutter and overlapping echoes affect them. The Figure 17 plot limits cannot be reconstructed from the Nyquist rate.",
+    "rail_peak_to_LOS_peak_ratio": 0.7200000000000001
+  },
+  "iceye_catalogue": {
+    "programme": "https://www.iceye.com/open-data-program",
+    "registry": "https://registry.opendata.aws/iceye-opendata/",
+    "url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/summary/footprint-summary-points.geojson",
+    "last_modified_utc": "2026-11-30 14:09:31",
+    "bytes": 840108,
+    "etag": "5362f0a13aed7dc69c47c56037b2abb8",
+    "sha256": "34b9953c3a5cc6f5f123965ab318b07343da5e4c2a78a1bde4aaf8302d26dc16",
+    "features": 746,
+    "unique_ids": 746,
+    "dated_scenes": 728,
+    "undated": "18 pair products, all Tenerife",
+    "dated_range_utc": [
+      "2023-05-17T21:02:19.627Z",
+      "2026-11-25T00:55:11.869Z"
+    ],
+    "procedure": "Count UTC dates in properties.datetime. For every feature compute min and max WGS84 longitude and latitude from all vertices. Retain inclusive bounding-box overlaps. These are conservative spatial candidates.",
+    "march_2024_utc_count": 1,
+    "sole_march_2024_item": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2024/03/ICEYE_KDWN1B_20240305T105517Z_3521349_X23_SLEDF.json",
+    "dated_worldwide_matches": {
+      "2024-03-25": 0,
+      "2024-03-28": 0
+    },
+    "point_lookup_counts_lon_lat": {
+      "15.601,41.4754": 0,
+      "15.4314,40.6191": 0
+    },
+    "regional_screen": {
+      "west_south_east_north": [
+        14.8,
+        39.6,
+        17.3,
+        42
+      ],
+      "rationale": "A hypothesis covering the two 2025 listed points and much of the reported study area. The actual 2026 site is unknown.",
+      "n_candidates": 1,
+      "url": "https://iceye-open-data-catalog.s3.amazonaws.com/stac-items/2026/08/ICEYE_SR4R1X_20260818T102226Z_10335520_X49_SM.json",
+      "bbox": [
+        14.079058588266792,
+        40.43213022270787,
+        14.916198149698506,
+        40.89384871327145
+      ],
+      "datetime": "2026-08-18T10:22:31.597Z",
+      "instrument_mode": "stripmap",
+      "orbit": "descending",
+      "qualifying_ascending_spotlight": 0
+    },
+    "limits": "This open catalogue is curated. The date check excludes the 2025 conference passes here. The spatial screen is conditional for the controlled test. No conclusion about commercial or institutional archives follows."
+  },
+  "lookups": [
+    {
+      "url": "https://api.crossref.org/works/10.1109%2FTAES.2026.3733933",
+      "http": 200,
+      "observed": "CC BY 4.0. Empty relation object. No supplementary dataset link in Crossref metadata."
+    },
+    {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/TAES.2026.3733933",
+      "http": 200,
+      "observed": "W7214171581. Only IEEE PDF listed. No repository full text listed."
+    },
+    {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TAES.2026.3733933?fields=title,openAccessPdf,url",
+      "http": 200,
+      "observed": "Same IEEE PDF, HYBRID, CCBY."
+    },
+    {
+      "url": "https://api.openaire.eu/search/publications?doi=10.1109%2FTAES.2026.3733933&format=json",
+      "http": 200,
+      "observed": "DOI and DBLP among external article links. No separate experiment source file seen."
+    },
+    {
+      "url": "https://iris.cnr.it/simple-search?query=Microvibration+Target+Mapping",
+      "http": 404,
+      "observed": "CNR repository search page explicitly returned no results."
+    },
+    {
+      "url": "https://iris.cnr.it/simple-search?query=10.1109%2FTAES.2026.3733933",
+      "http": 404,
+      "observed": "CNR DOI query returned HTTP 404."
+    },
+    {
+      "url": "https://iris.cnr.it/simple-search?query=GBRAR+Measurement+of+Vibration+Frequencies",
+      "http": 200,
+      "observed": "One different paper about wind towers."
+    },
+    {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/RADAR52380.2025.11031947",
+      "http": 200,
+      "observed": "2025 RADAR W4411447681, DOI-only location, no public PDF listed."
+    },
+    {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/IGARSS53475.2024.10641129",
+      "http": 200,
+      "observed": "IGARSS 2024 W4402261475, DOI-only location."
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=10.1109%2FTAES.2026.3733933",
+      "http": 200,
+      "observed": "Zero matching records."
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%22Adrian%20Focsa%22",
+      "http": 200,
+      "observed": "Zero matching records."
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=%22Microvibration%20Target%20Mapping%22",
+      "http": 200,
+      "observed": "Zero matching records."
+    },
+    {
+      "url": "https://api.github.com/search/repositories?q=MIDAS+SAR+Focsa",
+      "http": 200,
+      "observed": "Zero matching records."
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22Adrian%20Focsa%22",
+      "http": 200,
+      "observed": "Zero matching records."
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22Microvibration%20Target%20Mapping%22",
+      "http": 200,
+      "observed": "Zero matching records."
+    }
+  ],
+  "retrieval_limits": [
+    {
+      "url": "https://ieeexplore.ieee.org/document/11690844/",
+      "http": 202,
+      "result": "No usable article body in the direct anonymous request."
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/ielx8/7/11316225/11690844.pdf?arnumber=11690844",
+      "http": 418,
+      "result": "No usable PDF."
+    },
+    {
+      "url": "https://content.openalex.org/works/W7214171581.pdf",
+      "http": 401,
+      "result": "Requires authentication. No attempt to bypass."
+    },
+    {
+      "url": "https://www.semanticscholar.org/paper/780172c6b4aaad1bb69b625130af041b2346a9af",
+      "http": 202,
+      "result": "No usable article body in the direct anonymous request."
+    }
+  ],
+  "additional_public_searches": [
+    "\"Focsa\" \"Microvibration Target Mapping\" DOI filetype:pdf",
+    "\"4000142310\" SAR Focsa data ESA results site:esa.int",
+    "\"Microvibration Target Mapping\" preprint data site:zenodo.org OR site:openaire.eu OR site:arxiv.org OR site:hal.science OR site:arpi.unipi.it OR site:iris.cnr.it",
+    "\"MEMS\" \"0.5 Hz\" SAR vibrating \"corner reflector\" satellite ICEYE validation Focsa SAR sensor",
+    "\"Micro-Vibration Target Mapping\" site:researchgate.net OR site:upb.ro OR site:arxiv.org OR site:github.com OR site:zenodo.org OR site:cnr.it",
+    "\"0.04 Hz\" \"GBR\" radar ESA SAR satellite Italy Anghel Nico data \"micro-Doppler\"",
+    "\"Micro-Doppler analysis of SAR data for the assessment of vibration frequencies of bridges\" slide Focsa presentation conference Milan"
+  ],
+  "public_search_limit": "Exact names, award, DOI and descriptive searches cannot rule out differently indexed or unlisted data.",
+  "other_sources": {
+    "program": {
+      "url": "https://etti.upb.ro/en/2026/10/16/proiecte-ceospacetech-etti-in-cercetare-spatiala-si-ai-2025/",
+      "note": "University project summary confirms ESA MIDAS and its team. No replay data located there."
+    },
+    "ait": {
+      "url": "https://aitmilan2025.irea.cnr.it/wp-content/uploads/2025/11/abstract_book_XII_AIT.pdf#page=81",
+      "locator": "XII AIT, Milan 12-14 Nov 2025. PDF page 81, printed p. 75, last two sentences.",
+      "type": "Indexed conference abstract by Focsa et al.",
+      "result": "A configurable reflector moved both vertically and horizontally. The abstract also reports 0.04 Hz difference in a simultaneous satellite and ground radar comparison. It omits the paired frequencies, site assignment, UTC and raw records. The two preceding cases were bridges. This does not establish a synchronized ground record for the 0.5 Hz TAES reflector."
+    },
+    "radar": {
+      "doi": "https://doi.org/10.1109/RADAR52380.2025.11031947",
+      "index": "https://www.scribd.com/document/1067567930/Vibration-Induced-Micro-Doppler-Estimation-in-Spaceborne-SAR-Images-Using-Doppler-Centroid-Tracking-Across-Azimuth-Sub-Apertures",
+      "locator": "pp. 4-5, Tables I-III and Figs. 4-7",
+      "type": "Third-party indexed text. Geographic digits were not visually verified in the typeset table.",
+      "bridge": {
+        "name": "Chialandreia",
+        "lat_lon": [
+          40.6191,
+          15.4314
+        ],
+        "date": "2024-03-25",
+        "orbit": "descending",
+        "concurrency": "Explicitly separate observation times."
+      },
+      "tower": {
+        "name": "P3",
+        "lat_lon": [
+          41.4754,
+          15.601
+        ],
+        "date": "2024-03-28",
+        "orbit": "ascending",
+        "concurrency": "Same day, no match to a specific common UTC interval.",
+        "comparison": "Table III includes 2.10 Hz in both sets of values. The paper places the controlled vibrating target in future work."
+      },
+      "location_check": {
+        "reverse_geocode": "https://nominatim.openstreetmap.org/reverse?lat=41.4754&lon=15.601&format=jsonv2&zoom=15",
+        "reverse_result": "Foggia, Puglia, Italy. OpenStreetMap contributors, ODbL 1.0, relation 41243.",
+        "ortho": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/195648/284864",
+        "ortho_sha256": "b78a879637ac897bb82944d630e31697e6b939dcf15f84d1fffb0ad7dd2282ca",
+        "ortho_bytes": 12939,
+        "source": "Esri World Imagery, Vantor, Earthstar Geographics and GIS User Community. Image date not established.",
+        "tile_local_x_y_px": [
+          154.3737,
+          129.4777
+        ],
+        "interpretation": "The point appears in farmland in Puglia. The proceedings describe Basilicata. The cause of the discrepancy is uncertain. The site cannot be assigned to the controlled test."
+      }
+    },
+    "lps": {
+      "url": "https://lps25.esa.int/lps25-presentations/poster/MIcro-Doppler%20InfrAstructure%20Stability%20Assessment%20using%20SAR%20%28MIDAS%29%20-.pdf#page=1",
+      "locator": "ESA Living Planet Symposium 2025, MIDAS poster, Fig. 7 and text below it.",
+      "type": "Official open PDF. Visual check and extraction of embedded charts.",
+      "date": "2024-03-28",
+      "orbit": "ascending ICEYE",
+      "N": 128,
+      "overlap": 0.95,
+      "reported_bandwidth_khz": 30.457,
+      "reported_look_bandwidth_khz": 4.13,
+      "calculated_look_bandwidth_khz": 4.143809523809524,
+      "print_note": "The separate RADAR 2025 report quotes 90% overlap. Preserve the settings from each source. Fig. 7 is an earlier tower example. The printed time series is distinct from a co-timed ground truth signal.",
+      "context_image": {
+        "xref": 58,
+        "units": "metres",
+        "slant_range_min_max": [
+          -100,
+          100
+        ],
+        "azimuth_min_max": [
+          -50,
+          50
+        ],
+        "colour_scale": [
+          -50,
+          0
+        ]
+      },
+      "gbr_reference": "https://doi.org/10.1109/IGARSS53475.2024.10641129"
+    },
+    "vattulainen": {
+      "doi": "https://doi.org/10.1109/ACCESS.2026.3652346",
+      "url": "https://strathprints.strath.ac.uk/95237/7/Vattulainen-etal-IEEE-Access-2026-Assessment-of-spaceborne-SAR-micro-motion-measurement.pdf#page=10",
+      "sha256": "f664ee0900ece2dace5d29329507463ce9c01e64b9a7976640d467a945fd3c77",
+      "locator": "PDF pp. 8-10, Figs. 7-8 and Tables 1-2. Tables checked visually.",
+      "instrument": "Glasgow Green and Villa Gherta, Trento. Vertical shaker with a linear variable differential transformer. All nine acquisitions were Umbra. No controlled 0.5 Hz pure tone appears in Table 1.",
+      "table_columns": [
+        "test",
+        "platform",
+        "start_utc_in_table_2",
+        "drive_in_table_1"
+      ],
+      "selected": [
+        [
+          2,
+          "Umbra04",
+          "2024-03-14T20:35:48Z",
+          "2 Hz"
+        ],
+        [
+          3,
+          "Umbra05",
+          "2024-03-14T21:29:22Z",
+          "2 Hz"
+        ],
+        [
+          4,
+          "Umbra09",
+          "2025-02-24T10:53:09Z",
+          "2 Hz, modulated at 0.2 Hz"
+        ],
+        [
+          5,
+          "Umbra10",
+          "2025-02-25T10:52:49Z",
+          "2 Hz, modulated at 0.2 Hz"
+        ],
+        [
+          6,
+          "Umbra09",
+          "2025-01-30T10:46:27Z",
+          "1 Hz, modulated at 0.2 Hz"
+        ],
+        [
+          7,
+          "Umbra09",
+          "2025-01-31T10:46:52Z",
+          "1 Hz, modulated at 0.2 Hz"
+        ],
+        [
+          8,
+          "Umbra08",
+          "2024-03-29T20:57:41Z",
+          "2 Hz plus 4 Hz"
+        ],
+        [
+          9,
+          "Umbra04",
+          "2024-03-29T21:29:38Z",
+          "1-4 Hz sweep"
+        ]
+      ],
+      "conclusion": "Distinct acquisitions and target geometry. The ICEYE trial supplies an independent frequency example. No synchronized external time series for that trial was recovered."
+    }
+  },
+  "poster_readback": {
+    "source_pdf": "https://lps25.esa.int/lps25-presentations/poster/MIcro-Doppler%20InfrAstructure%20Stability%20Assessment%20using%20SAR%20%28MIDAS%29%20-.pdf#page=1",
+    "source_pdf_sha256": "f9efb3a73fe88505e7a5198ff456f3863792d6c9d39199615c62a7c974a1229b",
+    "source_pdf_bytes": 1368314,
+    "figure": "ESA Living Planet Symposium MIDAS Fig. 7, bottom pair. Natural water tower. This is separate from the 2026 controlled reflector.",
+    "scope": "Reading the printed blue lines. No original samples, no raw complex pixels and no independent ground measurement.",
+    "units": "Pixel coordinates start at zero, upper left, x increasing right, y increasing down. Each y2 array contains twice the median blue row in each successive raster column. Divide by 2 before applying the calibration.",
+    "reader": "PyMuPDF Document.extract_image(xref), PIL RGB, signed integer channel differences. Blue pixels satisfy B-R>100 and B-G>35 and G-R>50 and R<70. Frame columns only, including both endpoints. At steep slopes the line occupies many rows, so peak heights depend on the method.",
+    "time_plot": {
+      "xref": 60,
+      "image_bytes_sha256": "0f45cbc3a27485e0e8375d20683580e72dc0f55b75a20b53f269a28180ecbe20",
+      "image_px": [
+        1097,
+        541
+      ],
+      "x0": 121,
+      "x1": 1089,
+      "time_tick_x_px": [
+        124,
+        244,
+        364,
+        485,
+        605,
+        726,
+        846,
+        966,
+        1087
+      ],
+      "time_tick_seconds": [
+        -2,
+        -1.5,
+        -1,
+        -0.5,
+        0,
+        0.5,
+        1,
+        1.5,
+        2
+      ],
+      "doppler_tick_y_px": [
+        13,
+        118,
+        223,
+        328,
+        433
+      ],
+      "doppler_tick_hz": [
+        400,
+        200,
+        0,
+        -200,
+        -400
+      ],
+      "t_s": "(x - 605.5) * 4 / 963",
+      "dc_hz": "(223 - y) * 400 / 210",
+      "median_vertical_extent_px": 21,
+      "maximum_vertical_extent_px": 107,
+      "y2": [124,130,137,150,166,185,205,226,245,260,274,287,285,281,278,280,291,305,323,344,370,395,420,444,467,488,507,523,535,544,551,557,557,555,552,549,546,544,545,552,560,566,573,581,581,572,563,551,538,525,512,499,485,471,455,439,424,409,396,385,377,371,367,366,368,370,372,375,376,374,374,376,381,387,395,405,417,432,446,459,470,480,488,494,494,492,493,496,499,501,504,502,496,493,487,484,488,495,502,509,515,521,524,522,522,521,523,526,530,536,544,552,559,565,572,569,562,553,543,534,524,512,499,481,457,432,407,384,362,344,341,348,353,361,369,376,380,384,389,395,403,411,421,432,444,459,476,497,522,544,564,581,598,599,587,574,556,535,513,494,477,462,447,435,427,421,419,423,428,433,439,447,453,460,467,475,485,494,501,509,506,491,475,459,442,426,418,425,431,440,451,462,471,478,487,495,501,506,509,505,495,483,470,458,446,436,430,428,425,424,421,414,405,391,375,358,341,326,312,301,303,310,320,334,350,364,375,385,396,393,389,385,381,379,385,394,411,433,460,488,516,542,565,583,593,596,592,586,576,563,542,514,481,448,414,383,356,334,319,311,306,302,296,288,280,273,265,259,254,250,248,247,252,259,272,288,308,332,359,390,422,453,482,507,531,551,568,581,591,600,608,616,623,630,636,641,644,639,623,603,578,550,519,484,452,426,404,387,373,363,363,370,380,393,406,420,435,449,461,470,476,480,477,470,465,460,458,471,482,493,505,517,515,504,492,477,461,444,430,417,402,387,373,360,348,338,339,349,359,372,388,403,416,425,432,432,424,416,410,404,409,422,435,452,472,492,510,525,540,553,564,571,576,564,540,514,485,455,423,395,373,360,353,358,370,382,396,413,433,451,464,474,479,468,452,435,416,398,381,368,361,363,371,383,395,410,429,450,469,484,496,507,506,497,488,481,471,474,483,491,502,512,521,530,537,546,557,566,575,583,588,579,568,560,549,550,567,584,600,618,635,649,648,638,622,602,579,555,527,499,472,450,431,417,406,401,406,408,413,413,407,401,394,389,385,385,387,386,377,368,358,350,341,344,356,370,386,406,427,446,461,473,483,490,493,488,482,474,463,450,435,416,393,369,345,323,303,285,273,265,260,257,253,250,248,253,262,275,290,310,337,365,394,421,445,466,484,496,499,493,480,466,454,445,433,438,454,470,494,525,558,587,610,631,648,649,634,616,589,554,518,486,457,432,410,399,404,409,418,430,441,450,460,471,480,489,495,501,505,505,501,493,480,465,449,432,416,400,386,375,367,360,353,345,339,333,327,325,329,337,350,370,395,421,446,472,493,511,522,524,518,511,502,494,487,480,475,476,484,495,512,532,552,570,587,602,608,601,591,576,559,542,525,507,487,469,454,444,437,444,459,474,488,504,519,525,517,505,490,470,449,428,405,381,358,339,325,313,306,312,320,328,338,347,354,358,359,352,346,340,334,334,353,377,402,429,458,485,507,520,528,527,518,507,493,477,458,439,423,410,399,390,388,393,399,408,418,428,434,441,444,438,429,419,409,397,388,383,384,400,420,442,466,491,512,532,547,550,548,544,539,534,529,523,517,511,507,502,497,492,488,484,479,473,467,460,450,439,426,413,400,386,375,365,358,355,354,347,339,329,320,312,307,314,323,329,337,341,333,324,314,305,295,293,298,305,316,329,343,357,370,382,393,401,408,412,415,417,422,429,439,452,467,485,504,525,546,565,580,592,602,609,609,603,596,585,575,564,553,544,537,532,531,532,535,537,539,539,536,530,519,506,486,460,428,396,365,338,314,293,290,293,297,299,291,282,273,263,253,246,242,239,244,249,259,271,289,311,338,366,394,421,448,470,488,502,514,524,532,541,549,556,564,573,583,597,615,634,651,666,681,690,684,669,648,621,588,555,523,492,464,440,424,414,414,426,441,457,479,505,534,560,578,594,602,588,569,551,531,510,493,487,489,495,501,507,510,512,500,482,460,437,412,388,366,349,334,322,310,298,288,277,269,263,264,270,278,290,304,320,337,355,374,394,415,437,462,491,520,548,572,592,610,617,613,609,605,602,602,598,579,553,522,491,461,430,404,394,399,402,410,418,416,410,400,386,371,356,341,326,313,304,304,320,346,379,418,461,506,553,595,628,654,674,690,701,710,717,721,721,719,717,722,735,751,771,800,821,835]
+    },
+    "spectrum_plot": {
+      "xref": 59,
+      "image_bytes_sha256": "41ab1eeced0c8cff5413c1cf5a6d5be8bafb58a4c0076e52a527d574da203a33",
+      "image_px": [
+        1073,
+        541
+      ],
+      "x0": 102,
+      "x1": 1069,
+      "frequency_tick_x_px": [
+        102,
+        291,
+        481,
+        670,
+        860,
+        1050
+      ],
+      "frequency_tick_hz": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "norm_tick_y_px": [
+        438,
+        353,
+        268,
+        183,
+        98,
+        13
+      ],
+      "norm_tick": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "frequency_hz": "(x - 102) * 25 / 948",
+      "normalized_magnitude": "(438 - y) / 425",
+      "median_vertical_extent_px": 26,
+      "maximum_vertical_extent_px": 302,
+      "y2": [676,672,665,662,676,692,702,711,707,681,661,641,616,597,606,619,626,633,620,601,587,565,552,579,620,658,696,733,716,680,638,579,527,491,499,520,539,557,578,594,593,595,622,653,676,699,721,700,669,634,592,554,543,576,617,658,697,739,759,746,728,684,639,592,545,494,444,394,350,314,308,352,412,480,531,576,630,613,591,566,520,481,478,492,500,512,524,521,520,531,564,608,658,694,715,681,629,562,498,448,406,406,420,427,418,377,329,279,226,169,128,100,124,163,223,284,349,409,456,488,471,439,409,376,348,370,424,505,592,647,667,593,504,377,263,181,120,152,236,342,422,485,540,482,401,322,228,132,86,108,158,211,268,323,375,410,412,409,424,451,481,506,530,558,564,562,568,612,650,664,687,663,608,563,507,442,393,408,468,535,579,618,629,560,493,424,348,281,241,255,293,347,413,495,588,645,692,694,622,538,452,349,254,192,149,178,247,336,407,461,520,477,406,340,251,155,96,99,171,251,370,475,547,622,649,602,565,516,459,424,405,411,422,444,468,503,539,582,619,645,672,663,634,606,572,535,505,485,493,512,542,574,616,658,700,737,762,785,797,789,778,758,735,710,686,662,638,620,602,589,589,609,635,672,708,742,773,798,793,783,762,739,732,741,746,750,744,729,718,706,691,697,717,733,744,760,756,738,720,696,672,654,656,677,700,731,762,783,805,827,830,829,827,830,834,835,829,821,814,806,799,797,798,798,793,788,785,780,781,788,796,804,809,812,804,798,792,783,786,799,811,819,829,837,832,829,820,809,807,807,797,783,768,753,737,722,710,711,723,734,742,750,744,731,716,698,680,664,653,656,667,679,691,701,711,708,693,673,649,619,590,560,536,517,502,500,516,534,564,595,632,668,697,723,743,758,761,756,752,754,759,765,771,776,781,785,785,783,781,780,779,781,785,789,794,801,808,817,824,830,834,828,816,802,783,765,751,739,735,741,753,764,776,787,796,794,785,777,769,767,773,779,786,794,798,794,786,781,778,782,792,803,812,821,821,809,796,784,771,760,760,767,775,785,797,807,818,825,832,831,824,817,811,805,800,803,808,813,817,824,822,818,811,805,807,819,826,830,835,827,821,816,804,796,784,760,719,670,607,538,463,396,338,291,257,256,288,337,390,466,543,623,698,747,791,815,807,793,787,788,789,782,775,771,764,768,779,791,801,802,785,765,744,722,704,702,721,745,774,796,815,829,822,810,799,794,804,808,815,823,818,812,802,791,788,796,802,806,811,805,801,798,793,796,798,799,789,775,761,744,728,713,708,723,742,763,786,806,824,827,820,811,814,819,826,823,803,785,761,733,710,694,704,725,754,785,806,825,821,803,782,763,748,748,755,761,768,773,772,768,766,772,780,786,792,801,805,804,802,805,813,823,833,833,815,797,772,743,723,708,714,730,757,781,797,814,822,808,800,789,778,785,800,809,818,830,826,821,816,803,798,804,815,828,839,849,857,855,848,841,836,830,825,821,816,814,815,820,821,823,823,815,806,794,784,774,767,772,782,796,810,822,832,843,850,848,848,849,849,842,834,828,818,811,806,811,821,834,842,850,849,840,831,823,823,830,834,840,841,829,818,802,786,773,768,777,789,807,825,838,850,851,843,834,828,830,833,836,834,828,823,819,815,819,828,838,844,852,851,843,837,830,826,829,835,839,844,846,842,837,833,830,827,819,810,799,786,775,763,754,755,767,778,791,802,814,819,813,806,801,804,816,824,834,844,842,836,825,812,809,816,823,824,809,791,772,752,734,719,721,737,761,782,796,812,804,784,768,748,728,719,727,741,756,772,788,803,814,820,821,830,836,838,844,842,835,828,818,806,805,813,822,831,839,843,836,825,814,803,795,788,786,786,788,792,796,805,814,825,837,845,851,848,839,831,821,814,813,818,824,830,836,842,847,852,855,857,858,855,851,844,839,834,832,838,848,855,857,850,839,822,805,794,783,779,783,790,796,804,811,817,823,826,830,836,842,849,856,860,858,854,847,845,848,852,854,845,835,822,807,794,784,776,777,784,793,806,820,829,838,843,836,828,817,806,795,788,787,794,802,810,818,820,807,793,777,761,747,737,743,753,764,774,785,789,781,772,765,758,761,777,796,806,817,820,800,785,767,747,732,724,731,742,755,770,783,797,809,819,827,834,838,840,835,827,824,819,814]
+    },
+    "internal_consistency": {
+      "procedure": "Subtract the mean DC, then take abs(rfft(series, n=65536)) with dt=4/963 s per raster column and a rectangular window. Divide by the maximum. Linearly interpolate to the spectrum columns. Compare their values using Pearson correlation. This tests the two printed plots against one another. The raster interval is unrelated to pulse rate or time between looks. Zero padding only refines the search grid.",
+      "n_columns_compared": 968,
+      "r": 0.972169,
+      "t_span_s": 4.020768,
+      "natural_bin_scale_hz": 0.248452,
+      "poster_peak_frequencies_hz": [
+        3.903,
+        5.696,
+        2.927,
+        3.586,
+        5.38,
+        4.958,
+        13.318,
+        1.846,
+        3.27,
+        4.641,
+        6.065,
+        2.162
+      ],
+      "readback_fft_peak_frequencies_hz": [
+        5.723,
+        3.92,
+        2.946,
+        3.607,
+        5.404,
+        4.974,
+        1.851,
+        3.288,
+        4.665,
+        6.069,
+        13.324,
+        2.66
+      ],
+      "peak_rule": "scipy.signal.find_peaks on each normalized spectrum with prominence 0.08, minimum spacing 5 printed columns or 12 FFT bins, top 12 by magnitude. Printed line widths limit precision.",
+      "plot_axis_warning": "If the plotted span covers exactly 127 equal intervals from 128 looks, its implied Nyquist rate in Hz is only half of 127 divided by that span. The plotted spectrum reaches 25 Hz. Native sampling and interpolation for that example remain unresolved.",
+      "conditional_nyquist_hz": 15.793001,
+      "include_line_ends_r": 0.975722,
+      "include_line_ends_detail": "Sensitivity check including all marked blue columns rather than clipping at the frame. Time x=120..1091, spectrum x=100..1069. The main computation uses only frame columns."
+    }
+  }
+}

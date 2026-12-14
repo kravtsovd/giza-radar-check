@@ -1,0 +1,156 @@
+{
+  "plan": "https://github.com/kravtsovd/giza-radar-check/issues/35#issuecomment-7692801479",
+  "input_sha256": "e5ec7145066b8c1e026f89dff931e2102b0173914ff84133e0df6dd6118d7f1c",
+  "units": "MAE is unweighted per shaft in metres. Hits count absolute errors up to 3 m. Each rule is applied after every reassignment. Neither is a blind measure.",
+  "strata": {
+    "2": 5,
+    "1": 10,
+    "3": 1
+  },
+  "summaries": {
+    "2_shaft": {
+      "mae_m": {
+        "value": 8.52608695652174,
+        "mean_all": 9.287173913043478,
+        "better": 8063876136,
+        "tied": 51552480,
+        "all": 83607552000,
+        "at_least_fraction": 0.09706573654973177
+      },
+      "hits": {
+        "value": 10,
+        "mean_all": 9.933333333333334,
+        "better": 31109905152,
+        "tied": 18747228672,
+        "all": 83607552000,
+        "at_least_fraction": 0.596323330026455
+      }
+    },
+    "2_building": {
+      "mae_m": {
+        "value": 8.710869565217392,
+        "mean_all": 9.451159420289855,
+        "better": 8683697856,
+        "tied": 56073000,
+        "all": 83607552000,
+        "at_least_fraction": 0.10453327058302102
+      },
+      "hits": {
+        "value": 10,
+        "mean_all": 9.833333333333334,
+        "better": 29430461952,
+        "tied": 18554609664,
+        "all": 83607552000,
+        "at_least_fraction": 0.5739322641093474
+      }
+    },
+    "6_shaft": {
+      "mae_m": {
+        "value": 1.8195652173913044,
+        "mean_all": 1.740144927536232,
+        "better": 51274442995,
+        "tied": 247553970,
+        "all": 83607552000,
+        "at_least_fraction": 0.6162361620754068
+      },
+      "hits": {
+        "value": 18,
+        "mean_all": 18.5,
+        "better": 43188480000,
+        "tied": 16396922880,
+        "all": 83607552000,
+        "at_least_fraction": 0.7126796737213403
+      }
+    },
+    "6_building": {
+      "mae_m": {
+        "value": 2.6369565217391306,
+        "mean_all": 3.194710144927536,
+        "better": 8152367328,
+        "tied": 87033636,
+        "all": 83607552000,
+        "at_least_fraction": 0.09854852542507164
+      },
+      "hits": {
+        "value": 17,
+        "mean_all": 16.866666666666667,
+        "better": 29789452800,
+        "tied": 19038378240,
+        "all": 83607552000,
+        "at_least_fraction": 0.5840122078924163
+      }
+    },
+    "north_shaft": {
+      "mae_m": {
+        "value": 6.110869565217391,
+        "mean_all": 6.111376811594202,
+        "better": 39750953472,
+        "tied": 142661088,
+        "all": 83607552000,
+        "at_least_fraction": 0.4771532428075397
+      },
+      "hits": {
+        "value": 11,
+        "mean_all": 11.8,
+        "better": 47092285440,
+        "tied": 17605175040,
+        "all": 83607552000,
+        "at_least_fraction": 0.7738231646825396
+      }
+    },
+    "north_building": {
+      "mae_m": {
+        "value": 6.497826086956522,
+        "mean_all": 6.299855072463767,
+        "better": 53154273120,
+        "tied": 142960512,
+        "all": 83607552000,
+        "at_least_fraction": 0.6374691323578042
+      },
+      "hits": {
+        "value": 10,
+        "mean_all": 11.4,
+        "better": 57941879040,
+        "tied": 14368458240,
+        "all": 83607552000,
+        "at_least_fraction": 0.8648780588624339
+      }
+    },
+    "south_shaft": {
+      "mae_m": {
+        "value": 5.35,
+        "mean_all": 5.958695652173913,
+        "better": 9687656160,
+        "tied": 75303072,
+        "all": 83607552000,
+        "at_least_fraction": 0.11677126047178131
+      },
+      "hits": {
+        "value": 9,
+        "mean_all": 10.7,
+        "better": 60987846816,
+        "tied": 11685237696,
+        "all": 83607552000,
+        "at_least_fraction": 0.8692167486496913
+      }
+    },
+    "south_building": {
+      "mae_m": {
+        "value": 5.7956521739130435,
+        "mean_all": 6.439492753623188,
+        "better": 8484299520,
+        "tied": 85106112,
+        "all": 83607552000,
+        "at_least_fraction": 0.10249559312536743
+      },
+      "hits": {
+        "value": 9,
+        "mean_all": 10.266666666666666,
+        "better": 53814918816,
+        "tied": 13903571520,
+        "all": 83607552000,
+        "at_least_fraction": 0.8099566213348766
+      }
+    }
+  }
+}

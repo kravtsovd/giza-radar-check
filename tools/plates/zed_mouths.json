@@ -1,0 +1,2499 @@
+{
+  "plan": "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7682574614",
+  "sources": {
+    "Torre": "https://www.youtube.com/watch?v=21I0oAjEIdk&t=4499s",
+    "Naples": "https://corradomalangaexperience.com/wp-content/uploads/Napoli_2023_pyramidion.pdf#page=46",
+    "display_model": "https://github.com/kravtsovd/giza-radar-check/issues/14#issuecomment-7682031893",
+    "inlets": "https://isida-project.org/upuaut-project/thefindings/thefindings.html#measures",
+    "observed_lengths": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=118",
+    "restored_lengths": "https://pdfs.petrieproject.com/cu31924012038927.pdf#page=119",
+    "Smyth": "https://watchtowerdocuments.org/wp-content/documents/1867_Life_and_Work_at_the_Great_Pyramid_02_Smyth_bw.pdf",
+    "Maragioglio_Rinaldi": "https://www.cheopspyramide.de/inhalt/dokumente/extern/maragioglio_piramidi_4tav.pdf#page=9",
+    "room_equation": "https://symphony.arch.rpi.edu/~xiangn/Teach/AAAessentialMethodsModes.pdf#page=9"
+  },
+  "frame_seconds": [
+    4505,
+    4510,
+    4515
+  ],
+  "test": "Distance x from east, length L. Normalized absolute amplitude |cos(2 pi x/L)|. A transverse first mode gives unit amplitude at either wall. Fractions are geometric coverage along each wall.",
+  "data": "Upuaut table of chamber inlets. Wall lengths from Petrie mean readings. Plate 8 is the east-left convention. The 3 cm widening is a stress check, not a measurement error estimate. Smyth II pp. 110-111 gives separate limits for the wider damaged opening. These are alternative registrations, not independent pressure observations.",
+  "limits": "Rigid sealed wall pattern before any duct coupling. A pressure node may have high particle velocity along the room. Pressure, energy density and net transmitted power need different tests. No instrument measured pressure in this calculation.",
+  "chart": "Median darkness (245-gray)/190, read through height or width. Wire pixels below 36 ignored. Small negatives or saturation come from rasterization. Both surface readings are from one screen.",
+  "readings": [
+    {
+      "wall": "N",
+      "source": "Upuaut",
+      "tests": {
+        "nominal": {
+          "length_m": 10.479785999999999,
+          "east_edges_m": [
+            2.48,
+            2.69
+          ],
+          "center_east_m": 2.585,
+          "center_west_m": 7.894785999999999,
+          "center_fraction": 0.24666534221214062,
+          "center_to_midpoint_m": 2.6548929999999995,
+          "nearest_edge_to_midpoint_m": 2.5498929999999995,
+          "center_to_node_signed_m": -0.03494649999999977,
+          "contains_node": true,
+          "center_amplitude": 0.02095073985074333,
+          "center_square": 0.0004389335002935246,
+          "maximum_over_width": 0.083806903802766,
+          "mean_square_over_width": 0.0017577567520925541,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6199464999999997,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102241663068734
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.752272014401056,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1465019844427247
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3099732499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551120831534367
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "base": {
+          "length_m": 10.484611999999998,
+          "east_edges_m": [
+            2.48,
+            2.69
+          ],
+          "center_east_m": 2.585,
+          "center_west_m": 7.8996119999999985,
+          "center_fraction": 0.2465518037291223,
+          "center_to_midpoint_m": 2.6573059999999993,
+          "nearest_edge_to_midpoint_m": 2.5523059999999993,
+          "center_to_node_signed_m": -0.03615299999999966,
+          "contains_node": true,
+          "center_amplitude": 0.02166396120636241,
+          "center_square": 0.0004693272151507754,
+          "maximum_over_width": 0.08448888283131414,
+          "mean_square_over_width": 0.0017868574512318602,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6211529999999996,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102193640012878
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7526184398663754,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14650060554430192
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3105764999999998,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551096820006439
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "plate8": {
+          "length_m": 10.479785999999999,
+          "east_edges_m": [
+            2.4667562248875563,
+            2.7024335712143928
+          ],
+          "center_east_m": 2.5845948980509745,
+          "center_west_m": 7.895191101949024,
+          "center_fraction": 0.2466266866566717,
+          "center_to_midpoint_m": 2.655298101949025,
+          "nearest_edge_to_midpoint_m": 2.5374594287856067,
+          "center_to_node_signed_m": -0.0353516019490252,
+          "contains_node": true,
+          "center_amplitude": 0.021193565938630775,
+          "center_square": 0.00044916723719509055,
+          "maximum_over_width": 0.0917165874684876,
+          "mean_square_over_width": 0.0021098453349013835,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6199464999999997,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5115030674846626
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.752272014401056,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14686919864547096
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3099732499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2557515337423313
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "expanded_three_cm": {
+          "length_m": 10.479785999999999,
+          "east_edges_m": [
+            2.45,
+            2.7199999999999998
+          ],
+          "center_east_m": 2.585,
+          "center_west_m": 7.894785999999999,
+          "center_fraction": 0.24666534221214062,
+          "center_to_midpoint_m": 2.6548929999999995,
+          "nearest_edge_to_midpoint_m": 2.5198929999999997,
+          "center_to_node_signed_m": -0.03494649999999977,
+          "contains_node": true,
+          "center_amplitude": 0.02095073985074333,
+          "center_square": 0.0004389335002935246,
+          "maximum_over_width": 0.10171568947873254,
+          "mean_square_over_width": 0.0026179008378045543,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6199464999999997,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5132226081917878
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.752272014401056,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14736293481588272
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3099732499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2566113040958939
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_scaled": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.366460536503322,
+            2.5668463077394903
+          ],
+          "center_east_m": 2.4666534221214063,
+          "center_west_m": 7.533346577878594,
+          "center_fraction": 0.24666534221214062,
+          "center_to_midpoint_m": 2.5333465778785937,
+          "nearest_edge_to_midpoint_m": 2.4331536922605097,
+          "center_to_node_signed_m": -0.03334657787859374,
+          "contains_node": true,
+          "center_amplitude": 0.020950739850743107,
+          "center_square": 0.0004389335002935153,
+          "maximum_over_width": 0.083806903802766,
+          "mean_square_over_width": 0.0017577567520927762,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102241663068734
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14650198444272472
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551120831534367
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_east": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.48,
+            2.69
+          ],
+          "center_east_m": 2.585,
+          "center_west_m": 7.415,
+          "center_fraction": 0.2585,
+          "center_to_midpoint_m": 2.415,
+          "nearest_edge_to_midpoint_m": 2.31,
+          "center_to_node_signed_m": 0.08499999999999996,
+          "contains_node": true,
+          "center_amplitude": 0.0533816897587602,
+          "center_square": 0.0028496048015005234,
+          "maximum_over_width": 0.1190971600948698,
+          "mean_square_over_width": 0.004290912824053472,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": true,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5107252298263534
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14664585610695224
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2553626149131767
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_west": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.000214000000001,
+            2.210214000000001
+          ],
+          "center_east_m": 2.105214000000001,
+          "center_west_m": 7.894785999999999,
+          "center_fraction": 0.2105214000000001,
+          "center_to_midpoint_m": 2.894785999999999,
+          "nearest_edge_to_midpoint_m": 2.789785999999999,
+          "center_to_node_signed_m": -0.39478599999999897,
+          "contains_node": false,
+          "center_amplitude": 0.2455154287115305,
+          "center_square": 0.06027782573540662,
+          "maximum_over_width": 0.3088891123652392,
+          "mean_square_over_width": 0.061552641371848515,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5107252298263534
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14664585610695224
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2553626149131767
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_scaled": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.4772108896116776,
+            2.6869747149416985
+          ],
+          "center_east_m": 2.582092802276688,
+          "center_west_m": 7.885907197723312,
+          "center_fraction": 0.24666534221214062,
+          "center_to_midpoint_m": 2.651907197723312,
+          "nearest_edge_to_midpoint_m": 2.5470252850583015,
+          "center_to_node_signed_m": -0.03490719772331197,
+          "contains_node": true,
+          "center_amplitude": 0.020950739850743107,
+          "center_square": 0.0004389335002935153,
+          "maximum_over_width": 0.083806903802766,
+          "mean_square_over_width": 0.0017577567520931092,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102241663068733
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1465019844427247
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25511208315343664
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_east": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.48,
+            2.69
+          ],
+          "center_east_m": 2.585,
+          "center_west_m": 7.883,
+          "center_fraction": 0.2469430645777608,
+          "center_to_midpoint_m": 2.649,
+          "nearest_edge_to_midpoint_m": 2.544,
+          "center_to_node_signed_m": -0.03200000000000003,
+          "contains_node": true,
+          "center_amplitude": 0.01920611075927264,
+          "center_square": 0.0003688746904974483,
+          "maximum_over_width": 0.08213857483246409,
+          "mean_square_over_width": 0.0016908523687116928,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102359134334178
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1465053574255505
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551179567167089
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_west": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.468214000000001,
+            2.678214000000001
+          ],
+          "center_east_m": 2.573214000000001,
+          "center_west_m": 7.894785999999999,
+          "center_fraction": 0.2458171570500574,
+          "center_to_midpoint_m": 2.660785999999999,
+          "nearest_edge_to_midpoint_m": 2.555785999999999,
+          "center_to_node_signed_m": -0.04378599999999899,
+          "contains_node": true,
+          "center_amplitude": 0.026278551928888505,
+          "center_square": 0.0006905622914792897,
+          "maximum_over_width": 0.08918684174601452,
+          "mean_square_over_width": 0.0020116888140982447,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102359134334178
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1465053574255505
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551179567167089
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "wall": "S",
+      "source": "Upuaut",
+      "tests": {
+        "nominal": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.49,
+            2.6700000000000004
+          ],
+          "center_east_m": 2.58,
+          "center_west_m": 7.898261999999999,
+          "center_fraction": 0.24622403982645216,
+          "center_to_midpoint_m": 2.6591309999999995,
+          "nearest_edge_to_midpoint_m": 2.569130999999999,
+          "center_to_node_signed_m": -0.0395654999999997,
+          "contains_node": true,
+          "center_amplitude": 0.02372283182535902,
+          "center_square": 0.0005627727498142668,
+          "maximum_over_width": 0.0776145227364593,
+          "mean_square_over_width": 0.0015319493507758297,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5087393387350215
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14607564206187257
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25436966936751076
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "base": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.49,
+            2.6700000000000004
+          ],
+          "center_east_m": 2.58,
+          "center_west_m": 7.898261999999999,
+          "center_fraction": 0.24622403982645216,
+          "center_to_midpoint_m": 2.6591309999999995,
+          "nearest_edge_to_midpoint_m": 2.569130999999999,
+          "center_to_node_signed_m": -0.0395654999999997,
+          "contains_node": true,
+          "center_amplitude": 0.02372283182535902,
+          "center_square": 0.0005627727498142668,
+          "maximum_over_width": 0.0776145227364593,
+          "mean_square_over_width": 0.0015319493507758297,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5087393387350215
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14607564206187257
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25436966936751076
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "plate8": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.4738152390977444,
+            2.6944102285714284
+          ],
+          "center_east_m": 2.584112733834586,
+          "center_west_m": 7.894149266165413,
+          "center_fraction": 0.24661654135338346,
+          "center_to_midpoint_m": 2.6550182661654134,
+          "nearest_edge_to_midpoint_m": 2.544720771428571,
+          "center_to_node_signed_m": -0.035452766165413596,
+          "contains_node": true,
+          "center_amplitude": 0.021257296398435818,
+          "center_square": 0.00045187265017095237,
+          "maximum_over_width": 0.08728647039889009,
+          "mean_square_over_width": 0.0019073942144466338,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.510752688172043
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14665374029276446
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2553763440860215
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "expanded_three_cm": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.4600000000000004,
+            2.7
+          ],
+          "center_east_m": 2.58,
+          "center_west_m": 7.898261999999999,
+          "center_fraction": 0.24622403982645216,
+          "center_to_midpoint_m": 2.6591309999999995,
+          "nearest_edge_to_midpoint_m": 2.5391309999999994,
+          "center_to_node_signed_m": -0.0395654999999997,
+          "contains_node": true,
+          "center_amplitude": 0.02372283182535902,
+          "center_square": 0.0005627727498142668,
+          "maximum_over_width": 0.09553593265448765,
+          "mean_square_over_width": 0.0022849729139965413,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5117207393207949
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14693169932273503
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25586036966039744
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_scaled": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.3763482913483176,
+            2.548132505180726
+          ],
+          "center_east_m": 2.462240398264522,
+          "center_west_m": 7.537759601735479,
+          "center_fraction": 0.2462240398264522,
+          "center_to_midpoint_m": 2.537759601735478,
+          "nearest_edge_to_midpoint_m": 2.451867494819274,
+          "center_to_node_signed_m": -0.03775960173547821,
+          "contains_node": true,
+          "center_amplitude": 0.0237228318253588,
+          "center_square": 0.0005627727498142563,
+          "maximum_over_width": 0.07761452273645951,
+          "mean_square_over_width": 0.0015319493507772175,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5087393387350215
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14607564206187257
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25436966936751076
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_east": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.49,
+            2.6700000000000004
+          ],
+          "center_east_m": 2.58,
+          "center_west_m": 7.42,
+          "center_fraction": 0.258,
+          "center_to_midpoint_m": 2.42,
+          "nearest_edge_to_midpoint_m": 2.3299999999999996,
+          "center_to_node_signed_m": 0.08000000000000007,
+          "contains_node": true,
+          "center_amplitude": 0.05024431817976947,
+          "center_square": 0.002524491509349913,
+          "maximum_over_width": 0.10661115427525987,
+          "mean_square_over_width": 0.0035843489271212836,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": true,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5091649694501018
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14619785450988418
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2545824847250509
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_west": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.011738000000001,
+            2.1917380000000013
+          ],
+          "center_east_m": 2.101738000000001,
+          "center_west_m": 7.898261999999999,
+          "center_fraction": 0.2101738000000001,
+          "center_to_midpoint_m": 2.898261999999999,
+          "nearest_edge_to_midpoint_m": 2.8082619999999987,
+          "center_to_node_signed_m": -0.398261999999999,
+          "contains_node": false,
+          "center_amplitude": 0.24763202922823593,
+          "center_square": 0.061321621899693896,
+          "maximum_over_width": 0.30199441893501316,
+          "mean_square_over_width": 0.06225621370393386,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5091649694501018
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14619785450988418
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2545824847250509
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_scaled": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.487561391383419,
+            2.6673851064231844
+          ],
+          "center_east_m": 2.577473248903302,
+          "center_west_m": 7.890526751096698,
+          "center_fraction": 0.24622403982645222,
+          "center_to_midpoint_m": 2.656526751096698,
+          "nearest_edge_to_midpoint_m": 2.5666148935768156,
+          "center_to_node_signed_m": -0.03952675109669812,
+          "contains_node": true,
+          "center_amplitude": 0.023722831825358358,
+          "center_square": 0.0005627727498142353,
+          "maximum_over_width": 0.0776145227364593,
+          "mean_square_over_width": 0.0015319493507772175,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5087393387350215
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14607564206187254
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25436966936751076
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_east": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.49,
+            2.6700000000000004
+          ],
+          "center_east_m": 2.58,
+          "center_west_m": 7.888,
+          "center_fraction": 0.24646541841803593,
+          "center_to_midpoint_m": 2.654,
+          "nearest_edge_to_midpoint_m": 2.5639999999999996,
+          "center_to_node_signed_m": -0.03699999999999992,
+          "contains_node": true,
+          "center_amplitude": 0.02220660552147252,
+          "center_square": 0.0004931333287862937,
+          "maximum_over_width": 0.07615513466370737,
+          "mean_square_over_width": 0.001464345362676145,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5087480559875583
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1460781450691385
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2543740279937792
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_west": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.479738000000001,
+            2.6597380000000013
+          ],
+          "center_east_m": 2.569738000000001,
+          "center_west_m": 7.898261999999999,
+          "center_fraction": 0.24548509743981667,
+          "center_to_midpoint_m": 2.664261999999999,
+          "nearest_edge_to_midpoint_m": 2.5742619999999987,
+          "center_to_node_signed_m": -0.04726199999999903,
+          "contains_node": true,
+          "center_amplitude": 0.028364164767974955,
+          "center_square": 0.0008045258429848317,
+          "maximum_over_width": 0.08229530212378916,
+          "mean_square_over_width": 0.0017751324234220878,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5087480559875583
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1460781450691385
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2543740279937792
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "wall": "N",
+      "source": "Smyth",
+      "tests": {
+        "nominal": {
+          "length_m": 10.479785999999999,
+          "east_edges_m": [
+            2.49682,
+            2.7076399999999996
+          ],
+          "center_east_m": 2.6022299999999996,
+          "center_west_m": 7.877555999999999,
+          "center_fraction": 0.24830945975423543,
+          "center_to_midpoint_m": 2.637663,
+          "nearest_edge_to_midpoint_m": 2.532253,
+          "center_to_node_signed_m": -0.017716500000000135,
+          "contains_node": true,
+          "center_amplitude": 0.010621777894578783,
+          "center_square": 0.00011282216564176248,
+          "maximum_over_width": 0.07375381125579941,
+          "mean_square_over_width": 0.0014428243169830601,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6199464999999997,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102649088525564
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.752272014401056,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14651368295523737
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3099732499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551324544262782
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "base": {
+          "length_m": 10.484611999999998,
+          "east_edges_m": [
+            2.49682,
+            2.7076399999999996
+          ],
+          "center_east_m": 2.6022299999999996,
+          "center_west_m": 7.882381999999999,
+          "center_fraction": 0.2481951644944038,
+          "center_to_midpoint_m": 2.6400759999999996,
+          "nearest_edge_to_midpoint_m": 2.5346659999999996,
+          "center_to_node_signed_m": -0.018923000000000023,
+          "contains_node": true,
+          "center_amplitude": 0.011339872879062811,
+          "center_square": 0.0001285927169133043,
+          "maximum_over_width": 0.07444096531896907,
+          "mean_square_over_width": 0.0014573298233940268,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6211529999999996,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102600870253164
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7526184398663754,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14651229845151148
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3105764999999998,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551300435126582
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_scaled": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.3825104825613805,
+            2.5836787125233283
+          ],
+          "center_east_m": 2.4830945975423546,
+          "center_west_m": 7.516905402457645,
+          "center_fraction": 0.24830945975423546,
+          "center_to_midpoint_m": 2.5169054024576454,
+          "nearest_edge_to_midpoint_m": 2.4163212874766717,
+          "center_to_node_signed_m": -0.01690540245764538,
+          "contains_node": true,
+          "center_amplitude": 0.010621777894578561,
+          "center_square": 0.00011282216564175777,
+          "maximum_over_width": 0.07375381125579963,
+          "mean_square_over_width": 0.0014428243169831712,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102649088525563
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14651368295523737
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25513245442627813
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_east": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.49682,
+            2.7076399999999996
+          ],
+          "center_east_m": 2.6022299999999996,
+          "center_west_m": 7.39777,
+          "center_fraction": 0.260223,
+          "center_to_midpoint_m": 2.3977700000000004,
+          "nearest_edge_to_midpoint_m": 2.2923600000000004,
+          "center_to_node_signed_m": 0.1022299999999996,
+          "contains_node": true,
+          "center_amplitude": 0.06418884290929443,
+          "center_square": 0.004120207554034077,
+          "maximum_over_width": 0.13009427257778253,
+          "mean_square_over_width": 0.0055690711349094535,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": true,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5107680112123794
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14665814003696556
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2553840056061897
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_west": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.017034000000001,
+            2.2278540000000007
+          ],
+          "center_east_m": 2.1224440000000007,
+          "center_west_m": 7.877555999999999,
+          "center_fraction": 0.21224440000000006,
+          "center_to_midpoint_m": 2.8775559999999993,
+          "nearest_edge_to_midpoint_m": 2.7721459999999993,
+          "center_to_node_signed_m": -0.37755599999999934,
+          "contains_node": false,
+          "center_amplitude": 0.23500667088550495,
+          "center_square": 0.05522813536068804,
+          "maximum_over_width": 0.2988205433921171,
+          "mean_square_over_width": 0.05652767159162675,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5107680112123794
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14665814003696556
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2553840056061897
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_scaled": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.4940119731452537,
+            2.70459487626942
+          ],
+          "center_east_m": 2.5993034247073368,
+          "center_west_m": 7.868696575292663,
+          "center_fraction": 0.24830945975423546,
+          "center_to_midpoint_m": 2.634696575292663,
+          "nearest_edge_to_midpoint_m": 2.52940512373058,
+          "center_to_node_signed_m": -0.01769657529266322,
+          "contains_node": true,
+          "center_amplitude": 0.010621777894578561,
+          "center_square": 0.00011282216564175777,
+          "maximum_over_width": 0.07375381125579941,
+          "mean_square_over_width": 0.0014428243169831712,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102649088525563
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14651368295523734
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25513245442627813
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_east": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.49682,
+            2.7076399999999996
+          ],
+          "center_east_m": 2.6022299999999996,
+          "center_west_m": 7.86577,
+          "center_fraction": 0.24858903324417267,
+          "center_to_midpoint_m": 2.6317700000000004,
+          "nearest_edge_to_midpoint_m": 2.5263600000000004,
+          "center_to_node_signed_m": -0.014770000000000394,
+          "contains_node": true,
+          "center_amplitude": 0.008865249461120973,
+          "center_square": 7.859264800790571e-05,
+          "maximum_over_width": 0.07207284169979429,
+          "mean_square_over_width": 0.0014116802812308982,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102767037333849
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14651706964987424
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551383518666924
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_west": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.485034000000001,
+            2.6958540000000006
+          ],
+          "center_east_m": 2.5904440000000006,
+          "center_west_m": 7.877555999999999,
+          "center_fraction": 0.2474631257164693,
+          "center_to_midpoint_m": 2.6435559999999994,
+          "nearest_edge_to_midpoint_m": 2.5381459999999993,
+          "center_to_node_signed_m": -0.026555999999999358,
+          "contains_node": true,
+          "center_amplitude": 0.015938976261893882,
+          "center_square": 0.0002540509642772167,
+          "maximum_over_width": 0.07912686743725189,
+          "mean_square_over_width": 0.0015866707213339493,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5102767037333849
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14651706964987424
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2551383518666924
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "wall": "S",
+      "source": "Smyth breach",
+      "tests": {
+        "nominal": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.32156,
+            2.76606
+          ],
+          "center_east_m": 2.5438099999999997,
+          "center_west_m": 7.934451999999999,
+          "center_fraction": 0.2427702227716772,
+          "center_to_midpoint_m": 2.695321,
+          "nearest_edge_to_midpoint_m": 2.4730709999999996,
+          "center_to_node_signed_m": -0.07575550000000009,
+          "contains_node": true,
+          "center_amplitude": 0.04541040871491271,
+          "center_square": 0.0020621052196554204,
+          "maximum_over_width": 0.1777465150131802,
+          "mean_square_over_width": 0.007937078114035157,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5221502164392577
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14992634206107178
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.26107510821962887
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "base": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.32156,
+            2.76606
+          ],
+          "center_east_m": 2.5438099999999997,
+          "center_west_m": 7.934451999999999,
+          "center_fraction": 0.2427702227716772,
+          "center_to_midpoint_m": 2.695321,
+          "nearest_edge_to_midpoint_m": 2.4730709999999996,
+          "center_to_node_signed_m": -0.07575550000000009,
+          "contains_node": true,
+          "center_amplitude": 0.04541040871491271,
+          "center_square": 0.0020621052196554204,
+          "maximum_over_width": 0.1777465150131802,
+          "mean_square_over_width": 0.007937078114035157,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5221502164392577
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14992634206107178
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.26107510821962887
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_scaled": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.2155964414709235,
+            2.639808013962621
+          ],
+          "center_east_m": 2.4277022277167726,
+          "center_west_m": 7.572297772283227,
+          "center_fraction": 0.24277022277167726,
+          "center_to_midpoint_m": 2.5722977722832274,
+          "nearest_edge_to_midpoint_m": 2.360191986037379,
+          "center_to_node_signed_m": -0.07229777228322742,
+          "contains_node": true,
+          "center_amplitude": 0.04541040871491227,
+          "center_square": 0.00206210521965538,
+          "maximum_over_width": 0.1777465150131802,
+          "mean_square_over_width": 0.007937078114035157,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5221502164392579
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1499263420610718
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2610751082196289
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_east": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.32156,
+            2.76606
+          ],
+          "center_east_m": 2.5438099999999997,
+          "center_west_m": 7.45619,
+          "center_fraction": 0.25438099999999997,
+          "center_to_midpoint_m": 2.4561900000000003,
+          "nearest_edge_to_midpoint_m": 2.23394,
+          "center_to_node_signed_m": 0.04380999999999968,
+          "contains_node": true,
+          "center_amplitude": 0.02752315873556451,
+          "center_square": 0.0007575242667830811,
+          "maximum_over_width": 0.16639289273028546,
+          "mean_square_over_width": 0.0072225402937061145,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": true,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5232588561561404
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.150244668650208
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2616294280780702
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_west": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            1.8432980000000008,
+            2.287798000000001
+          ],
+          "center_east_m": 2.0655480000000006,
+          "center_west_m": 7.934451999999999,
+          "center_fraction": 0.20655480000000007,
+          "center_to_midpoint_m": 2.9344519999999994,
+          "nearest_edge_to_midpoint_m": 2.712201999999999,
+          "center_to_node_signed_m": -0.4344519999999994,
+          "contains_node": false,
+          "center_amplitude": 0.26959674086938645,
+          "center_square": 0.0726824026873951,
+          "maximum_over_width": 0.4010090142959737,
+          "mean_square_over_width": 0.07821601661148053,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5232588561561404
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.150244668650208
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2616294280780702
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_scaled": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.3192863549317626,
+            2.763351029016072
+          ],
+          "center_east_m": 2.5413186919739172,
+          "center_west_m": 7.926681308026083,
+          "center_fraction": 0.24277022277167723,
+          "center_to_midpoint_m": 2.6926813080260827,
+          "nearest_edge_to_midpoint_m": 2.470648970983928,
+          "center_to_node_signed_m": -0.07568130802608275,
+          "contains_node": true,
+          "center_amplitude": 0.04541040871491249,
+          "center_square": 0.0020621052196554,
+          "maximum_over_width": 0.1777465150131802,
+          "mean_square_over_width": 0.007937078114035212,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5221502164392577
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1499263420610718
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.26107510821962887
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_east": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.32156,
+            2.76606
+          ],
+          "center_east_m": 2.5438099999999997,
+          "center_west_m": 7.92419,
+          "center_fraction": 0.24300821551394725,
+          "center_to_midpoint_m": 2.6901900000000003,
+          "nearest_edge_to_midpoint_m": 2.46794,
+          "center_to_node_signed_m": -0.07319000000000031,
+          "contains_node": true,
+          "center_amplitude": 0.04391654858230706,
+          "center_square": 0.0019286632393821365,
+          "maximum_over_width": 0.17640337592871214,
+          "mean_square_over_width": 0.007816696981170823,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5221728936998055
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14993285344154206
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.26108644684990273
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_west": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.3112980000000007,
+            2.755798000000001
+          ],
+          "center_east_m": 2.5335480000000006,
+          "center_west_m": 7.934451999999999,
+          "center_fraction": 0.24202789453572798,
+          "center_to_midpoint_m": 2.7004519999999994,
+          "nearest_edge_to_midpoint_m": 2.478201999999999,
+          "center_to_node_signed_m": -0.08345199999999942,
+          "contains_node": true,
+          "center_amplitude": 0.050069272241159375,
+          "center_square": 0.002506932022759333,
+          "maximum_over_width": 0.18246293548477663,
+          "mean_square_over_width": 0.008388129663256805,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5221728936998055
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14993285344154206
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.26108644684990273
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "wall": "S",
+      "source": "Smyth first course",
+      "tests": {
+        "nominal": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.3622,
+            2.6416
+          ],
+          "center_east_m": 2.5019,
+          "center_west_m": 7.976361999999999,
+          "center_fraction": 0.23877051365961266,
+          "center_to_midpoint_m": 2.7372309999999995,
+          "nearest_edge_to_midpoint_m": 2.5975309999999996,
+          "center_to_node_signed_m": -0.11766549999999976,
+          "contains_node": true,
+          "center_amplitude": 0.07049841608756607,
+          "center_square": 0.004970026670855595,
+          "maximum_over_width": 0.15371479204994057,
+          "mean_square_over_width": 0.00728264912352089,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5136976066545464
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1474993223529629
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2568488033272732
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "base": {
+          "length_m": 10.478261999999999,
+          "east_edges_m": [
+            2.3622,
+            2.6416
+          ],
+          "center_east_m": 2.5019,
+          "center_west_m": 7.976361999999999,
+          "center_fraction": 0.23877051365961266,
+          "center_to_midpoint_m": 2.7372309999999995,
+          "nearest_edge_to_midpoint_m": 2.5975309999999996,
+          "center_to_node_signed_m": -0.11766549999999976,
+          "contains_node": true,
+          "center_amplitude": 0.07049841608756607,
+          "center_square": 0.004970026670855595,
+          "maximum_over_width": 0.15371479204994057,
+          "mean_square_over_width": 0.00728264912352089,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.6195654999999998,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5136976066545464
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7521626168856919,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1474993223529629
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3097827499999999,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2568488033272732
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_scaled": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.2543814995273075,
+            2.5210287736649457
+          ],
+          "center_east_m": 2.387705136596127,
+          "center_west_m": 7.612294863403873,
+          "center_fraction": 0.2387705136596127,
+          "center_to_midpoint_m": 2.612294863403873,
+          "nearest_edge_to_midpoint_m": 2.4789712263350543,
+          "center_to_node_signed_m": -0.11229486340387318,
+          "contains_node": true,
+          "center_amplitude": 0.07049841608756585,
+          "center_square": 0.004970026670855564,
+          "maximum_over_width": 0.15371479204994037,
+          "mean_square_over_width": 0.007282649123520557,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5136976066545463
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1474993223529629
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25684880332727317
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_east": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            2.3622,
+            2.6416
+          ],
+          "center_east_m": 2.5019,
+          "center_west_m": 7.4981,
+          "center_fraction": 0.25019,
+          "center_to_midpoint_m": 2.4981,
+          "nearest_edge_to_midpoint_m": 2.3584,
+          "center_to_node_signed_m": 0.0019000000000000128,
+          "contains_node": true,
+          "center_amplitude": 0.0011938049248014302,
+          "center_square": 1.4251701984801485e-06,
+          "maximum_over_width": 0.08885257471788331,
+          "mean_square_over_width": 0.002565677831784352,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": true,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5143715408513878
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1476928308218693
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2571857704256939
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page46_west": {
+          "length_m": 10.0,
+          "east_edges_m": [
+            1.883938000000001,
+            2.163338000000001
+          ],
+          "center_east_m": 2.023638000000001,
+          "center_west_m": 7.976361999999999,
+          "center_fraction": 0.2023638000000001,
+          "center_to_midpoint_m": 2.976361999999999,
+          "nearest_edge_to_midpoint_m": 2.836661999999999,
+          "center_to_node_signed_m": -0.47636199999999906,
+          "contains_node": false,
+          "center_amplitude": 0.2948581562976687,
+          "center_square": 0.08694133233526043,
+          "maximum_over_width": 0.3774889997762046,
+          "mean_square_over_width": 0.08905971194926421,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.5,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5143715408513878
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7178314656435313,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.1476928308218693
+            },
+            "square_ge_half": {
+              "half_width_m": 1.25,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2571857704256939
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_scaled": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.359886553705185,
+            2.639012920272465
+          ],
+          "center_east_m": 2.499449736988825,
+          "center_west_m": 7.968550263011175,
+          "center_fraction": 0.23877051365961263,
+          "center_to_midpoint_m": 2.734550263011175,
+          "nearest_edge_to_midpoint_m": 2.594987079727535,
+          "center_to_node_signed_m": -0.1175502630111751,
+          "contains_node": true,
+          "center_amplitude": 0.0704984160875663,
+          "center_square": 0.004970026670855626,
+          "maximum_over_width": 0.15371479204994057,
+          "mean_square_over_width": 0.007282649123521001,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5136976066545463
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14749932235296287
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.25684880332727317
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_east": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.3622,
+            2.6416
+          ],
+          "center_east_m": 2.5019,
+          "center_west_m": 7.9661,
+          "center_fraction": 0.23900458540313335,
+          "center_to_midpoint_m": 2.7321,
+          "nearest_edge_to_midpoint_m": 2.5924,
+          "center_to_node_signed_m": -0.11509999999999998,
+          "contains_node": true,
+          "center_amplitude": 0.06903128353408267,
+          "center_square": 0.0047653181063629126,
+          "maximum_over_width": 0.15234255245365316,
+          "mean_square_over_width": 0.007083428833005279,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5137114029405414
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14750328371624138
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2568557014702707
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        },
+        "page45_west": {
+          "length_m": 10.468,
+          "east_edges_m": [
+            2.351938000000001,
+            2.631338000000001
+          ],
+          "center_east_m": 2.491638000000001,
+          "center_west_m": 7.976361999999999,
+          "center_fraction": 0.23802426442491412,
+          "center_to_midpoint_m": 2.742361999999999,
+          "nearest_edge_to_midpoint_m": 2.602661999999999,
+          "center_to_node_signed_m": -0.12536199999999909,
+          "contains_node": true,
+          "center_amplitude": 0.07517477992302637,
+          "center_square": 0.005651247536475449,
+          "maximum_over_width": 0.1584272667486295,
+          "mean_square_over_width": 0.00796521137561157,
+          "transverse_mode_at_both_walls": 1.0,
+          "bands": {
+            "central_half": {
+              "half_width_m": 2.617,
+              "center_meets": false,
+              "edge_meets": true,
+              "entire_width_meets": false,
+              "fraction_walls": 0.5,
+              "fraction_allowable_centers": 0.5137114029405414
+            },
+            "amplitude_ge_90pct": {
+              "half_width_m": 0.7514259782356485,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.14356629312870625,
+              "fraction_allowable_centers": 0.14750328371624138
+            },
+            "square_ge_half": {
+              "half_width_m": 1.3085,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.25,
+              "fraction_allowable_centers": 0.2568557014702707
+            },
+            "central_peak": {
+              "half_width_m": 0.0,
+              "center_meets": false,
+              "edge_meets": false,
+              "entire_width_meets": false,
+              "fraction_walls": 0.0,
+              "fraction_allowable_centers": 0.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "image": {
+    "floor": {
+      "nodes": [
+        0.245,
+        0.746
+      ],
+      "picture_center": 1.0,
+      "mouths": [
+        {
+          "wall": "N",
+          "direction": "east_first",
+          "center": 0.0,
+          "max_over_31_points": 0.009054773085111528,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.005167661078896919
+          ]
+        },
+        {
+          "wall": "N",
+          "direction": "west_first",
+          "center": 0.0,
+          "max_over_31_points": 0.005263157894736842,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "wall": "S",
+          "direction": "east_first",
+          "center": 0.0,
+          "max_over_31_points": 0.006335576727674738,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.005263157894736842
+          ]
+        },
+        {
+          "wall": "S",
+          "direction": "west_first",
+          "center": 0.0,
+          "max_over_31_points": 0.005263157894736842,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "wall": {
+      "nodes": [
+        0.2475,
+        0.7405
+      ],
+      "picture_center": 1.0,
+      "mouths": [
+        {
+          "wall": "N",
+          "direction": "east_first",
+          "center": 0.002108713710475441,
+          "max_over_31_points": 0.010526315789473684,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.005263157894736842
+          ]
+        },
+        {
+          "wall": "N",
+          "direction": "west_first",
+          "center": 0.0,
+          "max_over_31_points": 0.010526315789473684,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.005263157894736842
+          ]
+        },
+        {
+          "wall": "S",
+          "direction": "east_first",
+          "center": 0.0032584225574007514,
+          "max_over_31_points": 0.010526315789473684,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.005263157894736842
+          ]
+        },
+        {
+          "wall": "S",
+          "direction": "west_first",
+          "center": 0.0,
+          "max_over_31_points": 0.010526315789473684,
+          "center_range_with_2px_offset": [
+            0.0,
+            0.005263157894736842
+          ]
+        }
+      ]
+    }
+  },
+  "last_place_stress": {
+    "N": {
+      "max_center": 0.0254535426774523,
+      "all_contain_node": true,
+      "max_anywhere": 0.08680079382822321
+    },
+    "S": {
+      "max_center": 0.02822596917092248,
+      "all_contain_node": true,
+      "max_anywhere": 0.08061041259461202
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-13",
+  "scope": "Physical meanings of 0.8, 1.0, 1.6 and 0.92 m in the Khufu 2022 claim. No pixel measurement from figures or frames.",
+  "headline": "The only clean reconciliation is conditional: 0.8 m could describe a full-band S2C surface azimuth resolving width, 1.6 m a half-band surface azimuth resolving width, and 1.0 m an explicitly resampled output grid. ASI does not equate any of them. There is no published grid conversion explaining the two numerical pitch statements for the same figure, and the paper's model vertical 0.92 m uses mutually inconsistent substitutions.",
+  "sources": {
+    "journal": {
+      "doi": "10.3390/rs14205231",
+      "html": "https://www.mdpi.com/2072-4292/14/20/5231",
+      "published": "2022-10-19",
+      "retraction": "https://www.mdpi.com/2072-4292/18/16/2679",
+      "p16": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf#page=16",
+      "p21": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-14-05231/article_deploy/remotesensing-14-05231.pdf#page=21",
+      "p16_reading": "Section 4.5 gives idealized vertical resolving width λR/(2A), then quotes 0.92 m. It gives 12,500 Hz in words and divides v by 25,000. It gives roughly 42 km for A in words and substitutes 84 km for A in the displayed equation. It identifies 650 km as slant range here and labels 650 km observation height in Table 1.",
+      "p21_reading": "Section 5.2 connects horizontal axis to radar resolution and vertical axis to acoustic focusing, then calls each pixel 1 m spatial resolution. It publishes no grid coordinates or metadata for Fig. 28.",
+      "methods": "Section 3 describes staring Spotlight and SLC. Section 3.1 / Fig. 7 retains half the azimuth Doppler bandwidth in each shifted master/slave sub-band while range bandwidth stays unchanged. This is not a statement of a physical pixel spacing.",
+      "availability": "Data Availability Statement: Not applicable. ASI credited for supplying the data. No product name, UTC sensing start/stop, full beam/mode code, footprint, exact incidence, complex product, native spacings, mask sizes or output raster geotransform."
+    },
+    "arxiv": {
+      "url": "https://arxiv.org/abs/2208.00811v1",
+      "html": "https://arxiv.org/html/2208.00811",
+      "date": "2022-08-01",
+      "reading": "Table 1 lists Stripmap, 5 s, 250 MHz and HH even though §3 says staring Spotlight. Section 4.1 uses 12,500 Hz consistently for λ = 0.48 m, A = 42 km and R = 650 km, yielding 3.71 m. These are stated model values, not a measurement of actual depth response."
+    },
+    "torre_video": {
+      "url": "https://www.youtube.com/watch?v=21I0oAjEIdk&t=4039s",
+      "published": "2023-06-30",
+      "caption_interval_s": [4031, 4048],
+      "reading": "Malanga states 1.6 m resolution and immediately assigns 1.6 m to each pixel for measuring size. Wording checked against the locally archived captions. Figure identity is supplied by the task and not reconstructed in this audit."
+    },
+    "rome_video": {
+      "url": "https://www.youtube.com/watch?v=oXF4Y6q8bX0&t=2938s",
+      "caption_interval_s": [2901, 2955],
+      "reading": "Malanga describes 12 km and 6 km effective aperture as an illustrative halving, with approximately 80 cm and then 160 cm resolution. Caption wording around the first number is rough; the two numerical bounds and halving are recoverable."
+    },
+    "asi_spec": {
+      "doc": "CE-UOT-2021-002 rev. A, 2021-02-08",
+      "agency_master": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf",
+      "commercial_mirror": "https://portal-wpstatics-bucket.s3.eu-south-1.amazonaws.com/wp-content/uploads/2021/12/cosmo-skymed-second-generation-1.pdf",
+      "orbital_parameters_15": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=15",
+      "table5_20": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=20",
+      "table10_23to24": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=24",
+      "scs_weighting_38": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=38",
+      "table20_39to40": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=39",
+      "table23_43to44": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=44",
+      "naming_62to64": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=63",
+      "beam_metadata_l0_134to135": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=134",
+      "beam_metadata_l1a_141": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=141",
+      "azimuth_focusing_bandwidth_l1a_176": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=176",
+      "l1_grid_and_bandwidth_185to187": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=185",
+      "l1_near_far_look_211to213": "https://www.asi.it/wp-content/uploads/2021/03/CSG-Mission-and-Products-Description-defpdf.pdf#page=211",
+      "access": "https://www.asi.it/wp-content/uploads/2025/02/Guide_V2-1.pdf#page=74",
+      "access_reading": "Telespazio MSI-UGS users' accreditation guide Issue 2.0 p.74, publicly hosted by ASI, says S2A and S2B products need ASI authorization. ASI operational catalogue and CLEOS are separate access surfaces. Product specs also identify special non-standard uses, including pitch-steered Spotlight on theatre."
+    },
+    "providers": {
+      "csg1_operational_2021_01_18": "https://www.e-geos.it/en/news-stories/cosmo-skymed-second-generation-csg-becomes-operational/",
+      "csg2_launch_2022_01_31_utc": "https://www.asi.it/en/2022/02/cosmo-skymed-second-generation-second-satellite-takes-flight/",
+      "csg2_calval_announced_2022_03_03": "https://www.asi.it/en/2022/03/the-first-cosmo-skymed-second-generation-fm2-images/",
+      "csg2_operational_2022_10_03": "https://www.asi.it/en/2022/10/the-second-cosmo-skymed-second-generation-csg-satellite-becomes-operational-and-strengthens-even-more-the-established-role-and-contribution-of-italy-in-the-field-of-earth-observation/",
+      "reading": "CSG-1 is the ordinary operational platform for all six publication dates. February-April CSG-2 commissioning imagery is possible in principle, but the published scenes have no platform/product ID; a November 2021 CSG-2 scene is impossible because it had not launched."
+    }
+  },
+  "parameters": {
+    "journal": {
+      "table1_acquisition": "Spotlight",
+      "carrier_hz": 9600000000,
+      "chirp_bandwidth_hz": 400000000,
+      "doppler_bandwidth_hz": 22000,
+      "stated_duration_s": 15,
+      "platform_speed_m_s": 7000,
+      "observation_height_m": 650000,
+      "depth_model_range_m": 650000,
+      "depth_model_speed_m_s": 6000,
+      "depth_model_frequency_words_hz": 12500,
+      "depth_model_frequency_in_division_hz": 25000,
+      "depth_model_A_words_m": 42000,
+      "depth_model_A_in_equation_m": 84000
+    },
+    "asi": {
+      "orbital_mean_altitude_km": 619.6,
+      "earth_radius_assumed_km": 6371.0,
+      "off_nadir_deg_near_center_far": {
+        "046": [50.85, 51.08, 51.3],
+        "048": [51.6, 51.83, 52.05],
+        "008": [25.78, 26.36, 26.93]
+      },
+      "table5_resolution_azimuth_x_ground_range_m_at_50_60_incidence": {
+        "S2A": [0.3, 0.5],
+        "S2B": [0.6, 0.6],
+        "S2C": [0.8, 0.8]
+      },
+      "table20_L1A_SCS_resolution_upper_bounds_azimuth_x_ground_range_m_at_50_60_incidence": {
+        "S2A": [0.4, 0.5],
+        "S2B": [0.7, 0.7],
+        "S2C": [0.8, 0.8]
+      },
+      "scs_line_spacing_m": {"S2A": 0.25, "S2B": 0.45, "S2C": 0.56},
+      "scs_column_spacing": "Natural slant-range spacing, specific to the original sampling and product.",
+      "table23_detected_products_examples": {
+        "S2A_L1B_C_D_3x3": {"grid_m": 0.45, "ground_resolution_m": [1.0, 1.1], "azimuth_resolution_bound_m": 1.0},
+        "S2B_L1B_C_D_4x4": {"grid_m": 1.0, "ground_resolution_m": [2.1, 2.4], "azimuth_resolution_bound_m": 2.3},
+        "S2C_L1B_C_D_2x2": {"grid_m": 0.6, "ground_resolution_bounds_m": [1.3, 1.5], "azimuth_resolution_bound_m": 1.4},
+        "S2C_L1B_C_D_3x3": {"grid_m": 0.9, "ground_resolution_bounds_m": [1.9, 2.2], "azimuth_resolution_bound_m": 2.1}
+      }
+    },
+    "table2_internal": [
+      {"row": 7, "date": "2022-02-25", "side": "left", "orbit_direction": "descending", "beam_number": "046", "pol": "VV"},
+      {"row": 8, "date": "2021-11-16", "side": "right", "orbit_direction": "descending", "beam_number": "048", "pol": "HH"},
+      {"row": 9, "date": "2022-02-22", "side": "right", "orbit_direction": "descending", "beam_number": "048", "pol": "VV"},
+      {"row": 10, "date": "2022-02-16", "side": "right", "orbit_direction": "ascending", "beam_number": "048", "pol": "VV"},
+      {"row": 11, "date": "2022-03-25", "side": "right", "orbit_direction": "descending", "beam_number": "048", "pol": "VV"},
+      {"row": 12, "date": "2022-04-26", "side": "right", "orbit_direction": "descending", "beam_number": "048", "pol": "VV"}
+    ]
+  },
+  "interpretation": {
+    "three_quantities": [
+      "Spatial resolving width is response to a point or separation of targets, reported by dimension and convention. The along-track electromagnetic SAR width is proportional to 1/B_D for equal relative weighting.",
+      "Sample spacing is a coordinate interval. Band-pass filtering half the azimuth bandwidth and Fourier-transforming back to a fixed raster broadens the response with identical pixel centers. An explicit Fourier crop to half the samples, or spatial decimation/resampling, could also double grid spacing; neither is required by a half-band choice. If one halves range bandwidth too, range resolution would also change, but the paper states full range bandwidth in §3.1.",
+      "Vertical depth in the article is a separate algorithmic coordinate. A horizontal resolution depends on the path and projection of the chosen tomographic line; surface slant-range to ground projection uses local incidence and cannot convert a color row to depth. The nominal geometry calculations are for a spherical horizontal surface, not the pyramid face."
+    ],
+    "most_defensible_reconciliation": "If the source really was S2C, the published provider 0.8 m azimuth resolving width could be roughly doubled to 1.6 m by retaining half the useful azimuth bandwidth with comparable weighting. A model can then be displayed on a 1.0 m grid or interpolated to it, with no accuracy improvement. Going in the other direction requires a 1.6x index-to-distance scale change for the same image. A scale interpretation also needs a distinct vertical step. For an S2A source, 0.8 m is already roughly the upper-bound resolving width after the first half-band selection, so 1.6 m would need a further halving relative to that or a different processing choice. For S2B, the ASI Table 20 bound doubles from 0.7 to about 1.4 m, not exactly 1.6.",
+    "resolution_model_arithmetic": "With R = 650 km the displayed substitutions give 0.92857 m. With 12.5 kHz kept and A = 42 km kept, the output is 3.71429 m. Choosing only one of those two literal values gives 1.85714 m. At standard nominal beam 046/048 slant ranges, the most favorable choice 0.24 m / A = 84 km would yield about 1.53-1.57 m. The resemblance to the talk's 1.6 m is conditional and cannot establish a pitch or the correct physical model. No measurement of the assumed effective aperture, sound frequency used, or a known-depth point-spread function follows from the specification.",
+    "ground_angle_and_baseline": "Official labels 046 and 048 are selectors shared by all three modes, not angle values in degrees. Off-nadir is measured at the satellite; incidence is measured from the ground normal. A 12 km X-band aperture approximately gives 0.85 m Rayleigh-style width at R = 650 km and 1.40-1.43 m at the two printed beams (1.24-1.27 m rectangular half-power); half 6 km doubles those values. The stated acquisition's 15 s times 7 km/s gives a flown 105 km, but it need not be a 105 km coherently used aperture for one point. Weighting, chosen Doppler passband, platform speed relative to the image grid and processing determine the physical resolving width.",
+    "best_specific_numerical_alternative": "If the independent standard-orbit hypothesis for row 10 is right and its beam was 008, the nominal center has local incidence 29.16 degrees and range about 700 km. A rectangular unweighted X-band response at the talk's 12/6 km apertures gives 0.807/1.614 m at half-power, and the journal's most favorable acoustic formula choices yield a 1.000 m modeled vertical width at this range. This is a numerical reconciliation for different physical quantities. It requires the replacement beam, the two specific effective apertures, an unweighted response and the equation's disputed two substitutions. No proof links row 10 to Fig. 28 and digitized location still requires the true grid. Range projection at 008 would also give 1.642 m ground from 0.8 m slant spacing, but ASI's nominal 0.8 m for S2C is already a ground/azimuth resolving width, not a slant sampling value. At the published 046/048 geometry the same projection gives only 0.937/0.927 m.",
+    "bandwidth_sanity": "The Table 1 400 MHz implies 0.375 m nominal slant-range Rayleigh-style width before weighting and flat-ground projection. Table 1 22 kHz and 7 km/s imply 0.318 m nominal azimuth v/B_D, or rectangular half-power width about 0.282 m. A representative Hamming window broadens the latter to about 0.414 m. Halving B gives roughly 0.564 or 0.829 m respectively. These are illustrative point-target values, not delivered product guarantees: 22 kHz might describe total synthesized bandwidth and not the selected effective processing bandwidth. The raw parameters favor an S2A-like bandwidth if read literally, while the 0.8 m vendor resolution is an S2C-like value. They do not identify the mode."
+  },
+  "metadata_availability": {
+    "conclusion": "Public Table 2 has six dated rows and reported side/orbit/beam/polarization. No exact product identifiers or provider-produced metadata for these six were recovered. Orbit predictions do not prove an acquisition.",
+    "same_session_2026_12_13_utc": [
+      {"url": "https://portal.cosmo-skymed.it/CDMFE/home", "probe": "Anonymous HTTPS HEAD", "result": "HTTP 401; NTLM and Negotiate."},
+      {"url": "https://www.cleos.earth/SATELLITEIMAGERY/Radar?cclcl=en_US&store=DefaultStore", "probe": "Anonymous HTTPS HEAD plus bounded HTML read", "result": "HTTP 200 for the generic page; storefront code redirects unsigned users to ccrz__CCSiteLogin. Not a data or catalogue response."},
+      {"url": "https://github.com/teoAmico/ResonarSat/blob/master/docs/DATASETS.md", "probe": "Read COSMO-SkyMed section", "result": "Repeats ten paper dates and the need to confirm exact beams; lacks original product names or displaced information for exact scenes."},
+      {"url": "https://eocat.esa.int/eo-catalogue/collections/COSMO-SkyMed.full.archive.and.tasking?httpAccept=text%2Fhtml", "probe": "Read collection and processing levels", "result": "Collection advertises accessible mode families Stripmap and ScanSAR; refers catalogue access to CLEOS. No Spotlight scene list at this page."},
+      {"url": "https://earth.esa.int/eogateway/missions/cosmo-skymed-second-generation/sample-data", "probe": "Inspect official sample listing and one previously extracted example XML", "result": "Samples illustrate product names, platform, target projection and angles. The independent example is SSAR2 Stripmap beam STR-020 2022-09-25 over Germany."},
+      {"query_variants": ["20220216 CSG Khufu satellite COSMO Spotlight product IMAGING", "20220216 COSMO-SkyMed Giza pyramids spotlight 2022", "e-GEOS Cosmo SkyMed open catalog Giza 2022 pyramid COSMO radar metadata sample data February 2022 Giza", "Giza COSMO-SkyMed SCS 2022 Biondi repository data acquisition"], "result": "Published paper table, mission/provider collections, catalogue indices and derivative documentation. No direct corresponding product identifiers or metadata records."}
+    ],
+    "prior_local_probe_readback": {
+      "artifact": "../csg_catalogue/public_probes.json",
+      "checked_utc": "2026-12-13T17:49:11+00:00",
+      "urls_and_scope": {
+        "historical_esa_eox": "https://sxcat-demo.eox.at/smcat/CosmoSkyMed/0/0/0/url_list.txt",
+        "esa_maap": "https://catalog.maap.eo.esa.int/catalogue/collections/COSMO-SkyMed.full.archive.and.tasking",
+        "fedeo": "https://fedeo.ceos.org/features.html",
+        "cmr": "https://cmr.earthdata.nasa.gov/search/collections.json?keyword=COSMO-SkyMed",
+        "gep": "https://gep-supersites-stac.terradue.com/collections",
+        "dataspace_odata": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products",
+        "crossref": "https://api.crossref.org/works/10.3390/rs14205231",
+        "openaire": "https://api.openaire.eu/search/publications?doi=10.3390%2Frs14205231&format=json"
+      },
+      "finding": "Public inventories, mission sample subsets, archive collection endpoints and academic crossreferences provided no matches. The checked EOX list ends in 2020. A geographically limited public dataset provides no inference about operational holdings. No accounts or external messages were used in this audit."
+    },
+    "prior_orbit_check_readback": {
+      "url": "https://github.com/kravtsovd/giza-radar-check/issues/16#issuecomment-7663386519",
+      "result": "Three of six printed internal rows (7, 11, 12) matched beam expectations under CSG-1 standard closest approach. Row 10's closest pass at ~26.06 degrees fits beam 008, with no metadata confirming this alternative. Some other rows can plausibly have incorrect date or mode but should not be repaired from geometry alone. The prior orbit search has not been rerun here."
+    },
+    "fields_that_would_resolve": [
+      "ID/full CSG product name, platform/sensor and L0/L1 subtype",
+      "Sensing start and stop UTC, precise satellite state and look side or squint",
+      "Beam suffix and full acquisition mode S2A/S2B/S2C, exact target latitude/longitude and incidence",
+      "Range and azimuth focusing bandwidths, spectral weighting and line/column spacing of original complex image",
+      "Sub-aperture mask support and decimation settings, physical tomogram x and z axes and processing version for Fig. 28"
+    ]
+  }
+}

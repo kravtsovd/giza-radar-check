@@ -1,0 +1,14 @@
+{
+  "title": "Can an east-west registration error of up to five metres account for the failed depth test?",
+  "basis": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/1",
+    "https://github.com/kravtsovd/giza-radar-check/issues/2",
+    "https://github.com/kravtsovd/giza-radar-check/issues/25",
+    "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7677133104"
+  ],
+  "knowledge": "A sensitivity check after the records were opened. The original scores and the optical discrepancy at G 3030 B are known. No recentering results have been computed yet. Report the original 30, 80, 55 and 28 separately. The first trial used a stricter rule. This analysis uses the same open peak on each set.",
+  "method": "Slide the five geodetic east-west measurement points together in steps of 1 m from -5 to +5 m. Keep the existing 20 reference positions and the center height model. Use the stored 35-position measurements. The time fit, averaging order, 13-bin smoothing, per-date maximum normalization and three-date median match the open rule. The middle choice must exactly recover every original peak, including each offset control.",
+  "options": "Compare (i) fixed shifts, (ii) a fixed shift learned on the first 30 openings alone, (iii) strongest normalized three-date peak in the search, (iv) median of the eleven response curves before peak selection. Choose ties by shortest shift then west first. Preserve exact lower median ties on depth. A missing estimate counts as 25 m error and cannot score a hit. Compare to 3 m hits and to the median outside each building within that sample.",
+  "bound": "Give the procedure the correct answers. Report the best achievable absolute error, and separately the most hits, with a common shift for the sample, a shift per building or one per shaft. Repeat with all 1,331 combinations of independent offsets on three dates for each shaft. Apply identical freedom to both 40 m controls where available. These last numbers show what is possible with hindsight. No advantage means that picking by agreement alone lacks specificity.",
+  "limits": "This covers one direction within the measured stencil. It does not change height, northing, the references, delay physics or scale. It cannot exclude improvements under an actual two-dimensional registration. Different choices share most samples. No inference from independent trials is assumed."
+}

@@ -1,0 +1,520 @@
+{
+  "title": "Do the shafts with visible openings work better at independently placed coordinates?",
+  "source": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/1",
+    "https://github.com/kravtsovd/giza-radar-check/issues/2",
+    "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7677133104",
+    "https://www.esri.com/arcgis-blog/products/arcgis-living-atlas/imagery/wayback-with-world-imagery-metadata",
+    "https://services1.arcgis.com/qN3V93cYGMKQCOxL/ArcGIS/rest/services/Giza_Cemetery__Search_From_Above__WFL1/FeatureServer/18"
+  ],
+  "context": "Further check after all survey labels were known. A separate reader matched openings using two optical acquisitions and historical plans, without looking up individual radar predictions for the selection. From 193 records the reader picked 25 candidates in distinct buildings, 5 from the first trial, 19 from the second and one from the third. The signed original predictions already exist. I have not scored this subset yet. G 3030 B is also the subject of a separate displacement check.",
+  "method": "Measure at the April 17, 2025 optical points. Apply the open estimator from trials 2 and 3 with unchanged height source, geometric references and smoothing. Keep two decoys at 40 m north and south for every opening. Repeat the whole exercise at the January 16, 2024 optical points as a secondary sensitivity. The median distance between the two sets of picks is 3.15 m. Separately report using the older imagery for both 2024 scenes and the newer one for the 2025 scene. No choice by agreement with the depth.",
+  "scoring": "A useful recovery on the 25 new primary positions would need at least 13 predictions within 3 m and absolute error at least 20 percent below the median of the 24 other selected shafts. Also require positive rank correlation, less mean error than the two decoy positions and a fraction below .05 from 19,999 permutations within each source using seed 131225, including ties and adding one to both counts. Missing estimates use 25 m and count as misses. Also show the original full-study median excluding each building. Use the original frozen answers, including G 3030 B.",
+  "secondary": "Retain the original open score at all 193 locations by optical class. Repeat the software injection checks on the newly selected coordinates. Report failures, the controls and the three masked results separately. If quality checks fail, label the outcome unresolved. These images cannot prove the top is a bare opening in rock, visibility of a floor, the absolute map position or any physical origin of the radar response.",
+  "selection": [
+    "0a53425df5b3dfaf84baebf3ad8d12fbe496e057487554e2f27ef297b139b741",
+    "e9e002f46bb33ab5b74ce09bd0453efacf066734606f00a05b30aba25964c347"
+  ],
+  "selections": [
+    {
+      "id": "T032",
+      "sector": "R",
+      "ref": "R14",
+      "subject": "G 2100 A",
+      "building": "G 2100",
+      "horizontal_uncertainty_m": 6,
+      "baseline": {
+        "lat": 29.9804274,
+        "lon": 31.1308228
+      },
+      "pick2025": {
+        "lat": 29.9804246,
+        "lon": 31.1308202
+      },
+      "pick2024": {
+        "lat": 29.9804177,
+        "lon": 31.1307934
+      }
+    },
+    {
+      "id": "T143",
+      "sector": "R",
+      "ref": "R18",
+      "subject": "G 2110 A",
+      "building": "G 2110",
+      "horizontal_uncertainty_m": 6,
+      "baseline": {
+        "lat": 29.9806961,
+        "lon": 31.1308044
+      },
+      "pick2025": {
+        "lat": 29.9806872,
+        "lon": 31.1308122
+      },
+      "pick2024": {
+        "lat": 29.9806825,
+        "lon": 31.1307719
+      }
+    },
+    {
+      "id": "T938",
+      "sector": "R",
+      "ref": "R20",
+      "subject": "G 2130 A",
+      "building": "G 2130",
+      "horizontal_uncertainty_m": 6,
+      "baseline": {
+        "lat": 29.9805845,
+        "lon": 31.1310071
+      },
+      "pick2025": {
+        "lat": 29.9805803,
+        "lon": 31.1309972
+      },
+      "pick2024": {
+        "lat": 29.980578,
+        "lon": 31.1309811
+      }
+    },
+    {
+      "id": "T655",
+      "sector": "R",
+      "ref": "R23",
+      "subject": "G 2150 A",
+      "building": "G 2150",
+      "horizontal_uncertainty_m": 6,
+      "baseline": {
+        "lat": 29.9805502,
+        "lon": 31.1311921
+      },
+      "pick2025": {
+        "lat": 29.9805431,
+        "lon": 31.1311957
+      },
+      "pick2024": {
+        "lat": 29.9805408,
+        "lon": 31.1311635
+      }
+    },
+    {
+      "id": "T994",
+      "sector": "R",
+      "ref": "R28",
+      "subject": "G 2210 A",
+      "building": "G 2210",
+      "horizontal_uncertainty_m": 6,
+      "baseline": {
+        "lat": 29.9808859,
+        "lon": 31.1309871
+      },
+      "pick2025": {
+        "lat": 29.980873,
+        "lon": 31.1309838
+      },
+      "pick2024": {
+        "lat": 29.9808684,
+        "lon": 31.1309516
+      }
+    },
+    {
+      "id": "UB8F279F8687EF86B",
+      "sector": "V",
+      "ref": "V06",
+      "subject": "G 4340 A",
+      "building": "G 4340",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9791359,
+        "lon": 31.1305427
+      },
+      "pick2025": {
+        "lat": 29.9791329,
+        "lon": 31.130552
+      },
+      "pick2024": {
+        "lat": 29.9791259,
+        "lon": 31.1305279
+      }
+    },
+    {
+      "id": "U9B7308FD083CC5E1",
+      "sector": "V",
+      "ref": "V08",
+      "subject": "G 4430 A",
+      "building": "G 4430",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9788805,
+        "lon": 31.1307187
+      },
+      "pick2025": {
+        "lat": 29.9788773,
+        "lon": 31.1307371
+      },
+      "pick2024": {
+        "lat": 29.9788726,
+        "lon": 31.1307049
+      }
+    },
+    {
+      "id": "U0C0CB9A8BD4291C9",
+      "sector": "V",
+      "ref": "V09",
+      "subject": "G 4440 A",
+      "building": "G 4440",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.979152,
+        "lon": 31.1307107
+      },
+      "pick2025": {
+        "lat": 29.9791468,
+        "lon": 31.130721
+      },
+      "pick2024": {
+        "lat": 29.9791422,
+        "lon": 31.1306888
+      }
+    },
+    {
+      "id": "U7C01D245C4D9D7FB",
+      "sector": "V",
+      "ref": "V11",
+      "subject": "G 4530 A",
+      "building": "G 4530",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9788858,
+        "lon": 31.1308866
+      },
+      "pick2025": {
+        "lat": 29.9788866,
+        "lon": 31.1309034
+      },
+      "pick2024": {
+        "lat": 29.9788796,
+        "lon": 31.1308685
+      }
+    },
+    {
+      "id": "U6AB242B6D97930FC",
+      "sector": "V",
+      "ref": "V12",
+      "subject": "G 4540 A",
+      "building": "G 4540",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9791545,
+        "lon": 31.1308755
+      },
+      "pick2025": {
+        "lat": 29.9791561,
+        "lon": 31.1308926
+      },
+      "pick2024": {
+        "lat": 29.9791514,
+        "lon": 31.1308604
+      }
+    },
+    {
+      "id": "U5C6B798ACA8851FE",
+      "sector": "V",
+      "ref": "V14",
+      "subject": "G 4630 A",
+      "building": "G 4630",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9788951,
+        "lon": 31.131056
+      },
+      "pick2025": {
+        "lat": 29.9788936,
+        "lon": 31.1310777
+      },
+      "pick2024": {
+        "lat": 29.9788912,
+        "lon": 31.1310348
+      }
+    },
+    {
+      "id": "UFE0E5A6D4D2DA2FC",
+      "sector": "V",
+      "ref": "V18",
+      "subject": "G 4640 A",
+      "building": "G 4640",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9791625,
+        "lon": 31.1310511
+      },
+      "pick2025": {
+        "lat": 29.9791607,
+        "lon": 31.1310616
+      },
+      "pick2024": {
+        "lat": 29.9791561,
+        "lon": 31.1310267
+      }
+    },
+    {
+      "id": "U8A8A71F74D39D1D8",
+      "sector": "V",
+      "ref": "V20",
+      "subject": "G 4740 A",
+      "building": "G 4740",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9791663,
+        "lon": 31.1312159
+      },
+      "pick2025": {
+        "lat": 29.9791677,
+        "lon": 31.1312386
+      },
+      "pick2024": {
+        "lat": 29.9791631,
+        "lon": 31.1311957
+      }
+    },
+    {
+      "id": "U73D77A85D1C9526C",
+      "sector": "V",
+      "ref": "V21",
+      "subject": "G 4820 A",
+      "building": "G 4820",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9786504,
+        "lon": 31.1314153
+      },
+      "pick2025": {
+        "lat": 29.9786542,
+        "lon": 31.1314318
+      },
+      "pick2024": {
+        "lat": 29.9786519,
+        "lon": 31.1314023
+      }
+    },
+    {
+      "id": "U63D07EBC0BC0A9F2",
+      "sector": "V",
+      "ref": "V22",
+      "subject": "G 4830 A",
+      "building": "G 4830",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.978907,
+        "lon": 31.1314088
+      },
+      "pick2025": {
+        "lat": 29.9789168,
+        "lon": 31.1314264
+      },
+      "pick2024": {
+        "lat": 29.9789098,
+        "lon": 31.1313888
+      }
+    },
+    {
+      "id": "U35EFFCD9B1A4A073",
+      "sector": "V",
+      "ref": "V23",
+      "subject": "G 4840 A",
+      "building": "G 4840",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9791825,
+        "lon": 31.131407
+      },
+      "pick2025": {
+        "lat": 29.979184,
+        "lon": 31.1314237
+      },
+      "pick2024": {
+        "lat": 29.979177,
+        "lon": 31.1313862
+      }
+    },
+    {
+      "id": "U8129CE45C5C76552",
+      "sector": "V",
+      "ref": "V24",
+      "subject": "G 4000 N",
+      "building": "G 4000",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9794133,
+        "lon": 31.1299373
+      },
+      "pick2025": {
+        "lat": 29.9793954,
+        "lon": 31.1299646
+      },
+      "pick2024": {
+        "lat": 29.9793931,
+        "lon": 31.129919
+      }
+    },
+    {
+      "id": "U7A47DC96241B5806",
+      "sector": "V",
+      "ref": "V29",
+      "subject": "G 4350 A",
+      "building": "G 4350",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9793956,
+        "lon": 31.1305208
+      },
+      "pick2025": {
+        "lat": 29.9794,
+        "lon": 31.1305386
+      },
+      "pick2024": {
+        "lat": 29.9793954,
+        "lon": 31.1305064
+      }
+    },
+    {
+      "id": "U1E7B45BE24104A01",
+      "sector": "V",
+      "ref": "V30",
+      "subject": "G 4360 A",
+      "building": "G 4360",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9796773,
+        "lon": 31.1305088
+      },
+      "pick2025": {
+        "lat": 29.9796788,
+        "lon": 31.1305252
+      },
+      "pick2024": {
+        "lat": 29.9796742,
+        "lon": 31.1304876
+      }
+    },
+    {
+      "id": "UB989A21F026C331A",
+      "sector": "V",
+      "ref": "V32",
+      "subject": "G 4460 A",
+      "building": "G 4460",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9796828,
+        "lon": 31.1306735
+      },
+      "pick2025": {
+        "lat": 29.9796788,
+        "lon": 31.1307022
+      },
+      "pick2024": {
+        "lat": 29.9796765,
+        "lon": 31.1306593
+      }
+    },
+    {
+      "id": "U19AA4F3E58C4B437",
+      "sector": "V",
+      "ref": "V34",
+      "subject": "G 4560 A",
+      "building": "G 4560",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9796926,
+        "lon": 31.1308457
+      },
+      "pick2025": {
+        "lat": 29.9796974,
+        "lon": 31.1308658
+      },
+      "pick2024": {
+        "lat": 29.9796928,
+        "lon": 31.1308256
+      }
+    },
+    {
+      "id": "U35F8412EDAEFBBC9",
+      "sector": "V",
+      "ref": "V37",
+      "subject": "G 4750 A",
+      "building": "G 4750",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.97943,
+        "lon": 31.1312146
+      },
+      "pick2025": {
+        "lat": 29.9794372,
+        "lon": 31.1312252
+      },
+      "pick2024": {
+        "lat": 29.9794326,
+        "lon": 31.1311877
+      }
+    },
+    {
+      "id": "U0FA722D1A7673A70",
+      "sector": "V",
+      "ref": "V38",
+      "subject": "G 4760 A",
+      "building": "G 4760",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.9797113,
+        "lon": 31.1311949
+      },
+      "pick2025": {
+        "lat": 29.979716,
+        "lon": 31.1312145
+      },
+      "pick2024": {
+        "lat": 29.9797114,
+        "lon": 31.1311823
+      }
+    },
+    {
+      "id": "U3E34C2991DB7B860",
+      "sector": "V",
+      "ref": "V40",
+      "subject": "G 4860 A",
+      "building": "G 4860",
+      "horizontal_uncertainty_m": 8,
+      "baseline": {
+        "lat": 29.979716,
+        "lon": 31.1313704
+      },
+      "pick2025": {
+        "lat": 29.9797207,
+        "lon": 31.1313969
+      },
+      "pick2024": {
+        "lat": 29.979716,
+        "lon": 31.1313701
+      }
+    },
+    {
+      "id": "As_6f5b7541e4a470",
+      "sector": "F",
+      "ref": "F14",
+      "subject": "G 3030 B",
+      "building": "3030",
+      "horizontal_uncertainty_m": 3.75,
+      "baseline": {
+        "lat": 29.9805765,
+        "lon": 31.1278368
+      },
+      "pick2025": {
+        "lat": 29.9805733,
+        "lon": 31.1278644
+      },
+      "pick2024": {
+        "lat": 29.980564,
+        "lon": 31.1278349
+      }
+    }
+  ]
+}

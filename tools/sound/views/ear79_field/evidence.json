@@ -1,0 +1,441 @@
+{
+  "as_of_utc_date": "2026-12-13",
+  "question": "What additional public sources document Tom Danley's King's Chamber airborne acoustics recordings, reproduce parts of them, or contain independent airborne recordings?",
+  "baseline_already_reviewed": "../field_modes75/evidence.json",
+  "scope": "Additional public evidence. The two known videos were indexed for exact leads. Media content of those videos and the clipped radio audio was not independently listened to in this pass. Smith's EVA26 measurements were excluded.",
+  "result": {
+    "best_attributed_playback_lead": "Said's contemporaneous radio identification of the test recording used over the end credits of the original tape, paired with the position of the credits in the public Bill Busha transfer.",
+    "raw_danley_dat_or_tef_found": false,
+    "open_graph_with_legible_danley_numerical_trace_found": false,
+    "calibrated_multi_position_air_response_found": false,
+    "scope_of_negative_findings": "The sources and archives enumerated here. A missing public hit does not establish whether originals survive."
+  },
+  "records": [
+    {
+      "id": "said-credits-attribution",
+      "type": "contemporaneous first-person statement on public radio",
+      "recorded": "1997-11-11",
+      "person": "Boris Said",
+      "url": "https://fight.fudgie.org/search/show/ab/episode/19971111_Tue",
+      "timecodes": [
+        {
+          "start": "01:10:36",
+          "end": "01:10:55",
+          "finding": "Said attributes the sound behind the end credits of the video sent to Bell to the sound Danley made, descending from highest to lowest frequency."
+        },
+        {
+          "start": "01:11:00",
+          "finding": "Bell separately refers to an F-sharp flute sound. Do not label it as the measured sweep."
+        },
+        {
+          "start": "01:53:06",
+          "end": "01:53:43",
+          "finding": "Said says the video was finished and first 300 copies sent."
+        },
+        {
+          "start": "01:55:23",
+          "end": "01:57:12",
+          "finding": "Said describes a roughly 40 minute compilation with a roughly seven minute 1993 documentary intro, a montage showing Danley, and Hi8 footage."
+        }
+      ],
+      "provenance": "Timestamped public machine transcript and HTTP 206 verification of public broadcast MP3. Main attribution independently traceable in the local small MP3 excerpt listed in public_radio_segments.json.",
+      "quality": "Strong attribution that the original montage contained test-derived audio. Content, mixing, and frequency filtering of the public digital copy remain to be checked. Radio discussion and radio's own audio are different evidence."
+    },
+    {
+      "id": "said-digital-transfer",
+      "type": "edited film transfer",
+      "original_date": "1997",
+      "public_upload_date": "2025-07-06",
+      "uploader": "Bill Busha",
+      "duration_s": 2313,
+      "url": "https://www.youtube.com/watch?v=RfHdbyUdVMA",
+      "timecodes": [
+        {
+          "start": "23:49",
+          "end": "24:18",
+          "url": "https://www.youtube.com/watch?v=RfHdbyUdVMA&t=1429s",
+          "finding": "Danley test setup and photo montage identified in captions."
+        },
+        {
+          "start": "25:32",
+          "end": "25:54",
+          "url": "https://www.youtube.com/watch?v=RfHdbyUdVMA&t=1532s",
+          "finding": "Narrator says ambient vibrations were raised by three octaves. This segment must be tracked separately from the claimed descending test sweep."
+        },
+        {
+          "start": "26:01",
+          "finding": "Caption labels music after the octave-raised presentation."
+        },
+        {
+          "start": "37:20",
+          "end": "38:33",
+          "url": "https://www.youtube.com/watch?v=RfHdbyUdVMA&t=2240s",
+          "finding": "End thanks from 37:20. Music caption at 37:43. Candidate for the credits overdub discussed in the radio statement."
+        }
+      ],
+      "supporting_url": "https://www.iheart.com/podcast/1333-cosmic-summit-339199178/episode/boris-said-sold-the-giza-scan-348137808/",
+      "supporting_locator": "19:37 chapter and episode notes link to the same YouTube upload.",
+      "quality": "Video title, runtime, and upload verified by public player metadata. Caption timestamps identify candidate windows. Original transfer chain, microphone signal, sweep reference, filtering, gains, and scene edits are unknown."
+    },
+    {
+      "id": "danley-november-radio-method",
+      "type": "contemporaneous first-person instrumentation account",
+      "person": "Tom Danley",
+      "recorded": "1997-11-11",
+      "url": "https://fight.fudgie.org/search/show/ab/episode/19971111_Tue",
+      "timecodes": [
+        {
+          "start": "00:30:55",
+          "end": "00:31:33",
+          "finding": "First higher-frequency run had speaker and microphone inside the coffer. A separate room run used a Phoenix Cyclone low-frequency driver."
+        },
+        {
+          "start": "00:32:43",
+          "end": "00:33:36",
+          "finding": "Speaker discusses strongest behavior in a low-frequency run below 20 Hz and says everything was recorded on DAT. Speaker attribution follows context because ASR labels are incomplete."
+        },
+        {
+          "start": "00:33:44",
+          "end": "00:35:50",
+          "finding": "Danley discusses shaft or access-tunnel acoustic loading as possible explanations. Report of candidate mechanism, not a measured boundary condition."
+        },
+        {
+          "start": "01:01:38",
+          "end": "01:02:24",
+          "finding": "Distinguishes coffer measurements, room measurements and Queen's Chamber shaft testing, and discusses DAT/Hyperception analysis."
+        },
+        {
+          "start": "01:14:22",
+          "finding": "Says to record more ambient data on DAT to follow up."
+        }
+      ],
+      "quality": "Method and source distinction are useful. This does not fix the microphone coordinate, calibrated amplitude, individual resonance, or exact physical cause."
+    },
+    {
+      "id": "said-september-radio",
+      "type": "contemporaneous first-person producer commentary",
+      "recorded": "1997-09-22",
+      "url": "https://fight.fudgie.org/search/show/ab/episode/19970922_Mon",
+      "timecodes": [
+        {
+          "start": "00:24:40",
+          "end": "00:25:38",
+          "finding": "Said discusses musical interpretation and says the numerical list is not with him."
+        },
+        {
+          "start": "00:25:45",
+          "end": "00:27:35",
+          "finding": "Said describes ambient content 0.5 to 9 Hz, transposed by three or four octaves, and refers to a graph/computer. No claim of original test playback is established in this passage."
+        },
+        {
+          "start": "00:26:03",
+          "end": "00:26:19",
+          "finding": "Bell mentions the broadcaster's approximately 25-Hz station cue tone across commercial breaks. This is an identified contaminant if spectrum-analyzing the broadcast."
+        }
+      ],
+      "quality": "Producer's account. No reliable per-line frequency or amplitude. Said's archived webpage gives a different upper bound for a potentially different subset."
+    },
+    {
+      "id": "danley-july-radio",
+      "type": "contemporaneous first-person radio",
+      "recorded": "1997-07-25",
+      "url": "https://fight.fudgie.org/search/show/ab/episode/19970725_Fri",
+      "timecodes": [
+        {
+          "start": "00:25:45",
+          "end": "00:27:18",
+          "finding": "Danley discusses four nights of after-hours tests using microphones and sensors at upper levels. He relates 01:30 local testing to when his children were trick-or-treating at home."
+        }
+      ],
+      "quality": "Independent chronological anchor. No instrument recording or numerical low-frequency trace located in the indexed discussion."
+    },
+    {
+      "id": "said-laura-lee-website",
+      "type": "archived producer statement",
+      "url": "https://web.archive.org/web/19981207033939id_/http://www.lauralee.com:80/said.htm",
+      "context_url": "https://files.spiritmaji.com/books/energy-technology/The%20Giza%20Power%20Plant%20-%20Christopher%20Dunn.pdf#page=171",
+      "finding": "Boris Said gives four resident frequencies in a 0.5 to 16 Hz interval, with no individual frequencies. Dunn attributes this material to Said's website in October 1997. The source is only verified as present in the December 1998 archive capture.",
+      "recording_lead": "https://oursounduniverse.com/f-what-is-it-all-about/",
+      "quality": "That page attributes statements to an October 1997 Laura Lee interview and offers a later musical illustration. The illustration should be excluded as an instrumental measurement. The archived Laura Lee audio catalogue contained no matching entry."
+    },
+    {
+      "id": "danley-march-2002",
+      "type": "archived first-person live professional chat",
+      "recorded": "2002-03-12",
+      "person": "Tom Danley",
+      "url": "https://web.archive.org/web/20080322224247id_/http://www.prosoundweb.com:80/studyhall/chat_transcripts/danley.shtml",
+      "local_locator": "danley_chat_1.txt, lines 60-91",
+      "finding": "Danley discusses ordinary room modes, a possible wind mechanism across the entry tunnel, and coupling to the coffer. He distinguishes his interpretation from filmmakers' presentation.",
+      "quality": "Direct investigator interpretation after the campaign. No numeric graph, coordinate set or file pointer."
+    },
+    {
+      "id": "danley-july-2000-original-web",
+      "type": "archived original trade-journal web publication and media inventory",
+      "url": "https://web.archive.org/web/20060226035859id_/http://www.livesoundint.com:80/archives/2000/julyaug/pyramid/pyramid.php",
+      "finding": "The archived original edition references five illustrations named pyramid_2.jpg through pyramid_6.jpg. The captions identify photographs of people or places. No numeric trace or data attachment was listed. The article distinguishes the DAT test/reference and microphone signals, and states that electrical 50 Hz contamination hindered the accelerometer measurement.",
+      "quality": "Original article corroborates the existence of relevant DAT channels. Structural accelerometer and airborne microphone evidence are separate."
+    },
+    {
+      "id": "granogger-shown-data",
+      "type": "lecture with slide and media candidates",
+      "person": "Ulrike Granögger",
+      "public_upload_date": "2016-04-21",
+      "uploader": "Alice Lovelace",
+      "url": "https://www.youtube.com/watch?v=5sy1OEsm7io",
+      "timecodes": [
+        {
+          "start": "12:05",
+          "end": "12:19",
+          "finding": "Egypt sound-testing chapter. Presenter says material was unpublished and refers to rights issues."
+        },
+        {
+          "start": "12:45",
+          "end": "13:16",
+          "finding": "Measurement setup discussed."
+        },
+        {
+          "start": "14:03",
+          "end": "14:21",
+          "url": "https://www.youtube.com/watch?v=5sy1OEsm7io&t=843s",
+          "finding": "Presenter verbally points out computer display or plot. Candidate for frame inspection."
+        },
+        {
+          "start": "14:45",
+          "end": "16:02",
+          "url": "https://www.youtube.com/watch?v=5sy1OEsm7io&t=885s",
+          "finding": "Presenter introduces recorded sweep. No caption at 15:17-16:02. Candidate for listening and signal provenance checks."
+        },
+        {
+          "start": "16:59",
+          "end": "17:36",
+          "url": "https://www.youtube.com/watch?v=5sy1OEsm7io&t=1019s",
+          "finding": "Presenter refers to copyrighted tables, a higher band described as 45-200 Hz and an infrasonic band to about 14 Hz. ASR uncertain for individual figures, including the token 115 at 17:08. Candidate for frame inspection, not a confirmed reading."
+        },
+        {
+          "start": "18:04",
+          "end": "18:11",
+          "finding": "Discussion of composed music."
+        },
+        {
+          "start": "21:02",
+          "end": "21:11",
+          "finding": "Discussion of intoning in the chamber."
+        }
+      ],
+      "quality": "Timestamped captions and original video description identify the relevant material. No independent slides or original data files found. The absence of a caption is not evidence of waveform content."
+    },
+    {
+      "id": "hurtak-1998-serial",
+      "type": "first-person participant publications located in publisher's catalogue",
+      "url": "https://affs.org/future-history-complete-listing/",
+      "alternate_url": "https://keysofenoch.org/shop/future-history-complete-listing/",
+      "published": "1998-spring",
+      "locator": "Future History Series 2 No. 7",
+      "items": [
+        "J.J. Hurtak and Pat Bailey, Music, Acoustics, and Scientific Measurement in the Great Pyramid of Egypt",
+        "J.J. Hurtak, Music and Acoustical Resonance Patterns of the Great Pyramid"
+      ],
+      "secondary_url": "https://computermusic.org.au/proceedings/ACMC2006-proceedings/ACMC06-Paper-Curtis.pdf#page=1",
+      "quality": "Catalogue identifies the original publication, but no public full scan or attachment was verified. Curtis 2006 cites Hurtak for rounded values around 90, 180, 270 and 360 Hz. Curtis Figure 3 is a Yucatan sonogram and is unrelated to Danley's Giza test."
+    },
+    {
+      "id": "hurtak-public-interviews",
+      "type": "later participant interviews and publisher sample catalogue",
+      "checks": [
+        {
+          "url": "https://music.amazon.com.au/podcasts/ad6bb4cb-cdfe-42f9-80d9-f50f2915af96/episodes/860fc3ff-b7be-4e9d-82e6-d48826253be3/inspire-health-podcast-cymatics-the-geometry-of-sound-ascension-and-the-book-of-knowledge-the-keys-of-enoch%C2%AE-with-drs-j-j-and-desiree-hurtak-ihp-120",
+          "date": "2021-08-12",
+          "finding": "Episode summary names experience while recording sounds in the King's Chamber. Playback and a timestamp could not be established from the summary."
+        },
+        {
+          "url": "https://music.amazon.com/podcasts/d6b59566-cc2b-4d83-a0c0-88a31936f8e7/episodes/b718d618-a09e-409a-b99a-4354a18ba17a/far-out-with-faust-fowf-the-lost-technology-of-ancient-egypt-drs-jj-desiree-hurtak",
+          "timecode": "22:26-26:45 and 36:45-37:14",
+          "finding": "Chapters label Great Pyramid sound and musical testing. Episode transcript was unavailable in the checked Listen Notes route. Playback is unverified."
+        },
+        {
+          "url": "https://www.listennotes.com/da/podcasts/earth-ancients/drs-jj-desiree-hurtak-the-M0nXetb5dVf/transcript/",
+          "timecode": "42:21-42:36",
+          "finding": "Transcript mentions earlier musical experiments and shows a picture of the Grand Gallery. No Danley or identifiable sample found in text."
+        },
+        {
+          "url": "https://jimmychurchradio.com/fade-to-black-jj-and-desiree-hurtak",
+          "date": "2023-12-12",
+          "finding": "Show notes mention Egyptian tests generically. No data or named clip."
+        },
+        {
+          "url": "https://sacredstories.com/commonsentience-sound/",
+          "finding": "Five publisher audio samples are listed as compositions or musical demonstrations. No sample is attributed to Danley's field tests."
+        }
+      ]
+    },
+    {
+      "id": "dunn-1995-tape",
+      "type": "separate self-recorded room sounds, first-person written and spoken descriptions",
+      "person": "Christopher Dunn",
+      "recorded": "1995-02-24",
+      "url": "https://fight.fudgie.org/search/show/djp/episode/20231030_Mon",
+      "timecodes": [
+        {
+          "start": "01:07:56",
+          "end": "01:09:29",
+          "finding": "Says he recorded throughout his visit and on playback read approximately 440 Hz with a musical tuner. Identifies footsteps as one excitation."
+        }
+      ],
+      "book_urls": [
+        "https://files.spiritmaji.com/books/energy-technology/The%20Giza%20Power%20Plant%20-%20Christopher%20Dunn.pdf#page=172",
+        "https://www.unariunwisdom.com/wp-content/uploads/2025/03/The-Giza-Power-Plant-Christopher-Dunn.pdf#page=174"
+      ],
+      "quality": "Another actual King's Chamber recording reportedly made. No public tape identified from the checked material. About 440 Hz is a reported pitch-tuner result outside the band of interest, with uncontrolled footsteps and source."
+    },
+    {
+      "id": "mehler-vawter-kings-chamber",
+      "type": "separate historical recording and secondary description of digital audio analysis",
+      "persons": [
+        "Stephen Mehler",
+        "Robert Vawter",
+        "Christopher Dunn"
+      ],
+      "latest_possible_recording_date": "1997-06-08",
+      "url": "https://www.unariunwisdom.com/wp-content/uploads/2025/03/The-Giza-Power-Plant-Christopher-Dunn.pdf#page=174",
+      "finding": "Dunn reports that by their discussion on June 8, 1997, Vawter had digitally processed Mehler's King's Chamber voice recording and isolated harmonics of the intoned sound.",
+      "quality": "A source separate from both Danley and Dunn's 1995 field tape. No original audio, reference signal, measurement geometry or usable frequency response located. Harmonics of a sung tone cannot establish chamber modes by themselves."
+    },
+    {
+      "id": "vawter-grand-gallery-plot",
+      "type": "public illustration derived from a separate measurement set",
+      "persons": [
+        "Robert Vawter",
+        "Christopher Dunn"
+      ],
+      "published": "2024-02-07",
+      "url": "https://www.coasttocoastam.com/alternate/amp/article/chris-dunn-images-2724/",
+      "locator": "Figure 8, Grand Gallery Acoustic Spectra",
+      "image_url": "https://i.iheart.com/v3/re/new_assets/65c42b81a9978cfb2d4f809a",
+      "local_image": "vawter-grand-gallery.jpg",
+      "author_interview_url": "https://nextlevelsoul.com/christopher-dunn/",
+      "author_interview_locator": "40:12 onward, Dunn says Vawter measured in the Grand Gallery on their 2018-2019 Egypt trips.",
+      "appendix_catalogue_url": "https://www.everand.com/book/688761390/Giza-The-Tesla-Connection-Acoustical-Science-and-the-Harvesting-of-Clean-Energy",
+      "appendix": "Robert Vawter, A Brief Exploration into the Acoustics of the Great Pyramid, Appendix A of Christopher Dunn, Giza: The Tesla Connection (2024). Contents verified. Public preview checked does not expose the appendix.",
+      "quality": "Image itself inspected: measured spectrogram-like bands collaged around a gallery illustration with no numeric scales. Its caption explicitly says the layout is for visual effect. Grand Gallery is distinct from King's Chamber."
+    },
+    {
+      "id": "reid-lecture-recollection",
+      "type": "first-person later lecture transcript",
+      "person": "John Stuart Reid",
+      "url": "https://tsnshift.s3.amazonaws.com/courses_transcripts/01JSReid02_22-M11_-_Transcript.pdf#page=9",
+      "locator": "Module 11 pp. 9-10, lines 86-104 in indexed transcript.",
+      "finding": "Reid describes King's Chamber pink-noise and coffer sine tests. Both gave the 125 Hz one-third-octave band, later refined by calculation to 121 Hz and 117 Hz respectively. He explicitly attributes 60.5 Hz to Danley. Presenter points to coffer response and neonatal sound graphs.",
+      "quality": "Adds public first-person provenance for Reid's later explanation. The 60.5 Hz is an attribution to the same Danley study, not an independent repeat. The transcript PDF does not contain the lecture slides or raw samples."
+    },
+    {
+      "id": "bauval-separate-tapes",
+      "type": "eyewitness description of multiple historical tape editions",
+      "person": "Robert Bauval",
+      "url": "https://dokumen.pub/secret-chamber-the-quest-for-the-hall-of-records-0099405288-9780099405283.html",
+      "locator": "Secret Chamber, printed pp. 299-300",
+      "finding": "Bauval describes a roughly seven-minute 1996 promo, a longer edited tape he received in 1998 labelled the unaired Schor/Said expedition film, and separate Hi8 sources. These descriptions do not establish that any is identical to the wide-circulation 38:33 fundraiser digital transfer.",
+      "quality": "Useful for separating production branches. No recoverable Danley tape excerpt identified in this source."
+    }
+  ],
+  "closed_archive_checks": [
+    {
+      "surface": "Contemporary Art Bell photo and audio catalogues",
+      "urls": [
+        "https://u7radio.org/abarchive/pyramids.html",
+        "https://u7radio.org/abarchive/topics1097.html",
+        "https://web.archive.org/web/19980130205202id_/http://artbell.com:80/sound.html"
+      ],
+      "result": "RealAudio etrip items are Bell's narrative and media around his visit. Contemporary indexed photographs relate to the well, cover, or Sphinx. No Danley graph or labelled DAT playback was listed."
+    },
+    {
+      "surface": "Archived Magical Eye and Laura Lee",
+      "urls": [
+        "https://web.archive.org/web/19980613050325id_/http://www.magicaleye.com:80/",
+        "https://web.archive.org/web/19981207033939id_/http://www.lauralee.com:80/said.htm",
+        "https://web.archive.org/web/19981202222418id_/http://www.lauralee.com:80/audio.htm"
+      ],
+      "result": "Magical Eye capture returned a different business. Laura Lee's archived page preserved Said's statement. Her audio index yielded no corresponding episode. Archive request and response inventory is in wayback_secondary_checks.json."
+    },
+    {
+      "surface": "Danley professional and personal public archives",
+      "urls": [
+        "https://www.danleysoundlabs.com/tom-danleys-mic-recordings/",
+        "https://www.prosoundweb.com/in-profile-tom-danley-exploring-the-possibilities-of-audio-technology/",
+        "https://audioxpress.com/article/q-a-tom-danley.html",
+        "https://www.diyaudio.com/community/threads/the-infrasonics-of-dr-vladimir-gavreau.201956/",
+        "https://web.archive.org/web/20060828061906id_/http://www.prosoundweb.com:80/chat_psw/transcripts/danley2.shtml",
+        "https://web.archive.org/web/20060828225120id_/http://www.prosoundweb.com:80/chat_psw/transcripts/danley3.shtml",
+        "https://db.audioasylum.com/cgi/search.mpl?forum=ALL&searchtext=pyramid"
+      ],
+      "result": "Public microphone archive lists other recordings. Interviews and forum discussion direct readers to the 2000 article. Follow-on chats supplied general acoustics only. An indexed March 5, 2023 post attributed to Danley alias tomservo describes a 2.2 Hz/s loud sweep. Direct access to the post failed. The archived print report describes its slow test as 1.1 Hz/s, so the index figure does not resolve the run or validate a video timescale."
+    },
+    {
+      "surface": "AES historical notices",
+      "urls": [
+        "https://www.aes.org/sections/chicago/aes_notice_jan2007.pdf#page=2",
+        "https://www.torontoaes.org/download/AES_2003-09.pdf#page=3"
+      ],
+      "result": "2007 talk included SH-50 horn plots, not a Giza presentation. 2003 bio mentions plans around a further documentary. Neither links to field data."
+    },
+    {
+      "surface": "Granögger and AFFS sources",
+      "urls": [
+        "https://web.archive.org/web/20160504061623id_/http://www.futurescience.org:80/",
+        "https://web.archive.org/web/20160607052016id_/http://www.futurescience.org:80/html/articles.html",
+        "https://web.archive.org/web/20160605230529id_/http://www.futurescience.org:80/html/resandprevful.html",
+        "https://web.archive.org/web/20161226143734id_/http://www.futurescience.org:80/html/web_cast.html",
+        "https://futurescience.org/sound/",
+        "https://affs.org/future-history-complete-listing/",
+        "https://old.lah.ru/mast/seminar-2014.htm"
+      ],
+      "result": "No independent Granögger slide download or Danley attachment located. Future History catalogue entries verified. Future Science's current Sound page links three general conversations whose YouTube titles were verified by oEmbed. The 2014 public LAI seminar schedule did not identify Granögger."
+    },
+    {
+      "surface": "Independent musical or illustrative recordings",
+      "urls": [
+        "https://www.musik-sammler.de/release/paul-horn-inside-the-great-pyramid-cd-1042274/",
+        "https://www.hawkwind.jp/discography/nikturner/ntsphynxed.html",
+        "https://www.youtube.com/watch?v=imtlKh9oafU",
+        "https://www.youtube.com/watch?v=lDYf910RHWw",
+        "https://music.apple.com/us/album/initiation-inside-the-great-pyramid/258012846",
+        "https://web.mit.edu/voodoo/www/archive/pdfs/1978-Nov30.pdf#page=7",
+        "https://gizapower.com/gizeh/2016/07/18/the-giza-chant/",
+        "https://www.youtube.com/watch?v=2eRRt4rBOac",
+        "https://www.youtube.com/watch?v=ziw6Vvf1ooM"
+      ],
+      "result": "Paul Horn, Nik Turner and Steven Halpern supply in-chamber artistic sources. Historical Grateful Dead concert accounts describe using the room as reverb. Vawter's Giza Chant is a composition. Brothers of the Serpent 222 explicitly did not get to its own field recordings. Stellar's production promo does not release calibrated data. Historical recordings may contain audible reverberation, with unknown source signal, locations, processing or low-frequency response."
+    }
+  ],
+  "reproduction": {
+    "radio_public_http_range_receipts": "public_radio_audio_checks.json",
+    "radio_excerpt_sources_and_byte_ranges": "public_radio_segments.json",
+    "public_video_metadata": "video_public_metadata.json",
+    "affs_embed_metadata": "affs_video_metadata.json",
+    "archive_responses": [
+      "wayback_responses.json",
+      "wayback_availability.json",
+      "wayback_followups.json",
+      "wayback_additional_availability.json",
+      "wayback_secondary_checks.json"
+    ],
+    "next_measurement_if_original_or_clean_excerpt_becomes_available": "Identify microphone and test/reference channels and whether either is direct feed. Estimate a down-sweep rate only on time-continuous frames that retain the fundamental. Cross-match film and lecture snippets to document shared editing or playback. A calibrated chamber transfer requires reference excitation and microphone gain. Locating the pressure maximum requires known source and sensor positions and measurements at more than one position.",
+    "download_fingerprints": {
+      "nov-11-credits-attribution.mp3": {
+        "sha256": "2c6934373b1f249253e8cbe0dc71d735483b3644ad4081c99ca358818089170e",
+        "bytes": 432000
+      },
+      "nov-11-DAT-separate-runs.mp3": {
+        "sha256": "dc7ada8b0fad0b6ae4cffb852f32b5c90bff0814d06e33bb87f3895bdb54c44c",
+        "bytes": 448000
+      },
+      "sep-22-graph-and-computer.mp3": {
+        "sha256": "ce85917e42fe8ca2b174f1c6597633768244671e6a9aae33f6e36157959a4df4",
+        "bytes": 192000
+      },
+      "vawter-grand-gallery.jpg": {
+        "sha256": "7cc472397cb6348badfbdb39e57c03a4780232e0b15227372e7730c7943e730c",
+        "bytes": 44670
+      }
+    }
+  }
+}

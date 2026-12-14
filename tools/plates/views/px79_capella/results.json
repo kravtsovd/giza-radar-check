@@ -1,0 +1,395 @@
+{
+  "sicd_impulse_width_and_sampling": {
+    "capella-sep": {
+      "range": {
+        "slant_grid_ipr_m": 0.3183473009882452,
+        "slant_grid_spacing_m": 0.2997924580891634,
+        "approx_ground_ipr_m": 0.45105533324020547,
+        "approx_ground_spacing_m": 0.42476561499511806,
+        "bandwidth_cycles_per_m": 2.7783645009477493,
+        "ipr_times_bandwidth": 0.8844848400382689,
+        "sample_spacing_times_bandwidth": 0.8329327232067975
+      },
+      "azimuth": {
+        "slant_grid_ipr_m": 0.049876864830894416,
+        "slant_grid_spacing_m": 0.04677870336080528,
+        "approx_ground_ipr_m": 0.04987691106717577,
+        "approx_ground_spacing_m": 0.04677874672506438,
+        "bandwidth_cycles_per_m": 17.733368828154706,
+        "ipr_times_bandwidth": 0.8844848400382688,
+        "sample_spacing_times_bandwidth": 0.8295440000000002
+      }
+    },
+    "capella-oct": {
+      "range": {
+        "slant_grid_ipr_m": 0.26563903100591474,
+        "slant_grid_spacing_m": 0.24982704840665435,
+        "approx_ground_ipr_m": 0.42597998530923636,
+        "approx_ground_spacing_m": 0.400623816489328,
+        "bandwidth_cycles_per_m": 3.329649399370738,
+        "ipr_times_bandwidth": 0.8844848400382689,
+        "sample_spacing_times_bandwidth": 0.831836481673781
+      },
+      "azimuth": {
+        "slant_grid_ipr_m": 0.04503739203959575,
+        "slant_grid_spacing_m": 0.04213720695391455,
+        "approx_ground_ipr_m": 0.04503739207319536,
+        "approx_ground_spacing_m": 0.042137206985350506,
+        "bandwidth_cycles_per_m": 19.638900033568813,
+        "ipr_times_bandwidth": 0.8844848400382688,
+        "sample_spacing_times_bandwidth": 0.8275283950617285
+      }
+    },
+    "umbra-feb7": {
+      "range": {
+        "slant_grid_ipr_m": 0.5329472706311256,
+        "slant_grid_spacing_m": 0.4717461470871296,
+        "approx_ground_ipr_m": 0.8906623828807995,
+        "approx_ground_spacing_m": 0.7883829613798197,
+        "bandwidth_cycles_per_m": 1.6619696474870551,
+        "ipr_times_bandwidth": 0.8857421874999999,
+        "sample_spacing_times_bandwidth": 0.7840277777777732
+      },
+      "azimuth": {
+        "slant_grid_ipr_m": 0.9158517562951214,
+        "slant_grid_spacing_m": 0.8266204419723681,
+        "approx_ground_ipr_m": 0.9159573951232627,
+        "approx_ground_spacing_m": 0.8267157884235894,
+        "bandwidth_cycles_per_m": 0.9671239711141428,
+        "ipr_times_bandwidth": 0.8857421875,
+        "sample_spacing_times_bandwidth": 0.7994444444444445
+      }
+    },
+    "umbra-feb8": {
+      "range": {
+        "slant_grid_ipr_m": 0.43991681500188123,
+        "slant_grid_spacing_m": 0.384570181532945,
+        "approx_ground_ipr_m": 0.8947759096400068,
+        "approx_ground_spacing_m": 0.7822027307596594,
+        "bandwidth_cycles_per_m": 2.0134310790011796,
+        "ipr_times_bandwidth": 0.8857421875,
+        "sample_spacing_times_bandwidth": 0.7743055555555569
+      },
+      "azimuth": {
+        "slant_grid_ipr_m": 0.9187014361339306,
+        "slant_grid_spacing_m": 0.7992539619843773,
+        "approx_ground_ipr_m": 0.9187416393452965,
+        "approx_ground_spacing_m": 0.7992889380655118,
+        "bandwidth_cycles_per_m": 0.9641240915300738,
+        "ipr_times_bandwidth": 0.8857421875,
+        "sample_spacing_times_bandwidth": 0.7705799999999999
+      }
+    },
+    "umbra-mar8": {
+      "range": {
+        "slant_grid_ipr_m": 0.25751711770075114,
+        "slant_grid_spacing_m": 0.2314488856463521,
+        "approx_ground_ipr_m": 0.4459032033194522,
+        "approx_ground_spacing_m": 0.40076481297975075,
+        "bandwidth_cycles_per_m": 3.4395468363748947,
+        "ipr_times_bandwidth": 0.8857421875,
+        "sample_spacing_times_bandwidth": 0.7960792824074051
+      },
+      "azimuth": {
+        "slant_grid_ipr_m": 0.23361144570732376,
+        "slant_grid_spacing_m": 0.2092313096458752,
+        "approx_ground_ipr_m": 0.23367972484706517,
+        "approx_ground_spacing_m": 0.20929246304435845,
+        "bandwidth_cycles_per_m": 3.791518796599065,
+        "ipr_times_bandwidth": 0.8857421875,
+        "sample_spacing_times_bandwidth": 0.793304443359375
+      }
+    }
+  },
+  "cphd_geometry": {
+    "capella-cphd-sep": {
+      "reference_slant_range_m": 818553.9887106925,
+      "reference_platform_to_srp_incidence_deg": 44.891653940252056,
+      "effective_wavelength_m": 0.03106657637062402,
+      "full_dwell_s": 31.847118544,
+      "full_ecef_chord_m": 231407.33050546542,
+      "orbit_arc_from_four_chords_m": 231417.30276530448,
+      "sample_derived_mean_platform_speed_m_s": 7266.506778174552,
+      "horizontal_projection_of_ecef_chord_m": 231407.1302068345,
+      "effective_cross_range_baseline_ref_slant_range_m": 229343.39915566277,
+      "tx_full_3d_los_rotation_deg": 16.106206124068002,
+      "tx_full_target_horizontal_bearing_sweep_deg": 22.656525477005808,
+      "ground_azimuth_basis_vs_track_angle_deg_unsigned": 0.08329051985711416,
+      "ground_azimuth_basis_vs_product_angle_deg_unsigned": 0.08027530317980794,
+      "projected_azimuth_spatial_bandwidth_cycles_m": 18.037465615696593,
+      "geometry_ideal_half_power_ipr_m": 0.04911404740852156,
+      "geometry_ideal_first_null_m": 0.05544016112384316,
+      "geometry_unweighted_slant_range_first_null_m": 0.299792458,
+      "symmetric_80_km_end_to_end": {
+        "full_baseline_m": 80000,
+        "full_los_angle_deg": 5.595255930772861,
+        "ideal_first_null_m": 0.1591250893518921,
+        "ideal_rectangular_half_power_m": 0.14096779345312796
+      },
+      "symmetric_80_km_each_side": {
+        "full_baseline_m": 160000,
+        "full_los_angle_deg": 11.163958441068019,
+        "ideal_first_null_m": 0.07984634672706324,
+        "ideal_rectangular_half_power_m": 0.07073531496039756
+      },
+      "rectangular_full_80_km_max_slant_ranges_m_for_6_and_7_cm": {
+        "0.06": 346515.0981539577,
+        "0.07": 404981.58220068406
+      },
+      "required_full_baseline_dwell_and_range_bandwidth": [
+        {
+          "target_ground_azimuth_ipr_m": 0.05,
+          "ideal_full_baseline_m": 227443.3827530881,
+          "ideal_half_baseline_m": 113721.69137654405,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 31.30023678450694,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 3762968599.527254
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.06,
+          "ideal_full_baseline_m": 188979.6994293176,
+          "ideal_half_baseline_m": 94489.8497146588,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 26.006952886486115,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 3135807166.2727118
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.07,
+          "ideal_full_baseline_m": 161697.03012421285,
+          "ideal_half_baseline_m": 80848.51506210642,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 22.25237449855285,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 2687834713.9480386
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.25,
+          "ideal_full_baseline_m": 45073.003638176306,
+          "ideal_half_baseline_m": 22536.501819088153,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 6.2028434038699505,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 752593719.9054508
+        }
+      ]
+    },
+    "capella-cphd-oct": {
+      "reference_slant_range_m": 754216.1783785862,
+      "reference_platform_to_srp_incidence_deg": 38.578641020272784,
+      "effective_wavelength_m": 0.031228381041666666,
+      "full_dwell_s": 32.868616773333336,
+      "full_ecef_chord_m": 238733.68344489194,
+      "orbit_arc_from_four_chords_m": 238744.62624727827,
+      "sample_derived_mean_platform_speed_m_s": 7263.604303573078,
+      "horizontal_projection_of_ecef_chord_m": 238733.6832532597,
+      "effective_cross_range_baseline_ref_slant_range_m": 236043.16173529447,
+      "tx_full_3d_los_rotation_deg": 18.005565078739775,
+      "tx_full_target_horizontal_bearing_sweep_deg": 28.481991594059128,
+      "ground_azimuth_basis_vs_track_angle_deg_unsigned": 0.005337081995724357,
+      "ground_azimuth_basis_vs_product_angle_deg_unsigned": 0.005000623747252407,
+      "projected_azimuth_spatial_bandwidth_cycles_m": 20.043617438056494,
+      "geometry_ideal_half_power_ipr_m": 0.04419825633355331,
+      "geometry_ideal_first_null_m": 0.049891193697466814,
+      "geometry_unweighted_slant_range_first_null_m": 0.24982704833333333,
+      "symmetric_80_km_end_to_end": {
+        "full_baseline_m": 80000,
+        "full_los_angle_deg": 6.071696939329837,
+        "ideal_first_null_m": 0.14741281881530963,
+        "ideal_rectangular_half_power_m": 0.1305919756572495
+      },
+      "symmetric_80_km_each_side": {
+        "full_baseline_m": 160000,
+        "full_los_angle_deg": 12.109491843760951,
+        "ideal_first_null_m": 0.07401586208423665,
+        "ideal_rectangular_half_power_m": 0.0655701297704994
+      },
+      "rectangular_full_80_km_max_slant_ranges_m_for_6_and_7_cm": {
+        "0.06": 344695.70026361383,
+        "0.07": 402862.713148417
+      },
+      "required_full_baseline_dwell_and_range_bandwidth": [
+        {
+          "target_ground_azimuth_ipr_m": 0.05,
+          "ideal_full_baseline_m": 210679.2058221093,
+          "ideal_half_baseline_m": 105339.60291105465,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 29.004774629376904,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 4258917732.8641195
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.06,
+          "ideal_full_baseline_m": 175045.10275046248,
+          "ideal_half_baseline_m": 87522.55137523124,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 24.098931526921852,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 3549098110.7201004
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.07,
+          "ideal_full_baseline_m": 149771.35461046823,
+          "ideal_half_baseline_m": 74885.67730523412,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 20.619426437752594,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 3042084094.9029427
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.25,
+          "ideal_full_baseline_m": 41746.76322228275,
+          "ideal_half_baseline_m": 20873.381611141376,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 5.747389515938647,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 851783546.572824
+        }
+      ]
+    },
+    "umbra-cphd-feb7": {
+      "reference_slant_range_m": 635755.8499202814,
+      "reference_platform_to_srp_incidence_deg": 36.75337855967999,
+      "effective_wavelength_m": 0.03122842444278156,
+      "full_dwell_s": 1.2619811253333333,
+      "full_ecef_chord_m": 9701.59337298846,
+      "orbit_arc_from_four_chords_m": 9701.594125438483,
+      "sample_derived_mean_platform_speed_m_s": 7687.590512002273,
+      "horizontal_projection_of_ecef_chord_m": 9701.576764320935,
+      "effective_cross_range_baseline_ref_slant_range_m": 9696.854772555529,
+      "tx_full_3d_los_rotation_deg": 0.8741933670085437,
+      "tx_full_target_horizontal_bearing_sweep_deg": 1.4604289905245698,
+      "ground_azimuth_basis_vs_track_angle_deg_unsigned": 1.735973143352138,
+      "ground_azimuth_basis_vs_product_angle_deg_unsigned": 1.1654870029259703,
+      "projected_azimuth_spatial_bandwidth_cycles_m": 0.9768332827184061,
+      "geometry_ideal_half_power_ipr_m": 0.9069029045709516,
+      "geometry_ideal_first_null_m": 1.0237161424487133,
+      "geometry_unweighted_slant_range_first_null_m": 0.6010189180362651,
+      "symmetric_80_km_end_to_end": {
+        "full_baseline_m": 80000,
+        "full_los_angle_deg": 7.20029304384525,
+        "ideal_first_null_m": 0.12433069270661397,
+        "ideal_rectangular_half_power_m": 0.11014368306553839
+      },
+      "symmetric_80_km_each_side": {
+        "full_baseline_m": 160000,
+        "full_los_angle_deg": 14.344175024392376,
+        "ideal_first_null_m": 0.06253193957166499,
+        "ideal_rectangular_half_power_m": 0.055396603877269926
+      },
+      "rectangular_full_80_km_max_slant_ranges_m_for_6_and_7_cm": {
+        "0.06": 344695.2147560569,
+        "0.07": 402862.14773206395
+      },
+      "required_full_baseline_dwell_and_range_bandwidth": [
+        {
+          "target_ground_azimuth_ipr_m": 0.05,
+          "ideal_full_baseline_m": 177589.30553218425,
+          "ideal_half_baseline_m": 88794.65276609213,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 23.100775887441255,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 4438444688.613994
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.06,
+          "ideal_full_baseline_m": 147551.99903084472,
+          "ideal_half_baseline_m": 73775.99951542236,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 19.193529988424686,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 3698703907.178329
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.07,
+          "ideal_full_baseline_m": 126247.82020337353,
+          "ideal_half_baseline_m": 63123.910101686764,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 16.422287322180956,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 3170317634.7242813
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.25,
+          "ideal_full_baseline_m": 35189.89198212417,
+          "ideal_half_baseline_m": 17594.945991062086,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 4.577493029471829,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 887688937.722799
+        }
+      ]
+    },
+    "umbra-cphd-feb8": {
+      "reference_slant_range_m": 591892.5269185851,
+      "reference_platform_to_srp_incidence_deg": 29.449110429121745,
+      "effective_wavelength_m": 0.031228425240313277,
+      "full_dwell_s": 1.1738332853333333,
+      "full_ecef_chord_m": 9026.034570103835,
+      "orbit_arc_from_four_chords_m": 9026.035174897952,
+      "sample_derived_mean_platform_speed_m_s": 7689.367210553098,
+      "horizontal_projection_of_ecef_chord_m": 9026.027970991734,
+      "effective_cross_range_baseline_ref_slant_range_m": 9023.757051396347,
+      "tx_full_3d_los_rotation_deg": 0.8736755213491018,
+      "tx_full_target_horizontal_bearing_sweep_deg": 1.7765926321147232,
+      "ground_azimuth_basis_vs_track_angle_deg_unsigned": 1.213300974903507,
+      "ground_azimuth_basis_vs_product_angle_deg_unsigned": 0.9498330159095782,
+      "projected_azimuth_spatial_bandwidth_cycles_m": 0.9763925309834107,
+      "geometry_ideal_half_power_ipr_m": 0.9073122881087992,
+      "geometry_ideal_first_null_m": 1.0241782564567676,
+      "geometry_unweighted_slant_range_first_null_m": 0.4961706972355612,
+      "symmetric_80_km_end_to_end": {
+        "full_baseline_m": 80000,
+        "full_los_angle_deg": 7.732321827748849,
+        "ideal_first_null_m": 0.1157876980157903,
+        "ideal_rectangular_half_power_m": 0.10257550437070029
+      },
+      "symmetric_80_km_each_side": {
+        "full_baseline_m": 160000,
+        "full_los_angle_deg": 15.394864765776257,
+        "ideal_first_null_m": 0.05828731366816977,
+        "ideal_rectangular_half_power_m": 0.051636319750569475
+      },
+      "rectangular_full_80_km_max_slant_ranges_m_for_6_and_7_cm": {
+        "0.06": 344695.20583446283,
+        "0.07": 402862.1373420811
+      },
+      "required_full_baseline_dwell_and_range_bandwidth": [
+        {
+          "target_ground_azimuth_ipr_m": 0.05,
+          "ideal_full_baseline_m": 165336.7177905977,
+          "ideal_half_baseline_m": 82668.35889529885,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 21.501992721024568,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 5401889110.477266
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.06,
+          "ideal_full_baseline_m": 137371.80370366666,
+          "ideal_half_baseline_m": 68685.90185183333,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 17.86516366589098,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 4501574258.731055
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.07,
+          "ideal_full_baseline_m": 117537.4843262559,
+          "ideal_half_baseline_m": 58768.74216312795,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 15.285716120429813,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 3858492221.769475
+        },
+        {
+          "target_ground_azimuth_ipr_m": 0.25,
+          "ideal_full_baseline_m": 32762.002303629357,
+          "ideal_half_baseline_m": 16381.001151814678,
+          "ideal_full_dwell_at_measured_mean_platform_speed_s": 4.2606890016470915,
+          "required_ground_range_bandwidth_hz_at_this_incidence": 1080377822.0954533
+        }
+      ]
+    }
+  },
+  "capella_extended_crosscheck": {
+    "capella-sep": {
+      "range_ipr_from_bandwidth_hz_m": 0.31834730098824515,
+      "range_metadata_label_is_swapped": true,
+      "azimuth_ipr_recovered_from_correct_extended_field_m": 0.049876864830894416,
+      "slant_grid_range_ipr_from_sicd_m": 0.3183473009882452,
+      "slant_grid_azimuth_ipr_from_sicd_m": 0.049876864830894416,
+      "sample_grid_ground_azimuth_spacing_m": 0.046778256367855375,
+      "sample_grid_ground_range_spacing_m": 0.42476290389289645
+    },
+    "capella-oct": {
+      "range_ipr_from_bandwidth_hz_m": 0.2656390310059147,
+      "range_metadata_label_is_swapped": false,
+      "azimuth_ipr_recovered_from_correct_extended_field_m": 0.04503739203959575,
+      "slant_grid_range_ipr_from_sicd_m": 0.26563903100591474,
+      "slant_grid_azimuth_ipr_from_sicd_m": 0.04503739203959575,
+      "sample_grid_ground_azimuth_spacing_m": 0.04213630761004202,
+      "sample_grid_ground_range_spacing_m": 0.40061798702439383
+    }
+  },
+  "angle_between_ground_azimuth_axes_mod_180_deg": 84.07364795999942,
+  "iceye_giza_2025_06_02": {
+    "metadata_azimuth_ipr_m": 0.080001,
+    "metadata_azimuth_grid_spacing_m": 0.065632,
+    "metadata_range_ipr_m": 0.124914,
+    "range_ipr_matches_slant_width_c_over_2b_m": 0.12491352416666666,
+    "approx_ground_range_from_slant_m": 0.21520053083446328,
+    "theoretical_angle_based_first_null_m": 0.08000061304585736
+  }
+}

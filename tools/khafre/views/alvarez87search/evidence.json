@@ -1,0 +1,61 @@
+{
+  "as_of_utc_date": "2026-12-14",
+  "main_finding": "The Alvarez team resumed Khafre muography after the original vertical survey. The 1973 Lynch report contains real west and northeast tilted-run muographs, a northeast count of 380000 raw events, a positive landmark control and a provisional null. The original directional records still exist in print for the 1970 analysis. No individual-track tape dump or final numerical tables for the 1973 runs were found in the public sources checked.",
+  "later_observed_data": [
+    {
+      "source": "Gerald R. Lynch, Locating Chambers in an Egyptian Pyramid Using Cosmic Ray Muons, Lawrence Berkeley Laboratory. Text dated September 1973; UNT issue date October 1, 1973; metadata links to May 17 Argonne conference.",
+      "record": "https://www.osti.gov/biblio/4426923",
+      "mirror_record": "https://digital.library.unt.edu/ark:/67531/metadc1024842/",
+      "pdf": "https://www.osti.gov/servlets/purl/4426923",
+      "mirror_pdf": "https://digital.library.unt.edu/ark:/67531/metadc1024842/m2/1/high_res_d/4426923.pdf",
+      "local_pdf": "lynch1973.pdf",
+      "pages": [
+        {"page": 4, "finding": "Coincidences were recorded on magnetic tape outside the pyramid at roughly one per second. Preliminary computing on an IBM 1130 at Ein Shams University; subsequent CDC computing at Berkeley."},
+        {"page": 6, "finding": "Distinguishes the old analyzed 35-degree vertical half-angle, 19% of pyramid volume, from the new phase funded by NSF in 1972."},
+        {"page": 7, "figure": 7, "local_image": "lynch1973-page-7.png", "finding": "First new run aimed toward the west face, axis tilted 45 degrees from vertical. Figure 7 is corrected for geometric acceptance. Muons are white dots. The primary text identifies events plotted below the horizon as tracks passing backward through the telescope from the east, not particles emerging from the ground. No angular metadata or numerical bins printed."},
+        {"page": 8, "figure": 8, "local_image": "lynch1973-page-8.png", "finding": "Northeast axis tilted 55 degrees from vertical. Fig. 8(a) shows 380000 raw events and Fig. 8(b) shows the acceptance correction. The horizon and Khufu's outline above it through about 500 feet (152.4 m) of limestone supply a positive landmark control. As of this report no evidence for chambers inside Khafre; analysis/campaign still ongoing. The paper gives no calibrated 3D coverage or later chamber detection threshold."}
+      ]
+    },
+    {
+      "source": "Caltech Engineering and Science 36(6), May 1973, 18-19. Staff account based on Alvarez's April 1973 Lauritsen lecture.",
+      "url": "https://calteches.library.caltech.edu/342/1/buried.pdf#page=2",
+      "finding": "Lists orientations taken or being taken in order: west face, south face, northeast corner, southwest corner (underway at the lecture). More than 400000 muon strikes on the latest tape were then being processed. It also reports a darker patch said to be midway up a side, which Alvarez had yet to assess for statistical fluctuations. No affected ray coordinates, direction, or detection significance are given. Its tape cannot be identified with Lynch's 380000-event NE run. Page 1 shows a schematic, not an acceptance map."
+    }
+  ],
+  "numerical_sources": [
+    {
+      "source": "JSTOR scan of the 1970 Science article hosted by the Bartol Research Institute, University of Delaware. Compared against the MIT scan with pdfimages and visual inspection.",
+      "fig8_9_10": "https://ftp.bartol.udel.edu/gaisser/talks/ICRC2007/alvarez%20in%20science.pdf#page=6",
+      "fig11_12": "https://ftp.bartol.udel.edu/gaisser/talks/ICRC2007/alvarez%20in%20science.pdf#page=7",
+      "mit_fig8": "https://www.lns.mit.edu/fisherp/AlvarezPyramids.pdf#page=5",
+      "mit_fig11": "https://www.lns.mit.edu/fisherp/AlvarezPyramids.pdf#page=6",
+      "finding": "Delaware PDF inserts a cover page. Its Fig. 8-11 numerals are stored in 600 ppi monochrome full-page images. MIT Fig. 8 is also 600 ppi; MIT Fig. 11 is backed by a 1443×813 300 ppi JPEG. Delaware is an independent digitization and the better Fig. 11 source. Both should be compared when a digit in Fig. 8 is faint. These are identical published measurements, not independent experiments."
+    },
+    {
+      "source": "H. K. M. Tanaka and M. Ohshiro, 2016, Geoscientific Instrumentation, Methods and Data Systems 5, 427-435",
+      "doi": "10.5194/gi-5-427-2016",
+      "table1": "https://gi.copernicus.org/articles/5/427/2016/gi-5-427-2016.pdf#page=5",
+      "local_csv": "tanaka-2016-table1.csv",
+      "review": "https://gi.copernicus.org/preprints/gi-2016-6/gi-2016-6-RC2-print.pdf#page=1",
+      "finding": "The authors digitized five west-east bands through the original casing and backing, summing over 24 degrees north-south. Table 1 gives observed and modeled no-cap sums. One review gives the eight original published counts behind the 72-75 degree sum: 1300, 1290, 1470, 1482, 1545, 1352, 1172, 1087. These sum to 10698; they are a useful independent transcription check of Fig. 8. The printed angle convention is retained in the CSV. The modeled counts and density inference do not create new detector observations."
+    },
+    {
+      "source": "G. Lynch, Lawrence Radiation Laboratory Physics Memo 685, 1969-06-06, Muon Scattering in the Pyramid.",
+      "start": "https://alvarezphysicsmemos.lbl.gov/physics_pdfs/APM681-690.pdf#page=49",
+      "fig2": "https://alvarezphysicsmemos.lbl.gov/physics_pdfs/APM681-690.pdf#page=52",
+      "table1": "https://alvarezphysicsmemos.lbl.gov/physics_pdfs/APM681-690.pdf#page=54",
+      "local_excerpt": "lynch1969-memo685.pdf",
+      "local_csv": "lynch-1969-table1.csv",
+      "finding": "Original Monte Carlo for 100 m limestone. Fig. 2 shows 61.9% hardened or 55.7% unhardened of uniformly injected ordinary events staying within the central 3×3 degree bin. Table I reports the chamber-signal retention for 30 m and 100 m injection distances and hardening on/off. This makes the scattering loss explicit and cannot be used as a field detection confidence."
+    }
+  ],
+  "further_archival_records": [
+    {"url": "https://alvarezphysicsmemos.lbl.gov/physics_pdfs/APM541-550.pdf#page=39", "finding": "1965-03-01 Alvarez Physics Memo 544, original research proposal. Design estimates, not final field observations."},
+    {"url": "https://alvarezphysicsmemos.lbl.gov/physics_pdfs/APM621-630.pdf#page=3", "finding": "1967-03-01 Alvarez and Anderson Physics Memo 621, addendum to the AEC proposal. Equipment, tape recording and planned operations, not 1973 data."},
+    {"url": "https://escholarship.org/content/qt76f5f66k/qt76f5f66k.pdf#page=17", "finding": "Lawrence Radiation Laboratory UCRL-17282, 1966 planning. Forecast sequence for Cheops/Chephren should not supersede the historical actual deployments."},
+    {"url": "https://history.aip.org/history/catalog/icos/3775.html", "finding": "AIP catalog explicitly identifies Alvarez's Pyramid Project papers in the NARA Pacific Region collection; catalog does not expose track files."},
+    {"url": "https://oac.cdlib.org/findaid/ark:/13030/kt967nd685/", "finding": "Bancroft Alvarez finding aid is an archive lead. Public route returned an automated-access challenge. An external transcription names relevant folders, including the Joint UAR-USA Pyramid Project 1968-1973, but I did not inspect folder contents."}
+  ],
+  "geometry_boundary": "The later west and northeast pointing angles widen above-detector coverage. In the leaner two-counter setup a line recorded without directional discrimination can represent an incoming track from the opposite side. Lynch explicitly identifies the apparent below-horizon west plot population as backward tracks from east. No later externally located underground station is documented. Infer no new below-detector rock coverage from these figures.",
+  "source_boundary": "The 2016 Tanaka analysis and 2018 CERN school re-analysis use the historical Alvarez plots and do not supply a second archaeological field acquisition. The CERN school paper's suggested possible departures use a simplified azimuthal model, not a reproduced detection of a cavity, and are not a substitute for the original per-direction residuals. No 1974 or later final project run tables were verified through the public LBL, OSTI/UNT, Caltech, or library catalog routes checked."
+}

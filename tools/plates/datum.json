@@ -1,0 +1,94 @@
+{
+  "sources": {
+    "trevi": [
+      "https://trevispa.com/it/wp-content/uploads/sites/2/2025/06/FoundationDrillin_Oct2018.pdf",
+      5,
+      "bfb1f04aee12d1d657b056e313db0f5290b418dd7848ac689de03e35308aeb5b"
+    ],
+    "aeg": [
+      "https://aeg.memberclicks.net/assets/TechnicalWG/2-04-Paul-Emergency_Repairs_to_Mosul_Dam_Iraq-%20A_High_Risk_Dam_on_Karst_Foundation_Dec2021_AEG-USSD_Workshop.pdf",
+      14,
+      "142338dd43119a09fdb47f8731349068b80cde30bbb30bf61a6524b64024f741"
+    ]
+  },
+  "speech": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2807s",
+  "section": "AEG PDF p.14, width 1200 px, image origin top left",
+  "ticks_row_elevation_m": [
+    [
+      214.5,
+      350
+    ],
+    [
+      303.5,
+      300
+    ],
+    [
+      392.5,
+      250
+    ],
+    [
+      481.5,
+      200
+    ]
+  ],
+  "typical_section_crest_m": 343.0,
+  "schematic_crest_m": 341,
+  "published_overall_height_m": 113,
+  "overall_sources": [
+    "Trevi p.3",
+    "AEG p.13"
+  ],
+  "gallery_symbol_row": 405.5,
+  "crest_to_symbol_m": 100.303,
+  "refits_margin_px": {
+    "symbol": 4,
+    "each_tick": 1
+  },
+  "refits_extremes_m": [
+    97.494,
+    103.112
+  ],
+  "qualification": "Drawing check at one section only. Corner refits are a sensitivity check, not a confidence interval. The talk gives no location or vertical calibration for its reconstructed slice.",
+  "paper": "https://doi.org/10.1109/JSTARS.2020.3030977",
+  "paper_check": "Table V compares rates. Figure 27 uses pixel distance and energy. The later slide may represent a different calculation.",
+  "comparison": {
+    "reference": "Trevi PDF p.5, width 1200, upper 730 by 398 px",
+    "frame_sha256": "02adb6d3e3ae0adf5a54e0a6346dda129e06f3f4fd09f067862f3a0a495270be",
+    "time_s": 2807,
+    "frame_origin": [
+      265,
+      225
+    ],
+    "match_count": 214,
+    "inlier_count": 163,
+    "median_error_px": 0.404,
+    "affine": [
+      [
+        0.8407,
+        -0.000846,
+        6.857409
+      ],
+      [
+        7.1e-05,
+        0.895952,
+        36.385657
+      ]
+    ],
+    "patch": [
+      451,
+      36,
+      560,
+      70
+    ],
+    "patch_corr": 0.9538,
+    "displaced_label_corr": [
+      -0.328,
+      -0.2177,
+      0.3091,
+      0.327
+    ],
+    "opencv": "4.12.0",
+    "pdf": "1.28.0",
+    "limitation": "Post hoc illustration match. Pixel correlations under four offsets are descriptive. No SAR measurement is inferred."
+  }
+}

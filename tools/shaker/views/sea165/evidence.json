@@ -1,0 +1,1728 @@
+{
+  "as_of_utc": "2026-12-14",
+  "plan": "https://github.com/kravtsovd/giza-radar-check/issues/41",
+  "amendment": "https://github.com/kravtsovd/giza-radar-check/issues/41#issuecomment-7695311630",
+  "source_index_sha256": "c7cdd1ffb12ed43c697cf725add46f5b68e44196404750ae01d3326cf70e4b2c",
+  "source_sha256": "7e023ecdbdd1c8312d95d2af6fe33ced2c46ac7cb7248d3ec38bf8718609c149",
+  "track_sha256": "0f54a9b4b30ccd0123b93583f1cd1077437ce32c79ba3e724cd7e46982244197",
+  "checks": {
+    "20230901": {
+      "references": {
+        "sicd": "https://capella-open-data.s3.amazonaws.com/data/2023/9/1/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928/CAPELLA_C09_SP_SICD_VV_20230901012910_20230901012928.ntf",
+        "xml_sha256": "0490502cfe7f99cd964322683ecb16e81a0a20ffaf31bf91ca2a6080f590e9a0",
+        "header_sha256": "619bc4fbec06a302f78d2befcdb0ec993c9960c4405e5e7bae312b6916c108b9",
+        "target_samples": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzFlagPrimary%5B43284875:1:43285858%5D,xyzFlagSecondary%5B43284875:1:43285858%5D,xyzXDisplacement%5B43284875:1:43285858%5D,xyzYDisplacement%5B43284875:1:43285858%5D,xyzZDisplacement%5B43284875:1:43285858%5D",
+        "wave_sha256": "80dc4ff66b815a2867971dfdfad783d34f0913b9f5b13c670164f383b61a1bcf",
+        "gps": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?metaDeclination,gpsTime%5B18780:1:18790%5D,gpsStatusFlags%5B18780:1:18790%5D,gpsLatitude%5B18780:1:18790%5D,gpsLongitude%5B18780:1:18790%5D,waveTime%5B18780:1:18790%5D,waveHs%5B18780:1:18790%5D,waveTp%5B18780:1:18790%5D,waveDp%5B18780:1:18790%5D"
+      },
+      "clock": {
+        "sicd_utc": "2023-09-01T01:29:10.153561274Z",
+        "collect_s": 18.312131413,
+        "processed_s": [
+          0.0022038719978921344,
+          18.314324245154722
+        ],
+        "first_last_look_s": [
+          0.7175210740743309,
+          17.599007043078284
+        ],
+        "looks": 60,
+        "look_step_s": 0.28612688083057547,
+        "ground_index": 43285355,
+        "ground_first_dt_s": 0.14018888473509605,
+        "max_sample_offset_error_s": 0.0,
+        "binary_rate_artifact_s": 0.7558617991302774,
+        "meta_angle_vs_orbit_max_rad": 2.7836932052494046e-07,
+        "equiv_clock_s": 2.5538393529311956e-05,
+        "scale_vs_orbit_error": 2.2513006037172545e-07,
+        "dtheta_dt_rad_s": [
+          0.010875284237555663,
+          0.010975950219701313
+        ],
+        "subaperture_full_duration_s": [
+          0.5583722175795316,
+          0.5589694794454868
+        ],
+        "center_frequency_clock_span_across_range_s": [
+          0.006705536608501816,
+          0.40260166409799936
+        ],
+        "full_k_grid_time_range_s": [
+          0.22510701800017027,
+          18.09087172578536
+        ],
+        "ground_records_checked": 984,
+        "time_coa_terms": 1,
+        "time_coa_s": 9.160654143831561,
+        "sample_at_new_file_minus_half_hour_s": -0.48750000000001137,
+        "file_check": {
+          "half_hour": 18787,
+          "transition_index": 43285418,
+          "source_index_at_pass": 39520,
+          "nearby_transition_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzSourceIndex%5B43284736:1:43285760%5D,sourceFilename%5B18787:1:18788%5D",
+          "file_names_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?sourceFilename%5B39518:1:39522%5D",
+          "indices_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzSourceIndex%5B43284875:240:43285835%5D"
+        }
+      },
+      "axes": {
+        "side": "L",
+        "row_col_from_north_west_up": [
+          [
+            0.3547025884874464,
+            -0.342598248334529,
+            -0.8699497192127932
+          ],
+          [
+            0.6928810320289663,
+            0.7210504591268837,
+            -0.0014528755573302479
+          ]
+        ],
+        "truth_angle_rate": 0.010975880449854356,
+        "scale_m_per_m_per_s": 91.10886407415903,
+        "wave_from_angles_magnetic_true_07_14": [
+          73.21486950417449,
+          62.20486950417449
+        ],
+        "wave_from_angles_magnetic_true_05_35": [
+          58.12763007602386,
+          47.117630076023865
+        ],
+        "reported_peak_direction_30min": [
+          74.78125,
+          49.46875
+        ],
+        "incidence_deg": 29.529143901170592,
+        "range_per_metre_up": -0.8699497192127932
+      },
+      "location": {
+        "nominal_hae": -40.51333236664194,
+        "origin": [
+          8213.329,
+          30109.1625
+        ],
+        "projected_rc": [
+          [
+            8215.29266184804,
+            30119.751099414934
+          ],
+          [
+            8211.366304876896,
+            30098.574134115486
+          ]
+        ],
+        "rc_error_m": [
+          [
+            0.0001785753755717054,
+            6.493034311958255e-06
+          ],
+          [
+            8.225982834398759e-05,
+            8.759412843609436e-06
+          ]
+        ],
+        "gps_fixes": [
+          {
+            "utc": "2023-09-01T01:21:00.000Z",
+            "lat": 36.199406,
+            "lon": -75.714836,
+            "status": 3,
+            "offset_to_start_s": -490.153
+          },
+          {
+            "utc": "2023-09-01T01:51:00.000Z",
+            "lat": 36.199383,
+            "lon": -75.714836,
+            "status": 3,
+            "offset_to_start_s": 1309.847
+          }
+        ],
+        "gps_distance_m": 2.5521258652219725,
+        "gps_delta_image_m": [
+          -1.0593831637828544,
+          -1.3831197855666915
+        ],
+        "offset_from_scene_center_m": [
+          992.192246142424,
+          -534.8331474970955
+        ],
+        "static_target_shift_vs_scp_origin_m": [
+          [
+            -0.004079953478139942,
+            -2.365734303566569e-06
+          ],
+          [
+            -0.09021623887792884,
+            0.060086725569476584
+          ]
+        ],
+        "dynamic_orbit_vs_predicted": {
+          "median_p90_max_abs_m": [
+            [
+              0.0054002697246140485,
+              0.02683495135608447,
+              0.04154587219878714
+            ],
+            [
+              0.1821993159273836,
+              0.3661911410119192,
+              0.48263183342929494
+            ]
+          ],
+          "outside_window": 0
+        },
+        "whole_orbit_vs_predicted": {
+          "median_p90_max_abs_m": [
+            [
+              0.005485492623277133,
+              0.02606812551456584,
+              0.04562582567692708
+            ],
+            [
+              0.1713774158565986,
+              0.40004151921112696,
+              0.506669935539179
+            ]
+          ],
+          "outside_window": 0
+        },
+        "error_parameters_m": [
+          1.0,
+          3.0
+        ],
+        "tide_check": {
+          "nearshore_gauge": "8651370",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20230901%2001:24&range=1&station=8651370&product=water_level&datum=NAVD&time_zone=gmt&units=metric&format=json",
+          "gauge_data_pair_NAVD88_m": [
+            1.123,
+            1.186
+          ],
+          "pair_start_utc": "01:24",
+          "pair_spacing_s": 360,
+          "linear_NAVD88_mid_m": 1.1788795694231986,
+          "geoid18_NAD83_m": -38.868,
+          "ITRF_to_NAD83_translation_up_m": 1.3733535068877645,
+          "approximate_height_minus_assumed_m": 1.4508584291773658,
+          "apparent_range_correction_m": -1.2621738830803637,
+          "caveat": "Nearshore tide plus approximate datum translation only. No survey of antenna, hull or local waves."
+        }
+      },
+      "resolution": {
+        "spacing_m": [
+          0.2698132573193266,
+          0.06531246408581429
+        ],
+        "full_response_width_m": [
+          0.2890121591314841,
+          0.07017674024102342
+        ],
+        "bandwidth_cycles_m": 0.39386484975314107,
+        "az_Hann_FWHM_m": 3.657555582893898,
+        "az_look_pixel_m": 0.611825988030443,
+        "half_target_m": [
+          1.5,
+          12.0
+        ],
+        "max_abs_target_offset_m": [
+          11.861135993229112,
+          161.47544050487582
+        ],
+        "all_trial_max_abs_m": [
+          18.618147296660748,
+          261.7133143603575
+        ],
+        "observed_with_search_and_half_window_m": [
+          25.361135993229112,
+          197.47544050487582
+        ],
+        "reference_half_m": [
+          40,
+          500
+        ],
+        "max_gradient_residual_m": 2.589750397463675e-07,
+        "subaperture_weighted_rms_motion_m_median_p90_max": [
+          [
+            0.5483414677626501,
+            1.6064723943140904,
+            2.4258468782862814
+          ],
+          [
+            11.900295986745007,
+            22.474935406899995,
+            37.63513759818105
+          ]
+        ],
+        "weighted_fraction_in_box_min_mean_median": [
+          0.21723738362479283,
+          0.6879276478553288,
+          0.6934522484047456
+        ],
+        "n_looks_below_half_coverage": 17,
+        "direct_scalar_recheck_max_diff_m": 7.105427357601002e-14,
+        "box_area_divided_by_3dB_footprint": 68.11228455928597,
+        "maximum_searched_plus_window_m": [
+          32.11814729666075,
+          297.7133143603575
+        ],
+        "max_adjacent_center_change_m": [
+          5.660842735054186,
+          96.79526515907529
+        ]
+      },
+      "alternative_clock_or_interpolation": {
+        "clock_shift_s": {
+          "-0.050000": {
+            "median_p90_max_abs_m": [
+              [
+                0.2350952743078295,
+                0.6481564541857059,
+                1.2024084712116558
+              ],
+              [
+                5.999285794051524,
+                11.037264940270811,
+                20.035312760536662
+              ]
+            ],
+            "outside_window": 5
+          },
+          "+0.050000": {
+            "median_p90_max_abs_m": [
+              [
+                0.2222375865132834,
+                0.6695267272738863,
+                1.1539068105390984
+              ],
+              [
+                6.188246882426386,
+                11.205732321162897,
+                18.023080078372075
+              ]
+            ],
+            "outside_window": 5
+          },
+          "-0.100000": {
+            "median_p90_max_abs_m": [
+              [
+                0.4371946580081598,
+                1.3262412522717228,
+                2.314230569487603
+              ],
+              [
+                11.488311478685013,
+                21.3474164513618,
+                40.06057839948174
+              ]
+            ],
+            "outside_window": 27
+          },
+          "+0.100000": {
+            "median_p90_max_abs_m": [
+              [
+                0.46047537613803846,
+                1.3769259122788924,
+                2.2398082431287225
+              ],
+              [
+                11.856136946904403,
+                24.019233073764568,
+                34.93770133679186
+              ]
+            ],
+            "outside_window": 29
+          },
+          "-0.200000": {
+            "median_p90_max_abs_m": [
+              [
+                0.9561653054518321,
+                2.7378704542635197,
+                4.185353676928376
+              ],
+              [
+                23.64836693405066,
+                46.298707712447566,
+                74.07659901928147
+              ]
+            ],
+            "outside_window": 43
+          },
+          "+0.200000": {
+            "median_p90_max_abs_m": [
+              [
+                0.8672116993789705,
+                2.712281939529803,
+                4.205058943634505
+              ],
+              [
+                21.43291397818177,
+                48.420406380956884,
+                67.28154042497043
+              ]
+            ],
+            "outside_window": 44
+          },
+          "-0.390625": {
+            "median_p90_max_abs_m": [
+              [
+                1.7798145523926578,
+                5.3455024460234615,
+                7.693436314770172
+              ],
+              [
+                40.26188171621666,
+                92.05096356767758,
+                125.02366690777737
+              ]
+            ],
+            "outside_window": 55
+          },
+          "+0.390625": {
+            "median_p90_max_abs_m": [
+              [
+                1.655291119545613,
+                5.076864603508102,
+                8.146254330750033
+              ],
+              [
+                45.5434917026643,
+                87.34133357120773,
+                132.31338915220107
+              ]
+            ],
+            "outside_window": 51
+          },
+          "-0.487500": {
+            "median_p90_max_abs_m": [
+              [
+                2.21481928255817,
+                6.276158064704204,
+                9.401697684246933
+              ],
+              [
+                52.80228581799827,
+                103.92632964707701,
+                151.49442270562128
+              ]
+            ],
+            "outside_window": 53
+          },
+          "+0.487500": {
+            "median_p90_max_abs_m": [
+              [
+                2.144787780479549,
+                6.096453085927776,
+                10.131981295540497
+              ],
+              [
+                55.032139486279966,
+                100.17331192515469,
+                157.25148885203538
+              ]
+            ],
+            "outside_window": 49
+          },
+          "-0.781250": {
+            "median_p90_max_abs_m": [
+              [
+                3.042903179490962,
+                10.047055392803523,
+                13.35885791695697
+              ],
+              [
+                83.23893118646787,
+                164.062499140676,
+                218.66391731477063
+              ]
+            ],
+            "outside_window": 55
+          },
+          "+0.781250": {
+            "median_p90_max_abs_m": [
+              [
+                2.886235780923636,
+                9.412051310556109,
+                14.439400902865778
+              ],
+              [
+                68.25621968591372,
+                176.92549318602096,
+                219.28397485547322
+              ]
+            ],
+            "outside_window": 58
+          }
+        },
+        "lanczos42_vs_cubic": {
+          "median_p90_max_abs_m": [
+            [
+              0.1258165637652966,
+              0.8030530564977686,
+              1.7831551537075905
+            ],
+            [
+              3.5289020456213507,
+              17.303492604676947,
+              31.735825087765534
+            ]
+          ],
+          "outside_window": 10
+        }
+      },
+      "background": {
+        "rms": 423.7440797914612,
+        "noise_poly_dB": 41.1304401382743,
+        "rms_dB": 52.54207287286651,
+        "rcs_peak_scale": 7.392843279013674e-08,
+        "static_peak_equivalent_m2": [
+          0.013274518801847416,
+          1.3274518801847417,
+          132.74518801847412
+        ],
+        "sigma0_total_dB": -5.956961195781543,
+        "abs_azimuth_mean_actual": 77.04141498609877,
+        "n_shifts_higher_mean_abs_azimuth": 1,
+        "corr_azimuth_excursion_vs_whole_score_33": -0.40232225587636583
+      },
+      "test": {
+        "whole_offset_observed": [
+          12.0,
+          -2.0
+        ],
+        "fit_early_late_offsets": [
+          [
+            6.0,
+            24.0
+          ],
+          [
+            -1.0,
+            -14.0
+          ]
+        ],
+        "nominal_timing_beaten": 25,
+        "real_and_gain_tests": {
+          "real": [
+            0,
+            0,
+            false
+          ],
+          "point": [
+            32,
+            32,
+            true
+          ],
+          "gain1": [
+            0,
+            0,
+            false
+          ],
+          "gain10": [
+            0,
+            0,
+            false
+          ],
+          "gain100": [
+            32,
+            32,
+            true
+          ],
+          "gain1000": [
+            32,
+            32,
+            true
+          ]
+        },
+        "original_static_reversed_vertical_unturned_scores": [
+          0.043635488629382276,
+          0.2635619112393652,
+          0.14457008036165248,
+          0.07068705418273544,
+          0.048443598621874154
+        ],
+        "held_original_static_reversed_vertical_unturned_scores": [
+          -0.3958974990934618,
+          0.10459117209819485,
+          -0.051750927127033566,
+          -0.16809128052727262,
+          -0.3774644208767522
+        ],
+        "timing_whole_beaten": 0,
+        "timing_held_beaten": 0,
+        "n_grid_boundary_of_33": 14,
+        "observed_contribution_corr_to_abs_azimuth": -0.32711367996289487
+      }
+    },
+    "20230511": {
+      "references": {
+        "sicd": "https://capella-open-data.s3.amazonaws.com/data/2023/5/11/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047/CAPELLA_C09_SP_SICD_HH_20230511175027_20230511175047.ntf",
+        "xml_sha256": "7a5b74d0ac3ce816411a116134eca0c4746efa5faed57e5f68c8bd7f68436d04",
+        "header_sha256": "7ca141413c8b124547c9ab41d16180208d0114f318e15fb948f79c6879d9abb6",
+        "target_samples": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzFlagPrimary%5B30863343:1:30864327%5D,xyzFlagSecondary%5B30863343:1:30864327%5D,xyzXDisplacement%5B30863343:1:30864327%5D,xyzYDisplacement%5B30863343:1:30864327%5D,xyzZDisplacement%5B30863343:1:30864327%5D",
+        "wave_sha256": "6ea3db3f681c975b3c335013bad8f1606c6f7daaace59a9fbac6e1129e41927d",
+        "gps": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?metaDeclination,gpsTime%5B13390:1:13399%5D,gpsStatusFlags%5B13390:1:13399%5D,gpsLatitude%5B13390:1:13399%5D,gpsLongitude%5B13390:1:13399%5D,waveTime%5B13390:1:13399%5D,waveHs%5B13390:1:13399%5D,waveTp%5B13390:1:13399%5D,waveDp%5B13390:1:13399%5D"
+      },
+      "clock": {
+        "sicd_utc": "2023-05-11T17:50:27.678003835Z",
+        "collect_s": 19.660012489,
+        "processed_s": [
+          0.00236083546337108,
+          19.6623298484587
+        ],
+        "first_last_look_s": [
+          0.7703283750335012,
+          18.89436230888857
+        ],
+        "looks": 60,
+        "look_step_s": 0.307187015828052,
+        "ground_index": 30863823,
+        "ground_first_dt_s": 0.7407469272613412,
+        "max_sample_offset_error_s": 0.0,
+        "binary_rate_artifact_s": 0.5389532968094737,
+        "meta_angle_vs_orbit_max_rad": 2.614743219858662e-07,
+        "equiv_clock_s": 2.5769998084316092e-05,
+        "scale_vs_orbit_error": 2.2737697524810585e-07,
+        "dtheta_dt_rad_s": [
+          0.010129105921113817,
+          0.010220780643371926
+        ],
+        "subaperture_full_duration_s": [
+          0.6014055720891454,
+          0.601846221312325
+        ],
+        "center_frequency_clock_span_across_range_s": [
+          0.006344096241543085,
+          0.37755877678501193
+        ],
+        "full_k_grid_time_range_s": [
+          0.27053761103449314,
+          19.394404113778418
+        ],
+        "ground_records_checked": 985,
+        "time_coa_terms": 1,
+        "time_coa_s": 9.83365028687999,
+        "sample_at_new_file_minus_half_hour_s": -0.48750000000001137,
+        "file_check": {
+          "half_hour": 13395,
+          "transition_index": 30862250,
+          "source_index_at_pass": 34129,
+          "nearby_transition_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzSourceIndex%5B30861568:1:30862592%5D,sourceFilename%5B13395:1:13396%5D",
+          "file_names_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?sourceFilename%5B34127:1:34131%5D",
+          "indices_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzSourceIndex%5B30863343:240:30864303%5D"
+        }
+      },
+      "axes": {
+        "side": "L",
+        "row_col_from_north_west_up": [
+          [
+            0.5130347298886181,
+            0.21440805623384052,
+            -0.8311585596925167
+          ],
+          [
+            -0.3839315356432279,
+            0.9233607700255153,
+            0.0012100894679821423
+          ]
+        ],
+        "truth_angle_rate": 0.010220743449236156,
+        "scale_m_per_m_per_s": 97.84024077766423,
+        "wave_from_angles_magnetic_true_07_14": [
+          79.34287815808474,
+          68.33287815808474
+        ],
+        "wave_from_angles_magnetic_true_05_35": [
+          85.66953855508848,
+          74.65953855508847
+        ],
+        "reported_peak_direction_30min": [
+          67.75,
+          63.53125
+        ],
+        "incidence_deg": 33.76915451239034,
+        "range_per_metre_up": -0.8311585596925167
+      },
+      "location": {
+        "nominal_hae": -40.504779814294174,
+        "origin": [
+          7159.7335,
+          51964.4025
+        ],
+        "projected_rc": [
+          [
+            7160.5852487008815,
+            51959.697040059145
+          ],
+          [
+            7158.899293948181,
+            51969.082508171006
+          ]
+        ],
+        "rc_error_m": [
+          [
+            0.0028190197500232756,
+            0.0008475767561266706
+          ],
+          [
+            0.0025280095042157246,
+            0.0008169623624825617
+          ]
+        ],
+        "gps_fixes": [
+          {
+            "utc": "2023-05-11T17:21:00.000Z",
+            "lat": 36.19994,
+            "lon": -75.714966,
+            "status": 3,
+            "offset_to_start_s": -1767.678
+          },
+          {
+            "utc": "2023-05-11T17:51:00.000Z",
+            "lat": 36.19993,
+            "lon": -75.714966,
+            "status": 3,
+            "offset_to_start_s": 32.322
+          }
+        ],
+        "gps_distance_m": 1.1096200423948148,
+        "gps_delta_image_m": [
+          -0.5138818744833316,
+          0.6138071698585463
+        ],
+        "offset_from_scene_center_m": [
+          800.025905952708,
+          889.4619486984062
+        ],
+        "static_target_shift_vs_scp_origin_m": [
+          [
+            -0.0001232027148034831,
+            0.005110080853455656
+          ],
+          [
+            -0.017697739621098663,
+            0.06956493514053363
+          ]
+        ],
+        "dynamic_orbit_vs_predicted": {
+          "median_p90_max_abs_m": [
+            [
+              0.0014395186127046933,
+              0.004914984905673115,
+              0.008741676212425276
+            ],
+            [
+              0.03933998926539983,
+              0.0917249564593255,
+              0.10507692668777224
+            ]
+          ],
+          "outside_window": 0
+        },
+        "whole_orbit_vs_predicted": {
+          "median_p90_max_abs_m": [
+            [
+              0.001784876459015497,
+              0.004115797913908564,
+              0.005287558525000735
+            ],
+            [
+              0.03519353122172175,
+              0.0869685757761677,
+              0.10564546600525304
+            ]
+          ],
+          "outside_window": 0
+        },
+        "error_parameters_m": [
+          1.0,
+          3.0
+        ],
+        "tide_check": {
+          "nearshore_gauge": "8651370",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20230511%2017:48&range=1&station=8651370&product=water_level&datum=NAVD&time_zone=gmt&units=metric&format=json",
+          "gauge_data_pair_NAVD88_m": [
+            0.196,
+            0.18
+          ],
+          "pair_start_utc": "17:48",
+          "pair_spacing_s": 360,
+          "linear_NAVD88_mid_m": 0.18899954007466635,
+          "geoid18_NAD83_m": -38.868,
+          "ITRF_to_NAD83_translation_up_m": 1.3733535068877645,
+          "approximate_height_minus_assumed_m": 0.4524258474810736,
+          "apparent_range_correction_m": -0.3760376157600354,
+          "caveat": "Nearshore tide plus approximate datum translation only. No survey of antenna, hull or local waves."
+        }
+      },
+      "resolution": {
+        "spacing_m": [
+          0.3048016998442245,
+          0.06539973952741218
+        ],
+        "full_response_width_m": [
+          0.33065266414086975,
+          0.0699805866341405
+        ],
+        "bandwidth_cycles_m": 0.3949688417974974,
+        "az_Hann_FWHM_m": 3.6473322137619695,
+        "az_look_pixel_m": 0.6115578182077493,
+        "half_target_m": [
+          1.5,
+          12.0
+        ],
+        "max_abs_target_offset_m": [
+          7.33582533318546,
+          86.9238088017519
+        ],
+        "all_trial_max_abs_m": [
+          7.789606628633929,
+          90.54928156276443
+        ],
+        "observed_with_search_and_half_window_m": [
+          20.83582533318546,
+          122.9238088017519
+        ],
+        "reference_half_m": [
+          40,
+          500
+        ],
+        "max_gradient_residual_m": 8.420194719249707e-08,
+        "subaperture_weighted_rms_motion_m_median_p90_max": [
+          [
+            0.17016151945077612,
+            0.7090891230792046,
+            2.3476203877929356
+          ],
+          [
+            4.227715362817674,
+            10.894445461865853,
+            25.279477119546957
+          ]
+        ],
+        "weighted_fraction_in_box_min_mean_median": [
+          0.2853997420926433,
+          0.9243796157170571,
+          0.9948822571773084
+        ],
+        "n_looks_below_half_coverage": 2,
+        "direct_scalar_recheck_max_diff_m": 7.105427357601002e-15,
+        "box_area_divided_by_3dB_footprint": 59.70148691927424,
+        "maximum_searched_plus_window_m": [
+          21.28960662863393,
+          126.54928156276443
+        ],
+        "max_adjacent_center_change_m": [
+          4.339594561564847,
+          51.19521522571969
+        ]
+      },
+      "alternative_clock_or_interpolation": {
+        "clock_shift_s": {
+          "-0.050000": {
+            "median_p90_max_abs_m": [
+              [
+                0.07712276119604042,
+                0.27536223598558446,
+                1.081939762523751
+              ],
+              [
+                2.0315206484393915,
+                4.969689516103693,
+                11.502280746209127
+              ]
+            ],
+            "outside_window": 0
+          },
+          "+0.050000": {
+            "median_p90_max_abs_m": [
+              [
+                0.07603424370517489,
+                0.29837184506446185,
+                0.979412034764584
+              ],
+              [
+                1.8445784047547829,
+                5.389299322220186,
+                10.334914863014944
+              ]
+            ],
+            "outside_window": 0
+          },
+          "-0.100000": {
+            "median_p90_max_abs_m": [
+              [
+                0.14185436846974642,
+                0.609251644619275,
+                2.083636494117132
+              ],
+              [
+                4.173159411765452,
+                9.013868306193556,
+                22.200523272364826
+              ]
+            ],
+            "outside_window": 4
+          },
+          "+0.100000": {
+            "median_p90_max_abs_m": [
+              [
+                0.14586142663890844,
+                0.6549789882736553,
+                1.835069226791374
+              ],
+              [
+                3.726631109759156,
+                10.392136553244859,
+                19.28084217871975
+              ]
+            ],
+            "outside_window": 6
+          },
+          "-0.200000": {
+            "median_p90_max_abs_m": [
+              [
+                0.2564522525302263,
+                1.0876874777049643,
+                3.7194321509913104
+              ],
+              [
+                8.213631049084803,
+                18.548924068230345,
+                39.78902713603083
+              ]
+            ],
+            "outside_window": 19
+          },
+          "+0.200000": {
+            "median_p90_max_abs_m": [
+              [
+                0.2484334615888376,
+                1.3881723150372187,
+                3.1722944686793273
+              ],
+              [
+                6.9345169510672555,
+                22.02285552542129,
+                33.598179370678864
+              ]
+            ],
+            "outside_window": 13
+          },
+          "-0.390625": {
+            "median_p90_max_abs_m": [
+              [
+                0.5090297260580994,
+                2.7723335012797,
+                5.619197392900717
+              ],
+              [
+                13.647764855728905,
+                43.75833403591593,
+                60.31359818015437
+              ]
+            ],
+            "outside_window": 34
+          },
+          "+0.390625": {
+            "median_p90_max_abs_m": [
+              [
+                0.5325320834317562,
+                2.189106498398737,
+                5.243989113385027
+              ],
+              [
+                15.257916174098586,
+                33.22315014544548,
+                62.937563207251415
+              ]
+            ],
+            "outside_window": 36
+          },
+          "-0.487500": {
+            "median_p90_max_abs_m": [
+              [
+                0.6694388588494631,
+                3.1581772822863723,
+                7.232600980634589
+              ],
+              [
+                16.25005093832121,
+                55.83160518379156,
+                78.23560298301396
+              ]
+            ],
+            "outside_window": 42
+          },
+          "+0.487500": {
+            "median_p90_max_abs_m": [
+              [
+                0.6462268048722184,
+                2.538571342901125,
+                6.15831207915662
+              ],
+              [
+                17.891822033445436,
+                39.55807520472807,
+                75.12380852936013
+              ]
+            ],
+            "outside_window": 39
+          },
+          "-0.781250": {
+            "median_p90_max_abs_m": [
+              [
+                0.8533028258848909,
+                3.8473464309783085,
+                9.443179048985339
+              ],
+              [
+                25.38732564851521,
+                64.69087040853472,
+                103.4530650860864
+              ]
+            ],
+            "outside_window": 45
+          },
+          "+0.781250": {
+            "median_p90_max_abs_m": [
+              [
+                0.8244450168857769,
+                3.029034561814514,
+                7.535574347934256
+              ],
+              [
+                24.29668420520876,
+                52.289951796980745,
+                95.62091484340496
+              ]
+            ],
+            "outside_window": 46
+          }
+        },
+        "lanczos42_vs_cubic": {
+          "median_p90_max_abs_m": [
+            [
+              0.12394565525204446,
+              0.38237040462465105,
+              1.0367441536311262
+            ],
+            [
+              3.1836134473822604,
+              8.927555322396518,
+              13.46826933158955
+            ]
+          ],
+          "outside_window": 2
+        }
+      },
+      "background": {
+        "rms": 6099.364130632526,
+        "noise_poly_dB": 73.18312452721388,
+        "rms_dB": 75.70569122824222,
+        "rcs_peak_scale": 3.5914944114444224e-11,
+        "static_peak_equivalent_m2": [
+          0.0013361164710238313,
+          0.13361164710238313,
+          13.361164710238311
+        ],
+        "sigma0_total_dB": -15.989139768234331,
+        "abs_azimuth_mean_actual": 20.45705732986718,
+        "n_shifts_higher_mean_abs_azimuth": 15,
+        "corr_azimuth_excursion_vs_whole_score_33": -0.28644519638993865
+      },
+      "test": {
+        "whole_offset_observed": [
+          10.5,
+          24.0
+        ],
+        "fit_early_late_offsets": [
+          [
+            -2.0,
+            6.0
+          ],
+          [
+            -3.0,
+            24.0
+          ]
+        ],
+        "nominal_timing_beaten": 11,
+        "real_and_gain_tests": {
+          "real": [
+            0,
+            9,
+            false
+          ],
+          "point": [
+            32,
+            32,
+            true
+          ],
+          "gain1": [
+            0,
+            9,
+            false
+          ],
+          "gain10": [
+            0,
+            5,
+            false
+          ],
+          "gain100": [
+            32,
+            32,
+            true
+          ],
+          "gain1000": [
+            32,
+            32,
+            true
+          ]
+        },
+        "original_static_reversed_vertical_unturned_scores": [
+          0.012465933097409586,
+          0.07602462345980775,
+          0.046684562132151365,
+          0.02598378475337039,
+          0.020630432475120652
+        ],
+        "held_original_static_reversed_vertical_unturned_scores": [
+          -0.06492159003456872,
+          -0.029132404479768392,
+          -0.03986005399728135,
+          -0.0543937221175123,
+          -0.06398688235540677
+        ],
+        "timing_whole_beaten": 0,
+        "timing_held_beaten": 9,
+        "n_grid_boundary_of_33": 4,
+        "observed_contribution_corr_to_abs_azimuth": -0.0522658331987212
+      }
+    },
+    "20230723": {
+      "references": {
+        "sicd": "https://capella-open-data.s3.amazonaws.com/data/2023/7/23/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804/CAPELLA_C08_SP_SICD_VV_20230723031747_20230723031804.ntf",
+        "xml_sha256": "bd14daf4c01ee19edad185bb3bf9acb41f4bbf161fef276bac9c61092550a134",
+        "header_sha256": "b507054bdad77117c2320586dfaf3ff1a9527d7e881afade0fa1f97ea5488953",
+        "target_samples": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzFlagPrimary%5B38869536:1:38870516%5D,xyzFlagSecondary%5B38869536:1:38870516%5D,xyzXDisplacement%5B38869536:1:38870516%5D,xyzYDisplacement%5B38869536:1:38870516%5D,xyzZDisplacement%5B38869536:1:38870516%5D",
+        "wave_sha256": "f2702af9e988e371ffe8b345d4ae80d1bac0943237ff86d16947786e947bd09e",
+        "gps": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?metaDeclination,gpsTime%5B16866:1:16874%5D,gpsStatusFlags%5B16866:1:16874%5D,gpsLatitude%5B16866:1:16874%5D,gpsLongitude%5B16866:1:16874%5D,waveTime%5B16866:1:16874%5D,waveHs%5B16866:1:16874%5D,waveTp%5B16866:1:16874%5D,waveDp%5B16866:1:16874%5D"
+      },
+      "clock": {
+        "sicd_utc": "2023-07-23T03:17:46.556366587Z",
+        "collect_s": 16.261842889,
+        "processed_s": [
+          0.0020967535113470804,
+          16.26388600567465
+        ],
+        "first_last_look_s": [
+          0.6373228961739762,
+          15.628659863012022
+        ],
+        "looks": 60,
+        "look_step_s": 0.2540904570650516,
+        "ground_index": 38870016,
+        "ground_first_dt_s": 0.14363403320311363,
+        "max_sample_offset_error_s": 0.0,
+        "binary_rate_artifact_s": 0.6787598305704705,
+        "meta_angle_vs_orbit_max_rad": 2.2606105247457986e-07,
+        "equiv_clock_s": 1.8382220544331198e-05,
+        "scale_vs_orbit_error": 1.486506633341378e-07,
+        "dtheta_dt_rad_s": [
+          -0.012381368887953452,
+          -0.012277799551268492
+        ],
+        "subaperture_full_duration_s": [
+          0.49607393145191875,
+          0.49616204511812434
+        ],
+        "center_frequency_clock_span_across_range_s": [
+          0.005971655956775734,
+          0.355903484410786
+        ],
+        "full_k_grid_time_range_s": [
+          0.20108682661275928,
+          16.064835990245637
+        ],
+        "ground_records_checked": 981,
+        "time_coa_terms": 1,
+        "time_coa_s": 8.13426000187576,
+        "sample_at_new_file_minus_half_hour_s": -0.48750000000001137,
+        "file_check": {
+          "half_hour": 16870,
+          "transition_index": 38868650,
+          "source_index_at_pass": 37604,
+          "nearby_transition_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzSourceIndex%5B38867968:1:38868992%5D,sourceFilename%5B16870:1:16871%5D",
+          "file_names_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?sourceFilename%5B37602:1:37606%5D",
+          "indices_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzSourceIndex%5B38869536:240:38870496%5D"
+        }
+      },
+      "axes": {
+        "side": "R",
+        "row_col_from_north_west_up": [
+          [
+            -0.025843205250930285,
+            -0.7920057926750869,
+            -0.6099663540814901
+          ],
+          [
+            0.9994281681109446,
+            -0.03377924551452796,
+            0.001516363700159179
+          ]
+        ],
+        "truth_angle_rate": -0.012381398539149057,
+        "scale_m_per_m_per_s": -80.76632028587682,
+        "wave_from_angles_magnetic_true_07_14": [
+          105.79516021857692,
+          94.78516021857692
+        ],
+        "wave_from_angles_magnetic_true_05_35": [
+          89.85433794714233,
+          78.84433794714232
+        ],
+        "reported_peak_direction_30min": [
+          94.46875,
+          101.5
+        ],
+        "incidence_deg": 52.39489657150354,
+        "range_per_metre_up": -0.6099663540814901
+      },
+      "location": {
+        "nominal_hae": -40.51354217574655,
+        "origin": [
+          13160.710500000001,
+          56034.32399999999
+        ],
+        "projected_rc": [
+          [
+            13160.388120669584,
+            56024.42772831133
+          ],
+          [
+            13161.016563214998,
+            56044.31945918345
+          ]
+        ],
+        "rc_error_m": [
+          [
+            0.002135959873345565,
+            0.0032779871304391933
+          ],
+          [
+            0.002287076854296594,
+            0.0032602467784546662
+          ]
+        ],
+        "gps_fixes": [
+          {
+            "utc": "2023-07-23T02:51:00.000Z",
+            "lat": 36.1995,
+            "lon": -75.71481,
+            "status": 3,
+            "offset_to_start_s": -1606.556
+          },
+          {
+            "utc": "2023-07-23T03:21:00.000Z",
+            "lat": 36.199512,
+            "lon": -75.71481,
+            "status": 3,
+            "offset_to_start_s": 193.444
+          }
+        ],
+        "gps_distance_m": 1.3315439547309866,
+        "gps_delta_image_m": [
+          0.17036067644812647,
+          1.3112216371050636
+        ],
+        "offset_from_scene_center_m": [
+          1593.8928317246584,
+          1183.1195564767295
+        ],
+        "static_target_shift_vs_scp_origin_m": [
+          [
+            -0.010991175426397604,
+            0.0010190857055931701
+          ],
+          [
+            -0.09036357855165988,
+            0.21308167258530375
+          ]
+        ],
+        "dynamic_orbit_vs_predicted": {
+          "median_p90_max_abs_m": [
+            [
+              0.0014894050096133232,
+              0.00426059335615297,
+              0.006731078185777228
+            ],
+            [
+              0.028878410582250158,
+              0.07797491619978843,
+              0.1127758112741768
+            ]
+          ],
+          "outside_window": 0
+        },
+        "whole_orbit_vs_predicted": {
+          "median_p90_max_abs_m": [
+            [
+              0.0033688709183543886,
+              0.0080495995655824,
+              0.014501284446920892
+            ],
+            [
+              0.09996265094845436,
+              0.18360741882380022,
+              0.25402712952640094
+            ]
+          ],
+          "outside_window": 0
+        },
+        "error_parameters_m": [
+          1.0,
+          3.0
+        ],
+        "tide_check": {
+          "nearshore_gauge": "8651370",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20230723%2003:12&range=1&station=8651370&product=water_level&datum=NAVD&time_zone=gmt&units=metric&format=json",
+          "gauge_data_pair_NAVD88_m": [
+            0.522,
+            0.532
+          ],
+          "pair_start_utc": "03:12",
+          "pair_spacing_s": 360,
+          "linear_NAVD88_mid_m": 0.531852482146687,
+          "geoid18_NAD83_m": -38.868,
+          "ITRF_to_NAD83_translation_up_m": 1.3733535068877645,
+          "approximate_height_minus_assumed_m": 0.804041151005471,
+          "apparent_range_correction_m": -0.490438049410292,
+          "caveat": "Nearshore tide plus approximate datum translation only. No survey of antenna, hull or local waves."
+        }
+      },
+      "resolution": {
+        "spacing_m": [
+          0.2710839323199709,
+          0.06591792567148749
+        ],
+        "full_response_width_m": [
+          0.29018424439579804,
+          0.07004572066308205
+        ],
+        "bandwidth_cycles_m": 0.39460156865462565,
+        "az_Hann_FWHM_m": 3.650726947264457,
+        "az_look_pixel_m": 0.6122915915674436,
+        "half_target_m": [
+          1.5,
+          12.0
+        ],
+        "max_abs_target_offset_m": [
+          1.7445920880391395,
+          24.969929008380674
+        ],
+        "all_trial_max_abs_m": [
+          3.9273092422475333,
+          61.73360427439055
+        ],
+        "observed_with_search_and_half_window_m": [
+          15.24459208803914,
+          60.969929008380674
+        ],
+        "reference_half_m": [
+          40,
+          500
+        ],
+        "max_gradient_residual_m": 7.249207234494293e-08,
+        "subaperture_weighted_rms_motion_m_median_p90_max": [
+          [
+            0.045875871134461926,
+            0.14161948818602638,
+            0.2951233487372218
+          ],
+          [
+            1.1208940531361768,
+            2.578005916122152,
+            5.335002458862146
+          ]
+        ],
+        "weighted_fraction_in_box_min_mean_median": [
+          0.9798705990916872,
+          0.9994065921763842,
+          1.0
+        ],
+        "n_looks_below_half_coverage": 0,
+        "direct_scalar_recheck_max_diff_m": 7.105427357601002e-15,
+        "box_area_divided_by_3dB_footprint": 67.96406025875513,
+        "maximum_searched_plus_window_m": [
+          17.42730924224753,
+          97.73360427439056
+        ],
+        "max_adjacent_center_change_m": [
+          0.8760277690985114,
+          15.486982407512157
+        ]
+      },
+      "alternative_clock_or_interpolation": {
+        "clock_shift_s": {
+          "-0.050000": {
+            "median_p90_max_abs_m": [
+              [
+                0.024640710980223676,
+                0.07133272124019638,
+                0.15934517675302196
+              ],
+              [
+                0.6271203372316243,
+                1.7018905478814903,
+                2.7889160698205444
+              ]
+            ],
+            "outside_window": 0
+          },
+          "+0.050000": {
+            "median_p90_max_abs_m": [
+              [
+                0.024571259526104144,
+                0.07209548313524085,
+                0.17531420182539365
+              ],
+              [
+                0.5848003641119464,
+                1.6817894749435836,
+                3.112174112990015
+              ]
+            ],
+            "outside_window": 0
+          },
+          "-0.100000": {
+            "median_p90_max_abs_m": [
+              [
+                0.05187805115357602,
+                0.1395951784906992,
+                0.3228615157834912
+              ],
+              [
+                1.2491816997416192,
+                3.404918594125923,
+                5.648238613883681
+              ]
+            ],
+            "outside_window": 0
+          },
+          "+0.100000": {
+            "median_p90_max_abs_m": [
+              [
+                0.05142446862642397,
+                0.1435327306476689,
+                0.35905848304487475
+              ],
+              [
+                1.255791211847498,
+                3.2507222669890243,
+                6.4138948708098855
+              ]
+            ],
+            "outside_window": 0
+          },
+          "-0.200000": {
+            "median_p90_max_abs_m": [
+              [
+                0.11189414949333368,
+                0.28455740249151507,
+                0.6981618735524919
+              ],
+              [
+                2.554503897401161,
+                6.815155152028592,
+                12.06957724267838
+              ]
+            ],
+            "outside_window": 1
+          },
+          "+0.200000": {
+            "median_p90_max_abs_m": [
+              [
+                0.11349015429797478,
+                0.2820452261873006,
+                0.6908209590007763
+              ],
+              [
+                2.344407664830707,
+                6.634526161112936,
+                12.474545613501588
+              ]
+            ],
+            "outside_window": 1
+          },
+          "-0.390625": {
+            "median_p90_max_abs_m": [
+              [
+                0.18862018083311827,
+                0.5714239742742104,
+                1.319101763146217
+              ],
+              [
+                4.936688842208875,
+                12.188521200688955,
+                22.33061000979205
+              ]
+            ],
+            "outside_window": 7
+          },
+          "+0.390625": {
+            "median_p90_max_abs_m": [
+              [
+                0.21981123376983813,
+                0.5215783201610451,
+                1.1857116030947839
+              ],
+              [
+                4.700687153391897,
+                12.799706250157397,
+                21.866244974284186
+              ]
+            ],
+            "outside_window": 7
+          },
+          "-0.487500": {
+            "median_p90_max_abs_m": [
+              [
+                0.23806381399676335,
+                0.7368795534848287,
+                1.5377010906779187
+              ],
+              [
+                5.854443259682253,
+                13.8945335229724,
+                25.744060112651827
+              ]
+            ],
+            "outside_window": 12
+          },
+          "+0.487500": {
+            "median_p90_max_abs_m": [
+              [
+                0.25595170791553346,
+                0.6807271922384115,
+                1.3696426010070855
+              ],
+              [
+                5.686253104254315,
+                14.465133613794885,
+                25.549297419147763
+              ]
+            ],
+            "outside_window": 11
+          },
+          "-0.781250": {
+            "median_p90_max_abs_m": [
+              [
+                0.3683985414126031,
+                1.1876705592795889,
+                2.3179821086987786
+              ],
+              [
+                8.857101513770246,
+                21.883364378603673,
+                37.67935064359631
+              ]
+            ],
+            "outside_window": 23
+          },
+          "+0.781250": {
+            "median_p90_max_abs_m": [
+              [
+                0.41600058188898426,
+                0.9849763782178009,
+                1.9503467576246039
+              ],
+              [
+                8.384367071579744,
+                21.657372547247856,
+                37.596339656490564
+              ]
+            ],
+            "outside_window": 21
+          }
+        },
+        "lanczos42_vs_cubic": {
+          "median_p90_max_abs_m": [
+            [
+              0.012580508495349113,
+              0.06349020645575218,
+              0.16126208987065493
+            ],
+            [
+              0.3557563620644153,
+              1.5276724546458236,
+              3.4948962326171795
+            ]
+          ],
+          "outside_window": 0
+        }
+      },
+      "background": {
+        "rms": 82.35101973967059,
+        "noise_poly_dB": 36.54533108992255,
+        "rms_dB": 38.3133796267809,
+        "rcs_peak_scale": 9.946064521007906e-08,
+        "static_peak_equivalent_m2": [
+          0.000674511307987226,
+          0.06745113079872261,
+          6.745113079872261
+        ],
+        "sigma0_total_dB": -16.860710064412544,
+        "abs_azimuth_mean_actual": 10.66114905173557,
+        "n_shifts_higher_mean_abs_azimuth": 20,
+        "corr_azimuth_excursion_vs_whole_score_33": -0.4909132965001834
+      },
+      "test": {
+        "whole_offset_observed": [
+          -6.0,
+          -4.0
+        ],
+        "fit_early_late_offsets": [
+          [
+            -5.0,
+            -22.0
+          ],
+          [
+            -5.5,
+            10.0
+          ]
+        ],
+        "nominal_timing_beaten": 2,
+        "real_and_gain_tests": {
+          "real": [
+            4,
+            1,
+            false
+          ],
+          "point": [
+            32,
+            32,
+            true
+          ],
+          "gain1": [
+            4,
+            1,
+            false
+          ],
+          "gain10": [
+            4,
+            2,
+            false
+          ],
+          "gain100": [
+            32,
+            32,
+            true
+          ],
+          "gain1000": [
+            32,
+            32,
+            true
+          ]
+        },
+        "original_static_reversed_vertical_unturned_scores": [
+          0.08049706565033245,
+          0.13070863054231935,
+          0.10300019101346121,
+          0.12925414460885423,
+          0.0795993590938707
+        ],
+        "held_original_static_reversed_vertical_unturned_scores": [
+          -0.019085294384217712,
+          0.10161269463904143,
+          -0.0038033346092215103,
+          0.11052108496491733,
+          -0.009189033547805082
+        ],
+        "timing_whole_beaten": 4,
+        "timing_held_beaten": 1,
+        "n_grid_boundary_of_33": 2,
+        "observed_contribution_corr_to_abs_azimuth": -0.1989831890207484
+      }
+    }
+  },
+  "sources": {
+    "CDIP_axis_key": "https://cdip.ucsd.edu/m/products/xyz/",
+    "CDIP_raw_coordinates": "https://www.nodc.noaa.gov/archive/arc0056/0104062/1.1/data/0-data/Format_Documentation/cdip_xy_format.pdf#page=1",
+    "deployment": "https://cdip.ucsd.edu/a/stations/433p1/deployments/",
+    "cdip_attribute_url": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.das",
+    "cdip_das_sha256": "af2ce637d5140f6a20779e77ae97e7b8c710ed297f6dbdcd4e898e519f8a19eb",
+    "cdip_constants": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.ascii?xyzStartTime,xyzSampleRate,xyzFilterDelay,metaDeployLatitude,metaDeployLongitude,metaDeclination",
+    "cdip_constants_sha256": "b4201d05ec14bef7faa44d74325bec7c0e44867095655a06a4f4197c925e626d",
+    "cdip_dimensions": "https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/archive/433p1/433p1_d12.nc.dds",
+    "DWR_axes": "https://cdip.ucsd.edu/documents/index/gauge_docs/mk3.pdf#page=34",
+    "DWR_filter": "https://cdip.ucsd.edu/documents/index/gauge_docs/mk3.pdf#page=40",
+    "DWR_manual": "https://datawell.nl/wp-content/uploads/2026/07/datawell_manual_dwr-mk3_dwr-g_2026-07-01.pdf",
+    "DWR_manufacturer_manual_index": "https://datawell.nl/support/manuals/",
+    "NGA_PFA": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/io/complex/sicd_elements/PFA.py#L187-L228",
+    "NGA_projection": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/geometry/point_projection.py#L198-L216",
+    "NGA_transform": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/processing/sicd/fft_base.py#L198-L242",
+    "NGA_calibration": "https://github.com/ngageoint/sarpy/blob/19a6ca3b8cc2e268b58ecf2523bd25c327a0a58c/sarpy/io/complex/sicd_elements/Radiometric.py#L75-L97",
+    "PFA_grid": "https://github.com/ngageoint/MATLAB_SAR/blob/63f0401726840e82dadb7fdf937c7ec5603e70c5/Processing/IFP/PFA/pfa_inv_mem.m#L43-L87",
+    "NASA_Capella_validation": "https://ntrs.nasa.gov/api/citations/20250006492/downloads/CSDA%20Capella%20Quality%20Assessment%20SME_final.pdf#page=36",
+    "NOAA_gauge": "https://tidesandcurrents.noaa.gov/datums.html?id=8651370",
+    "NOAA_geoid": "https://geodesy.noaa.gov/api/geoid/ght?lat=36.1994&lon=-75.71484",
+    "NOAA_datum": "https://geodesy.noaa.gov/GEOID/GEOID18/computation.html",
+    "NOAA_ITRF14_to_NAD83": "https://geodesy.noaa.gov/CORS/news/mycs2/mycs2.shtml",
+    "Capella": "https://support.capellaspace.com/how-do-i-access-capellas-open-data",
+    "CDIP_terms": "https://cdip.ucsd.edu/a/documents/terms.html"
+  },
+  "notes": {
+    "scope": "Header, small buoy records and published score audit only. Neither radar samples nor any new radar map were used.",
+    "data_credit": "Coastal Data Information Program, Scripps Institution of Oceanography, University of California San Diego and Capella Space Open Data.",
+    "clock": "Seconds relative to SICD Timeline CollectStart. Each ground sample uses 1659715200 + index*25/32 - 133.3. Source switches sampled at 2304*j+170 are file boundaries, not a calibrated epoch correction.",
+    "coordinate_order": "Range, azimuth in metres unless specified. Magnetic north, magnetic west and up for the 3D measurements. Declination -11.01 degrees.",
+    "direction": "Each angle pair uses a full extended ground record Hann periodogram. Sum Im(X*conj(Z)) and Im(Y*conj(Z)) by frequency, then atan2(-Ysum,Xsum). The second bearing adds the declared declination. Compare references qualitatively because their time and frequency support differs.",
+    "clock_sensitivity": "Evaluate the cubic waveform at t + delta. Count apparent center shifts exceeding either half-window, before any position adjustment. Lanczos uses 42 samples on either side and a centered 0.1 ms derivative step.",
+    "orbit": "At the two GPS points solve the NGA constant-TimeCOA relative range and range rate equations with PFA SpatialFreqSFPoly. Repeat at each look for the moving mean GPS point using cubic-spline ECEF speed. The total comparison includes the change in apparent position of a stationary target away from scene center.",
+    "spread": "17 evenly spaced radial nodes by 21 angular-frequency nodes per look. Use trapezoid weights in range and squared Hann weights in azimuth. Invert theta by Newton steps. Fractions are local phase-gradient locations within the box, not integrated radar energy.",
+    "radiometry": "Apply SICD RCSSFPoly to squared ideal static peak voltage at gains 1, 10, 100 and SigmaZeroSFPoly to unadjusted reference power. The static equivalent cannot measure buoy RCS.",
+    "score_order": "Observed, static, reversed, vertical-only, no declination. Gain tests show whole beaten, held beaten, both pass. All 33 timing candidates refer to one pass.",
+    "limitations": "Absolute clock and image geolocation are not independently measured. Surveyed buoy positions, aspect-dependent radar scattering and actual drift during each pass are unavailable in these inputs.",
+    "fidelity": "All three nominal SICD headers and XML digests, 27 row offsets, GPS inputs, wave digests, flags, passband signs and 180 PFA centers were checked. Reported radar scores and sample checksums were not recomputed from the image bytes.",
+    "readback": "A second calculation formed projected buoy components with explicit elementwise sums. All 36 clock perturbation counts and the projected maxima agreed. The largest difference between the summaries was below 8e-14 m.",
+    "geoid": "The tide gauge uses NAVD88, the image uses ellipsoid height. For an approximate scale, add GEOID18 to water level, then subtract the local vertical component of NOAA ITRF2014-to-NAD83 translations at 2010.0. This omits frame rates, rotation, scale and station motion. The tide station is about 3.4 km away.",
+    "files": "The default index path was absent in the inspected working copy. The matched index used here is identified by its checksum. Supply --index for a source replay if the default is absent.",
+    "processing": "One NITF segment, uncompressed 16-bit real and imaginary samples interleaved with 1089-byte data offset. Polar format image, no space-time deskew. Sampled map boxes use separate grid spacings. Search extents fit inside the common reference rectangle."
+  },
+  "code_checks": {
+    "buoy_sources.py": {
+      "sha256": "7e26528aa9b838ce3b8ecc819572ab675cb2c3cc0f63776a1f191d2bc29ae421"
+    },
+    "buoy_track.py": {
+      "sha256": "9e6561ca7eb38e6fcc404f3071330ee162864343c9d12e8c6a9740c5d07f4154"
+    }
+  },
+  "cdip": {
+    "start_epoch_utc_s": 1659715200,
+    "sample_rate_Hz": 1.28,
+    "filter_delay_s": 133.3,
+    "declination_deg": -11.01,
+    "instrument": "Datawell DWR-M3",
+    "sample_flags": [
+      2,
+      0
+    ],
+    "gps_flag": 3,
+    "nominal_diameter_m": 0.9,
+    "source_switch_j": [
+      0,
+      1,
+      13395,
+      16870,
+      18787,
+      20731
+    ],
+    "first_index_new_file_minus_2304j": [
+      170,
+      170,
+      170,
+      170,
+      170,
+      170
+    ],
+    "GPS_pair_warning": "Status 3 confirms a new GPS fix. The source warns that this does not validate its location.",
+    "source_switch_meaning": "The sampled boundaries are consistent with half-hour files. Their alignment inside a sampling period does not supply a known clock bias."
+  }
+}

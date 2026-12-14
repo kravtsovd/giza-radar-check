@@ -1,0 +1,98 @@
+{
+  "method": "https://github.com/gabriele-marc69/Piramidi/tree/4167c9c5a557470424ee003d0634979fcd8daec8/capella",
+  "topic": "https://github.com/kravtsovd/giza-radar-check/issues/33",
+  "protocol": "**Test fixed before applying this port to radar return samples.** The previously published comparisons, our other algorithms, and the geometry calculations above are known.\n\nUse both 2024 Capella-13 CPHD observations, September 16 and October 4, for Khafre. Use the [published defaults](https://github.com/gabriele-marc69/Piramidi/tree/4167c9c5a557470424ee003d0634979fcd8daec8/capella) on zero-based rows [100000,116384). Repeat on disjoint rows [216384,232768) with the same procedure. These are two looks per observation. No choice by score. If an image fails its shift control, label the read inconclusive.\n\nUse the center points in [known_structures.json](https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/known_structures.json), in meters east, north, above the base. Round each horizontal position to the nearest column and row of that block. Keep the earlier grid entry for a tie. Take the center plus seven columns on either side, the minimum needed to decide eight-column support at the center. As spatial controls shift each center -36, -18, +18 and +36 m east, holding the northing and height fixed.\n\n1. Backproject with the negative file sign, 8x Fourier interpolation and Hamming in range. Reproduce the two amplitude factors of SarPy 1.3.64 formatted reads and the port. Report a one-factor sensitivity on at least one block if they vary. Use the projected pyramid surface, 4x azimuth sampling, a 128-square complex fit then the 24 by 32 residual, 100x refinement, north/south flank corrections, and the port's physical spacing. Check the +0.73, -0.41 pixel shift with tolerance .05. Keep the preset window and the strict 0.1 minor-to-major threshold.\n2. Use 0.1 m plus 0.5 m times a nonnegative integer, truncated by the column height plus 300 m and the port's angular limit. Score the largest supported adjusted R squared within 2 m of the requested height. Compare the four displaced positions and the other allowed center heights at 8 m intervals on that same depth grid. A target passes a block only if it beats every displaced center and has at most one equal or higher depth rival. Require three of the same four targets on both default dates, then the same three on both disjoint blocks. Report the strongest unconstrained heights and the ranks even if this fails. This is a test of four fixed predictions, not a probability model.\n3. Confirm sensitivity after tracking. Add the port's circular displacement, three times the local RMS vector length, at the center's requested depth below its modeled surface to each of the fifteen tracks before fitting. Give every column the same depth below its surface for this check. Use zero starting phase in the file clock. Score against untouched spatial controls. Require at least three of four injected targets to pass per block before interpreting a failure. Include unfiltered scores and a common random pair shuffle within each block as diagnostics.\n4. As an extrapolation only, test the six in-base rim positions of [the wire mapping](https://github.com/kravtsovd/giza-radar-check/issues/32#issuecomment-7679134677) on the port's 215.3 m base. Two of eight fall outside. At each center and shifted position use the nearest grid level to local height plus 648 or 1200 m. Test an extended band of 33 levels spaced 8 m apart, centered on that level. Use the same thresholds, require five of six same positions on all four blocks for either depth, and give injection results. Also score the predicted shallower phase partners on each block. Do not call these detections if comparable solutions exist. This calculation deliberately disables the software's depth limit.\n5. For the two-date counterexample above, test the original continuous point on the disjoint blocks. Report minimum and maximum squared subspace overlap and the best adjusted fit for a circular input. Compare with a model that forbids reversing rotation. The code allows reversal. This is a test of the input model only.\n\nPublish code, source hashes, control results, and compact output scores. Preserve data rights. This study cannot establish or exclude an underground structure without a validated physical model.",
+  "lat_lon_side_height": [
+    29.976128,
+    31.130589,
+    215.3,
+    136.4
+  ],
+  "known": [
+    [
+      "kh_disc",
+      12.45,
+      82.33,
+      4.122
+    ],
+    [
+      "kh_ing_basso",
+      12.45,
+      91.906,
+      -5.658
+    ],
+    [
+      "kh_orizz",
+      12.45,
+      34.846,
+      -4.11
+    ],
+    [
+      "kh_camera",
+      8.286,
+      1.515,
+      -2.135
+    ]
+  ],
+  "rims_E_N_base_fraction": [
+    [
+      -0.030906674456654928,
+      -0.5366047114594847
+    ],
+    [
+      0.24342769550003726,
+      -0.5299275003014553
+    ],
+    [
+      -0.025280235522022933,
+      -0.2389341719700102
+    ],
+    [
+      0.25201449851213,
+      -0.23620838199245162
+    ],
+    [
+      -0.024477849217639285,
+      0.10194321945860381
+    ],
+    [
+      0.25899881170790856,
+      0.08931825880345429
+    ],
+    [
+      -0.037950965051761466,
+      0.41960382676793084
+    ],
+    [
+      0.2542550759510372,
+      0.4166891787609453
+    ]
+  ],
+  "initial": [
+    100000,
+    216384
+  ],
+  "count": 16384,
+  "displaced": [
+    0,
+    -36,
+    -18,
+    18,
+    36
+  ],
+  "seed": 191007,
+  "step": 0.5,
+  "half_width": 2,
+  "guard": 7,
+  "case_nine_m": [
+    0,
+    82.05416552081186,
+    32.43169366429413,
+    10.576119627853032,
+    648
+  ],
+  "source_hashes": {
+    "../plates/khafre_views.json": "8bb3b5323b8797f4ef9de37ddcf9732f6fa69c7c1ae04a043b255ce2c7322955",
+    "../plates/khafre_contacts.json": "6c4fdc9a876256d6098ade1f234597b156e754a8e236f3708a3d526509ee8ab4"
+  }
+}

@@ -1,0 +1,1573 @@
+{
+  "title": "Retrospective within-building open-profile assignment check",
+  "design_sha256": "78600427ba8696e4bbe0dfdb1a561346c5c33312497ae715a5d251c8c617783a",
+  "code_sha256": "0cc3d5bb11c35832ab0cf3fa174926311ccfd96e36886ad40a210a0cb1bd6827",
+  "sources": {
+    "first_blind_protocol": "https://github.com/kravtsovd/giza-radar-check/issues/1",
+    "validation_protocol_and_release": "https://github.com/kravtsovd/giza-radar-check/issues/2",
+    "validation_forecast_seal": "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7661663642",
+    "validation_later_field_correction": "https://github.com/kravtsovd/giza-radar-check/issues/2#issuecomment-7663808383",
+    "holdout_protocol_and_release": "https://github.com/kravtsovd/giza-radar-check/issues/25",
+    "holdout_frozen_code_hashes": "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7669945165",
+    "holdout_release_comment": "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7676601452",
+    "holdout_later_field_correction": "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7677133104",
+    "related_distinct_optical_plan": "https://github.com/kravtsovd/giza-radar-check/issues/25#issuecomment-7684504353",
+    "public_pinned_predictor": "https://github.com/kravtsovd/giza-radar-check/blob/262c2b419605d3ec7849e32fb3b4437e76465fd1/tools/blind/predict.py#L29-L62",
+    "public_pinned_fit": "https://github.com/kravtsovd/giza-radar-check/blob/262c2b419605d3ec7849e32fb3b4437e76465fd1/tools/osiris/focus.py#L71-L102",
+    "public_pinned_validation_judge": "https://github.com/kravtsovd/giza-radar-check/blob/262c2b419605d3ec7849e32fb3b4437e76465fd1/tools/validation/judge.py#L87-L147",
+    "code_refs": {
+      "methods": "tools/blind/predict.py:19-62,100-110",
+      "gates": "tools/osiris/focus.py:71-102",
+      "validation_decision": "tools/validation/judge.py:45-105,123-147",
+      "prior_and_curve_reweighting": "tools/holdout/core.py:51-85",
+      "holdout_decision": "tools/holdout/score.py:14-24,88-157",
+      "earlier_curve_label_rank_diagnostic": "tools/blind/diagnostics.py:65-93"
+    }
+  },
+  "inputs": {
+    "validation": {
+      "input_folder_alias": "validation/original",
+      "forecast_sha256": "6725a9047f9d00711ba33db055eb08df57b7341c7974c0241eabb67dfc67aa35",
+      "score_sha256": "a38ebbaa83adb1cb0120dadfcb33e6c484636723d257c793c0f5c7543922933b",
+      "keys": [
+        {
+          "source_alias": "validation key",
+          "sha256": "ea79fb733b39e9632fd90cab4552ffefc762edf351a5042be09a14dac7a4d988",
+          "rows": 80
+        }
+      ],
+      "profile_files": [
+        {
+          "file": "20240916_profiles.npz",
+          "sha256": "008c2f37db65606ba1c3c5e11a0c6db152a1e78869b11bc3c312583653e7864d",
+          "rows": 80,
+          "npz_fields": 31
+        },
+        {
+          "file": "20241004_profiles.npz",
+          "sha256": "d353f9e2351eaf9d0722743bacf15cbf42ce675f283f9a8c772d03cd9919f136",
+          "rows": 80,
+          "npz_fields": 31
+        },
+        {
+          "file": "20250602_profiles.npz",
+          "sha256": "f374f1863af1227b015df7c1a307cccd222df22c7bffc873512c158bd611e863",
+          "rows": 80,
+          "npz_fields": 31
+        }
+      ],
+      "forecast_row_binding": "Original key digests, exact IDs and groups, and every open/primary/injected forecast were checked with sealed profile arrays in forecast order. The NPZ archives store signatures and arrays, not a duplicate ID column.",
+      "forecast_and_score_parity": {
+        "center_open": {
+          "mae_m": 10.7459375,
+          "forecasts": 80,
+          "group_balanced_mae_m": 10.992940251572328,
+          "within_3m": 23,
+          "spearman": 0.06685186748602602
+        },
+        "center_injected_gated": {
+          "mae_m": 0.15,
+          "forecasts": 80,
+          "group_balanced_mae_m": 0.15078616352201257,
+          "within_3m": 80,
+          "spearman": 0.9752327312516836
+        },
+        "north_open": {
+          "mae_m": 9.865062499999999,
+          "forecasts": 80,
+          "group_balanced_mae_m": 9.495833333333334,
+          "within_3m": 34,
+          "spearman": 0.16906360064596643
+        },
+        "north_injected_gated": {
+          "mae_m": 0.165625,
+          "forecasts": 80,
+          "group_balanced_mae_m": 0.16965408805031448,
+          "within_3m": 80,
+          "spearman": 0.974254508618257
+        },
+        "south_open": {
+          "mae_m": 15.4289375,
+          "forecasts": 80,
+          "group_balanced_mae_m": 14.293679245283016,
+          "within_3m": 12,
+          "spearman": -0.16035749288478712
+        },
+        "south_injected_gated": {
+          "mae_m": 0.15625,
+          "forecasts": 80,
+          "group_balanced_mae_m": 0.1554245283018868,
+          "within_3m": 80,
+          "spearman": 0.9730891250936706
+        },
+        "leave_building_out_median": {
+          "mae_m": 3.1608125,
+          "forecasts": 80,
+          "group_balanced_mae_m": 3.1659276729559744,
+          "within_3m": 45,
+          "spearman": -0.7887070559431268
+        },
+        "frozen_decision_checks_verified": {
+          "association": {
+            "restricted_rank": false,
+            "positive_order": true,
+            "beats_shifts": true
+          },
+          "useful_metres": {
+            "half_within_3m": false,
+            "beats_median_by_twenty_percent": false
+          }
+        },
+        "peaks_reconstructed": 720
+      },
+      "original_reported_footprint_overlaps": null,
+      "distribution_parity": null
+    },
+    "holdout": {
+      "input_folder_alias": "holdout/main",
+      "forecast_sha256": "3fa883a6cc446a08b8538e1bd1964875c9b697767cbe7cabcb01917d45b4e489",
+      "score_sha256": "77e75be2b9e43f095284bfa019abcef859f85c9a52af2640bea8abdba1a00a2e",
+      "keys": [
+        {
+          "source_alias": "field A key",
+          "sha256": "59295025132283cafeb4fbf40b057f42a39aea97de7d446b6e8c9e79f5b0c29e",
+          "rows": 15
+        },
+        {
+          "source_alias": "field B key",
+          "sha256": "211f62387be57af5c6cce13e7cf06a45f2b39ce92e70c9c320c08d65be65aee4",
+          "rows": 40
+        }
+      ],
+      "profile_files": [
+        {
+          "file": "20240916_profiles.npz",
+          "sha256": "30176e8b4abc6a7f1bb03c6b32f38c3bce24c16766e44acde25216fde35c7182",
+          "rows": 55,
+          "npz_fields": 31
+        },
+        {
+          "file": "20241004_profiles.npz",
+          "sha256": "3fde0f8ae47b2a1dd7545d647d7b87bcb3c73bd859ae4dc566a02c12d10ec155",
+          "rows": 55,
+          "npz_fields": 31
+        },
+        {
+          "file": "20250602_profiles.npz",
+          "sha256": "37bd669ae4c9ebcfae089ccc7873e5b96630c5fc29426b7ee45e0674d204601c",
+          "rows": 55,
+          "npz_fields": 31
+        }
+      ],
+      "forecast_row_binding": "Original key digests, exact IDs and groups, and every open/primary/injected forecast were checked with sealed profile arrays in forecast order. The NPZ archives store signatures and arrays, not a duplicate ID column.",
+      "forecast_and_score_parity": {
+        "center_open": {
+          "mae_m": 12.331272727272728,
+          "forecasts": 55,
+          "group_balanced_mae_m": 12.929973118279568,
+          "within_3m": 20,
+          "spearman": -0.041491083557359504
+        },
+        "center_injected_gated": {
+          "mae_m": 0.15,
+          "forecasts": 55,
+          "group_balanced_mae_m": 0.15053763440860213,
+          "within_3m": 55,
+          "spearman": 0.9751241213420585
+        },
+        "north_open": {
+          "mae_m": 12.290909090909091,
+          "forecasts": 55,
+          "group_balanced_mae_m": 12.828172043010754,
+          "within_3m": 24,
+          "spearman": 0.20754079581912346
+        },
+        "north_injected_gated": {
+          "mae_m": 0.1590909090909091,
+          "forecasts": 55,
+          "group_balanced_mae_m": 0.16263440860215053,
+          "within_3m": 55,
+          "spearman": 0.9744470136019182
+        },
+        "south_open": {
+          "mae_m": 9.290181818181816,
+          "forecasts": 55,
+          "group_balanced_mae_m": 8.006155913978496,
+          "within_3m": 20,
+          "spearman": -0.04788956537521301
+        },
+        "south_injected_gated": {
+          "mae_m": 0.11818181818181818,
+          "forecasts": 55,
+          "group_balanced_mae_m": 0.12298387096774192,
+          "within_3m": 55,
+          "spearman": 0.9759993210703094
+        },
+        "leave_building_out_median": {
+          "mae_m": 1.8057272727272726,
+          "forecasts": 55,
+          "group_balanced_mae_m": 2.032983870967742,
+          "within_3m": 50,
+          "spearman": -0.6130603137226641
+        },
+        "frozen_decision_checks_verified": {
+          "association": {
+            "restricted_rank": false,
+            "positive_order": false,
+            "beats_shifts": false
+          },
+          "useful_metres": {
+            "half_within_3m": false,
+            "beats_median_by_twenty_percent": false
+          }
+        },
+        "peaks_reconstructed": 495
+      },
+      "original_reported_footprint_overlaps": {
+        "20240916": {
+          "center_center": {
+            "coarse": 73,
+            "fine": 11,
+            "pairs": 1485
+          },
+          "center_north": {
+            "coarse": 78,
+            "coarse_corresponding": 0,
+            "fine": 6,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "center_south": {
+            "coarse": 76,
+            "coarse_corresponding": 0,
+            "fine": 6,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "north_north": {
+            "coarse": 75,
+            "fine": 12,
+            "pairs": 1485
+          },
+          "north_south": {
+            "coarse": 12,
+            "coarse_corresponding": 0,
+            "fine": 1,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "south_south": {
+            "coarse": 74,
+            "fine": 11,
+            "pairs": 1485
+          }
+        },
+        "20241004": {
+          "center_center": {
+            "coarse": 80,
+            "fine": 7,
+            "pairs": 1485
+          },
+          "center_north": {
+            "coarse": 33,
+            "coarse_corresponding": 0,
+            "fine": 4,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "center_south": {
+            "coarse": 32,
+            "coarse_corresponding": 0,
+            "fine": 4,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "north_north": {
+            "coarse": 79,
+            "fine": 6,
+            "pairs": 1485
+          },
+          "north_south": {
+            "coarse": 7,
+            "coarse_corresponding": 0,
+            "fine": 0,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "south_south": {
+            "coarse": 75,
+            "fine": 6,
+            "pairs": 1485
+          }
+        },
+        "20250602": {
+          "center_center": {
+            "coarse": 107,
+            "fine": 9,
+            "pairs": 1485
+          },
+          "center_north": {
+            "coarse": 46,
+            "coarse_corresponding": 0,
+            "fine": 5,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "center_south": {
+            "coarse": 48,
+            "coarse_corresponding": 0,
+            "fine": 5,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "north_north": {
+            "coarse": 105,
+            "fine": 9,
+            "pairs": 1485
+          },
+          "north_south": {
+            "coarse": 7,
+            "coarse_corresponding": 0,
+            "fine": 1,
+            "fine_corresponding": 0,
+            "pairs": 3025
+          },
+          "south_south": {
+            "coarse": 110,
+            "fine": 10,
+            "pairs": 1485
+          }
+        }
+      },
+      "distribution_parity": {
+        "frozen_distribution_scores_recomputed": 220,
+        "largest_absolute_CRPS_difference_m": 4.440892098500626e-15,
+        "uses": "Already frozen prior mass, not retraining a prior on this analysis."
+      }
+    },
+    "supplement": {
+      "input_folder_alias": "holdout/supplement",
+      "forecast_sha256": "aed455d71a2bcc2eb860b46b088b9b26355cabb7c333827c11b71cc7e2326e55",
+      "score_sha256": "adc3f897c7182a13358d0b03a8dc31949a3469e8e02456e5a492ecf729b15257",
+      "keys": [
+        {
+          "source_alias": "supplement key",
+          "sha256": "c4585f386899e6232d01922c2e77dc9e5a5c294587c04a3aec478d149a3737be",
+          "rows": 28
+        }
+      ],
+      "profile_files": [
+        {
+          "file": "20240916_profiles.npz",
+          "sha256": "199afb5cf90f3d29b8d99e4bfc003d05d9fa6314e1c10055477c471b6e036b8b",
+          "rows": 28,
+          "npz_fields": 31
+        },
+        {
+          "file": "20241004_profiles.npz",
+          "sha256": "86f116dc949004241d9fb0bfcaa10f7c4f76d11b1ed18f5279ca2d65cfc5a62f",
+          "rows": 28,
+          "npz_fields": 31
+        },
+        {
+          "file": "20250602_profiles.npz",
+          "sha256": "f8c6b3f55397866c6971be83d5377ce443863ac0a6018ebe9a69456a8838033c",
+          "rows": 28,
+          "npz_fields": 31
+        }
+      ],
+      "forecast_row_binding": "Original key digests, exact IDs and groups, and every open/primary/injected forecast were checked with sealed profile arrays in forecast order. The NPZ archives store signatures and arrays, not a duplicate ID column.",
+      "forecast_and_score_parity": {
+        "center_open": {
+          "mae_m": 13.64892857142857,
+          "forecasts": 28,
+          "group_balanced_mae_m": 13.83439393939394,
+          "within_3m": 7,
+          "spearman": 0.14301395779452364
+        },
+        "center_injected_gated": {
+          "mae_m": 0.17857142857142858,
+          "forecasts": 28,
+          "group_balanced_mae_m": 0.17613636363636365,
+          "within_3m": 28,
+          "spearman": 0.975020609254013
+        },
+        "north_open": {
+          "mae_m": 9.870357142857143,
+          "forecasts": 28,
+          "group_balanced_mae_m": 11.05409090909091,
+          "within_3m": 10,
+          "spearman": 0.011260685151757746
+        },
+        "north_injected_gated": {
+          "mae_m": 0.14285714285714285,
+          "forecasts": 28,
+          "group_balanced_mae_m": 0.14583333333333331,
+          "within_3m": 28,
+          "spearman": 0.9777342816581318
+        },
+        "south_open": {
+          "mae_m": 10.477500000000001,
+          "forecasts": 28,
+          "group_balanced_mae_m": 10.02378787878788,
+          "within_3m": 9,
+          "spearman": -0.311600024801856
+        },
+        "south_injected_gated": {
+          "mae_m": 0.15178571428571427,
+          "forecasts": 28,
+          "group_balanced_mae_m": 0.16666666666666666,
+          "within_3m": 28,
+          "spearman": 0.9740761484684933
+        },
+        "leave_building_out_median": {
+          "mae_m": 0.9960714285714286,
+          "forecasts": 28,
+          "group_balanced_mae_m": 0.9481060606060608,
+          "within_3m": 27,
+          "spearman": -0.4371383313346084
+        },
+        "frozen_decision_checks_verified": {
+          "association": {
+            "restricted_rank": false,
+            "positive_order": true,
+            "beats_shifts": false
+          },
+          "useful_metres": {
+            "half_within_3m": false,
+            "beats_median_by_twenty_percent": false
+          }
+        },
+        "peaks_reconstructed": 252
+      },
+      "original_reported_footprint_overlaps": null,
+      "distribution_parity": {
+        "frozen_distribution_scores_recomputed": 112,
+        "largest_absolute_CRPS_difference_m": 3.1086244689504383e-15,
+        "uses": "Already frozen prior mass, not retraining a prior on this analysis."
+      }
+    }
+  },
+  "arithmetic_positive_and_null_controls": {
+    "known_two_depth_assignment": 1.0,
+    "swapped_assignment": -1.0,
+    "additive_and_tied_control": 0.0,
+    "edge_kernel_weight_is_one": true
+  },
+  "eligibility": {
+    "validation": {
+      "original_shafts": 80,
+      "original_buildings": 53,
+      "outside_grid_shafts": 0,
+      "outside_grid_ids": [],
+      "uninformative_buildings": {
+        "C0E99C907E0683CBA": "needs two in-grid shafts",
+        "C11B7EE8FF3BE8228": "needs two in-grid shafts",
+        "C132C6759E6D4DEB1": "needs two in-grid shafts",
+        "C1AF4EE5DC918841A": "needs two in-grid shafts",
+        "C1D91E76725DA1B51": "needs two in-grid shafts",
+        "C3762FCCF0C9F978D": "needs two in-grid shafts",
+        "C475D33BE3148BB66": "needs two in-grid shafts",
+        "C483BEB3A429262A7": "needs two in-grid shafts",
+        "C527432318D2B2E19": "needs two in-grid shafts",
+        "C53F14FCBCE9C07DB": "needs two in-grid shafts",
+        "C540D0D51614C348E": "needs two in-grid shafts",
+        "C5A08007EEF3D4F8D": "needs two in-grid shafts",
+        "C6227088F19B2A7A2": "needs two in-grid shafts",
+        "C717F6749D7F1B4B7": "needs two in-grid shafts",
+        "C72640FFE3754046B": "needs two in-grid shafts",
+        "C7A0A49B13B33B803": "needs two in-grid shafts",
+        "C7A5467AA78EB40A3": "needs two in-grid shafts",
+        "C7C4001D10CAFDF2A": "needs two in-grid shafts",
+        "C89B70D83E1D52D61": "needs two in-grid shafts",
+        "C8C4C6B6507B2FF37": "needs two in-grid shafts",
+        "C9049741EAF90BA33": "needs two in-grid shafts",
+        "C9120DFC4E85D9E8A": "needs two in-grid shafts",
+        "C936BDFCBE01CDF22": "needs two in-grid shafts",
+        "CA342837DC102734E": "needs two in-grid shafts",
+        "CA3F295758D53E607": "needs two in-grid shafts",
+        "CBF4FBF47F0F746C1": "needs two in-grid shafts",
+        "CC34316290323B0F0": "needs two in-grid shafts",
+        "CC7814BCC0A4304D3": "needs two in-grid shafts",
+        "CCF6B93E0DF2039D1": "needs two in-grid shafts",
+        "CD2A75021C30554C4": "needs two in-grid shafts",
+        "CD73DD865B01139C5": "needs two in-grid shafts",
+        "CDC78AD281C8B6A9E": "needs two in-grid shafts",
+        "CE2A09B5AFAD045F4": "needs two in-grid shafts",
+        "CE53B8D96EB33AD3C": "needs two in-grid shafts",
+        "CFF0F0349BECE7A96": "needs two in-grid shafts",
+        "C297C8EB263965343": "needs two in-grid shafts",
+        "C505BDB513B3CFF73": "needs two in-grid shafts",
+        "CA7BC2BE79821F1B3": "needs two in-grid shafts"
+      },
+      "informative_buildings": 15,
+      "informative_shafts": 42
+    },
+    "holdout": {
+      "original_shafts": 55,
+      "original_buildings": 31,
+      "outside_grid_shafts": 2,
+      "outside_grid_ids": [
+        "As_338385aa99cd02",
+        "As_314f5c00e125ff"
+      ],
+      "uninformative_buildings": {
+        "Ag_02854803ef": "needs two in-grid shafts",
+        "Ag_85226540f0": "needs two in-grid shafts",
+        "Ag_b4ea3c58c9": "needs two in-grid shafts",
+        "Ag_c7147df791": "needs two in-grid shafts",
+        "Ag_edb88773d5": "needs two in-grid shafts",
+        "Ag_fe37c68b15": "needs two in-grid shafts",
+        "B1c7635e556ca8f9e": "needs two in-grid shafts",
+        "B376df40edc65f8ad": "needs two in-grid shafts",
+        "B51678af6f17c72c0": "needs two in-grid shafts",
+        "B6e8be02dce1b09c8": "needs two in-grid shafts",
+        "B85be9f52ce7c8144": "needs two in-grid shafts",
+        "Bb2b9928335bfc941": "needs two in-grid shafts",
+        "Bb937b9fbaa9df094": "needs two in-grid shafts",
+        "Bd0d9ed40d9e5827f": "needs two in-grid shafts",
+        "Bd6de596e4b2e7b95": "needs two in-grid shafts"
+      },
+      "informative_buildings": 16,
+      "informative_shafts": 39
+    },
+    "supplement": {
+      "original_shafts": 28,
+      "original_buildings": 11,
+      "outside_grid_shafts": 0,
+      "outside_grid_ids": [],
+      "uninformative_buildings": {
+        "Sg_08f3112482": "needs two in-grid shafts",
+        "Sg_2e7dab7006": "needs two in-grid shafts"
+      },
+      "informative_buildings": 9,
+      "informative_shafts": 26
+    }
+  },
+  "original_replay_audit": {
+    "status": "All reconstructed peaks and all tested summary fields match the frozen records.",
+    "replay_scope": "This replays scores against original keys and forecast rows without changing enrollment. It recovers the original effect thresholds and uses the saved restricted-peak reference fraction when checking the old verdict. The new 99,999-draw reference is computed independently.",
+    "structural_sensitivity_gap": "For trials 2 and 3, the acceptance threshold for a software control counts planted detections from b0.3_p5. The actual target endpoint uses open. Independent code inspection confirms that open keeps the maximum positive fit without the ellipse ratio or contiguous-position gate, while b0.3_p5 requires axis ratio >0.3 and five adjacent positions. The artificial circular wave is added after tracking. No injected-open array exists in the frozen derived files. This is a genuine mismatch in what the readiness check proves. It does not change the sealed arithmetic or turn an unsuccessful forecast into a positive one.",
+    "gate_counterexample": "At a planted depth an ellipse ratio of 0.95 and fit score 0.90 on five adjacent positions lets it pass b0.3_p5. A different depth with fit 0.99 and ratio 0.02 can beat it in open and be discarded by b0.3_p5. Repeating these values over the center positions and enough contiguous depth bins preserves that difference under averaging and smoothing. This is a counterexample about the two rules, not an observation from the archives.",
+    "related_diagnostics_gap": "The stored permuted_time and without_shared_profile branches are also gated constructions. A shuffle result from them is not a matched null for the original open peak.",
+    "after_tracking_details": "Velocity-like complex displacements are corrected first and then a circular phasor is added, with amplitude three times local RMS and prescribed target depths (5.25, 12.25, 19.25 and 28.25 m). This exercises the fitting stage given ideal input. Even a matched injected-open replay would not test phase history image formation, coarse/fine registration or surface coupling."
+  },
+  "pooled_primary": {
+    "buildings": 31,
+    "shafts": 81,
+    "mean_log_support_interaction": -0.017709435156478003,
+    "geometric_support_ratio": 0.9824464552899079,
+    "median_within_building_depth_span_m": 2.1500000000000004,
+    "mean_within_building_log_support_by_date": {
+      "20240916": -0.030180498771378284,
+      "20241004": -0.01680207117903177,
+      "20250602": -0.006145735519023951
+    },
+    "mean_within_building_log_support_by_position": {
+      "center": -0.016858095275578435,
+      "north": 0.010080379104165635,
+      "south": -0.0083776993423665
+    },
+    "center_minus_north": -0.02693847437974407,
+    "center_minus_south": -0.008480395933211935,
+    "sign_counts_among_buildings": {
+      "positive": 12,
+      "tied": 0,
+      "negative": 19
+    },
+    "shortest_distinct_depth_pair_per_building": {
+      "mean_log_support_interaction": -0.011673849129038329,
+      "positive_pairs": 15,
+      "pair_separations_min_median_max_m": [
+        1.2232904650606742,
+        2.0276206987568632,
+        8.556309849732465
+      ]
+    }
+  },
+  "reference": {
+    "draws": 99999,
+    "possible_indexed_assignments": 13147325076980367360,
+    "observed": -0.01770943515647799,
+    "draws_equal_or_higher": 98100,
+    "fraction_add_one": 0.98101,
+    "monte_carlo_standard_error": 0.0004316176537168047,
+    "null_mean": 1.15489782392784e-06,
+    "null_sd_sampled": 0.008994555889052524,
+    "null_sd_from_matrix": 0.008992100128888304,
+    "null_quantiles_2p5_50_97p5": [
+      -0.016944609241029217,
+      2.4330856030709407e-06,
+      0.017003961734638338
+    ]
+  },
+  "cohort_stratified_building_bootstrap_95pct_descriptive": [
+    -0.03504420897330698,
+    -0.0029409033525911016
+  ],
+  "cohorts": {
+    "validation": {
+      "buildings": 15,
+      "shafts": 42,
+      "mean_log_support_interaction": -0.031351734832092124,
+      "geometric_support_ratio": 0.9691346347115768,
+      "median_within_building_depth_span_m": 2.4749999999999996,
+      "mean_within_building_log_support_by_date": {
+        "20240916": -0.04829300011287276,
+        "20241004": -0.04002713986918893,
+        "20250602": -0.005735064514214672
+      },
+      "mean_within_building_log_support_by_position": {
+        "center": -0.020251877618335603,
+        "north": 0.043920610767303726,
+        "south": -0.021720896339790706
+      },
+      "center_minus_north": -0.06417248838563933,
+      "center_minus_south": 0.001469018721455103,
+      "sign_counts_among_buildings": {
+        "positive": 5,
+        "tied": 0,
+        "negative": 10
+      },
+      "shortest_distinct_depth_pair_per_building": {
+        "mean_log_support_interaction": -0.020888430929590508,
+        "positive_pairs": 7,
+        "pair_separations_min_median_max_m": [
+          1.2232904650606742,
+          2.0598356132637714,
+          8.133842556595564
+        ]
+      }
+    },
+    "holdout": {
+      "buildings": 16,
+      "shafts": 39,
+      "mean_log_support_interaction": -0.004919779210589765,
+      "geometric_support_ratio": 0.9950923030809611,
+      "median_within_building_depth_span_m": 1.545,
+      "mean_within_building_log_support_by_date": {
+        "20240916": -0.013200028763727218,
+        "20241004": 0.0049714307179905635,
+        "20250602": -0.006530739586032645
+      },
+      "mean_within_building_log_support_by_position": {
+        "center": -0.013676424329243582,
+        "north": -0.021644838080026322,
+        "south": 0.0041315478427186945
+      },
+      "center_minus_north": 0.00796841375078274,
+      "center_minus_south": -0.017807972171962276,
+      "sign_counts_among_buildings": {
+        "positive": 7,
+        "tied": 0,
+        "negative": 9
+      },
+      "shortest_distinct_depth_pair_per_building": {
+        "mean_log_support_interaction": -0.003035178691020662,
+        "positive_pairs": 8,
+        "pair_separations_min_median_max_m": [
+          1.2758831112417175,
+          1.9981814002051177,
+          8.556309849732465
+        ]
+      }
+    },
+    "supplement": {
+      "buildings": 9,
+      "shafts": 26,
+      "mean_log_support_interaction": 0.009654630400396026,
+      "geometric_support_ratio": 1.009701386694921,
+      "median_within_building_depth_span_m": 1.58,
+      "mean_within_building_log_support_by_date": {
+        "20240916": 0.022842364842817826,
+        "20241004": 0.017409476955262116,
+        "20250602": -0.011287950596891867
+      },
+      "mean_within_building_log_support_by_position": {
+        "center": 0.009433119714703156,
+        "north": 0.009726452677425022,
+        "south": -0.010169474048810825
+      },
+      "center_minus_north": -0.0002933329627218661,
+      "center_minus_south": 0.019602593763513983,
+      "sign_counts_among_buildings": {
+        "positive": 6,
+        "tied": 0,
+        "negative": 3
+      },
+      "shortest_distinct_depth_pair_per_building": {
+        "mean_log_support_interaction": 0.01565574842418667,
+        "positive_pairs": 5,
+        "pair_separations_min_median_max_m": [
+          1.468225604983092,
+          2.1579584982342426,
+          6.310329992432886
+        ]
+      }
+    }
+  },
+  "one_building_removed_range": [
+    -0.02053893032926517,
+    -0.012085554985627623
+  ],
+  "predeclared_positive_decision": {
+    "one_sided_reference_fraction_le_0p05": false,
+    "positive_at_center_without_geographic_subtraction": false,
+    "center_beats_both_geographic_controls": false,
+    "positive_in_both_main_cohorts": false,
+    "positive_in_all_three_acquisitions": false,
+    "positive_after_dropping_each_building": false
+  },
+  "decision": "no robust positive evidence in the prespecified test",
+  "scope": [
+    "This is a new retrospective score of old sealed data. Test design was saved locally before this analyst loaded any numeric profiles, forecasts or keys. Shared project knowledge of prior test outcomes existed.",
+    "Exact match to the frozen forecasts establishes row and arithmetic consistency. It does not establish that an archaeological depth or mouth registration is correct.",
+    "Public field audits documented wrong original mouth picks or enrollment and depth issues. This analysis retains the original roster and numbers. It does not adjudicate the later corrected campaigns.",
+    "Within-building label shuffles preserve depth distribution, number of shafts and buildings, and reuse an identical assignment across dates and locations. Exchangeability is conditional and unproven. Building and local spatial autocorrelation can affect the descriptive reference and the bootstrap.",
+    "The 40 m shifts are empirically comparable positions, not verified empty shafts and not independent radar observations. The sealed holdout footprint audit has zero corresponding center-versus-offset rectangle hits at its stated widths, with nonzero overlaps involving other shafts. Within-building assignment cancels common curve shape; it cannot remove shaft-specific surface covariates correlated with depth.",
+    "The separate optical weaker-signal protocol uses rank by shuffled labels within source. Here the test asks a distinct question about label assignment inside the same building and requires a common direction across original dates, with no optical data accessed.",
+    "True acoustic or electromagnetic depth is not inferred. A negative result assesses only local, directionally positive information on the original meter scale under this score. The 28 mixed-reference rows are descriptive and cannot rescue the primary decision."
+  ],
+  "buildings": [
+    {
+      "cohort": "holdout",
+      "area": "A",
+      "building": "Ag_21b0af2098",
+      "shaft_count": 2,
+      "depth_span_m": 3.7,
+      "contrast": -0.025244586067436958,
+      "nearest_pair": {
+        "separation_m": 1.2758831112417175,
+        "ids": [
+          "As_5a1711a4f10429",
+          "As_bdadb377882e69"
+        ],
+        "contrast": -0.025244586067436958
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.006702758182314639,
+        "20241004": 0.12359973929412793,
+        "20250602": -0.19263073931412422
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "A",
+      "building": "Ag_93e4125e36",
+      "shaft_count": 3,
+      "depth_span_m": 4.1499999999999995,
+      "contrast": -0.056498053640822804,
+      "nearest_pair": {
+        "separation_m": 1.6470676975567466,
+        "ids": [
+          "As_412f26210975e6",
+          "As_ea61033d0fa320"
+        ],
+        "contrast": -0.0789197059672239
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.02054038178004669,
+        "20241004": -0.13347625462892823,
+        "20250602": -0.05655828807358676
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "A",
+      "building": "Ag_d8c8e2187e",
+      "shaft_count": 3,
+      "depth_span_m": 2.35,
+      "contrast": 0.011665099243485987,
+      "nearest_pair": {
+        "separation_m": 1.9641567237042958,
+        "ids": [
+          "As_26bc4a6b4062ef",
+          "As_f8a0d969c48100"
+        ],
+        "contrast": 0.00015656748056932143
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.0026574375496908886,
+        "20241004": 0.0048973681082821185,
+        "20250602": 0.02744049207248478
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B06c941db3ac88d97",
+      "shaft_count": 2,
+      "depth_span_m": 0.09999999999999987,
+      "contrast": 0.0002470742692274319,
+      "nearest_pair": {
+        "separation_m": 8.556309849732465,
+        "ids": [
+          "B10f5591f5cb473b94fc9e218",
+          "Ba0cdd9558f323bf8d59db524"
+        ],
+        "contrast": 0.00024707426922741343
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.00017534178352582308,
+        "20241004": 0.0004725070421417177,
+        "20250602": 9.337398201469949e-05
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B372ca0fa3ec4788f",
+      "shaft_count": 2,
+      "depth_span_m": 0.09999999999999964,
+      "contrast": 0.0003741633889115248,
+      "nearest_pair": {
+        "separation_m": 2.0276206987568632,
+        "ids": [
+          "B267579c429c77b12c90603a0",
+          "B7bab90f5f2a38469f1e83b5b"
+        ],
+        "contrast": 0.00037416338891154327
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.00031711713344889647,
+        "20241004": 0.00024106608490043202,
+        "20250602": 0.0005643069483852736
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B4038822ad6b5cb81",
+      "shaft_count": 4,
+      "depth_span_m": 0.7,
+      "contrast": 0.0023898468866547506,
+      "nearest_pair": {
+        "separation_m": 1.3558961736261372,
+        "ids": [
+          "Be4d8a82396934e175cb70d0f",
+          "Bfed8b4d952ec66020202c963"
+        ],
+        "contrast": 0.0006259313145051126
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.002165403625109058,
+        "20241004": 0.0004877999196661875,
+        "20250602": 0.004516337115189006
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B5e3541859c4cb83a",
+      "shaft_count": 2,
+      "depth_span_m": 0.3999999999999999,
+      "contrast": -0.002493612068216064,
+      "nearest_pair": {
+        "separation_m": 1.7982698702898408,
+        "ids": [
+          "B5d932cd8a54a998ac0fb73f0",
+          "Bf57e826e749a768a10a5e3a0"
+        ],
+        "contrast": -0.002493612068216059
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.009312542706801707,
+        "20241004": 0.002157466981516809,
+        "20250602": -0.0003257604793633351
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B6f1fb19bc40b1706",
+      "shaft_count": 3,
+      "depth_span_m": 1.0,
+      "contrast": -0.009446140585632382,
+      "nearest_pair": {
+        "separation_m": 4.645828968073886,
+        "ids": [
+          "B28bc2199cc8c36abe229426a",
+          "B30b26191a8005612c5bbf6de"
+        ],
+        "contrast": -0.007201876132450095
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.005454979100762536,
+        "20241004": -0.015887707641390636,
+        "20250602": -0.017905693216268892
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B6f4d021dc2c38b80",
+      "shaft_count": 2,
+      "depth_span_m": 3.2,
+      "contrast": -0.024189153220583404,
+      "nearest_pair": {
+        "separation_m": 1.9687421016533722,
+        "ids": [
+          "B01ef10d01fec92be3033ccd8",
+          "B3cba75b5246ea2723e7815a1"
+        ],
+        "contrast": -0.024189153220583386
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.05186897911025898,
+        "20241004": 0.09610325383077495,
+        "20250602": -0.11680173438226613
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B74f47b445ef4df97",
+      "shaft_count": 2,
+      "depth_span_m": 1.0499999999999998,
+      "contrast": 0.0013782250849915315,
+      "nearest_pair": {
+        "separation_m": 3.5718756972526924,
+        "ids": [
+          "B1029c0f70b89c6b04fe2f3b4",
+          "B175a44f4bf051866d2a6df3b"
+        ],
+        "contrast": 0.0013782250849916078
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.048627398031972385,
+        "20241004": -0.07249179733497013,
+        "20250602": 0.12525387062191712
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B9a6a84b6edbebda5",
+      "shaft_count": 3,
+      "depth_span_m": 8.65,
+      "contrast": -0.01233922318791172,
+      "nearest_pair": {
+        "separation_m": 2.285373085952729,
+        "ids": [
+          "B646bc3070cd81550fe3fd9c4",
+          "Ba630d9a1057746011e1690ba"
+        ],
+        "contrast": 0.044651938097871345
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.29890236024040984,
+        "20241004": 0.10496579764436426,
+        "20250602": 0.15691889303231027
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "B9f5f449f4ed18df3",
+      "shaft_count": 2,
+      "depth_span_m": 2.04,
+      "contrast": 0.06717542002713725,
+      "nearest_pair": {
+        "separation_m": 1.9636083411654832,
+        "ids": [
+          "B9752f425647d0038f5a0b570",
+          "Bd8bc0290185a05bbf35606a2"
+        ],
+        "contrast": 0.06717542002713725
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.09220422291245806,
+        "20241004": 0.12641431477961498,
+        "20250602": -0.01709227761066126
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "Ba584a5b517e4c934",
+      "shaft_count": 2,
+      "depth_span_m": 2.0700000000000003,
+      "contrast": -0.021986040692911102,
+      "nearest_pair": {
+        "separation_m": 4.926092731731641,
+        "ids": [
+          "B40cb899fcb5847c7e19467ed",
+          "B9f9b0c6da08f2a9c0e53f946"
+        ],
+        "contrast": -0.02198604069291113
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.044458223642423356,
+        "20241004": -0.060113323442949756,
+        "20250602": -0.05030302227820699
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "Bc9277f2e77dd38d0",
+      "shaft_count": 2,
+      "depth_span_m": 0.10000000000000009,
+      "contrast": 0.00031235244632771275,
+      "nearest_pair": {
+        "separation_m": 3.591807744214901,
+        "ids": [
+          "B335f07a5de9063986bf0844f",
+          "Bca3eb547f64f2f7a4be865b9"
+        ],
+        "contrast": 0.00031235244632773124
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.0006031386554929963,
+        "20241004": -0.002981385605048903,
+        "20250602": 0.004521581599525093
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "Bd98d92c91d4920ef",
+      "shaft_count": 2,
+      "depth_span_m": 0.3500000000000001,
+      "contrast": -0.001947810434583891,
+      "nearest_pair": {
+        "separation_m": 2.526778134314041,
+        "ids": [
+          "B87d07f5f6e95c6b9e93dc366",
+          "Ba52402d1dc7a6bf6b9625731"
+        ],
+        "contrast": -0.0019478104345838538
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.0015475147091823516,
+        "20241004": -2.246799547969691e-05,
+        "20250602": -0.007368478017454327
+      }
+    },
+    {
+      "cohort": "holdout",
+      "area": "B",
+      "building": "Be204643ce143a817",
+      "shaft_count": 3,
+      "depth_span_m": 4.5,
+      "contrast": -0.008114028818074048,
+      "nearest_pair": {
+        "separation_m": 1.7030289556372409,
+        "ids": [
+          "B09ad2398439cf0f8c197d5b7",
+          "Beb30d5e8ee6fe8cbd5c900eb"
+        ],
+        "contrast": -0.0015017465824665316
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.035296094470967404,
+        "20241004": -0.09482348554877301,
+        "20250602": 0.03518530462358338
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W1",
+      "building": "C71CE7DE56487B72E",
+      "shaft_count": 4,
+      "depth_span_m": 5.499999999999999,
+      "contrast": -0.002509382980063835,
+      "nearest_pair": {
+        "separation_m": 2.2625147315864496,
+        "ids": [
+          "U3B42039AA50A406A",
+          "U9105F591D93D4BDA"
+        ],
+        "contrast": 0.1751261575017022
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.034649774381016504,
+        "20241004": 0.03866202673731563,
+        "20250602": -0.08083995005852372
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W1",
+      "building": "CFA46E16417200604",
+      "shaft_count": 2,
+      "depth_span_m": 5.25,
+      "contrast": -0.18642584028198916,
+      "nearest_pair": {
+        "separation_m": 8.133842556595564,
+        "ids": [
+          "U3E34C2991DB7B860",
+          "U8FF8B190D132B0C5"
+        ],
+        "contrast": -0.18642584028198916
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.2506613739594712,
+        "20241004": -0.1691938926550406,
+        "20250602": -0.13942225423145566
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C1CB3E5572618A2A1",
+      "shaft_count": 3,
+      "depth_span_m": 0.050000000000000044,
+      "contrast": 1.2919364410363121e-06,
+      "nearest_pair": {
+        "separation_m": 1.2232904650606742,
+        "ids": [
+          "U5B542FB0790AF0A5",
+          "U9BEF630960969B92"
+        ],
+        "contrast": 1.0470223946706936e-05
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.00016394058676261203,
+        "20241004": 0.00011008171022254543,
+        "20250602": 5.773468586312003e-05
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C2E7B3829D4D3302E",
+      "shaft_count": 3,
+      "depth_span_m": 0.8,
+      "contrast": 0.005770559653246618,
+      "nearest_pair": {
+        "separation_m": 1.8125821751528166,
+        "ids": [
+          "U06C0B8A418814E38",
+          "U28E29EEA91F7B60E"
+        ],
+        "contrast": 0.00817780299646828
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.007452614687259884,
+        "20241004": 0.013032271194350908,
+        "20250602": 0.011732022452648871
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C3615AF32A649518F",
+      "shaft_count": 3,
+      "depth_span_m": 2.4499999999999993,
+      "contrast": 0.018031533819147252,
+      "nearest_pair": {
+        "separation_m": 1.657814287297515,
+        "ids": [
+          "U50A820D776274365",
+          "U617FC4C2F9C35709"
+        ],
+        "contrast": 0.00571664771064162
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.021741370971952736,
+        "20241004": 0.13352215631795655,
+        "20250602": -0.05768618388856209
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C3BDEBA50096409E3",
+      "shaft_count": 3,
+      "depth_span_m": 1.65,
+      "contrast": -0.003466819458579823,
+      "nearest_pair": {
+        "separation_m": 1.5521595112933764,
+        "ids": [
+          "U1A896E4EC4C9BDE8",
+          "U21E10CBF08760170"
+        ],
+        "contrast": 0.006366097340689723
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.0008811256330359951,
+        "20241004": -0.009439492228499019,
+        "20250602": -0.0018420917802763892
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C3F06E38E627AC26E",
+      "shaft_count": 2,
+      "depth_span_m": 0.6499999999999995,
+      "contrast": -0.02521511793026021,
+      "nearest_pair": {
+        "separation_m": 2.0598356132637714,
+        "ids": [
+          "U2D307483FC1B28CC",
+          "UB21E3B85EF64125E"
+        ],
+        "contrast": -0.02521511793026025
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.0796817724737291,
+        "20241004": 0.004888806414617863,
+        "20250602": -0.0008523877316695128
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C5F52A30D384CCBB6",
+      "shaft_count": 2,
+      "depth_span_m": 3.93,
+      "contrast": -0.02120214969761225,
+      "nearest_pair": {
+        "separation_m": 2.436950609279138,
+        "ids": [
+          "U80D5B7BBE6D8E0FA",
+          "UA09CFE402E643C6E"
+        ],
+        "contrast": -0.021202149697612183
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.008074837109201899,
+        "20241004": -0.0067918427406193915,
+        "20250602": -0.04873976924301526
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C6851E0E4F6DBFC01",
+      "shaft_count": 4,
+      "depth_span_m": 9.049999999999999,
+      "contrast": -0.17461102397769052,
+      "nearest_pair": {
+        "separation_m": 4.670647317455227,
+        "ids": [
+          "UDB860375CD846C2B",
+          "UF688D1DFAE4497A8"
+        ],
+        "contrast": -0.22503805884057093
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.1794883594571147,
+        "20241004": -0.5015359615445985,
+        "20250602": 0.15719124906864174
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "C9E1EBDA7D7CDD7D2",
+      "shaft_count": 5,
+      "depth_span_m": 2.75,
+      "contrast": -0.03776892083758332,
+      "nearest_pair": {
+        "separation_m": 1.4022493867032426,
+        "ids": [
+          "U7DE3C60099E23A07",
+          "UC50110945BEAB94A"
+        ],
+        "contrast": -0.032794638018604196
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.011882484846118528,
+        "20241004": -0.04662873019540881,
+        "20250602": -0.054795547471222575
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "CA30AFD031E2EFA49",
+      "shaft_count": 2,
+      "depth_span_m": 3.0,
+      "contrast": -0.031295502514608727,
+      "nearest_pair": {
+        "separation_m": 7.393343816595718,
+        "ids": [
+          "U3F9589CB5E731038",
+          "UD1B0AD4F93B83E2A"
+        ],
+        "contrast": -0.03129550251460873
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.015114940424339557,
+        "20241004": -0.11613148475656665,
+        "20250602": 0.007130036788400865
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "CB98D54039C24C39C",
+      "shaft_count": 2,
+      "depth_span_m": 0.26,
+      "contrast": -0.0011041223113585352,
+      "nearest_pair": {
+        "separation_m": 1.4790200228917638,
+        "ids": [
+          "U8571591CEDD79D84",
+          "UB1F61C43BE3E5844"
+        ],
+        "contrast": -0.001104122311358628
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.0004161714472140105,
+        "20241004": -0.003403453105183085,
+        "20250602": 0.000507257618321183
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "CC34276F4B234C3E7",
+      "shaft_count": 2,
+      "depth_span_m": 2.1500000000000004,
+      "contrast": 0.01408116539429325,
+      "nearest_pair": {
+        "separation_m": 5.14038470182346,
+        "ids": [
+          "U0776AE72DC997C1F",
+          "UC71E144584D02012"
+        ],
+        "contrast": 0.014081165394293263
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.034191316626872414,
+        "20241004": 0.01474846755136866,
+        "20250602": 0.06168634525838351
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "CDA759BE282121444",
+      "shaft_count": 2,
+      "depth_span_m": 2.4749999999999996,
+      "contrast": 0.023913967146979243,
+      "nearest_pair": {
+        "separation_m": 1.5679689690964045,
+        "ids": [
+          "U29D5782929890A5B",
+          "UA9F9148DD6734608"
+        ],
+        "contrast": 0.023913967146979204
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.014013503318729414,
+        "20241004": -0.02842840345882025,
+        "20250602": 0.1141838082184873
+      }
+    },
+    {
+      "cohort": "validation",
+      "area": "W2",
+      "building": "CE98D06B55DF0CFE8",
+      "shaft_count": 3,
+      "depth_span_m": 9.59,
+      "contrast": -0.048475660441742674,
+      "nearest_pair": {
+        "separation_m": 2.111243688846645,
+        "ids": [
+          "U6D97521794B23B36",
+          "U74C01F2A5C429AC7"
+        ],
+        "contrast": -0.023643342663574485
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.16727309664705692,
+        "20241004": 0.0761823527210701,
+        "20250602": -0.05433623739924148
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_064ff93554",
+      "shaft_count": 4,
+      "depth_span_m": 2.1999999999999997,
+      "contrast": 0.0014088122301627454,
+      "nearest_pair": {
+        "separation_m": 1.6670487319960845,
+        "ids": [
+          "Ss_b3101f98a92525",
+          "Ss_d35cf3822a9fd2"
+        ],
+        "contrast": -0.005802749209941153
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.008005160662088007,
+        "20241004": 0.011758085746191138,
+        "20250602": 0.00047351160638525736
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_0f9fb5de67",
+      "shaft_count": 2,
+      "depth_span_m": 1.0999999999999996,
+      "contrast": 0.017677347692702877,
+      "nearest_pair": {
+        "separation_m": 1.6447799150741562,
+        "ids": [
+          "Ss_87bfba9bf7a447",
+          "Ss_cb16507ba86faf"
+        ],
+        "contrast": 0.01767734769270283
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.0027930975672957117,
+        "20241004": 0.011340748228399776,
+        "20250602": 0.03889819728241306
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_2b97eb5005",
+      "shaft_count": 4,
+      "depth_span_m": 5.75,
+      "contrast": -0.019546970818355103,
+      "nearest_pair": {
+        "separation_m": 1.468225604983092,
+        "ids": [
+          "Ss_13dc36864af262",
+          "Ss_23c812693680e2"
+        ],
+        "contrast": -0.0017782374105172842
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.03973705627237001,
+        "20241004": -0.01851868205599759,
+        "20250602": -0.0798592866714376
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_6014be2bbf",
+      "shaft_count": 2,
+      "depth_span_m": 0.15000000000000036,
+      "contrast": -0.0011761121282373166,
+      "nearest_pair": {
+        "separation_m": 2.1579584982342426,
+        "ids": [
+          "Ss_50b30e8a541327",
+          "Ss_51931fae0c2a3a"
+        ],
+        "contrast": -0.0011761121282373537
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.002180377523984367,
+        "20241004": -0.007263419428962636,
+        "20250602": 0.005915460568234998
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_cc84d72f2e",
+      "shaft_count": 3,
+      "depth_span_m": 2.6199999999999997,
+      "contrast": 0.024864146773288368,
+      "nearest_pair": {
+        "separation_m": 3.5812079513449957,
+        "ids": [
+          "Ss_ddad3ab33eb1ab",
+          "Ss_ff083fc59b2cf7"
+        ],
+        "contrast": 0.03168443508809749
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.07221382413731398,
+        "20241004": 0.03665877363156297,
+        "20250602": -0.03428015744901186
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_d7c7948231",
+      "shaft_count": 3,
+      "depth_span_m": 0.6000000000000005,
+      "contrast": -0.00961322642672141,
+      "nearest_pair": {
+        "separation_m": 1.5578034128796439,
+        "ids": [
+          "Ss_49953754b622ac",
+          "Ss_87900fe61f70f8"
+        ],
+        "contrast": 0.003688465290493039
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.026844424962164215,
+        "20241004": -0.02658041153434243,
+        "20250602": -0.02910369270798635
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_e50a21e70c",
+      "shaft_count": 2,
+      "depth_span_m": 0.33000000000000007,
+      "contrast": 0.0006022795264250258,
+      "nearest_pair": {
+        "separation_m": 6.310329992432886,
+        "ids": [
+          "Ss_7ed2802ce8854d",
+          "Ss_a016e4b2b5ebd2"
+        ],
+        "contrast": 0.000602279526425035
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.0025620573857450257,
+        "20241004": 0.02084632636930897,
+        "20250602": -0.01647743040428884
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_e620d396a6",
+      "shaft_count": 3,
+      "depth_span_m": 2.6999999999999997,
+      "contrast": 0.062358716652728075,
+      "nearest_pair": {
+        "separation_m": 2.2679660858755772,
+        "ids": [
+          "Ss_3814b7ac8dd211",
+          "Ss_6d7fa6baa18f9d"
+        ],
+        "contrast": 0.10361701965012594
+      },
+      "contrasts_by_acquisition": {
+        "20240916": 0.07717150903433052,
+        "20241004": 0.11217481548272346,
+        "20250602": -0.002270174558869853
+      }
+    },
+    {
+      "cohort": "supplement",
+      "area": "S",
+      "building": "Sg_e8821c1f82",
+      "shaft_count": 3,
+      "depth_span_m": 1.58,
+      "contrast": 0.010316680101571135,
+      "nearest_pair": {
+        "separation_m": 2.2992710778438634,
+        "ids": [
+          "Ss_e32f607af5b1c6",
+          "Ss_fb622e61794b10"
+        ],
+        "contrast": -0.0076107126814685495
+      },
+      "contrasts_by_acquisition": {
+        "20240916": -0.00043103281629658374,
+        "20241004": 0.016269056158475403,
+        "20250602": 0.015112016962534391
+      }
+    }
+  ]
+}

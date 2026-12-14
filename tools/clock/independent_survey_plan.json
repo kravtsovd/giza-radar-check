@@ -1,0 +1,32 @@
+{
+  "primary": "https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679534833",
+  "primary_sha256": "de29140d0770060028585bd01b89be18c9c23642c6fb992564a3e557393bea6c",
+  "survey_source_sha256": "996e49de16755848eb6de7b6e36f4b345f22c73b2edafb3308e0ebe4e15f7041",
+  "known": [
+    [
+      "kh_disc",
+      12.45362,
+      82.33,
+      5.808979
+    ],
+    [
+      "kh_ing_basso",
+      12.45362,
+      91.906,
+      -9.319363
+    ],
+    [
+      "kh_orizz",
+      12.45362,
+      34.846,
+      -2.647538
+    ],
+    [
+      "kh_camera",
+      8.2768,
+      4.420000000000002,
+      -0.93
+    ]
+  ],
+  "note": "**Two additional checks fixed before measuring shifts. The original [test](https://github.com/kravtsovd/giza-radar-check/issues/33#issuecomment-7679534833) stays in place.** I have verified the numerical kernel on eight pulses. No scores or target tracks have been read with this port.\n\nThe [port](https://github.com/gabriele-marc69/Piramidi/blob/4167c9c5a557470424ee003d0634979fcd8daec8/capella/cappela_mio.py#L1553-L1557) estimates its center from image edges. That is about 21-22 m from the geographic base center from the [survey](https://www.academia.edu/32879091/Where_Precisely_are_the_Three_Pyramids_of_Giza) and the [mapped corners](https://www.openstreetmap.org/way/4420396). It also uses the reference plane's ellipsoidal height. This can cancel some horizontal error in range. A plan difference alone does not tell us the pixel error.\n\nThere is a second issue inside the building. At N +91.906 m, interpolating [Legon's lower descent](https://rombergintegrali.org/pdf/legon/Khaefre.pdf#page=5) places the floor near -9.96 m. The port target is at -5.658 m. Even a 2 m window misses that passage on this reconstruction. The +15.5 E, +4 N in [Alvarez, p. 834](https://www.lns.mit.edu/fisherp/AlvarezPyramids.pdf#page=3) locates equipment. It does not establish a chamber corner.\n\nRepeat the four known tests at these preselected interior estimates, in meters east, north and above the base. Use [Petrie, sections 73-78](https://petrieproject.com/book/the-pyramids-and-temples-of-gizeh) for passage size and offset. Use Legon's calculated floor stations with halfway clearance and half wall height for the chamber.\n\n| Target | E | N | Height |\n|---|---:|---:|---:|\n| Upper slope |12.45362|82.330|5.808979|\n| Lower slope |12.45362|91.906|-9.319363|\n| Horizontal |12.45362|34.846|-2.647538|\n| Chamber |8.2768|4.420|-0.93|\n\nFirst keep the port's center and projection. Then place the same four on the surveyed quadrilateral of the earlier Khafre protocol, using its approximate 86.98364 m ellipsoid base height. Use the same ideal roof and grid. Locate the surface return on the image plane by matching bistatic path and path change at mid-block. Use surveyed north and south flank locations and physical point coordinates in this version. Keep the image, Doppler bins, windows, shifts of the controls and criteria unchanged. Report these two outcomes separately. No choosing a winning geometry or promoting a late result to the primary.\n\nThese are competing registrations. The shape of the buried rock, exact footprint datum and local motion origin remain uncertain."
+}

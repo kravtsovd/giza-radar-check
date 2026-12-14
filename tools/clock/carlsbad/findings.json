@@ -1,0 +1,138 @@
+{
+  "checked_utc": "2026-12-13",
+  "scope": "Archived GeoAnomalyMapper quick Sentinel-1 SAR Doppler experiment. Arithmetic only. No SLC or third-party execution. Conclusions describe this implementation and these runs.",
+  "conclusion": "The published number is the fraction of a preset computational box in one connected low-predicted-speed mask. The published summaries independently preclude the 0.35 threshold alone as the explanation of near-total low-speed labeling. They do not identify the optimizer or measurement-stage cause of that prediction.",
+  "reproduction": {
+    "command_from_this_directory": "python3 recompute.py",
+    "reference_output": "recomputed.json",
+    "input_manifest": "source_pins.json",
+    "source_history": "https://github.com/Bender1011001/GeoAnomalyMapper/commit/5f0d3bf6a9d47a4208cab435c283a6ba005fbef1",
+    "archive_code_commit": "4c07a792811df9ce7b46e405cab25a18a4559e14",
+    "result_tree_commit": "5c79557c26e5adf4133e98ee6e212707d2c4d5f7",
+    "author_readme_verdict": "https://github.com/Bender1011001/GeoAnomalyMapper/blob/5c79557c26e5adf4133e98ee6e212707d2c4d5f7/README.md#L15-L22",
+    "source_verification": "All 12 inputs match the Git tree blob SHA-1 and their SHA-256. Each exact JSON byte sequence also matches the independently fetched first-publication commit. The runner's precise executed revision is not recorded in the output."
+  },
+  "path": [
+    {
+      "step": "Target chip",
+      "finding": "The historical fetcher chooses the nearest annotation geolocation node and crops up to 4096 x 4096 samples. The published JSON names the chip and its metadata by local path. Crop bounds and metadata are unavailable. The product lock was disabled and product IDs can only be parsed from output filenames, though both Sentinel-1 granules have independent ASF catalog records. A radar chip is not the 800 m output grid.",
+      "sources": [
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/slc_data_fetcher.py#L881-L954",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/run_biondi_exploration.py#L779-L799",
+        "https://api.daac.asf.alaska.edu/services/search/param?granule_list=S1C_IW_SLC__1SDV_20260628T005933_20260628T010000_008299_0106AA_D720&output=geojson",
+        "https://api.daac.asf.alaska.edu/services/search/param?granule_list=S1A_IW_SLC__1SDV_20260627T130116_20260627T130145_065155_083699_73FB&output=geojson"
+      ]
+    },
+    {
+      "step": "Surface observation",
+      "finding": "Azimuth subbands supply phase differences of smoothed adjacent interferograms. For each pixel the archived code forms a coherence-weighted unsigned RMS in nominal mm/s. It uses a global multiplier K = 1000 lambda / (4 pi Delta_t), with nominal Delta_t = (PRF / N_sub) / 2020. Spatial smoothing, downsampling and division by the input map's max absolute value erase this positive global multiplier when inputs stay outside the near-zero guard and up to finite precision. The normalized spatial pattern can still carry information. The map of estimated frequencies is explicitly unused by the inversion. The quick default is 2 Hz from config, with overrides allowed.",
+      "sources": [
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/sar_vibrometry.py#L101-L120",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/sar_vibrometry.py#L206-L267",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/pinn_vibro_inversion.py#L1055-L1101",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/run_biondi_exploration.py#L167-L187"
+      ]
+    },
+    {
+      "step": "Physics and dimensions",
+      "finding": "The fit sees |U| only at z=0. The pixel row and column indices are mapped linearly to [-1,1]. The model outputs U and bounded synthetic wave speed c, with Helmholtz, soft nonuniform-speed and deep-background penalties and soft radiation condition. The coordinates use model dimensions. The exact Carlsbad coordinate with expected depth 230 m is in the archived runner's real-data preset. The ordinary quick code computes D = min(500, max(2*expected_depth, 200)). D = 460 implies input depth 230 m if this code and preset structure generated the records. The exact runtime configuration for any JSON is absent. 230 m is consistent with 229 m from the NPS entrance-trail descent, yet the trail elevation drop is not a chamber center depth and no documentary link establishes how the preset's author selected 230 m.",
+      "sources": [
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/run_real_data.py#L62-L73",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/run_biondi_exploration.py#L891-L922",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/pinn_vibro_inversion.py#L384-L556",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/pinn_vibro_inversion.py#L922-L971",
+        "https://www.nps.gov/cave/planyourvisit/selfguided_tours.htm"
+      ]
+    },
+    {
+      "step": "Score, binary label and reported size",
+      "finding": "The supplied score cube is computed as sigmoid((2450-c)/175) under the historical defaults, clipping its logit to [-20,20]. The extractor thresholds p>0.35 (c<2558.331862), skips morphology by default, labels with face connectivity, and drops regions smaller than 3 cells. Each labeled cell represents 12.5 x 12.5 x 14.375 m = 2246.09375 m3. SPHERICAL just means that two bounding-box extent ratios are <2. Rank and fused confidence reproduce from public component fields, without an embedding contribution.",
+      "sources": [
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/pinn_vibro_inversion.py#L1554-L1614",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/run_biondi_exploration.py#L995-L1021",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/visualize_3d_subsurface.py#L483-L558",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/visualize_3d_subsurface.py#L598-L678",
+        "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.label.html"
+      ]
+    }
+  ],
+  "strict_bounds": [
+    "For a component of n cells with mean score p, at most floor(n*(1-p)/(1-t)) of its cells can have score <= t, since each contributes at least 1-t to the deficit from 1. Bounds include a conservative 1e-6 slack in the mean. In the three full boxes, at least 95.665%, 94.786%, 94.441% of all cells exceed 0.50. At least 87.163%, 85.020%, 84.204% exceed 0.90. Thus the generous threshold is not the only source of broad labeling.",
+    "The bound concerns number of high-scoring cells, not connectivity. A single full yz plane at 0.50 costs a score deficit 1024, smaller than the published component's deficit in every JSON, and could split a connected component at p>0.50. Only full cubes can test the actual higher-threshold topology.",
+    "A model box filled to the observed extent has its centroid near 230 m by arithmetic alone. Since each complement has fewer than 4096 cells, putting all complement cells in the top or bottom layer gives exact bounds on each reported centroid. The complement's first moment falls at x=-336 to -320 and z=419 to 424 in model coordinates. Shared edge orientation is evidence about these outputs, and its source remains unresolved. The three binary masks necessarily coincide on at least 92.018% of common integer grid labels due to counts alone. This bound is not the measured overlap or a geographical alignment.",
+    "Assuming the published full-box mask estimates actual Big Room air volume, the 2016 direct survey's ~0.93 million m3 compares to 287.895 million m3 and caps possible union IoU at about 0.323%, even with perfect registration. This volume bound relies on the same object definition and measured room boundaries. It is not a bound for an undefined regional low-speed halo.",
+    "The 1952 mapped cave network from the public natural entrance is within a deliberately rounded 1 km radius. Apply EPSG:1173 to the NPS NAD27 DMS entrance, or independently use the nearby NPS amphitheater GPS point. The Bender target is about 11.36 km from the converted entrance and 11.34 km from the amphitheater. An 800 m square centered on the stated point then misses those illustrated passages by about 9.8 km even at arbitrary orientation. This conditional result is about the nominal model box, not the reconstructed SAR chip, and does not establish absence of unmapped caves."
+  ],
+  "causal_alternatives_and_limits": [
+    {
+      "status": "proven_for_reference_code",
+      "finding": "A broad low-speed field mechanically produces a broad saturated volume, including in a model of a continuous slow medium with no boundary in c. The same mask definition can describe velocity contrast or mixed rock and void. It is not calibrated as an air-volume posterior. A positive change to the global phase-to-mm/s factor alone leaves regular normalized input unchanged. Correcting the time factor could matter through reformulating the measurements, but by itself cannot explain or repair the archived inversion."
+    },
+    {
+      "status": "constructive_nonuniqueness",
+      "finding": "In a homogeneous half-space with outgoing U(z) = A exp(i omega z/c), the scalar Helmholtz equation and the surface |U| are satisfied for each c>0. At f=2 Hz, c=850 and 3500 m/s give identical surface amplitude and wavelengths 425 and 1750 m. This counterexample concerns the geometry/data term. The finite rectangular numerical boundary and imposed priors can select a solution conditional on those assumptions."
+    },
+    {
+      "status": "plausible_but_unresolved",
+      "finding": "In the archived quick defaults, the 500 training epochs have indices 0 through 499 and the physics/radiation weights ramp over 500 epochs. The checkpoint reset on epoch 500 is unreachable under those defaults. Selection can therefore compare totals with changing physics weights and need not return the strongest constraint. This is a plausible contributor, not a proven optimizer diagnosis. The run records supply no weights, traces, coherent phase pairs, split controls, random seeds, input arrays or fitted grids for a causal comparison.",
+      "sources": [
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/pinn_vibro_inversion.py#L1248-L1271",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/pinn_vibro_inversion.py#L1340-L1367",
+        "https://github.com/Bender1011001/GeoAnomalyMapper/blob/4c07a792811df9ce7b46e405cab25a18a4559e14/pinn_vibro_inversion.py#L1450-L1485"
+      ]
+    },
+    {
+      "status": "control_scope",
+      "finding": "The Colorado label is the author's negative control, not a direct survey of zero voids. Within these output summaries its one component is 97.23% of the box, crosses both near-surface and bottom grid boundaries, and has depth and speed scores close to the named positive. This is a failed published discrimination and calibration demonstration, not a universal error-rate estimate. The repository's synthetic plotting regression injects an already-formed low-speed sphere downstream of SAR and inversion. It validates segmentation execution only."
+    }
+  ],
+  "independent_ground_truth": [
+    {
+      "object": "Big Room direct TLS survey",
+      "survey_date": "2016-09",
+      "values": {"volume_m3_approx": 930000, "projected_plan_area_m2": 45360, "surface_area_m2": 156100},
+      "source": "https://uis-speleo.org/wp-content/uploads/2020/03/uisb592.pdf#page=27",
+      "source_location": "UIS Bulletin 59(2), printed page 52. Roo Walters, October 2017; the project table lists occupiable airspace and explicitly distinguishes plan area from total surface area.",
+      "additional_sources": [
+        "https://nckri.org/wp-content/uploads/2021/02/nckri-annual-report-2016-2017.pdf#page=15",
+        "https://www.npshistory.com/publications/cave/cc/43-2.pdf#page=24"
+      ],
+      "limit": "These reports describe the same campaign. Boundaries between the Big Room and large adjoining passages are explicitly debated. The report gives no error bar or open full mesh."
+    },
+    {
+      "object": "Separate Carlsbad public-trail TLS / CLI survey",
+      "values": {"scan_setups": 1030, "points": 74000000000},
+      "source": "https://www.nps.gov/articles/000/laser-scanning-in-carlsbad-caverns.htm",
+      "additional_sources": [
+        "https://www.nps.gov/articles/000/using-3d-documentation-to-create-2d-maps-of-carlsbad-caverns.htm",
+        "https://news.uark.edu/articles/40790/u-of-a-researchers-create-digital-map-cultural-history-of-carlsbad-cavern"
+      ],
+      "limit": "University of Arkansas and NPS archive the scans. The team tied the point cloud to survey GNSS RTK outside the natural entrance and explicitly covered Main Corridor, Big Room and Lunchroom. Public pictures and plans are available. No open complete machine-readable point cloud or registration with the tested chip was identified."
+    },
+    {
+      "object": "Public natural entrance and visitor cave historical map",
+      "sources": [
+        "https://planning.nps.gov/showFile.cfm?projectID=12744&sfid=36932#page=77",
+        "https://npshistory.com/publications/cave/cave-karst-mp-ea-2006.pdf#page=75",
+        "https://www.nps.gov/planyourvisit/event-details.htm?id=99C71108-C014-5F4B-6F5E950C1CB92311",
+        "https://epsg.io/1173",
+        "https://nmgs.nmt.edu/publications/guidebooks/downloads/5/5_p0136_p0142.pdf#page=10"
+      ],
+      "map_measurement": "N.P.C.C. 7008, revised Nov 1952, reproduced by T. Homer Black, p.142a. PDF page 10 rendered with pdftoppm -f 10 -l 10 -r 128 -png -singlefile to 1408 x 1096 pixels. Use the approximate natural entrance pixel and conservative outlines bounding rectangle in recomputed.json. 1 km is deliberately larger than the resulting 856 m upper radius.",
+      "historic_pdf_sha256": "c1f47d852f6794af05ea49582a8ee7bb667dac244d242c4c054e45231eeb6c6d",
+      "historic_map_raster_path": "historical-map-page10.png",
+      "historic_map_raster_sha256": "5bf04d12f7e1ce5acc8099ce64ea723ff5ac9e59317f1f9087483bd0d2937bc2",
+      "limit": "Alternate cave plans not verified to overlap the nominal 800 m square in these public sources. GNIS intentionally omits cave locations. The target's exact GPS datum is unstated and was interpreted as WGS84. The NPS DMS datum is NAD27. Numbers are kilometre-scale estimates."
+    },
+    {
+      "object": "Alternative caves and null control",
+      "sources": [
+        "https://www.nps.gov/articles/insideearth-summer2017-carlsbadcaverns.htm",
+        "https://www.usgs.gov/faqs/why-are-there-no-entries-caves-geographic-names-information-system-database",
+        "https://pubs.usgs.gov/circ/1995/1108/report.pdf"
+      ],
+      "limit": "Slaughter Canyon resurvey is direct but its public summary gives passage length rather than coordinates or a 3D mesh for the model window. Public regional geology maps are context. No exhaustive cave inventory or proven empty geological control can be inferred."
+    }
+  ],
+  "evaluation_design": "Use a known RTK-tied cave geometry in the actual registered model box and matched surveyed nulls, blind to geometry and depth during inversion. Lock the acquisitions, chip transform, model domain, threshold and random seeds. Compare georegistered cave and non-cave occupancy, geometry and depth with full model outputs and uniform/no-signal or phase-shuffled controls using identical settings. Report capture and false volume, IoU and uncertainty, with fixed registration and expressed m above sea level or depth from a common DEM. Check repeat acquisition and geometry stability over grid extents and training seeds. A prior-only or phase-shuffled analogue of these masks would directly test the collapse hypothesis. The archive cannot run this comparison."
+}

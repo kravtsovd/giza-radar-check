@@ -1,0 +1,1317 @@
+{
+  "source": {
+    "doi": "https://doi.org/10.3390/rs14205231",
+    "pdf": "mdpi-original.pdf",
+    "pdf_sha256": "29d7be57ed9522e916ca347724f1f427e74a63a8eb349d8016dd384e7977c79d",
+    "xref_manifest": "pdf_results.json"
+  },
+  "coordinate_system": "Pixel centers in the published embedded raster; x right, y down, zero based. Angles clockwise from +x. Endpoints listed by increasing x. Neither endpoints nor raster distances are physical ground coordinates or scene pixel units.",
+  "trace_extraction": "Largest eight-connected component of saturated yellow; rejects color fringes on the printed marker 1. Endpoints are PCA centerline extremes of that component.",
+  "registration": "Per background family, stage 1 grayscale texture correlation and stage 2 bounded six-parameter affine fit with disjoint validation tiles. No accepted global registration between distinct SAR viewing backgrounds. Left panel axes do not print scene tick values.",
+  "groups": {
+    "23": {
+      "figures": [
+        23,
+        37,
+        48
+      ],
+      "north": "North points left, printed arrow in Fig. 23a. Fig. 48a uses the same compass convention."
+    },
+    "29": {
+      "figures": [
+        29,
+        30,
+        32,
+        36
+      ],
+      "north": "North is on the right-hand flank if the Northern-side assignment in Fig. 30 is correct. No geographic bearing is printed."
+    },
+    "31": {
+      "figures": [
+        31,
+        33,
+        34,
+        35
+      ],
+      "north": "North is on the left-hand flank if the Northern-side assignment in Fig. 34 is correct. No geographic bearing is printed."
+    },
+    "38": {
+      "figures": [
+        38
+      ],
+      "north": "The authors identify the investigated side as south. No north arrow or independently registered geographic bearing is present in this raster."
+    }
+  },
+  "same_and_cross_background_texture_search": {
+    "29_vs_30": {
+      "maximum_coarse_texture_ncc": 0.9307,
+      "trial_angle_degrees_in_yx_array_order": 0,
+      "trial_array_reflection": false,
+      "trial_scale": 1.0
+    },
+    "31_vs_35": {
+      "maximum_coarse_texture_ncc": 0.8817,
+      "trial_angle_degrees_in_yx_array_order": 0,
+      "trial_array_reflection": false,
+      "trial_scale": 1.0
+    },
+    "23_vs_37": {
+      "maximum_coarse_texture_ncc": 0.8851,
+      "trial_angle_degrees_in_yx_array_order": 0,
+      "trial_array_reflection": false,
+      "trial_scale": 0.9
+    },
+    "23_vs_29": {
+      "maximum_coarse_texture_ncc": 0.2678,
+      "trial_angle_degrees_in_yx_array_order": 120,
+      "trial_array_reflection": false,
+      "trial_scale": 1.2
+    },
+    "23_vs_31": {
+      "maximum_coarse_texture_ncc": 0.2664,
+      "trial_angle_degrees_in_yx_array_order": -140,
+      "trial_array_reflection": true,
+      "trial_scale": 1.2
+    },
+    "29_vs_31": {
+      "maximum_coarse_texture_ncc": 0.2304,
+      "trial_angle_degrees_in_yx_array_order": -180,
+      "trial_array_reflection": true,
+      "trial_scale": 0.9
+    },
+    "23_vs_38": {
+      "maximum_coarse_texture_ncc": 0.4258,
+      "trial_angle_degrees_in_yx_array_order": 170,
+      "trial_array_reflection": true,
+      "trial_scale": 0.7
+    },
+    "29_vs_38": {
+      "maximum_coarse_texture_ncc": 0.3534,
+      "trial_angle_degrees_in_yx_array_order": -100,
+      "trial_array_reflection": false,
+      "trial_scale": 0.9
+    },
+    "31_vs_38": {
+      "maximum_coarse_texture_ncc": 0.2993,
+      "trial_angle_degrees_in_yx_array_order": 130,
+      "trial_array_reflection": false,
+      "trial_scale": 1.0
+    }
+  },
+  "figures": {
+    "23": {
+      "source": {
+        "figure": 23,
+        "page": 23,
+        "xref": 206,
+        "width": 2432,
+        "height": 1070,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "fec352b929ce72cf526393cf5b5985ee710b44eb034460806a5786ff9a9a555c",
+        "raw_stream": "024356b6bc46077c2aa361fb964ebfb4194d549f7f5000775f2f9a1de05f32c2",
+        "mask": "cb957fbd283581e1a8e1fdf467f42f851c45149bcca1ca01043204275db4504e"
+      },
+      "left_crop_xyxy": [
+        93,
+        87,
+        1208,
+        965
+      ],
+      "reference_figure": 23,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "background_registration": null,
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": 0.0,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            411.43,
+            510.27
+          ],
+          [
+            639.99,
+            333.03
+          ],
+          [
+            870.9,
+            469.16
+          ]
+        ],
+        "branch_lengths_px": [
+          289.22,
+          268.06
+        ],
+        "total_length_px": 557.28,
+        "branch_angles_degrees_clockwise_from_right": [
+          -37.79,
+          30.52
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            411.43,
+            510.27
+          ],
+          [
+            639.99,
+            333.03
+          ],
+          [
+            870.9,
+            469.16
+          ]
+        ],
+        "branch_lengths_px": [
+          289.22,
+          268.06
+        ],
+        "total_length_px": 557.28,
+        "branch_angles_degrees_clockwise_from_right": [
+          -37.79,
+          30.52
+        ]
+      },
+      "yellow_mask_points": 2869,
+      "orthogonal_half_width_px_95pct": [
+        2.4,
+        2.56
+      ],
+      "visible_apex_top_row_band_plate_xmin_y_xmax": [
+        635.0,
+        330.0,
+        646.0
+      ],
+      "apex_note": "The bend is the intersection of the two fits and is not constrained to fall on a yellow pixel."
+    },
+    "29": {
+      "source": {
+        "figure": 29,
+        "page": 26,
+        "xref": 224,
+        "width": 2596,
+        "height": 1018,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "64abb88688441705790151cce191ad9c768c3209ba69508155038a5fff7030f2",
+        "raw_stream": "d9aeaab22e7051945a767cf7307448f640d9397e1163fc96c7a92fa54b27c43c",
+        "mask": "935c9d0b7db34e7e5a4be4df741e2aef812ae23d034d635a725c1539eced2322"
+      },
+      "left_crop_xyxy": [
+        79,
+        70,
+        1355,
+        925
+      ],
+      "reference_figure": 29,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "background_registration": null,
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": 0.0,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            661.74,
+            769.16
+          ],
+          [
+            697.31,
+            392.84
+          ]
+        ],
+        "branch_lengths_px": [
+          378.0
+        ],
+        "total_length_px": 378.0,
+        "branch_angles_degrees_clockwise_from_right": [
+          -84.6
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            661.74,
+            769.16
+          ],
+          [
+            697.31,
+            392.84
+          ]
+        ],
+        "branch_lengths_px": [
+          378.0
+        ],
+        "total_length_px": 378.0,
+        "branch_angles_degrees_clockwise_from_right": [
+          -84.6
+        ]
+      },
+      "yellow_mask_points": 3010,
+      "orthogonal_half_width_px_95pct": [
+        3.78
+      ],
+      "table5": {
+        "looking_direction": "Eastern-side",
+        "orientation": "Vertical"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          5500,
+          7500
+        ],
+        "range_depth_pixel": [
+          100,
+          700
+        ]
+      }
+    },
+    "30": {
+      "source": {
+        "figure": 30,
+        "page": 26,
+        "xref": 226,
+        "width": 2494,
+        "height": 1028,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "cedb0921e8f1423ce4983f98380ab97cd56c6f31e46b8c2240fdff5eac64312d",
+        "raw_stream": "27f630a18dd84c32a0982cbfd89f24022eddd209b937e5fc7a8a2053b1123234",
+        "mask": "fed0a12bdadcad88e9a1321bdb650ee02651c025053062cfd94aa71854b750e3"
+      },
+      "left_crop_xyxy": [
+        80,
+        73,
+        1356,
+        928
+      ],
+      "reference_figure": 29,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          1.00000306,
+          1.76e-06,
+          -0.00332395
+        ],
+        [
+          -4.1e-06,
+          0.99998939,
+          0.0093607
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.9898,
+        "validation_tiles_ncc": 0.9885,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": -0.0002,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            864.48,
+            765.13
+          ],
+          [
+            950.6,
+            439.89
+          ]
+        ],
+        "branch_lengths_px": [
+          336.44
+        ],
+        "total_length_px": 336.44,
+        "branch_angles_degrees_clockwise_from_right": [
+          -75.17
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            863.48,
+            762.12
+          ],
+          [
+            949.6,
+            436.9
+          ]
+        ],
+        "branch_lengths_px": [
+          336.44
+        ],
+        "total_length_px": 336.44,
+        "branch_angles_degrees_clockwise_from_right": [
+          -75.17
+        ]
+      },
+      "yellow_mask_points": 1677,
+      "orthogonal_half_width_px_95pct": [
+        2.37
+      ],
+      "table5": {
+        "looking_direction": "Northern side",
+        "orientation": "Horizontal"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          100,
+          600
+        ],
+        "range_depth_pixel": [
+          100,
+          1000
+        ]
+      }
+    },
+    "31": {
+      "source": {
+        "figure": 31,
+        "page": 26,
+        "xref": 228,
+        "width": 2560,
+        "height": 1046,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "d83df284adf862c6655c45d8a483a951d6f21011549f2688720396e31919b080",
+        "raw_stream": "7dbe20103977eb4de11b4e16087f7b7ee17fa0e3ce6a54bbcf5ab091a99f89e0",
+        "mask": "0160f35e0678af9a1365e1a457699276cda1fedb469b65583aeddf5dbf116fa6"
+      },
+      "left_crop_xyxy": [
+        78,
+        79,
+        1330,
+        945
+      ],
+      "reference_figure": 31,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "background_registration": null,
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": 0.0,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            603.9,
+            498.4
+          ],
+          [
+            862.12,
+            453.67
+          ]
+        ],
+        "branch_lengths_px": [
+          262.07
+        ],
+        "total_length_px": 262.07,
+        "branch_angles_degrees_clockwise_from_right": [
+          -9.83
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            603.9,
+            498.4
+          ],
+          [
+            862.12,
+            453.67
+          ]
+        ],
+        "branch_lengths_px": [
+          262.07
+        ],
+        "total_length_px": 262.07,
+        "branch_angles_degrees_clockwise_from_right": [
+          -9.83
+        ]
+      },
+      "yellow_mask_points": 1311,
+      "orthogonal_half_width_px_95pct": [
+        2.37
+      ],
+      "table5": {
+        "looking_direction": "Western side",
+        "orientation": "Horizontal"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          50,
+          550
+        ],
+        "range_depth_pixel": [
+          200,
+          1400
+        ]
+      }
+    },
+    "32": {
+      "source": {
+        "figure": 32,
+        "page": 27,
+        "xref": 233,
+        "width": 2614,
+        "height": 1022,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "96a01c6e3c00413bc224d6d287e83e945f7c2cc5ee34ebd59881b9b413ca7bab",
+        "raw_stream": "11b42e669ea0a1b38585e9df2f84c29b860b244336aedbc04359cd16529db10f",
+        "mask": "e7168abf10c50f1b98346c8f8ce60c6a45741de8b576027c7bb22713ea4a9a5e"
+      },
+      "left_crop_xyxy": [
+        80,
+        69,
+        1355,
+        915
+      ],
+      "reference_figure": 29,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          0.94383672,
+          0.00020211,
+          30.89200108
+        ],
+        [
+          -7.03e-06,
+          0.95296022,
+          -4.7474383
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.8371,
+        "validation_tiles_ncc": 0.8086,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": -0.0063,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            523.79,
+            540.63
+          ],
+          [
+            839.2,
+            581.42
+          ]
+        ],
+        "branch_lengths_px": [
+          318.04
+        ],
+        "total_length_px": 318.04,
+        "branch_angles_degrees_clockwise_from_right": [
+          7.37
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            528.85,
+            514.69
+          ],
+          [
+            826.56,
+            553.57
+          ]
+        ],
+        "branch_lengths_px": [
+          300.24
+        ],
+        "total_length_px": 300.24,
+        "branch_angles_degrees_clockwise_from_right": [
+          7.44
+        ]
+      },
+      "yellow_mask_points": 2541,
+      "orthogonal_half_width_px_95pct": [
+        3.8
+      ],
+      "table5": {
+        "looking_direction": "Eastern side",
+        "orientation": "Horizontal"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          50,
+          550
+        ],
+        "range_depth_pixel": [
+          200,
+          2000
+        ]
+      }
+    },
+    "33": {
+      "source": {
+        "figure": 33,
+        "page": 27,
+        "xref": 235,
+        "width": 2680,
+        "height": 1032,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "8c910cef37fe74f21a6802275ee66616ee38271052959453782510f89f18e8e1",
+        "raw_stream": "afe04b7f6b43cb6267ae113e2df32a1ba49691df44f68b81372efcda1ccd6f0d",
+        "mask": "cd264cc82241033b395c387e3408904c5c5e412a32ed4bd276902658fb6ef3f7"
+      },
+      "left_crop_xyxy": [
+        76,
+        73,
+        1353,
+        924
+      ],
+      "reference_figure": 31,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          1.00155954,
+          0.00174909,
+          -40.82359275
+        ],
+        [
+          0.0001644,
+          1.00049427,
+          -17.47011735
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.868,
+        "validation_tiles_ncc": 0.8536,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": -0.0454,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            551.76,
+            850.58
+          ],
+          [
+            1035.25,
+            769.49
+          ]
+        ],
+        "branch_lengths_px": [
+          490.24
+        ],
+        "total_length_px": 490.24,
+        "branch_angles_degrees_clockwise_from_right": [
+          -9.52
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            515.04,
+            839.57
+          ],
+          [
+            999.14,
+            758.52
+          ]
+        ],
+        "branch_lengths_px": [
+          490.84
+        ],
+        "total_length_px": 490.84,
+        "branch_angles_degrees_clockwise_from_right": [
+          -9.5
+        ]
+      },
+      "yellow_mask_points": 3936,
+      "orthogonal_half_width_px_95pct": [
+        3.82
+      ],
+      "table5": {
+        "looking_direction": "Western side",
+        "orientation": "Horizontal"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          100,
+          700
+        ],
+        "range_depth_pixel": [
+          200,
+          1200
+        ]
+      }
+    },
+    "34": {
+      "source": {
+        "figure": 34,
+        "page": 27,
+        "xref": 237,
+        "width": 2520,
+        "height": 980,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "18a54815d7834a896045b60f22540bcb598c893263a669451fe18c524408a535",
+        "raw_stream": "198661a327f6cb283906725e2092a67527a6ffc468f72c06758afc95a80b43bf",
+        "mask": "491657f14bed1991fca41b652035912efe7cecd27a605b3613d1008acd0223c9"
+      },
+      "left_crop_xyxy": [
+        0,
+        23,
+        1276,
+        885
+      ],
+      "reference_figure": 31,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          0.99910242,
+          0.00400453,
+          -28.11760557
+        ],
+        [
+          0.00067642,
+          0.99940785,
+          7.55590817
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.9106,
+        "validation_tiles_ncc": 0.908,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": -0.0954,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            389.16,
+            388.69
+          ],
+          [
+            488.9,
+            766.29
+          ]
+        ],
+        "branch_lengths_px": [
+          390.55
+        ],
+        "total_length_px": 390.55,
+        "branch_angles_degrees_clockwise_from_right": [
+          75.2
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            440.15,
+            452.3
+          ],
+          [
+            541.32,
+            829.74
+          ]
+        ],
+        "branch_lengths_px": [
+          390.76
+        ],
+        "total_length_px": 390.76,
+        "branch_angles_degrees_clockwise_from_right": [
+          75.0
+        ]
+      },
+      "yellow_mask_points": 3097,
+      "orthogonal_half_width_px_95pct": [
+        3.77
+      ],
+      "table5": {
+        "looking_direction": "Northern side",
+        "orientation": "Horizontal"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          100,
+          900
+        ],
+        "range_depth_pixel": [
+          200,
+          1400
+        ]
+      }
+    },
+    "35": {
+      "source": {
+        "figure": 35,
+        "page": 28,
+        "xref": 242,
+        "width": 2484,
+        "height": 1052,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "5d74e45d33882bb0048fdc083978cc6144d691759afe3ab61cbcf16bdd6b6faa",
+        "raw_stream": "b8d2c2b6ac83e1f8f12490eaa55015cfd47e294be3d2f6806a6228579a47cafc",
+        "mask": "634beb7e5326c067013e72f214a1b8f9cb2de0ca099465b96b55e67abfcb2719"
+      },
+      "left_crop_xyxy": [
+        84,
+        66,
+        1336,
+        932
+      ],
+      "reference_figure": 31,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          0.99999832,
+          -3.69e-06,
+          0.00175665
+        ],
+        [
+          -3.88e-06,
+          1.00000008,
+          0.00289515
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.9954,
+        "validation_tiles_ncc": 0.9957,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": -0.0,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            735.71,
+            390.82
+          ],
+          [
+            775.34,
+            775.17
+          ]
+        ],
+        "branch_lengths_px": [
+          386.39
+        ],
+        "total_length_px": 386.39,
+        "branch_angles_degrees_clockwise_from_right": [
+          84.11
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            729.71,
+            403.82
+          ],
+          [
+            769.34,
+            788.17
+          ]
+        ],
+        "branch_lengths_px": [
+          386.38
+        ],
+        "total_length_px": 386.38,
+        "branch_angles_degrees_clockwise_from_right": [
+          84.11
+        ]
+      },
+      "yellow_mask_points": 3075,
+      "orthogonal_half_width_px_95pct": [
+        3.78
+      ],
+      "table5": {
+        "looking_direction": "Western side",
+        "orientation": "Vertical"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          4500,
+          6500
+        ],
+        "range_depth_pixel": [
+          100,
+          700
+        ]
+      }
+    },
+    "36": {
+      "source": {
+        "figure": 36,
+        "page": 28,
+        "xref": 244,
+        "width": 2478,
+        "height": 1034,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "1632524e94304d945c906cc9d4d540bafea4131c11ab6a1f10ac4f1d3d030e73",
+        "raw_stream": "c0c3cfedb14b0cd0cce0799e52f9ef4b731f1be206d73ca865e141c66c308fea",
+        "mask": "645d54aa5f124042badb354109e8fe74018d372e54d438a71eba5d7daf9c9a45"
+      },
+      "left_crop_xyxy": [
+        89,
+        68,
+        1364,
+        914
+      ],
+      "reference_figure": 29,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          0.94359768,
+          0.00040917,
+          31.04103978
+        ],
+        [
+          -0.00026847,
+          0.95366975,
+          -4.76677038
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.854,
+        "validation_tiles_ncc": 0.8354,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": -0.0205,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            672.7,
+            793.19
+          ],
+          [
+            714.37,
+            410.82
+          ]
+        ],
+        "branch_lengths_px": [
+          384.63
+        ],
+        "total_length_px": 384.63,
+        "branch_angles_degrees_clockwise_from_right": [
+          -83.78
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            661.12,
+            756.66
+          ],
+          [
+            700.27,
+            392.0
+          ]
+        ],
+        "branch_lengths_px": [
+          366.76
+        ],
+        "total_length_px": 366.76,
+        "branch_angles_degrees_clockwise_from_right": [
+          -83.87
+        ]
+      },
+      "yellow_mask_points": 3062,
+      "orthogonal_half_width_px_95pct": [
+        3.79
+      ],
+      "table5": {
+        "looking_direction": "Eastern side",
+        "orientation": "Vertical investigation"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          4600,
+          6000
+        ],
+        "range_depth_pixel": [
+          100,
+          700
+        ]
+      }
+    },
+    "37": {
+      "source": {
+        "figure": 37,
+        "page": 28,
+        "xref": 246,
+        "width": 2740,
+        "height": 936,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "b4991f3594a734bebd0676a56b6c90513bb731c395e79b363848c680ac0ad028",
+        "raw_stream": "bb8b025cae3333541251aac06ff1774fd8f7a4373a586470f8b6c888f24d5338",
+        "mask": "ed932124c8df0daf95e6d3899f2c9d6beb094d8176cee7c4c0a191af8a4f4e38"
+      },
+      "left_crop_xyxy": [
+        123,
+        126,
+        1033,
+        843
+      ],
+      "reference_figure": 23,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          0.88968026,
+          -0.00042952,
+          151.94924105
+        ],
+        [
+          -4.819e-05,
+          0.89011771,
+          103.50178489
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.9791,
+        "validation_tiles_ncc": 0.9772,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": 0.0123,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            311.29,
+            497.34
+          ],
+          [
+            566.81,
+            279.32
+          ],
+          [
+            829.03,
+            443.96
+          ]
+        ],
+        "branch_lengths_px": [
+          335.89,
+          309.62
+        ],
+        "total_length_px": 645.51,
+        "branch_angles_degrees_clockwise_from_right": [
+          -40.47,
+          32.12
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            412.31,
+            521.03
+          ],
+          [
+            639.73,
+            326.95
+          ],
+          [
+            872.95,
+            473.49
+          ]
+        ],
+        "branch_lengths_px": [
+          298.98,
+          275.43
+        ],
+        "total_length_px": 574.41,
+        "branch_angles_degrees_clockwise_from_right": [
+          -40.48,
+          32.14
+        ]
+      },
+      "yellow_mask_points": 5104,
+      "orthogonal_half_width_px_95pct": [
+        3.79,
+        3.81
+      ],
+      "visible_apex_top_row_band_plate_xmin_y_xmax": [
+        551.0,
+        284.0,
+        588.0
+      ],
+      "apex_note": "The bend is the intersection of the two fits and is not constrained to fall on a yellow pixel.",
+      "table5": {
+        "looking_direction": "Northern-Southern side",
+        "orientation": "Vertical"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": null,
+        "range_depth_pixel": null
+      }
+    },
+    "38": {
+      "source": {
+        "figure": 38,
+        "page": 29,
+        "xref": 251,
+        "width": 2438,
+        "height": 994,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "a4d1d2c65de4c7ad61a574fb90a7c9ec6f81e60ff18df9fd407d8e3367bb6371",
+        "raw_stream": "209cc11206656d8e571b8099fa9cdc00f65ee471b827bcf56c2d9aef0cdd5f9a",
+        "mask": "f2edaeb9b8e63ae1e8aad0950c5899d9afdb740834af65461d742c642a72ff0a"
+      },
+      "left_crop_xyxy": [
+        76,
+        74,
+        1297,
+        900
+      ],
+      "reference_figure": 38,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "background_registration": null,
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": 0.0,
+      "native_plate": {
+        "endpoints_xy": [
+          [
+            791.67,
+            572.48
+          ],
+          [
+            914.33,
+            261.73
+          ]
+        ],
+        "branch_lengths_px": [
+          334.07
+        ],
+        "total_length_px": 334.07,
+        "branch_angles_degrees_clockwise_from_right": [
+          -68.46
+        ]
+      },
+      "reference_plate": {
+        "endpoints_xy": [
+          [
+            791.67,
+            572.48
+          ],
+          [
+            914.33,
+            261.73
+          ]
+        ],
+        "branch_lengths_px": [
+          334.07
+        ],
+        "total_length_px": 334.07,
+        "branch_angles_degrees_clockwise_from_right": [
+          -68.46
+        ]
+      },
+      "yellow_mask_points": 2655,
+      "orthogonal_half_width_px_95pct": [
+        3.78
+      ],
+      "table5": {
+        "looking_direction": "Southern side",
+        "orientation": "Horizontal"
+      },
+      "right_printed_ticks": {
+        "azimuth_depth_pixel": [
+          50,
+          500
+        ],
+        "range_depth_pixel": [
+          50,
+          400
+        ]
+      }
+    },
+    "48": {
+      "source": {
+        "figure": 48,
+        "page": 34,
+        "xref": 278,
+        "width": 4580,
+        "height": 1064,
+        "filter": "FlateDecode",
+        "channels": 3,
+        "pixels": "2db57be6953788219681e7c4a66c8bdd09dd2e48ff3013758c26dbeb19e77226",
+        "raw_stream": "ce21283ba232dbc2bab3a6ef7208a075abff989f52db86fd24442a5bace3660e",
+        "mask": "0bb57267ba7ba17929366a94cd7e471acbaaf78bdede462a1342156880e35b68"
+      },
+      "left_crop_xyxy": [
+        70,
+        83,
+        1220,
+        966
+      ],
+      "reference_figure": 23,
+      "crop_to_reference_crop_xy_affine": [
+        [
+          1.00043613,
+          -0.00043769,
+          -21.87184579
+        ],
+        [
+          0.00054397,
+          1.0017415,
+          -11.88277344
+        ]
+      ],
+      "background_registration": {
+        "fit_ncc": 0.8465,
+        "validation_tiles_ncc": 0.8324,
+        "converged": true
+      },
+      "raster_rotation_degrees_clockwise_taken_from_polar_decomposition": 0.0281,
+      "white_traces": [
+        {
+          "line": 1,
+          "color": "white",
+          "native_plate_visible_window": {
+            "endpoints_xy": [
+              [
+                488.74,
+                328.31
+              ],
+              [
+                530.65,
+                556.25
+              ]
+            ],
+            "branch_lengths_px": [
+              231.76
+            ],
+            "total_length_px": 231.76,
+            "branch_angles_degrees_clockwise_from_right": [
+              79.58
+            ]
+          },
+          "reference_plate_visible_window": {
+            "endpoints_xy": [
+              [
+                489.94,
+                321.08
+              ],
+              [
+                531.77,
+                549.44
+              ]
+            ],
+            "branch_lengths_px": [
+              232.15
+            ],
+            "total_length_px": 232.15,
+            "branch_angles_degrees_clockwise_from_right": [
+              79.62
+            ]
+          },
+          "extent_note": "Bright cap partly merges with the white top tip; upper endpoint is clipped to the selected visible window."
+        },
+        {
+          "line": 2,
+          "color": "white",
+          "native_plate_visible_window": {
+            "endpoints_xy": [
+              [
+                754.6,
+                299.73
+              ],
+              [
+                777.53,
+                518.47
+              ]
+            ],
+            "branch_lengths_px": [
+              219.94
+            ],
+            "total_length_px": 219.94,
+            "branch_angles_degrees_clockwise_from_right": [
+              84.02
+            ]
+          },
+          "reference_plate_visible_window": {
+            "endpoints_xy": [
+              [
+                755.94,
+                292.59
+              ],
+              [
+                778.78,
+                511.73
+              ]
+            ],
+            "branch_lengths_px": [
+              220.32
+            ],
+            "total_length_px": 220.32,
+            "branch_angles_degrees_clockwise_from_right": [
+              84.05
+            ]
+          },
+          "extent_note": "Bright cap partly merges with the white top tip; upper endpoint is clipped to the selected visible window."
+        }
+      ],
+      "note": "The two actual traces are white. The yellow graphics are legend borders."
+    }
+  },
+  "candidate_repetitions": {
+    "29_vs_36": {
+      "left_to_left_and_right_to_right_endpoint_separation_px": [
+        12.52,
+        3.08
+      ],
+      "azimuth_range_plane_normal_offsets_px": [
+        -1.8,
+        2.87
+      ],
+      "overlap_along_first_chord_px": 365.62
+    },
+    "31_vs_33": {
+      "left_to_left_and_right_to_right_endpoint_separation_px": [
+        352.55,
+        334.23
+      ],
+      "azimuth_range_plane_normal_offsets_px": [
+        321.0,
+        323.76
+      ],
+      "overlap_along_first_chord_px": 262.07
+    },
+    "23_vs_37": {
+      "distance_between_corresponding_left_apex_right_vertices_px": [
+        10.8,
+        6.08,
+        4.78
+      ],
+      "in_reference": 23
+    }
+  },
+  "interpretation": [
+    "Figures 29, 30, 32 and 36 share a background. Figures 31, 33, 34 and 35 share a different background. Figures 23, 37 and 48 share a third background. Figure 38 is registered only to its own raster.",
+    "Figures 23 and 37 encode two yellow legs and a central bend, so the row for 37 is not a single straight raster segment.",
+    "Table 5 labels the viewing side and assigns a qualitative orientation. It does not publish image indices, absolute rotations, start/end coordinates, track/sensor IDs or inter-panel transforms.",
+    "Figures 31 and 33 use the same looking-direction/orientation labels but investigate different positions. In figure 38 the horizontal label is not a horizontal raster trace.",
+    "Right ticks are only printed index labels, and the left crops are re-rendered with varying scale. Similar left traces such as 29 and 36 do not have the same right azimuth-depth tick ranges. There is no documented calibration here to compare right-axis ticks directly with the recovered raster lengths."
+  ]
+}

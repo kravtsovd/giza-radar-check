@@ -1,0 +1,622 @@
+{
+  "casing_base": {
+    "capped_quad": [
+      {
+        "cap": 0.0,
+        "gain": -18392.633844119937,
+        "loss_null": 407.241244939039,
+        "loss_signal": 18799.875089058976
+      },
+      {
+        "cap": 0.05,
+        "gain": -14778.531232401716,
+        "loss_null": 596.3083399594599,
+        "loss_signal": 15374.839572361176
+      },
+      {
+        "cap": 0.1,
+        "gain": -11773.54428053112,
+        "loss_null": 1145.2831512412322,
+        "loss_signal": 12918.827431772352
+      },
+      {
+        "cap": 0.15,
+        "gain": -8968.938896012747,
+        "loss_null": 1996.4626368460786,
+        "loss_signal": 10965.401532858825
+      },
+      {
+        "cap": 0.25,
+        "gain": -3353.917980794934,
+        "loss_null": 4692.021039160608,
+        "loss_signal": 8045.939019955542
+      },
+      {
+        "cap": 0.5,
+        "gain": 10587.529465639322,
+        "loss_null": 17121.960087243737,
+        "loss_signal": 6534.430621604415
+      },
+      {
+        "cap": 0.75,
+        "gain": 17199.515173527026,
+        "loss_null": 25869.75788939823,
+        "loss_signal": 8670.242715871203
+      },
+      {
+        "cap": null,
+        "gain": 17199.515800175483,
+        "loss_null": 25869.758809037332,
+        "loss_signal": 8670.24300886185
+      }
+    ],
+    "mask": {
+      "north": {
+        "condition": 11.33346178129399,
+        "gain": -17796.235198264007,
+        "minimum_max_fraction_global": 0.028037339880321494,
+        "minimum_max_fraction_hidden": 0.1186477562439643,
+        "test": 361,
+        "training": 71
+      },
+      "quad": {
+        "condition": 178.67615627055565,
+        "gain": 17199.51580017551,
+        "minimum_max_fraction_global": 0.0,
+        "minimum_max_fraction_hidden": 0.0,
+        "test": 361,
+        "training": 71
+      }
+    },
+    "physical_trigger_scenarios": [
+      {
+        "axis": "east",
+        "bottom_shift_m": -0.1,
+        "range_aperture_multiplier": [
+          0.9192626300629546,
+          1.0807373699370453
+        ],
+        "required_residual_tolerance": [
+          0.1138853073120117,
+          0.113885360956192
+        ]
+      },
+      {
+        "axis": "east",
+        "bottom_shift_m": 0.1,
+        "range_aperture_multiplier": [
+          0.9192626300629546,
+          1.0807373699370455
+        ],
+        "required_residual_tolerance": [
+          0.09155715107917786,
+          0.09155720472335817
+        ]
+      },
+      {
+        "axis": "north",
+        "bottom_shift_m": -0.1,
+        "range_aperture_multiplier": [
+          0.8714892469231182,
+          1.1285107530768819
+        ],
+        "required_residual_tolerance": [
+          0.08652049899101258,
+          0.08652055263519287
+        ]
+      },
+      {
+        "axis": "north",
+        "bottom_shift_m": 0.1,
+        "range_aperture_multiplier": [
+          0.8714892469231181,
+          1.1285107530768819
+        ],
+        "required_residual_tolerance": [
+          0.13881257772445676,
+          0.13881263136863706
+        ]
+      },
+      {
+        "range_aperture_multiplier": [
+          1.0014664665528556,
+          1.0972083906542716
+        ],
+        "reference_excess_trigger_gap_m": 0.1,
+        "required_residual_tolerance": [
+          0.06892713904380798,
+          0.06892719268798829
+        ]
+      },
+      {
+        "range_aperture_multiplier": [
+          1.0029372404706192,
+          1.2153506737279498
+        ],
+        "reference_excess_trigger_gap_m": 0.2,
+        "required_residual_tolerance": [
+          0.05703148841857911,
+          0.057031542062759406
+        ]
+      }
+    ],
+    "tolerance": {
+      "exact_candidate_multiplier_min_max": [
+        0.6826921326833503,
+        1.095237416190897
+      ],
+      "north_and_zenith": {
+        "bracket": [
+          0.0647667646408081,
+          0.0647668182849884
+        ],
+        "calibration_scale_and_slopes": [
+          0.8410453231585031,
+          0.14999999999999997,
+          0.29999999999999993
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8905968712841148,
+          1.1526173201168324
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7720427939452111,
+          1.0589132351894337
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.25354628050525
+      },
+      "north_extended": {
+        "bracket": [
+          0.08682543175125122,
+          0.08682743175125122
+        ],
+        "calibration_scale_and_slopes": [
+          0.8752139362763022,
+          0.17261560268061843
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.836528042817858,
+          1.1866254514460366
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7210810430613729,
+          1.0442065024478815
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.23817987797
+      },
+      "null_minimum_to_tie_raw": {
+        "bracket": [
+          0.0,
+          0.0
+        ],
+        "calibration_scale_and_slopes": [
+          0.9999845334316034,
+          0.004007943119514614
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.9977144445624981,
+          1.0022546223007087
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.9977144445624981,
+          1.0022546223007087
+        ],
+        "reference": 507.2537297860658,
+        "score": 506.6221091290989
+      },
+      "pearson/north/optimistic": {
+        "bracket": [
+          0.08320754170417785,
+          0.08320759534835816
+        ],
+        "calibration_scale_and_slopes": [
+          0.8729349792316483,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8410336535436959,
+          1.1842394566751298
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7323059085181557,
+          1.025906294552821
+        ],
+        "reference": 551.7712412955698,
+        "score": 551.7706532926577
+      },
+      "pearson/north/original": {
+        "bracket": [
+          0.08750492334365843,
+          0.08750497698783874
+        ],
+        "calibration_scale_and_slopes": [
+          0.8736213205710375,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8416949126041962,
+          1.1851705598090279
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7294463641379185,
+          1.0307861606478097
+        ],
+        "reference": 507.0226351778516,
+        "score": 507.0225583033648
+      },
+      "poisson/north/optimistic": {
+        "bracket": [
+          0.08294404149055482,
+          0.08294409513473512
+        ],
+        "calibration_scale_and_slopes": [
+          0.8741725685486257,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8422260152769376,
+          1.1859183928332548
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7335548976266328,
+          1.0271108414987415
+        ],
+        "reference": 551.9637157159173,
+        "score": 551.9629647501997
+      },
+      "poisson/north/original": {
+        "bracket": [
+          0.0872261881828308,
+          0.08722624182701111
+        ],
+        "calibration_scale_and_slopes": [
+          0.8747715465429322,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8428031036774819,
+          1.1867309772655597
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7306298802961924,
+          1.0318787671743663
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.2534720844849
+      },
+      "two_signed_slopes": {
+        "bracket": [
+          0.0799632489681244,
+          0.07996330261230469
+        ],
+        "calibration_scale_and_slopes": [
+          0.8774824245781316,
+          0.15,
+          -0.08610693338524748
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8578266013926744,
+          1.1716618096356248
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7291406100716747,
+          1.0394131859868594
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.25347324422023
+      }
+    }
+  },
+  "lower_mouth_tip": {
+    "capped_quad": [
+      {
+        "cap": 0.0,
+        "gain": -5470.110648006837,
+        "loss_null": 155.4416077655892,
+        "loss_signal": 5625.552255772427
+      },
+      {
+        "cap": 0.05,
+        "gain": -5555.8326919505735,
+        "loss_null": 158.85732683905857,
+        "loss_signal": 5714.690018789632
+      },
+      {
+        "cap": 0.1,
+        "gain": -5555.8326919505735,
+        "loss_null": 158.85732683905857,
+        "loss_signal": 5714.690018789632
+      },
+      {
+        "cap": 0.15,
+        "gain": -5555.8326919505735,
+        "loss_null": 158.85732683905857,
+        "loss_signal": 5714.690018789632
+      },
+      {
+        "cap": 0.25,
+        "gain": -5555.8326919505735,
+        "loss_null": 158.85732683905857,
+        "loss_signal": 5714.690018789632
+      },
+      {
+        "cap": 0.5,
+        "gain": -5555.8326919505735,
+        "loss_null": 158.85732683905857,
+        "loss_signal": 5714.690018789632
+      },
+      {
+        "cap": 0.75,
+        "gain": -5555.8326919505735,
+        "loss_null": 158.85732683905857,
+        "loss_signal": 5714.690018789632
+      },
+      {
+        "cap": null,
+        "gain": -5555.8326919505735,
+        "loss_null": 158.85732683905857,
+        "loss_signal": 5714.690018789632
+      }
+    ],
+    "mask": {
+      "north": {
+        "condition": 4.484915862420067,
+        "gain": -5087.701688521167,
+        "minimum_max_fraction_global": 0.043593400727069624,
+        "minimum_max_fraction_hidden": 0.11878459391250082,
+        "test": 143,
+        "training": 289
+      },
+      "quad": {
+        "condition": 30.850849369534632,
+        "gain": -5555.8326919505735,
+        "minimum_max_fraction_global": 0.023747068040350636,
+        "minimum_max_fraction_hidden": 0.12980205454819127,
+        "test": 143,
+        "training": 289
+      }
+    },
+    "physical_trigger_scenarios": [
+      {
+        "axis": "east",
+        "bottom_shift_m": -0.1,
+        "range_aperture_multiplier": [
+          0.9192626300629546,
+          1.0807373699370453
+        ],
+        "required_residual_tolerance": [
+          0.08509533405303957,
+          0.08509538769721986
+        ]
+      },
+      {
+        "axis": "east",
+        "bottom_shift_m": 0.1,
+        "range_aperture_multiplier": [
+          0.9192626300629546,
+          1.0807373699370455
+        ],
+        "required_residual_tolerance": [
+          0.09492391347885133,
+          0.09492396712303164
+        ]
+      },
+      {
+        "axis": "north",
+        "bottom_shift_m": -0.1,
+        "range_aperture_multiplier": [
+          0.8714892469231182,
+          1.1285107530768819
+        ],
+        "required_residual_tolerance": [
+          0.08087900876998903,
+          0.08087906241416934
+        ]
+      },
+      {
+        "axis": "north",
+        "bottom_shift_m": 0.1,
+        "range_aperture_multiplier": [
+          0.8714892469231181,
+          1.1285107530768819
+        ],
+        "required_residual_tolerance": [
+          0.12856326699256895,
+          0.12856332063674925
+        ]
+      },
+      {
+        "range_aperture_multiplier": [
+          1.0014664665528556,
+          1.0972083906542716
+        ],
+        "reference_excess_trigger_gap_m": 0.1,
+        "required_residual_tolerance": [
+          0.07839310305023192,
+          0.07839510305023192
+        ]
+      },
+      {
+        "range_aperture_multiplier": [
+          1.0029372404706192,
+          1.2153506737279498
+        ],
+        "reference_excess_trigger_gap_m": 0.2,
+        "required_residual_tolerance": [
+          0.09121913909912109,
+          0.0912191927433014
+        ]
+      }
+    ],
+    "tolerance": {
+      "exact_candidate_multiplier_min_max": [
+        0.6879268151099828,
+        1.1147740111006146
+      ],
+      "north_and_zenith": {
+        "bracket": [
+          0.07597947120666505,
+          0.07597952485084536
+        ],
+        "calibration_scale_and_slopes": [
+          0.9262387666137102,
+          0.15,
+          0.07601893574331738
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8754232388179999,
+          1.2188827823971686
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.8040517745961222,
+          1.1059094693344835
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.25296871501325
+      },
+      "north_extended": {
+        "bracket": [
+          0.07522416114807129,
+          0.07522421479225158
+        ],
+        "calibration_scale_and_slopes": [
+          0.9461516623505499,
+          0.20186174419254072
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8463848858777947,
+          1.2061828688619622
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7749368630711577,
+          1.1336418163944189
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.25313963920865
+      },
+      "null_minimum_to_tie_raw": {
+        "bracket": [
+          0.0,
+          0.0
+        ],
+        "calibration_scale_and_slopes": [
+          0.9999845334316034,
+          0.004007943119514614
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.9977144445624981,
+          1.0022546223007087
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.9977144445624981,
+          1.0022546223007087
+        ],
+        "reference": 507.2537297860658,
+        "score": 506.6221091290989
+      },
+      "pearson/north/optimistic": {
+        "bracket": [
+          0.07308622598648071,
+          0.073086279630661
+        ],
+        "calibration_scale_and_slopes": [
+          0.9350352706433523,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8617787366047766,
+          1.2141381935238624
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7930616316227813,
+          1.0886210728434513
+        ],
+        "reference": 551.7712412955698,
+        "score": 551.7711345351811
+      },
+      "pearson/north/original": {
+        "bracket": [
+          0.07777220606803897,
+          0.07777225971221927
+        ],
+        "calibration_scale_and_slopes": [
+          0.9341393528007769,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8609530105913128,
+          1.2129748490970989
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.788296293981773,
+          1.0923272573636118
+        ],
+        "reference": 507.0226351778516,
+        "score": 507.0222522784431
+      },
+      "poisson/north/optimistic": {
+        "bracket": [
+          0.07185997366905211,
+          0.0718600273132324
+        ],
+        "calibration_scale_and_slopes": [
+          0.9373501684729565,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8639122708035377,
+          1.2171440757159793
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7960768119594854,
+          1.090069123858232
+        ],
+        "reference": 551.9637157159173,
+        "score": 551.9633278487481
+      },
+      "poisson/north/original": {
+        "bracket": [
+          0.07661059498786926,
+          0.07661064863204957
+        ],
+        "calibration_scale_and_slopes": [
+          0.9362688348623314,
+          0.15
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8629156556574891,
+          1.2157399699267957
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7910884878141499,
+          1.0936373655310139
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.2530660243599
+      },
+      "two_signed_slopes": {
+        "bracket": [
+          0.06943472027778624,
+          0.06943477392196655
+        ],
+        "calibration_scale_and_slopes": [
+          0.9393787861980373,
+          0.15,
+          0.08887389645572366
+        ],
+        "range_candidate_before_local_adjustment_relative_to_published_B": [
+          0.8795869872355394,
+          1.2050517480807292
+        ],
+        "range_relative_to_uncalibrated_signal": [
+          0.7887961625679436,
+          1.102699364548218
+        ],
+        "reference": 507.2537297860658,
+        "score": 507.25363753110446
+      }
+    }
+  }
+}

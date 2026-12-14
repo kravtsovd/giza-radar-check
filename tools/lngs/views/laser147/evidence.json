@@ -1,0 +1,1167 @@
+{
+  "sources": {
+    "infn_strainmeter": "https://web.sites.lngs.infn.it/lngs_infn/contents/lngs_en/research/experiments_scientific_info/experiments/current/gigs/index.html",
+    "amoruso1997": "https://www.annalsofgeophysics.eu/index.php/annals/article/download/3841/3905#page=4",
+    "amoruso1999": "https://www.unavco.org/wordpress/wp-content/uploads/2021/06/1-s2.0-S1464189599000034-main.pdf#page=1",
+    "amoruso2008": "https://academic.oup.com/gji/article-pdf/173/3/887/5897799/173-3-887.pdf#page=3",
+    "amoruso2014": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013WR014491#wrcr20960-fig-0002",
+    "amoruso2020": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7298015/",
+    "barberio2025_fig5": "https://assets-eu.researchsquare.com/files/rs-7401493/v1_covered_c106c68f-9f5a-4c0b-acf8-b6aa6d19cb4f.pdf?c=1757340937#page=9",
+    "barberio2026_final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963385/",
+    "igs_station_fdsn": "https://webservices.ingv.it/fdsnws/station/1/query?net=IV&sta=GIGS&format=text&level=station",
+    "gingerino": "https://www.lngs.infn.it/it/ginger/",
+    "gingerino_square": "https://arxiv.org/abs/1702.02789",
+    "gingerino_vertical_rotation": "https://meetingorganizer.copernicus.org/EGU2020/EGU2020-15258.html",
+    "art": "https://www.harmonicsar.com/HarmonicSAR/Gran_Sasso/Laboratory.png",
+    "sif2021_preexisting_same_art": "https://static.sif.it/SIF/resources/public/files/congr21/ri/Re.pdf#page=9",
+    "art_institutional_distinct_perspective": "https://borex.lngs.infn.it/location/",
+    "movie_spoleto_unmarked": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2770s",
+    "movie_spoleto_marked": "https://www.youtube.com/watch?v=JUdocRQ7NyQ&t=2782s",
+    "movie_jre_marked": "https://www.youtube.com/watch?v=bhaz6vd4nSI&t=7492s",
+    "movie_jre_interferometer_spoken": "https://www.youtube.com/watch?v=bhaz6vd4nSI&t=7502s",
+    "prior_plan_results": "source-work/release/tools/lngs/plan_results.json"
+  },
+  "physical_model": {
+    "N24W_is_undirected_BA_axis_deg": 336,
+    "directed_vectors_azimuths_deg": [
+      156.0,
+      66.0,
+      21.0
+    ],
+    "area_m2": 4050,
+    "horizontal_E_N_spans_m": [
+      82.22,
+      118.83
+    ],
+    "xy": [
+      [
+        36.61,
+        -82.22
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        82.22,
+        36.61
+      ]
+    ],
+    "length_AB_BC_AC": [
+      90.0,
+      90.0,
+      127.28
+    ],
+    "BC_over_AB": 1.0,
+    "AC_over_short_sides_mean": 1.414,
+    "angles_A_B_C_deg": [
+      45.0,
+      90.0,
+      45.0
+    ],
+    "vectors_BA_BC_AC": [
+      [
+        36.61,
+        -82.22
+      ],
+      [
+        82.22,
+        36.61
+      ],
+      [
+        45.61,
+        118.83
+      ]
+    ],
+    "note": "East, north metre components relative to Monument B; Up is unspecified. The arms are described as horizontal strain directions. A is south-east from B on the plan; it lies on the N24W-S24E line."
+  },
+  "plan_checks": {
+    "amoruso1997_niches": {
+      "scale_pixels_per_100m": 179,
+      "figure": {
+        "xy": [
+          [
+            532,
+            425
+          ],
+          [
+            587,
+            269
+          ],
+          [
+            774,
+            326
+          ]
+        ],
+        "length_AB_BC_AC": [
+          165.41,
+          195.49,
+          261.47
+        ],
+        "BC_over_AB": 1.182,
+        "AC_over_short_sides_mean": 1.449,
+        "angles_A_B_C_deg": [
+          48.33,
+          92.47,
+          39.2
+        ],
+        "vectors_BA_BC_AC": [
+          [
+            -55,
+            156
+          ],
+          [
+            187,
+            57
+          ],
+          [
+            242,
+            -99
+          ]
+        ]
+      },
+      "length_AB_BC_AC_m_approx": [
+        92.41,
+        109.21,
+        146.07
+      ]
+    },
+    "amoruso1997_junctions": {
+      "scale_pixels_per_100m": 179,
+      "figure": {
+        "xy": [
+          [
+            537,
+            424
+          ],
+          [
+            586,
+            273
+          ],
+          [
+            769,
+            331
+          ]
+        ],
+        "length_AB_BC_AC": [
+          158.75,
+          191.97,
+          249.95
+        ],
+        "BC_over_AB": 1.209,
+        "AC_over_short_sides_mean": 1.425,
+        "angles_A_B_C_deg": [
+          50.18,
+          90.39,
+          39.43
+        ],
+        "vectors_BA_BC_AC": [
+          [
+            -49,
+            151
+          ],
+          [
+            183,
+            58
+          ],
+          [
+            232,
+            -93
+          ]
+        ]
+      },
+      "length_AB_BC_AC_m_approx": [
+        88.69,
+        107.25,
+        139.64
+      ]
+    },
+    "amoruso1999_niches": {
+      "scale_pixels_per_100m": 75,
+      "north_arrow_tail_and_tip_xy": [
+        [
+          757,
+          691
+        ],
+        [
+          800,
+          648
+        ]
+      ],
+      "figure": {
+        "xy": [
+          [
+            843,
+            709
+          ],
+          [
+            870,
+            647
+          ],
+          [
+            935,
+            675
+          ]
+        ],
+        "length_AB_BC_AC": [
+          67.62,
+          70.77,
+          98.08
+        ],
+        "BC_over_AB": 1.047,
+        "AC_over_short_sides_mean": 1.417,
+        "angles_A_B_C_deg": [
+          46.19,
+          90.23,
+          43.59
+        ],
+        "vectors_BA_BC_AC": [
+          [
+            -27,
+            62
+          ],
+          [
+            65,
+            28
+          ],
+          [
+            92,
+            -34
+          ]
+        ]
+      },
+      "length_AB_BC_AC_m_approx": [
+        90.16,
+        94.36,
+        130.77
+      ],
+      "azimuth_BA_BC_AC_using_graphic_north_deg": [
+        158.53,
+        68.3,
+        24.72
+      ]
+    },
+    "barberio2025_preprint_corners": {
+      "scale_pixels_per_100m": 143,
+      "figure": {
+        "xy": [
+          [
+            471,
+            283
+          ],
+          [
+            508,
+            165
+          ],
+          [
+            651,
+            210
+          ]
+        ],
+        "length_AB_BC_AC": [
+          123.66,
+          149.91,
+          194.24
+        ],
+        "BC_over_AB": 1.212,
+        "AC_over_short_sides_mean": 1.42,
+        "angles_A_B_C_deg": [
+          50.52,
+          89.94,
+          39.54
+        ],
+        "vectors_BA_BC_AC": [
+          [
+            -37,
+            118
+          ],
+          [
+            143,
+            45
+          ],
+          [
+            180,
+            -73
+          ]
+        ]
+      },
+      "length_AB_BC_AC_m_approx": [
+        86.48,
+        104.83,
+        135.83
+      ]
+    }
+  },
+  "conditional_map_points": {
+    "public_IV_GIGS_GINGERino_lon_lat_deg": [
+      13.572833,
+      42.453167
+    ],
+    "public_IV_GIGS_elevation_m_asl": 960,
+    "preprint_fig5_gigs_center_xy": [
+      503,
+      188
+    ],
+    "preprint_fig5_B_pick_xy": [
+      508,
+      165
+    ],
+    "monument_B_minus_GIGS_E_N_m": [
+      -8.03,
+      14.37
+    ],
+    "same_using_BA_orientation_E_N_m": [
+      -8.02,
+      14.38
+    ],
+    "monument_B_lon_lat_approx_deg": [
+      13.5727354,
+      42.4532963
+    ],
+    "monument_A_lon_lat_approx_deg": [
+      13.5731804,
+      42.4525562
+    ],
+    "monument_C_lon_lat_approx_deg": [
+      13.5737349,
+      42.4536259
+    ],
+    "provisional_horizontal_uncertainty_radius_m": 25,
+    "basis_of_radius": "Figure marker radius, line-center picking and schematic plan distortion. Working allowance, not a surveyed confidence interval.",
+    "Amoruso1999_printed_lab_lon_lat_deg": [
+      13.5645,
+      42.461
+    ],
+    "distance_1999_printed_location_to_OPERA_m_approx": 1259.5,
+    "source_old_altitude_m_asl": 962,
+    "source_older_cover_lower_bound_m": 1100,
+    "source_modern_description_rock_cover_m_rounded": 1400,
+    "recovered_exact_monument_elevations": null
+  },
+  "legacy_geodesy_notes": {
+    "initial_1994_measurement_side": "BC",
+    "initial_reference_arm_m_public_sources": [
+      0.2,
+      0.5
+    ],
+    "later_equal_arms_m": [
+      90,
+      90
+    ],
+    "later_independent_Michelson_measurement_arms_m": [
+      90,
+      90
+    ],
+    "later_independent_Michelson_short_refs_m": [
+      0.2,
+      0.2
+    ],
+    "one_concrete_block_volume_m3": 1,
+    "one_foundation_platform_volume_m3": 8,
+    "cover_definitions": "1999 paper lower bound at least 1100 m, 2008 paper rounded nominal regional 1400 m. Floor height references about 960 to 962 m ASL."
+  },
+  "alternative_instrument": {
+    "instrument": "GINGERino",
+    "central_square_side_m": 3.6,
+    "perimeter_m": 14.4,
+    "plan_area_m2": 12.96,
+    "square_diagonal_m": 5.091,
+    "ratio_BA_90m_to_square_side": 25,
+    "installation_epoch": "late 2014",
+    "physical_sensitivity_axis": "vertical rotation, normal to near-horizontal optical cavity; distinct from older horizontal long-baseline lengths"
+  },
+  "art_checks": {
+    "standalone_632x633": {
+      "xy": [
+        [
+          415,
+          384
+        ],
+        [
+          514,
+          365
+        ],
+        [
+          559,
+          424
+        ]
+      ],
+      "length_AB_BC_AC": [
+        100.81,
+        74.2,
+        149.45
+      ],
+      "BC_over_AB": 0.736,
+      "AC_over_short_sides_mean": 1.708,
+      "angles_A_B_C_deg": [
+        26.39,
+        116.47,
+        37.14
+      ],
+      "vectors_BA_BC_AC": [
+        [
+          -99,
+          19
+        ],
+        [
+          45,
+          59
+        ],
+        [
+          144,
+          40
+        ]
+      ]
+    },
+    "spoleto_1920x1080": {
+      "xy": [
+        [
+          1477,
+          580
+        ],
+        [
+          1543,
+          568
+        ],
+        [
+          1574,
+          609
+        ]
+      ],
+      "length_AB_BC_AC": [
+        67.08,
+        51.4,
+        101.24
+      ],
+      "BC_over_AB": 0.766,
+      "AC_over_short_sides_mean": 1.709,
+      "angles_A_B_C_deg": [
+        26.95,
+        116.79,
+        36.26
+      ],
+      "vectors_BA_BC_AC": [
+        [
+          -66,
+          12
+        ],
+        [
+          31,
+          41
+        ],
+        [
+          97,
+          29
+        ]
+      ]
+    },
+    "jre_crop_scaled_to_1150x572": {
+      "xy": [
+        [
+          980,
+          338
+        ],
+        [
+          1031,
+          328
+        ],
+        [
+          1057,
+          362
+        ]
+      ],
+      "length_AB_BC_AC": [
+        51.97,
+        42.8,
+        80.65
+      ],
+      "BC_over_AB": 0.824,
+      "AC_over_short_sides_mean": 1.702,
+      "angles_A_B_C_deg": [
+        28.41,
+        116.31,
+        35.28
+      ],
+      "vectors_BA_BC_AC": [
+        [
+          -51,
+          10
+        ],
+        [
+          26,
+          34
+        ],
+        [
+          77,
+          24
+        ]
+      ]
+    },
+    "jre_crop_pixel_convention": "crop=575:286:675:407,scale=1150:572 applied to 1280x720 at 7492 s",
+    "sif2021_embedded_1387x980": {
+      "xy": [
+        [
+          916,
+          595
+        ],
+        [
+          1130,
+          567
+        ],
+        [
+          1233,
+          659
+        ]
+      ],
+      "length_AB_BC_AC": [
+        215.82,
+        138.11,
+        323.4
+      ],
+      "BC_over_AB": 0.64,
+      "AC_over_short_sides_mean": 1.827,
+      "angles_A_B_C_deg": [
+        18.87,
+        130.77,
+        30.36
+      ],
+      "vectors_BA_BC_AC": [
+        [
+          -214,
+          28
+        ],
+        [
+          103,
+          92
+        ],
+        [
+          317,
+          64
+        ]
+      ]
+    },
+    "sif_minus_author_independent_shape_fit": {
+      "all_except_triangle": {
+        "correlation": 0.9798325414233034,
+        "original_px_per_author_art_px_x_y": [
+          2.181899713206101,
+          1.5362748063246898
+        ],
+        "offset_xy_px": [
+          10.315356977788687,
+          6.2835999579472555
+        ],
+        "original_angle_prediction_nodes_xy": [
+          [
+            915.8037379583205,
+            596.2131255866282
+          ],
+          [
+            1131.8118095657246,
+            567.023904266459
+          ],
+          [
+            1229.9972966599992,
+            657.6641178396158
+          ]
+        ],
+        "triangle_prediction_in_original_sif_frame": {
+          "xy": [
+            [
+              915.8,
+              596.21
+            ],
+            [
+              1131.81,
+              567.02
+            ],
+            [
+              1230.0,
+              657.66
+            ]
+          ],
+          "length_AB_BC_AC": [
+            217.97,
+            133.63,
+            320.15
+          ],
+          "BC_over_AB": 0.613,
+          "AC_over_short_sides_mean": 1.821,
+          "angles_A_B_C_deg": [
+            18.76,
+            129.59,
+            31.65
+          ],
+          "vectors_BA_BC_AC": [
+            [
+              -216.01,
+              29.19
+            ],
+            [
+              98.19,
+              90.64
+            ],
+            [
+              314.19,
+              61.45
+            ]
+          ]
+        },
+        "triangle_prediction_minus_manual_sif_corner_lengths_px": [
+          1.23,
+          1.81,
+          3.29
+        ]
+      },
+      "mountain_only": {
+        "correlation": 0.977162738512085,
+        "original_px_per_author_art_px_x_y": [
+          2.181668191238892,
+          1.536404940479465
+        ],
+        "offset_xy_px": [
+          10.445252011468622,
+          6.334633407546905
+        ],
+        "original_angle_prediction_nodes_xy": [
+          [
+            915.8375513756088,
+            596.3141305516615
+          ],
+          [
+            1131.8227023082593,
+            567.1224366825517
+          ],
+          [
+            1229.9977709140094,
+            657.7703281708401
+          ]
+        ],
+        "triangle_prediction_in_original_sif_frame": {
+          "xy": [
+            [
+              915.84,
+              596.31
+            ],
+            [
+              1131.82,
+              567.12
+            ],
+            [
+              1230.0,
+              657.77
+            ]
+          ],
+          "length_AB_BC_AC": [
+            217.95,
+            133.62,
+            320.11
+          ],
+          "BC_over_AB": 0.613,
+          "AC_over_short_sides_mean": 1.821,
+          "angles_A_B_C_deg": [
+            18.77,
+            129.59,
+            31.65
+          ],
+          "vectors_BA_BC_AC": [
+            [
+              -215.99,
+              29.19
+            ],
+            [
+              98.18,
+              90.65
+            ],
+            [
+              314.16,
+              61.46
+            ]
+          ]
+        },
+        "triangle_prediction_minus_manual_sif_corner_lengths_px": [
+          1.32,
+          1.83,
+          3.24
+        ]
+      },
+      "near_tunnels_only": {
+        "correlation": 0.9827451854859324,
+        "original_px_per_author_art_px_x_y": [
+          2.182192152138794,
+          1.5368593655800633
+        ],
+        "offset_xy_px": [
+          10.19291883623077,
+          6.010989174024228
+        ],
+        "original_angle_prediction_nodes_xy": [
+          [
+            915.8026619738304,
+            596.1649855567684
+          ],
+          [
+            1131.839685035571,
+            566.9646576107473
+          ],
+          [
+            1230.0383318818167,
+            657.639360179971
+          ]
+        ],
+        "triangle_prediction_in_original_sif_frame": {
+          "xy": [
+            [
+              915.8,
+              596.16
+            ],
+            [
+              1131.84,
+              566.96
+            ],
+            [
+              1230.04,
+              657.64
+            ]
+          ],
+          "length_AB_BC_AC": [
+            218.0,
+            133.66,
+            320.19
+          ],
+          "BC_over_AB": 0.613,
+          "AC_over_short_sides_mean": 1.821,
+          "angles_A_B_C_deg": [
+            18.77,
+            129.58,
+            31.65
+          ],
+          "vectors_BA_BC_AC": [
+            [
+              -216.04,
+              29.2
+            ],
+            [
+              98.2,
+              90.67
+            ],
+            [
+              314.24,
+              61.47
+            ]
+          ]
+        },
+        "triangle_prediction_minus_manual_sif_corner_lengths_px": [
+          1.18,
+          1.84,
+          3.26
+        ]
+      }
+    },
+    "site_art_y_per_x_stretch_vs_sif": 1.42,
+    "sif_matching": "Exclude x 395-575 and y 341-445 together from the entire fitting grid. Fits use at 5 px pitch x=15:622 y=28:610. Subtract broad Gaussian blur from the images and correlate greyscale texture, sampling reference with bilinear interpolation. Fit only independent horizontal and vertical scale and offset. See source ledger.",
+    "manual_pick_allowance_native_px": [
+      4,
+      3
+    ],
+    "comparison_axes_1997_px": [
+      [
+        [
+          570.5,
+          736.5
+        ],
+        [
+          570.5,
+          553.5
+        ]
+      ],
+      [
+        [
+          716.5,
+          635.5
+        ],
+        [
+          716.5,
+          420.5
+        ]
+      ],
+      [
+        [
+          869.0,
+          608.5
+        ],
+        [
+          869.0,
+          411.5
+        ]
+      ]
+    ],
+    "comparison_axes_art_px": [
+      [
+        [
+          251.0,
+          448.0
+        ],
+        [
+          343.0,
+          408.0
+        ]
+      ],
+      [
+        [
+          355.0,
+          469.0
+        ],
+        [
+          478.0,
+          415.0
+        ]
+      ],
+      [
+        [
+          453.0,
+          485.0
+        ],
+        [
+          549.0,
+          441.0
+        ]
+      ]
+    ],
+    "triangle_prediction_from_halls_only": {
+      "affine_outer_AC": {
+        "training_art_residuals_px": [
+          0.79,
+          0.79,
+          0.74,
+          0.74
+        ],
+        "middle_hall_art_residuals_px": [
+          17.91,
+          5.7
+        ],
+        "triangle_art_corner_residuals_px": [
+          27.02,
+          30.42,
+          27.15
+        ],
+        "triangle_art_corner_RMS_px": 28.24,
+        "predicted_minus_drawn_triangle_centroid_px": [
+          -21.85,
+          -16.79
+        ],
+        "triangle_shape_RMS_after_centroid_removal_px": 6.2,
+        "predicted_triangle": {
+          "xy": [
+            [
+              390.87,
+              371.85
+            ],
+            [
+              488.06,
+              349.1
+            ],
+            [
+              543.53,
+              401.69
+            ]
+          ],
+          "length_AB_BC_AC": [
+            99.82,
+            76.43,
+            155.55
+          ],
+          "BC_over_AB": 0.766,
+          "AC_over_short_sides_mean": 1.765,
+          "angles_A_B_C_deg": [
+            24.23,
+            123.35,
+            32.41
+          ],
+          "vectors_BA_BC_AC": [
+            [
+              -97.19,
+              22.75
+            ],
+            [
+              55.46,
+              52.59
+            ],
+            [
+              152.66,
+              29.84
+            ]
+          ]
+        },
+        "matrix_row_vector_convention": [
+          [
+            0.459794894,
+            0.217266124
+          ],
+          [
+            -0.494453512,
+            0.221140281
+          ],
+          [
+            353.609528041,
+            161.41419561
+          ]
+        ]
+      },
+      "affine_all_halls": {
+        "training_art_residuals_px": [
+          4.84,
+          2.56,
+          13.38,
+          2.93,
+          5.77,
+          2.8
+        ],
+        "middle_hall_art_residuals_px": [
+          13.38,
+          2.93
+        ],
+        "triangle_art_corner_residuals_px": [
+          23.24,
+          24.29,
+          23.69
+        ],
+        "triangle_art_corner_RMS_px": 23.74,
+        "predicted_minus_drawn_triangle_centroid_px": [
+          -17.85,
+          -14.61
+        ],
+        "triangle_shape_RMS_after_centroid_removal_px": 5.63,
+        "predicted_triangle": {
+          "xy": [
+            [
+              393.95,
+              374.15
+            ],
+            [
+              494.08,
+              351.1
+            ],
+            [
+              546.42,
+              403.92
+            ]
+          ],
+          "length_AB_BC_AC": [
+            102.75,
+            74.36,
+            155.34
+          ],
+          "BC_over_AB": 0.724,
+          "AC_over_short_sides_mean": 1.754,
+          "angles_A_B_C_deg": [
+            24.02,
+            121.77,
+            34.22
+          ],
+          "vectors_BA_BC_AC": [
+            [
+              -100.13,
+              23.05
+            ],
+            [
+              52.33,
+              52.83
+            ],
+            [
+              152.46,
+              29.77
+            ]
+          ]
+        },
+        "matrix_row_vector_convention": [
+          [
+            0.449864594,
+            0.217873148
+          ],
+          [
+            -0.517124056,
+            0.223371239
+          ],
+          [
+            371.637240611,
+            162.443899229
+          ]
+        ]
+      },
+      "projective_outer_AC": {
+        "training_art_residuals_px": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "middle_hall_art_residuals_px": [
+          17.93,
+          6.0
+        ],
+        "triangle_art_corner_residuals_px": [
+          25.96,
+          31.5,
+          28.21
+        ],
+        "triangle_art_corner_RMS_px": 28.65,
+        "predicted_minus_drawn_triangle_centroid_px": [
+          -23.56,
+          -14.92
+        ],
+        "triangle_shape_RMS_after_centroid_removal_px": 6.56,
+        "predicted_triangle": {
+          "xy": [
+            [
+              391.24,
+              373.54
+            ],
+            [
+              485.14,
+              352.37
+            ],
+            [
+              540.95,
+              402.33
+            ]
+          ],
+          "length_AB_BC_AC": [
+            96.26,
+            74.9,
+            152.45
+          ],
+          "BC_over_AB": 0.778,
+          "AC_over_short_sides_mean": 1.781,
+          "angles_A_B_C_deg": [
+            23.59,
+            125.46,
+            30.95
+          ],
+          "vectors_BA_BC_AC": [
+            [
+              -93.9,
+              21.17
+            ],
+            [
+              55.8,
+              49.95
+            ],
+            [
+              149.7,
+              28.78
+            ]
+          ]
+        },
+        "matrix_row_vector_convention": [
+          [
+            0.39420182,
+            0.170946321,
+            -5.9157e-05
+          ],
+          [
+            -0.483474414,
+            0.163388275,
+            -8.4034e-05
+          ],
+          [
+            358.181010186,
+            187.292730349,
+            1.0
+          ]
+        ]
+      },
+      "projective_all_halls": {
+        "training_art_residuals_px": [
+          4.69,
+          8.78,
+          11.47,
+          9.33,
+          8.83,
+          5.05
+        ],
+        "middle_hall_art_residuals_px": [
+          11.47,
+          9.33
+        ],
+        "triangle_art_corner_residuals_px": [
+          17.77,
+          42.31,
+          33.46
+        ],
+        "triangle_art_corner_RMS_px": 32.79,
+        "predicted_minus_drawn_triangle_centroid_px": [
+          -28.8,
+          -1.07
+        ],
+        "triangle_shape_RMS_after_centroid_removal_px": 15.64,
+        "predicted_triangle": {
+          "xy": [
+            [
+              397.93,
+              388.93
+            ],
+            [
+              472.86,
+              374.88
+            ],
+            [
+              530.81,
+              405.97
+            ]
+          ],
+          "length_AB_BC_AC": [
+            76.23,
+            65.76,
+            133.97
+          ],
+          "BC_over_AB": 0.863,
+          "AC_over_short_sides_mean": 1.887,
+          "angles_A_B_C_deg": [
+            17.93,
+            141.17,
+            20.9
+          ],
+          "vectors_BA_BC_AC": [
+            [
+              -74.93,
+              14.05
+            ],
+            [
+              57.95,
+              31.09
+            ],
+            [
+              132.88,
+              17.05
+            ]
+          ]
+        },
+        "matrix_row_vector_convention": [
+          [
+            0.000992602,
+            -0.118894849,
+            -0.000484419
+          ],
+          [
+            -0.386363947,
+            -0.059039707,
+            -0.000357713
+          ],
+          [
+            397.346834789,
+            317.645017824,
+            1.0
+          ]
+        ]
+      }
+    },
+    "no_radar_input_in_transfer": true
+  },
+  "hall_related_metric_ratios": {
+    "AB_BC_over_nominal_hall_A_or_C_100m": 0.9,
+    "AC_over_nominal_hall_A_or_C_100m": 1.273,
+    "AB_BC_over_table1_hall_B_126m": 0.714,
+    "AC_over_table1_hall_B_126m": 1.01
+  }
+}

@@ -1,0 +1,1716 @@
+{
+  "source": {
+    "paper": "https://doi.org/10.3390/rs14205231",
+    "journal_pdf_sha256": "29d7be57ed9522e916ca347724f1f427e74a63a8eb349d8016dd384e7977c79d",
+    "trace_json_sha256": "ea18015b18d06c3a1985fbb3d6f7c80fad2e721ab6c6241ce5cd1cfcd2fbe551",
+    "trace_input": "khufu_lines.json",
+    "optical_reference": "https://www.arcgis.com/home/item.html?id=b3d3eae1f3b343729d5e4b8729d81fcc",
+    "optical_mosaic_jpeg_sha256": "7b097f275a5dd33af009a6991b13aef0b4f924bdde0421a670515bb154314e3e",
+    "url_template": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/4905/17/{row}/{col}",
+    "tiles": {
+      "zoom": 17,
+      "min_col": 76870,
+      "max_col": 76872,
+      "min_row": 54084,
+      "max_row": 54086,
+      "per_tile_pixels": 256
+    },
+    "optical_release": "2022-06-29, release of basemap, individual image acquisition date not confirmed",
+    "secondary_optical": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "ground_footprint_survey": "https://www.dashfoundation.org/downloads/archaeology/as-published/AERAGRAM16_2_GDash.pdf#page=4",
+    "rounded_optical_footprint_side_check_EN_m": [
+      229.86,
+      229.73
+    ],
+    "survey_mean_horizontal_base_side_m": 230.363,
+    "east_field_plan": "https://giza.fas.harvard.edu/mapsandplans/50905/full/"
+  },
+  "reference_frame": {
+    "optical_rotated_origin_description": "Local 768 x 768 mosaic of fixed Wayback tiles, rotated CCW 90 degrees. +x south and +y west.",
+    "published_raster_origin": "0-based embedded PDF plate pixels, x right, y down.",
+    "mosaic_mercator_m_per_pixel": 1.194328566955879,
+    "local_m_per_optical_image_pixel_east_north": [
+      1.035401551996055,
+      1.0301921346143998
+    ],
+    "local_origin": "Approximate base center, x=464.5 south and y=355 west in the rotated optical mosaic. On surveyed-corner models the numerical origin is the center of the idealized footprint.",
+    "axis_bearings": "Axial compass bearings modulo 180 degrees. North-south lies near 0/180, east-west near 90. The painted lines have no survey direction of travel."
+  },
+  "groups": {
+    "29": {
+      "primary": {
+        "ground_EN_with_constant_to_embedded_plate_xy": [
+          [
+            -0.36957818,
+            1.54812261
+          ],
+          [
+            2.08691021,
+            0.25360908
+          ],
+          [
+            724.44357747,
+            562.7787099
+          ]
+        ],
+        "local_x_and_y_pixel_scale_m_on_this_assumption": [
+          0.4719,
+          0.6375
+        ],
+        "north_screen_angle_deg_clockwise_from_right": 6.93,
+        "in_sample_rms_m": 4.58,
+        "leave_one_control_out_prediction_error_m": {
+          "roundabout_sw": 9.92,
+          "pit_north_center": 6.91,
+          "pit_south_center": 2.71,
+          "temple_court_center": 10.18,
+          "road_nw_bend": 19.34,
+          "road_sw_bend": 10.99
+        },
+        "controls": [
+          {
+            "name": "roundabout_sw",
+            "landmark": "Center of circular traffic island southwest of the pyramid.",
+            "optical_rotated_xy": [
+              695,
+              456
+            ],
+            "optical_north_up_mosaic_xy": [
+              311,
+              695
+            ],
+            "optical_lat_lon_deg": [
+              29.97702323,
+              31.13310277
+            ],
+            "used_local_ground_EN_m": [
+              -104.576,
+              -237.459
+            ],
+            "raster_xy": [
+              270,
+              334
+            ],
+            "tested_pick_scatter_image_px": [
+              3,
+              9
+            ],
+            "in_sample_error_m": 4.39
+          },
+          {
+            "name": "pit_north_center",
+            "landmark": "Midpoint of the northerly of two narrow surface outlines parallel to the east face.",
+            "optical_rotated_xy": [
+              407,
+              210
+            ],
+            "optical_north_up_mosaic_xy": [
+              557,
+              407
+            ],
+            "optical_lat_lon_deg": [
+              29.97969975,
+              31.13574207
+            ],
+            "used_local_ground_EN_m": [
+              150.133,
+              59.236
+            ],
+            "raster_xy": [
+              783,
+              808
+            ],
+            "tested_pick_scatter_image_px": [
+              4,
+              10
+            ],
+            "in_sample_error_m": 4.75
+          },
+          {
+            "name": "pit_south_center",
+            "landmark": "Midpoint of the southerly of the same two eastern surface outlines.",
+            "optical_rotated_xy": [
+              526,
+              210
+            ],
+            "optical_north_up_mosaic_xy": [
+              557,
+              526
+            ],
+            "optical_lat_lon_deg": [
+              29.97859384,
+              31.13574207
+            ],
+            "used_local_ground_EN_m": [
+              150.133,
+              -63.357
+            ],
+            "raster_xy": [
+              535,
+              777
+            ],
+            "tested_pick_scatter_image_px": [
+              4,
+              10
+            ],
+            "in_sample_error_m": 1.6
+          },
+          {
+            "name": "temple_court_center",
+            "landmark": "Center of visible square eastern temple courtyard; shadows and brightness add ambiguity.",
+            "optical_rotated_xy": [
+              342,
+              178
+            ],
+            "optical_north_up_mosaic_xy": [
+              589,
+              342
+            ],
+            "optical_lat_lon_deg": [
+              29.98030382,
+              31.13608539
+            ],
+            "used_local_ground_EN_m": [
+              183.266,
+              126.199
+            ],
+            "raster_xy": [
+              930,
+              883
+            ],
+            "tested_pick_scatter_image_px": [
+              6,
+              15
+            ],
+            "in_sample_error_m": 5.52
+          },
+          {
+            "name": "road_nw_bend",
+            "landmark": "Center of the arc where the west-side road bends near the northwest corner.",
+            "optical_rotated_xy": [
+              344,
+              480
+            ],
+            "optical_north_up_mosaic_xy": [
+              287,
+              344
+            ],
+            "optical_lat_lon_deg": [
+              29.98028523,
+              31.13284528
+            ],
+            "used_local_ground_EN_m": [
+              -129.425,
+              124.138
+            ],
+            "raster_xy": [
+              1030,
+              390
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              20
+            ],
+            "in_sample_error_m": 2.57
+          },
+          {
+            "name": "road_sw_bend",
+            "landmark": "Center of the arc where the west-side road bends near the southwest corner.",
+            "optical_rotated_xy": [
+              620,
+              482
+            ],
+            "optical_north_up_mosaic_xy": [
+              285,
+              620
+            ],
+            "optical_lat_lon_deg": [
+              29.97772025,
+              31.13282382
+            ],
+            "used_local_ground_EN_m": [
+              -131.496,
+              -160.195
+            ],
+            "raster_xy": [
+              439,
+              329
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              18
+            ],
+            "in_sample_error_m": 6.65
+          }
+        ],
+        "strength": "external surface matching"
+      },
+      "alternative_footprint_proxy_check": {
+        "ground_EN_with_constant_to_embedded_plate_xy": [
+          [
+            -0.33429801,
+            1.61456092
+          ],
+          [
+            1.95089022,
+            0.24926739
+          ],
+          [
+            711.25,
+            570.0
+          ]
+        ],
+        "local_x_and_y_pixel_scale_m_on_this_assumption": [
+          0.5053,
+          0.6122
+        ],
+        "north_screen_angle_deg_clockwise_from_right": 7.28,
+        "in_sample_rms_m": 1.65,
+        "leave_one_control_out_prediction_error_m": {
+          "casing_ne_proxy": 6.51,
+          "casing_se_proxy": 6.7,
+          "casing_nw_proxy": 6.47,
+          "casing_sw_proxy": 6.66
+        },
+        "controls": [
+          {
+            "name": "casing_ne_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              353,
+              244
+            ],
+            "optical_north_up_mosaic_xy": [
+              523,
+              353
+            ],
+            "optical_lat_lon_deg": [
+              29.98020159,
+              31.13537729
+            ],
+            "used_local_ground_EN_m": [
+              115.051,
+              115.312
+            ],
+            "raster_xy": [
+              899,
+              782
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              30
+            ],
+            "in_sample_error_m": 1.65
+          },
+          {
+            "name": "casing_se_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              576,
+              244
+            ],
+            "optical_north_up_mosaic_xy": [
+              523,
+              576
+            ],
+            "optical_lat_lon_deg": [
+              29.97812917,
+              31.13537729
+            ],
+            "used_local_ground_EN_m": [
+              115.312,
+              -115.051
+            ],
+            "raster_xy": [
+              447,
+              730
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              28
+            ],
+            "in_sample_error_m": 1.65
+          },
+          {
+            "name": "casing_nw_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              353,
+              466
+            ],
+            "optical_north_up_mosaic_xy": [
+              301,
+              353
+            ],
+            "optical_lat_lon_deg": [
+              29.98020159,
+              31.13299549
+            ],
+            "used_local_ground_EN_m": [
+              -115.312,
+              115.051
+            ],
+            "raster_xy": [
+              973,
+              415
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              30
+            ],
+            "in_sample_error_m": 1.65
+          },
+          {
+            "name": "casing_sw_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              576,
+              466
+            ],
+            "optical_north_up_mosaic_xy": [
+              301,
+              576
+            ],
+            "optical_lat_lon_deg": [
+              29.97812917,
+              31.13299549
+            ],
+            "used_local_ground_EN_m": [
+              -115.051,
+              -115.312
+            ],
+            "raster_xy": [
+              526,
+              353
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              25
+            ],
+            "in_sample_error_m": 1.65
+          }
+        ],
+        "strength": "footprint hypothesis only"
+      }
+    },
+    "31": {
+      "primary": {
+        "ground_EN_with_constant_to_embedded_plate_xy": [
+          [
+            -0.20485949,
+            -1.57598347
+          ],
+          [
+            -2.24099091,
+            0.32021154
+          ],
+          [
+            704.63279861,
+            600.99505663
+          ]
+        ],
+        "local_x_and_y_pixel_scale_m_on_this_assumption": [
+          0.447,
+          0.6256
+        ],
+        "north_screen_angle_deg_clockwise_from_right": 171.87,
+        "in_sample_rms_m": 4.13,
+        "leave_one_control_out_prediction_error_m": {
+          "roundabout_sw": 13.52,
+          "temple_court_center": null,
+          "road_nw_bend": 37.48,
+          "road_sw_bend": 10.9
+        },
+        "controls": [
+          {
+            "name": "roundabout_sw",
+            "landmark": "Center of circular traffic island southwest of the pyramid.",
+            "optical_rotated_xy": [
+              695,
+              456
+            ],
+            "optical_north_up_mosaic_xy": [
+              311,
+              695
+            ],
+            "optical_lat_lon_deg": [
+              29.97702323,
+              31.13310277
+            ],
+            "used_local_ground_EN_m": [
+              -104.576,
+              -237.459
+            ],
+            "raster_xy": [
+              1250,
+              685
+            ],
+            "tested_pick_scatter_image_px": [
+              3,
+              10
+            ],
+            "in_sample_error_m": 4.97
+          },
+          {
+            "name": "temple_court_center",
+            "landmark": "Center of visible square eastern temple courtyard; shadows and brightness add ambiguity.",
+            "optical_rotated_xy": [
+              342,
+              178
+            ],
+            "optical_north_up_mosaic_xy": [
+              589,
+              342
+            ],
+            "optical_lat_lon_deg": [
+              29.98030382,
+              31.13608539
+            ],
+            "used_local_ground_EN_m": [
+              183.266,
+              126.199
+            ],
+            "raster_xy": [
+              385,
+              353
+            ],
+            "tested_pick_scatter_image_px": [
+              6,
+              15
+            ],
+            "in_sample_error_m": 0.44
+          },
+          {
+            "name": "road_nw_bend",
+            "landmark": "Center of the arc where the west-side road bends near the northwest corner.",
+            "optical_rotated_xy": [
+              344,
+              480
+            ],
+            "optical_north_up_mosaic_xy": [
+              287,
+              344
+            ],
+            "optical_lat_lon_deg": [
+              29.98028523,
+              31.13284528
+            ],
+            "used_local_ground_EN_m": [
+              -129.425,
+              124.138
+            ],
+            "raster_xy": [
+              450,
+              843
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              18
+            ],
+            "in_sample_error_m": 1.79
+          },
+          {
+            "name": "road_sw_bend",
+            "landmark": "Center of the arc where the west-side road bends near the southwest corner.",
+            "optical_rotated_xy": [
+              620,
+              482
+            ],
+            "optical_north_up_mosaic_xy": [
+              285,
+              620
+            ],
+            "optical_lat_lon_deg": [
+              29.97772025,
+              31.13282382
+            ],
+            "used_local_ground_EN_m": [
+              -131.496,
+              -160.195
+            ],
+            "raster_xy": [
+              1101,
+              763
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              16
+            ],
+            "in_sample_error_m": 6.33
+          }
+        ],
+        "strength": "external surface matching"
+      },
+      "alternative_footprint_proxy_check": {
+        "ground_EN_with_constant_to_embedded_plate_xy": [
+          [
+            -0.32745154,
+            -1.49149081
+          ],
+          [
+            -2.17086033,
+            0.32171079
+          ],
+          [
+            707.0,
+            596.25
+          ]
+        ],
+        "local_x_and_y_pixel_scale_m_on_this_assumption": [
+          0.4564,
+          0.6567
+        ],
+        "north_screen_angle_deg_clockwise_from_right": 171.57,
+        "in_sample_rms_m": 4.45,
+        "leave_one_control_out_prediction_error_m": {
+          "casing_ne_proxy": 16.91,
+          "casing_se_proxy": 17.58,
+          "casing_nw_proxy": 18.03,
+          "casing_sw_proxy": 18.81
+        },
+        "controls": [
+          {
+            "name": "casing_ne_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              353,
+              244
+            ],
+            "optical_north_up_mosaic_xy": [
+              523,
+              353
+            ],
+            "optical_lat_lon_deg": [
+              29.98020159,
+              31.13537729
+            ],
+            "used_local_ground_EN_m": [
+              115.051,
+              115.312
+            ],
+            "raster_xy": [
+              428,
+              464
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              26
+            ],
+            "in_sample_error_m": 4.45
+          },
+          {
+            "name": "casing_se_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              576,
+              244
+            ],
+            "optical_north_up_mosaic_xy": [
+              523,
+              576
+            ],
+            "optical_lat_lon_deg": [
+              29.97812917,
+              31.13537729
+            ],
+            "used_local_ground_EN_m": [
+              115.312,
+              -115.051
+            ],
+            "raster_xy": [
+              910,
+              385
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              30
+            ],
+            "in_sample_error_m": 4.45
+          },
+          {
+            "name": "casing_nw_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              353,
+              466
+            ],
+            "optical_north_up_mosaic_xy": [
+              301,
+              353
+            ],
+            "optical_lat_lon_deg": [
+              29.98020159,
+              31.13299549
+            ],
+            "used_local_ground_EN_m": [
+              -115.312,
+              115.051
+            ],
+            "raster_xy": [
+              486,
+              803
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              22
+            ],
+            "in_sample_error_m": 4.45
+          },
+          {
+            "name": "casing_sw_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              576,
+              466
+            ],
+            "optical_north_up_mosaic_xy": [
+              301,
+              576
+            ],
+            "optical_lat_lon_deg": [
+              29.97812917,
+              31.13299549
+            ],
+            "used_local_ground_EN_m": [
+              -115.051,
+              -115.312
+            ],
+            "raster_xy": [
+              1004,
+              733
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              24
+            ],
+            "in_sample_error_m": 4.45
+          }
+        ],
+        "strength": "footprint hypothesis only"
+      }
+    },
+    "23": {
+      "primary": {
+        "ground_EN_with_constant_to_embedded_plate_xy": [
+          [
+            -0.21996535,
+            -1.74021053
+          ],
+          [
+            -2.0752952,
+            0.18374271
+          ],
+          [
+            624.28949319,
+            482.90636486
+          ]
+        ],
+        "local_x_and_y_pixel_scale_m_on_this_assumption": [
+          0.4792,
+          0.5715
+        ],
+        "north_screen_angle_deg_clockwise_from_right": 174.94,
+        "in_sample_rms_m": 5.75,
+        "leave_one_control_out_prediction_error_m": {
+          "pit_north_center": 10.1,
+          "pit_south_center": 15.87,
+          "temple_court_center": 8.74,
+          "road_sw_bend": 36.26,
+          "north_road_fork": 31.57
+        },
+        "controls": [
+          {
+            "name": "pit_north_center",
+            "landmark": "Midpoint of the northerly of two narrow surface outlines parallel to the east face.",
+            "optical_rotated_xy": [
+              407,
+              210
+            ],
+            "optical_north_up_mosaic_xy": [
+              557,
+              407
+            ],
+            "optical_lat_lon_deg": [
+              29.97969975,
+              31.13574207
+            ],
+            "used_local_ground_EN_m": [
+              150.133,
+              59.236
+            ],
+            "raster_xy": [
+              483,
+              231
+            ],
+            "tested_pick_scatter_image_px": [
+              4,
+              11
+            ],
+            "in_sample_error_m": 7.08
+          },
+          {
+            "name": "pit_south_center",
+            "landmark": "Midpoint of the southerly of the same two eastern surface outlines.",
+            "optical_rotated_xy": [
+              526,
+              210
+            ],
+            "optical_north_up_mosaic_xy": [
+              557,
+              526
+            ],
+            "optical_lat_lon_deg": [
+              29.97859384,
+              31.13574207
+            ],
+            "used_local_ground_EN_m": [
+              150.133,
+              -63.357
+            ],
+            "raster_xy": [
+              708,
+              203
+            ],
+            "tested_pick_scatter_image_px": [
+              4,
+              11
+            ],
+            "in_sample_error_m": 8.12
+          },
+          {
+            "name": "temple_court_center",
+            "landmark": "Center of visible square eastern temple courtyard; shadows and brightness add ambiguity.",
+            "optical_rotated_xy": [
+              342,
+              178
+            ],
+            "optical_north_up_mosaic_xy": [
+              589,
+              342
+            ],
+            "optical_lat_lon_deg": [
+              29.98030382,
+              31.13608539
+            ],
+            "used_local_ground_EN_m": [
+              183.266,
+              126.199
+            ],
+            "raster_xy": [
+              324,
+              196
+            ],
+            "tested_pick_scatter_image_px": [
+              6,
+              14
+            ],
+            "in_sample_error_m": 5.13
+          },
+          {
+            "name": "road_sw_bend",
+            "landmark": "Center of the arc where the west-side road bends near the southwest corner.",
+            "optical_rotated_xy": [
+              620,
+              482
+            ],
+            "optical_north_up_mosaic_xy": [
+              285,
+              620
+            ],
+            "optical_lat_lon_deg": [
+              29.97772025,
+              31.13282382
+            ],
+            "used_local_ground_EN_m": [
+              -131.496,
+              -160.195
+            ],
+            "raster_xy": [
+              990,
+              686
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              20
+            ],
+            "in_sample_error_m": 2.96
+          },
+          {
+            "name": "north_road_fork",
+            "landmark": "Northern approach road fork visible outside the pyramid shadow.",
+            "optical_rotated_xy": [
+              252,
+              391
+            ],
+            "optical_north_up_mosaic_xy": [
+              376,
+              252
+            ],
+            "optical_lat_lon_deg": [
+              29.98114021,
+              31.13380015
+            ],
+            "used_local_ground_EN_m": [
+              -37.274,
+              218.916
+            ],
+            "raster_xy": [
+              172,
+              584
+            ],
+            "tested_pick_scatter_image_px": [
+              9,
+              19
+            ],
+            "in_sample_error_m": 3.74
+          }
+        ],
+        "strength": "external surface matching"
+      }
+    },
+    "38": {
+      "primary": {
+        "ground_EN_with_constant_to_embedded_plate_xy": [
+          [
+            0.89289841,
+            -2.57119124
+          ],
+          [
+            -2.64264245,
+            -0.73871264
+          ],
+          [
+            688.5,
+            490.75
+          ]
+        ],
+        "local_x_and_y_pixel_scale_m_on_this_assumption": [
+          0.3589,
+          0.3742
+        ],
+        "north_screen_angle_deg_clockwise_from_right": 195.62,
+        "in_sample_rms_m": 0.21,
+        "leave_one_control_out_prediction_error_m": {
+          "casing_ne_proxy": 0.82,
+          "casing_se_proxy": 0.82,
+          "casing_nw_proxy": 0.83,
+          "casing_sw_proxy": 0.83
+        },
+        "controls": [
+          {
+            "name": "casing_ne_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              353,
+              244
+            ],
+            "optical_north_up_mosaic_xy": [
+              523,
+              353
+            ],
+            "optical_lat_lon_deg": [
+              29.98020159,
+              31.13537729
+            ],
+            "used_local_ground_EN_m": [
+              115.051,
+              115.312
+            ],
+            "raster_xy": [
+              487,
+              110
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              28
+            ],
+            "in_sample_error_m": 0.21
+          },
+          {
+            "name": "casing_se_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              576,
+              244
+            ],
+            "optical_north_up_mosaic_xy": [
+              523,
+              576
+            ],
+            "optical_lat_lon_deg": [
+              29.97812917,
+              31.13537729
+            ],
+            "used_local_ground_EN_m": [
+              115.312,
+              -115.051
+            ],
+            "raster_xy": [
+              1095,
+              279
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              32
+            ],
+            "in_sample_error_m": 0.21
+          },
+          {
+            "name": "casing_nw_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              353,
+              466
+            ],
+            "optical_north_up_mosaic_xy": [
+              301,
+              353
+            ],
+            "optical_lat_lon_deg": [
+              29.98020159,
+              31.13299549
+            ],
+            "used_local_ground_EN_m": [
+              -115.312,
+              115.051
+            ],
+            "raster_xy": [
+              281,
+              702
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              30
+            ],
+            "in_sample_error_m": 0.21
+          },
+          {
+            "name": "casing_sw_proxy",
+            "landmark": "Approximate ground intersection of two base edges. Identity and location obscured by radar scattering/shadow.",
+            "optical_rotated_xy": [
+              576,
+              466
+            ],
+            "optical_north_up_mosaic_xy": [
+              301,
+              576
+            ],
+            "optical_lat_lon_deg": [
+              29.97812917,
+              31.13299549
+            ],
+            "used_local_ground_EN_m": [
+              -115.051,
+              -115.312
+            ],
+            "raster_xy": [
+              891,
+              872
+            ],
+            "tested_pick_scatter_image_px": [
+              8,
+              42
+            ],
+            "in_sample_error_m": 0.21
+          }
+        ],
+        "strength": "footprint hypothesis only"
+      }
+    }
+  },
+  "figure38_external_direction_test_plate_pixels": {
+    "south_perimeter_row_eastward_xy": [
+      [
+        936,
+        845
+      ],
+      [
+        1111,
+        342
+      ]
+    ],
+    "east_perimeter_edge_southward_xy": [
+      [
+        526,
+        101
+      ],
+      [
+        1088,
+        256
+      ]
+    ]
+  },
+  "results": {
+    "29": {
+      "projected_length_m": 240.27,
+      "axis_bearing_deg_true_north_mod_180": 83.96,
+      "bearing_deg_in_printed_endpoint_order": 263.96,
+      "endpoint_difference_EN_m": [
+        -238.94,
+        -25.27
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          134.34,
+          -6.26
+        ],
+        [
+          -104.61,
+          -31.53
+        ]
+      ],
+      "reference_figure": 29,
+      "published_reference_plate_endpoints_xy": [
+        [
+          661.74,
+          769.16
+        ],
+        [
+          697.31,
+          392.84
+        ]
+      ],
+      "source_xref": 224,
+      "table_5": {
+        "looking_direction": "Eastern-side",
+        "orientation": "Vertical"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -2.78,
+          3.18
+        ],
+        "projected_length_m_p05_p95": [
+          225.68,
+          257.23
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 230.78,
+        "axis_bearing_deg_true_north_mod_180": 84.74,
+        "bearing_deg_in_printed_endpoint_order": 264.74,
+        "endpoint_difference_EN_m": [
+          -229.81,
+          -21.15
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            123.99,
+            -4.13
+          ],
+          [
+            -105.82,
+            -25.28
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.84,
+          6.98
+        ],
+        "projected_length_m_p05_p95": [
+          204.76,
+          264.54
+        ]
+      }
+    },
+    "30": {
+      "projected_length_m": 210.76,
+      "axis_bearing_deg_true_north_mod_180": 91.07,
+      "bearing_deg_in_printed_endpoint_order": 271.07,
+      "endpoint_difference_EN_m": [
+        -210.72,
+        3.95
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          114.53,
+          86.91
+        ],
+        [
+          -96.19,
+          90.85
+        ]
+      ],
+      "reference_figure": 29,
+      "published_reference_plate_endpoints_xy": [
+        [
+          863.48,
+          762.12
+        ],
+        [
+          949.6,
+          436.9
+        ]
+      ],
+      "source_xref": 226,
+      "table_5": {
+        "looking_direction": "Northern side",
+        "orientation": "Horizontal"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -3.08,
+          3.39
+        ],
+        "projected_length_m_p05_p95": [
+          196.74,
+          226.5
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 203.09,
+        "axis_bearing_deg_true_north_mod_180": 92.65,
+        "bearing_deg_in_printed_endpoint_order": 272.65,
+        "endpoint_difference_EN_m": [
+          -202.88,
+          9.38
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            104.19,
+            95.88
+          ],
+          [
+            -98.69,
+            105.26
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.26,
+          7.94
+        ],
+        "projected_length_m_p05_p95": [
+          180.36,
+          233.56
+        ]
+      }
+    },
+    "32": {
+      "projected_length_m": 142.97,
+      "axis_bearing_deg_true_north_mod_180": 0.68,
+      "bearing_deg_in_printed_endpoint_order": 0.68,
+      "endpoint_difference_EN_m": [
+        1.7,
+        142.96
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          -15.27,
+          -96.43
+        ],
+        [
+          -13.57,
+          46.53
+        ]
+      ],
+      "reference_figure": 29,
+      "published_reference_plate_endpoints_xy": [
+        [
+          528.85,
+          514.69
+        ],
+        [
+          826.56,
+          553.57
+        ]
+      ],
+      "source_xref": 233,
+      "table_5": {
+        "looking_direction": "Eastern side",
+        "orientation": "Horizontal"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.09,
+          3.63
+        ],
+        "projected_length_m_p05_p95": [
+          135.57,
+          151.33
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 152.69,
+        "axis_bearing_deg_true_north_mod_180": 0.19,
+        "bearing_deg_in_printed_endpoint_order": 0.19,
+        "endpoint_difference_EN_m": [
+          0.51,
+          152.69
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            -19.31,
+            -96.8
+          ],
+          [
+            -18.8,
+            55.88
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -7.37,
+          6.72
+        ],
+        "projected_length_m_p05_p95": [
+          139.14,
+          170.66
+        ]
+      }
+    },
+    "36": {
+      "projected_length_m": 232.97,
+      "axis_bearing_deg_true_north_mod_180": 84.51,
+      "bearing_deg_in_printed_endpoint_order": 264.51,
+      "endpoint_difference_EN_m": [
+        -231.9,
+        -22.31
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          126.54,
+          -7.93
+        ],
+        [
+          -105.36,
+          -30.24
+        ]
+      ],
+      "reference_figure": 29,
+      "published_reference_plate_endpoints_xy": [
+        [
+          661.12,
+          756.66
+        ],
+        [
+          700.27,
+          392.0
+        ]
+      ],
+      "source_xref": 244,
+      "table_5": {
+        "looking_direction": "Eastern side",
+        "orientation": "Vertical investigation"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -2.8,
+          3.16
+        ],
+        "projected_length_m_p05_p95": [
+          218.71,
+          249.55
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 223.79,
+        "axis_bearing_deg_true_north_mod_180": 85.35,
+        "bearing_deg_in_printed_endpoint_order": 265.35,
+        "endpoint_difference_EN_m": [
+          -223.05,
+          -18.15
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            116.5,
+            -5.73
+          ],
+          [
+            -106.56,
+            -23.89
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.79,
+          7.05
+        ],
+        "projected_length_m_p05_p95": [
+          198.52,
+          256.37
+        ]
+      }
+    },
+    "31": {
+      "projected_length_m": 115.77,
+      "axis_bearing_deg_true_north_mod_180": 177.58,
+      "bearing_deg_in_printed_endpoint_order": 177.58,
+      "endpoint_difference_EN_m": [
+        4.88,
+        -115.67
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          72.88,
+          38.29
+        ],
+        [
+          77.76,
+          -77.38
+        ]
+      ],
+      "reference_figure": 31,
+      "published_reference_plate_endpoints_xy": [
+        [
+          603.9,
+          498.4
+        ],
+        [
+          862.12,
+          453.67
+        ]
+      ],
+      "source_xref": 228,
+      "table_5": {
+        "looking_direction": "Western side",
+        "orientation": "Horizontal"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.24,
+          4.12
+        ],
+        "projected_length_m_p05_p95": [
+          109.41,
+          123.19
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 119.65,
+        "axis_bearing_deg_true_north_mod_180": 177.99,
+        "bearing_deg_in_printed_endpoint_order": 177.99,
+        "endpoint_difference_EN_m": [
+          4.2,
+          -119.58
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            73.46,
+            36.41
+          ],
+          [
+            77.66,
+            -83.17
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -6.67,
+          7.33
+        ],
+        "projected_length_m_p05_p95": [
+          110.94,
+          130.96
+        ]
+      }
+    },
+    "33": {
+      "projected_length_m": 216.82,
+      "axis_bearing_deg_true_north_mod_180": 178.04,
+      "bearing_deg_in_printed_endpoint_order": 178.04,
+      "endpoint_difference_EN_m": [
+        7.4,
+        -216.7
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          -131.74,
+          96.65
+        ],
+        [
+          -124.35,
+          -120.05
+        ]
+      ],
+      "reference_figure": 31,
+      "published_reference_plate_endpoints_xy": [
+        [
+          515.04,
+          839.57
+        ],
+        [
+          999.14,
+          758.52
+        ]
+      ],
+      "source_xref": 235,
+      "table_5": {
+        "looking_direction": "Western side",
+        "orientation": "Horizontal"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.22,
+          4.08
+        ],
+        "projected_length_m_p05_p95": [
+          205.0,
+          230.64
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 223.99,
+        "axis_bearing_deg_true_north_mod_180": 178.45,
+        "bearing_deg_in_printed_endpoint_order": 178.45,
+        "endpoint_difference_EN_m": [
+          6.04,
+          -223.91
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            -139.53,
+            109.47
+          ],
+          [
+            -133.48,
+            -114.44
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -6.65,
+          7.35
+        ],
+        "projected_length_m_p05_p95": [
+          207.62,
+          245.06
+        ]
+      }
+    },
+    "34": {
+      "projected_length_m": 245.2,
+      "axis_bearing_deg_true_north_mod_180": 84.66,
+      "bearing_deg_in_printed_endpoint_order": 264.66,
+      "endpoint_difference_EN_m": [
+        -244.13,
+        -22.83
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          116.17,
+          107.4
+        ],
+        [
+          -127.96,
+          84.57
+        ]
+      ],
+      "reference_figure": 31,
+      "published_reference_plate_endpoints_xy": [
+        [
+          440.15,
+          452.3
+        ],
+        [
+          541.32,
+          829.74
+        ]
+      ],
+      "source_xref": 237,
+      "table_5": {
+        "looking_direction": "Northern side",
+        "orientation": "Horizontal"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.01,
+          4.31
+        ],
+        "projected_length_m_p05_p95": [
+          225.6,
+          269.08
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 254.95,
+        "axis_bearing_deg_true_north_mod_180": 88.16,
+        "bearing_deg_in_printed_endpoint_order": 268.16,
+        "endpoint_difference_EN_m": [
+          -254.82,
+          -8.17
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            119.15,
+            104.95
+          ],
+          [
+            -135.67,
+            96.78
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -1.16,
+          8.51
+        ],
+        "projected_length_m_p05_p95": [
+          227.43,
+          290.08
+        ]
+      }
+    },
+    "35": {
+      "projected_length_m": 243.0,
+      "axis_bearing_deg_true_north_mod_180": 91.07,
+      "bearing_deg_in_printed_endpoint_order": 271.07,
+      "endpoint_difference_EN_m": [
+        -242.96,
+        4.53
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          120.6,
+          -22.21
+        ],
+        [
+          -122.36,
+          -17.69
+        ]
+      ],
+      "reference_figure": 31,
+      "published_reference_plate_endpoints_xy": [
+        [
+          729.71,
+          403.82
+        ],
+        [
+          769.34,
+          788.17
+        ]
+      ],
+      "source_xref": 242,
+      "table_5": {
+        "looking_direction": "Western side",
+        "orientation": "Vertical"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -4.25,
+          4.56
+        ],
+        "projected_length_m_p05_p95": [
+          222.11,
+          268.07
+        ]
+      },
+      "footprint_proxy_check": {
+        "projected_length_m": 254.17,
+        "axis_bearing_deg_true_north_mod_180": 94.51,
+        "bearing_deg_in_printed_endpoint_order": 274.51,
+        "endpoint_difference_EN_m": [
+          -253.39,
+          19.97
+        ],
+        "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+          [
+            122.77,
+            -28.98
+          ],
+          [
+            -130.62,
+            -9.01
+          ]
+        ]
+      },
+      "footprint_pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -1.24,
+          8.41
+        ],
+        "projected_length_m_p05_p95": [
+          226.56,
+          289.61
+        ]
+      }
+    },
+    "38": {
+      "projected_length_m": 122.43,
+      "axis_bearing_deg_true_north_mod_180": 92.38,
+      "bearing_deg_in_printed_endpoint_order": 92.38,
+      "endpoint_difference_EN_m": [
+        122.32,
+        -5.09
+      ],
+      "ground_equivalent_endpoint_EN_m_relative_to_local_origin": [
+        [
+          -18.75,
+          -45.38
+        ],
+        [
+          103.57,
+          -50.46
+        ]
+      ],
+      "reference_figure": 38,
+      "published_reference_plate_endpoints_xy": [
+        [
+          791.67,
+          572.48
+        ],
+        [
+          914.33,
+          261.73
+        ]
+      ],
+      "source_xref": 251,
+      "table_5": {
+        "looking_direction": "Southern side",
+        "orientation": "Horizontal"
+      },
+      "pick_jitter_sensitivity": {
+        "scenarios": 2000,
+        "bearing_shift_deg_p05_p95_around_primary": [
+          -5.15,
+          4.58
+        ],
+        "projected_length_m_p05_p95": [
+          112.47,
+          134.23
+        ]
+      },
+      "axial_angle_to_east_west_wall_stripe_deg": 2.35,
+      "axial_angle_to_north_south_boundary_deg": 87.42,
+      "status": "Direction supported by two exterior stripes. Length is a footprint-scaling estimate with no independent local cross-check."
+    }
+  },
+  "axial_ground_separations_deg": {
+    "29a_30a": 7.11,
+    "31a_32a": 3.1,
+    "33a_34a": 86.62,
+    "30a_38a": 1.31
+  },
+  "limitations": [
+    "Ground positions are inferred from externally recognizable plan features, never from any right panel, tomogram, bright underground trace or scene metadata.",
+    "SAR slant-range/radar layover, shadow and render resampling mean the line's ground-equivalent projection is conditional. An affine approximation can support predominant orientation and an order-of-magnitude length. It does not recover the physical length or sampling of the applied tomographic investigation line.",
+    "The printed left axes contain no scene indices. These fitted local scales apply only to the left PDF rasters. They do not calibrate the printed right axes or any depth coordinate.",
+    "Corner proxies are manual approximate visible surface intersections. The survey sets their spacing, not a demonstrated identity between every radiometric corner and original casing. The 38a fit is footprint-constrained. Its tiny fitting residual is not an independent accuracy check.",
+    "Sensitivity ranges use the listed illustrative pick scatter (two thousand locally re-fit models), not a probabilistic survey claim. They do not cover arbitrary cross-panel misidentification or radar systematic distortion.",
+    "An unavailable leave-one-out error means the remaining controls did not sufficiently span two ground axes. This matters particularly for the western-looking family, whose eastern temple control supplies leverage."
+  ]
+}

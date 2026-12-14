@@ -1,0 +1,76 @@
+{
+  "question": "Does the stated 42 degree inclination occur on the printed tomograms, before reconstruction?",
+  "context": "Section 5.4 of https://www.mdpi.com/2072-4292/14/20/5231 refers to the two ascending ramps in figures 39 and 40. Their mapped counterparts in 31 and 32 have numeric pixel axes. The movie and stills already gave roughly 17 to 20 degrees. The bright streaks have been seen. From eye estimates the scaling of the ticks could make these streaks nearly 42 degrees. No numerical line fits on the right-hand panels were run for this question.",
+  "assumptions": "Regress native raster position on the numeric tick labels. Use the plotted units in both directions as equal steps, with y increasing downwards. Section 5.2 mentions one meter of spatial resolution per pixel. That need not mean identical sample spacing. Under a metric hypothesis use absolute angles, as the direction of increasing height is ambiguous. Also report the apparent angle on each graphic and the ratio of depth step to horizontal step needed to recover 42 degrees or the movie slope. Full 3D inclination and a projected section can differ.",
+  "method": "Read index from the nearest color on each plot’s adjacent bar. Average duplicate bar positions. Sample at integer tick coordinates x from 50 to 500, y 50 to 1000 with bilinear interpolation. Smooth by a Gaussian of 2 horizontal and 8 vertical units. Strongest line read independently in each column. Fit a Theil-Sen slope over x 200 to 400. Repeat over 150 to 425, 100 to 450 and 50 to 500. Repeat using red minus blue. Print both angles for both sections. Also report the upper band in a separate test because a leader can refer to a different line.",
+  "arrow": "Read yellow arrow tips at (3653,503) and (4354,569) in 39 and 40, manually estimated from native crops. Use the frozen links back to 31 and 32. Fit a line with slope from -1.60 to +1.60 by .01 and vertical intercept at the tip x from 40 units above through 110 below the tip y in steps of 2. Score by mean of the smoothed value minus its mean at y plus and minus 65. Fit on alternating blocks floor(x/20) even within x 100 to 450. Evaluate on odd blocks. Use y 1 to 1250 for this step. Restrict to lines where both controls fit over the whole x window. For sensitivity vary the anchor range to -20 through 60, and -60 through 160. Also compare against lines shifted plus and minus 100 and 150, reporting the available support.",
+  "rule": "A 42 degree match means 39 to 45 degrees inclusive. Claim a consistent match only for both panels, their primary peak fits and their primary arrow fits. Require primary arrows to have test contrast above .05 on the normalized bar and to beat every shift with at least half the test columns available. Score the dominant and the pointed bands separately even if the overall rule fails. No inference that a line is necessarily the feature, or that an index is a meter. Cross-check the printed scales and model geometrically.",
+  "prior": "https://github.com/kravtsovd/giza-radar-check/issues/29#issuecomment-7675913947",
+  "axes": {
+    "31": {
+      "bar": 2467,
+      "x": [
+        1535,
+        1620,
+        1706,
+        1791,
+        1877,
+        1961,
+        2047,
+        2133,
+        2219,
+        2303,
+        2389
+      ],
+      "y": [
+        212,
+        316,
+        422,
+        526,
+        632,
+        738,
+        843
+      ],
+      "other": 39,
+      "tip": [
+        3653,
+        503
+      ],
+      "movie": 19.55
+    },
+    "32": {
+      "bar": 2531,
+      "x": [
+        1570,
+        1655,
+        1742,
+        1828,
+        1914,
+        2000,
+        2087,
+        2173,
+        2259,
+        2345,
+        2432
+      ],
+      "y": [
+        147,
+        232,
+        316,
+        402,
+        486,
+        572,
+        656,
+        740,
+        826
+      ],
+      "other": 40,
+      "tip": [
+        4354,
+        569
+      ],
+      "movie": 19.29
+    }
+  },
+  "labels": "Tick lists start at x 50 and y 200 and repeat at intervals of 50 and 200 respectively. Use panel limits for the bar and the previously measured crop bounds. Compare 31 to the first film estimate and 32 to the second, also consider interchanging them."
+}

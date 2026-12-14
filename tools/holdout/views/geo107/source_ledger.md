@@ -1,0 +1,54 @@
+# Position audit of the 23 Giza South Cemetery targets
+
+**The published target coordinates match the archived picks.** The independent optical fit moves them by **0.77-2.90 m**. It also reduces a **4.38-5.29 m** sheet join discrepancy to **0.48-0.79 m**. This supports the placement of the cemetery and the relative layout. The available images do not establish a 6 m absolute error bound.
+
+| Check | Finding |
+|---|---|
+| Coordinate transfer | All 23 points joined uniquely by coordinates. The largest join error was 0.0069 m. |
+| Plan 5 refit | Median shift is **0.57 m east, 1.17 m north** across 19 targets. |
+| Plan 6 refit | Median shift is **2.63 m east, 0.69 m north** across four targets. |
+| Separate optical rendering | Fifteen openings show a common **1.55 m east, 2.70 m north** shift from standard World Imagery to Clarity. |
+| Absolute uncertainty | Esri reports **0.50 m resolution** and an **8.47 m accuracy** field for World Imagery here. The field's statistical definition is unspecified in the response. |
+| Target identity | The source drawings preserve the order of the close pairs checked. S68's apparent optical marker is uncertain. |
+
+The [frozen positions table](target_positions.csv) lists the original and alternate coordinates, shifts, registration sensitivity, nearby targets and optical evidence for each row. Its SHA-256 is `0413a880ac50022e092692599a30a52800014ae1962cf70f7b19cdc2c87c8493`. The positions were selected using only maps and optical imagery. No radar result was read. Keep the complete table together for sensitivity analysis.
+
+<details>
+<summary>Which plans, images and fits</summary>
+
+- The coordinate join used `../field86new/blind/targets.json` and `../field86new/sealed/georeferenced_picks.json`. It used only location and the named historical picks. All 23 matched different picks. The three additional historical picks were outside the blind list. The numeric table uses longitude then latitude in WGS 84. [Blind target inputs](../../../../data/evidence/holdout/J/blind/targets.json) · [Historical projection](../../../../data/evidence/holdout/J/sealed/georeferenced_picks.json)
+- The original drawings are Otto Daum's Plans 5 and 6, published in Junker, *Gîza XII* (1955), PDF pp. 287-288. In both sheets, page-right points north and page-down points east. The mapped east-west mastaba row and the site's relation to Khufu independently support this orientation. In the published 2006 survey, the long sides of the western South Cemetery mastabas lie within about 1.1° of true north. The printed 50 m bars give 0.1453 and 0.1462 m per raster pixel in the page-right direction. The optical affine fit gives 0.1437 and 0.1436 m per pixel along that axis, respectively. The fitted direction is 0.58° and 0.16° west of true north. [Plan 5 catalogue](https://giza.fas.harvard.edu/mapsandplans/38289/full/) · [Plan 6 catalogue](https://giza.fas.harvard.edu/mapsandplans/38290/full/) · [Source plates](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_12.pdf#page=287) · [Nell and Ruggles, Tables 2a-2b](https://arxiv.org/pdf/1302.5622#page=15)
+- I used 24 wall endpoints on the standard World Imagery tiles. The controls cover mastabas I, III and IV on Plan 5, and VI-X on Plan 6. Each uses the north and south ends of the west boundary and the visible end of the north wall to the east. No test-target aperture was used as a fit control. The reference outputs use a separate affine fit per sheet. The alternative fits omit the less clear east endpoints, apply a similarity transform with one scale and rotation, or return to the original CfA geometry. In every family I withheld each whole building in turn. Holding out a corner would leave three controls on the same building and understate the uncertainty. [Manual control clicks](optical_controls.json) · [Original CfA-derived registration](../../../../data/evidence/holdout/J/sealed/horizontal_audit.json) · [CfA geometry layer](https://services1.arcgis.com/qN3V93cYGMKQCOxL/ArcGIS/rest/services/Giza_Cemetery__Search_From_Above__WFL1/FeatureServer/18)
+- The standard-image fit uses the existing unmarked World Imagery crop for the optical controls. Pixel positions are in the recorded 2x display image. The code converts those pixels through inverse Web Mercator and local WGS 84 scale into metres east and north. I fetched the same tile grid independently from Esri Clarity, an archive basemap. Road traffic and modern structures differ between the renderings. Their source products share the Esri basemap frame and can still share geolocation errors. Clarity's identify endpoint yielded no comparable capture metadata. At the centre of the World Imagery crop, Esri identifies Vantor Vivid Advanced, **17 April 2025**, **0.50 m** resolution, **8.47 m** accuracy. The zoom and the 2x display spacing do not give the positional accuracy. [Esri metadata and ten direct Clarity tile requests](secondary_image_tiles.json) · [Esri World Imagery documentation](https://doc.arcgis.com/en/data-appliance/latest/imagery-elevation/world-imagery.htm) · [Esri Clarity description](https://support.esri.com/en-us/knowledge-base/why-does-the-world-imagery-basemap-quality-appear-to-ha-000017533)
+
+</details>
+
+<details>
+<summary>Independent errors, seam and label checks</summary>
+
+| Diagnostic | Plan 5 | Plan 6 |
+|---|---:|---:|
+| Optical affine hold-one-building-out wall error, RMS / max | 1.46 / 2.41 m | 1.92 / 4.76 m |
+| Optical west walls only, equivalent affine error | 1.99 / 3.11 m | 1.10 / 2.00 m |
+| CfA affine hold-one-building-out wall error | 2.48 / 4.44 m | 1.88 / 3.66 m |
+| Largest target move under any full fit in the tested families | 3.12 m | 3.28 m |
+| Largest target move when leaving out a building in the optical reference fit | 3.28 m | 3.47 m |
+
+The west-only and full-wall variants reveal sensitivity to poorly preserved walls. Seven additional dark opening centres were held out from every fit. With the optical reference fit, those centres were **0.95-3.00 m** from the mapped detail, compared with **0.76-4.99 m** under the original fits. Individual bright or dark features can reflect relief, shadow, repairs or a different hole. Repeat clicks in the two images have **0.89 m RMS** residual about their shared shift. The 2x mosaic is not an additional observation. [Complete geometry output](geometry_audit.json)
+
+Under the original registrations, four duplicated features, S71, the other VI opening, S126 and S125, place Plan 6 **4.35-5.13 m west** and **0.43-1.57 m south** of Plan 5. The reference optical fits reduce the differences to **0.48-0.79 m**. None of the four duplicate openings was used as a fit control. Figure 65 puts S125 about **2.83 m north** of S126. The two original separate registrations give **4.31 m east and 3.32 m north** when their outputs are mixed. Keeping both identifications on either single sheet restores **2.88-2.89 m** separation and nearly zero east offset. S125 in this comparison is not one of the 23 blind targets. The archive remains unchanged. [Gîza X, Fig. 65, PDF p. 180](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_10.pdf#page=180)
+
+The labelled detail drawings show S39 south of S40 (Fig. 47) and S110 south of S106 (Fig. 62). Their roughly **2.49 m** and **2.21 m** distances agree with the identified pairs in the overview at the scale of the older drawings. Figure 48 puts S176 north and east of S50, with **4.89 m** in the detail and **4.64 m** in the overview. Figures 37 and 52 also reproduce the relative signs and distances for S9/S33 and S121/S105. Agreement of neighbours supports their relative IDs without establishing an absolute position for each aperture. Five target pairs are closer than 6 m and sixteen pairs are closer than 12 m. A 6 m search radius does not isolate each location. A shared geolocation shift affects neighbours together. [Junker X Fig. 37](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_10.pdf#page=100) · [Figs. 47-48](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_10.pdf#page=145) · [Fig. 52](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_10.pdf#page=152) · [Fig. 62](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_10.pdf#page=172)
+
+Four ordinary candidates, S71, S108, Mastaba X south and S129, lie **1.53-4.04 m** from the blind coordinates in World Imagery and **1.21-5.59 m** in Clarity. For **S68** the dark spot is **3.91 m** away in World Imagery and **6.11 m** in Clarity. Figure 20 and Plan 5 put S68 **42%** of the way from the west core wall to the east edge. The apparent spot is **65%** of the way along the visible north wall by the current image pick. This is roughly four metres across the footprint. That difference weakens the optical identification of the spot as S68. The optical mark's identity remains unresolved. The fit still uses the mastaba walls. [Junker X Fig. 20](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_10.pdf#page=50) · [Junker X Figs. 32-33](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_10.pdf#page=73) · [Junker XI Fig. 41](https://d1g9lvwdq3dcse.cloudfront.net/images/MFA-images/Giza/GizaImage/full/library/junker_giza_11.pdf#page=81)
+
+The table's per-target maximum model shifts measure sensitivity to the chosen plan registration. They are not confidence intervals or upper bounds on the geographic error. The same figure geometry and possible absolute image shift affect multiple targets. For 18 targets there is no measured image candidate in this audit. I found no matched survey monument beside the apertures that directly validates WGS 84 at 6 m. Scan resolution, line thickness and unclear wall endpoints add local errors. The data do not identify which modern appearances represent the historical opening for the more crowded complexes. [AERA control network history](https://aeraweb.org/giza-meter-by-meter/)
+
+</details>
+
+<details>
+<summary>Reproduction and separation from the blind test</summary>
+
+Run `OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python tools/holdout/views/geo107/geometry_audit.py` from the project checkout. The script reads only the known positions and registration inputs. The manual measurements use the local primary plan and imagery copies specified above. Exact alternative tile URLs and hashes are in the image receipt. No copied images are included. Frozen hashes and the model output are local beside this ledger. [Calculation script](geometry_audit.py) · [Position hash](frozen_positions.sha256) · [Numeric audit](geometry_audit.json)
+
+</details>

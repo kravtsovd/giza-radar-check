@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-13 21:19:06 UTC",
+  "after": "https://github.com/kravtsovd/giza-radar-check/issues/8#issuecomment-7680499156",
+  "original_result": "2778b3e0a2efc20b8d874e3ab433ef900e0f3d82f2da2dc16d243c6256d231d0",
+  "question": "How much can assignments change if one fixed priority order applies to all 905 rows and pictures? Does Figure 24b keep its broad horizontal spacing?",
+  "context": "15 of 16 individual targets could change under a targeted nearest assignment. This follow-up was chosen after that result. A panel-dependent choice is deliberately a stress, not a model for noise or authorship.",
+  "steps": [
+    "Check every lag 2..90 against 52 on 24b, using absolute error sums on adjacent differences with equal RGB cancelled, then an absolute bound on centered products. Also use the energy bound and take the tighter one. Report surviving adversaries and roundoff guard separately on both mean choices.",
+    "Pick an order based on one figure and one comparison at a time. Use the signed midpoint gradient for a first choice, optionally update at the selected assignment. Use the first row by priority among all exact nearest choices. Cross-apply the resulting one row order to all four full panels at both endpoints without tuning on transfer. Show both a deliberately chosen order and deterministic control orders.",
+    "Follow the open 25c local vertical case using iterated endpoint gradients on each competing lag near the winner. Report a constructive change only after scanning all lags by direct summation."
+  ]
+}

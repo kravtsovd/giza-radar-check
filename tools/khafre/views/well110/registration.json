@@ -1,0 +1,514 @@
+{
+  "sources": {
+    "figure12": "https://gi.copernicus.org/articles/8/29/2019/gi-8-29-2019-f12.jpg",
+    "survey_offsets": "https://www.academia.edu/32879091/Where_Precisely_are_the_Three_Pyramids_of_Giza",
+    "gps_datum_tie": "https://www.aeraweb.org/wp-content/uploads/2019/10/AG19_1.pdf#page=19"
+  },
+  "source_image_size_px": [
+    2067,
+    1876
+  ],
+  "origin_px": "top left",
+  "grid_anchors_x_y_e_n": [
+    [
+      458,
+      143,
+      319500,
+      3318000
+    ],
+    [
+      1059,
+      143,
+      320000,
+      3318000
+    ],
+    [
+      1662,
+      143,
+      320500,
+      3318000
+    ],
+    [
+      458,
+      744,
+      319500,
+      3317500
+    ],
+    [
+      1059,
+      744,
+      320000,
+      3317500
+    ],
+    [
+      1662,
+      744,
+      320500,
+      3317500
+    ],
+    [
+      458,
+      1347,
+      319500,
+      3317000
+    ],
+    [
+      1059,
+      1347,
+      320000,
+      3317000
+    ],
+    [
+      1662,
+      1347,
+      320500,
+      3317000
+    ]
+  ],
+  "grid_scale_e_n_m_per_px": [
+    0.830564,
+    -0.830564
+  ],
+  "loo_grid_rms_m": 0.674,
+  "loo_grid_max_m": 0.881,
+  "independent_optical_footprint_checks": {
+    "Khufu": {
+      "corners_xy_px": [
+        [
+          913,
+          153
+        ],
+        [
+          1165,
+          153
+        ],
+        [
+          1165,
+          411
+        ],
+        [
+          913,
+          411
+        ]
+      ],
+      "map_center_utm_m": [
+        319982.84,
+        3317884.27
+      ],
+      "map_center_lat_lon_deg": [
+        29.978647,
+        31.134091
+      ],
+      "survey_check_lat_lon_deg": [
+        29.9791821,
+        31.1341978
+      ],
+      "map_minus_survey_east_north_m": [
+        -10.3,
+        -59.32
+      ]
+    },
+    "Khafre": {
+      "corners_xy_px": [
+        [
+          553,
+          551
+        ],
+        [
+          797,
+          551
+        ],
+        [
+          797,
+          787
+        ],
+        [
+          553,
+          787
+        ]
+      ],
+      "map_center_utm_m": [
+        319680.51,
+        3317562.85
+      ],
+      "map_center_lat_lon_deg": [
+        29.9757034,
+        31.1310131
+      ],
+      "survey_check_lat_lon_deg": [
+        29.9759851,
+        31.1307369
+      ],
+      "map_minus_survey_east_north_m": [
+        26.65,
+        -31.23
+      ]
+    },
+    "Menkaure": {
+      "corners_xy_px": [
+        [
+          366,
+          1038
+        ],
+        [
+          467,
+          1038
+        ],
+        [
+          467,
+          1140
+        ],
+        [
+          366,
+          1140
+        ]
+      ],
+      "map_center_utm_m": [
+        319465.81,
+        3317214.01
+      ],
+      "map_center_lat_lon_deg": [
+        29.9725253,
+        31.1288477
+      ],
+      "survey_check_lat_lon_deg": [
+        29.9725057,
+        31.1282552
+      ],
+      "map_minus_survey_east_north_m": [
+        57.19,
+        2.18
+      ]
+    }
+  },
+  "pyramid_only_refit_scale_m_per_px": 0.918593,
+  "pyramid_only_refit_control_error_m": {
+    "Khufu": 0.4,
+    "Khafre": 0.8,
+    "Menkaure": 0.4
+  },
+  "absolute_uncertainty_note": "Precision of pixel picks is a few meters. The printed grid and optical landmarks do not coincide at this precision. Pyramid-only refit extrapolates away from the controls and gives a sensitivity check, not surveyed positions.",
+  "wells_sorted_by_map_center_distance": [
+    {
+      "name": "PZ16",
+      "xy_px": [
+        1382,
+        703
+      ],
+      "water_height_m_as_printed": [
+        15.6
+      ],
+      "e_n_epsg32636_m": [
+        320267.72,
+        3317534.61
+      ],
+      "lat_lon_wgs84_deg": [
+        29.975535,
+        31.137101
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        587.2,
+        -28.2
+      ],
+      "khafre_map_center_distance_m": 587.9,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        648.6,
+        -33.0
+      ],
+      "pyramid_only_refit_khafre_distance_m": 649.4,
+      "khafre_map_base_distance_m": 485.9
+    },
+    {
+      "name": "PZ15",
+      "xy_px": [
+        1429,
+        698
+      ],
+      "water_height_m_as_printed": [
+        15.3
+      ],
+      "e_n_epsg32636_m": [
+        320306.75,
+        3317538.76
+      ],
+      "lat_lon_wgs84_deg": [
+        29.975578,
+        31.137505
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        626.2,
+        -24.1
+      ],
+      "khafre_map_center_distance_m": 626.7,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        691.8,
+        -28.5
+      ],
+      "pyramid_only_refit_khafre_distance_m": 692.4,
+      "khafre_map_base_distance_m": 524.9
+    },
+    {
+      "name": "PZ14",
+      "xy_px": [
+        1435,
+        851
+      ],
+      "water_height_m_as_printed": [
+        15.5
+      ],
+      "e_n_epsg32636_m": [
+        320311.74,
+        3317411.68
+      ],
+      "lat_lon_wgs84_deg": [
+        29.974433,
+        31.137578
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        631.2,
+        -151.2
+      ],
+      "khafre_map_center_distance_m": 649.1,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        697.0,
+        -169.0
+      ],
+      "pyramid_only_refit_khafre_distance_m": 717.2,
+      "khafre_map_base_distance_m": 532.6
+    },
+    {
+      "name": "PZ12",
+      "xy_px": [
+        1521,
+        742
+      ],
+      "water_height_m_as_printed": [
+        15.7
+      ],
+      "e_n_epsg32636_m": [
+        320383.17,
+        3317502.21
+      ],
+      "lat_lon_wgs84_deg": [
+        29.97526,
+        31.138303
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        702.7,
+        -60.6
+      ],
+      "khafre_map_center_distance_m": 705.3,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        776.2,
+        -69.1
+      ],
+      "pyramid_only_refit_khafre_distance_m": 779.3,
+      "khafre_map_base_distance_m": 601.3
+    },
+    {
+      "name": "PZ11",
+      "xy_px": [
+        1516,
+        858
+      ],
+      "water_height_m_as_printed": [
+        15.6
+      ],
+      "e_n_epsg32636_m": [
+        320379.01,
+        3317405.87
+      ],
+      "lat_lon_wgs84_deg": [
+        29.97439,
+        31.138276
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        698.5,
+        -157.0
+      ],
+      "khafre_map_center_distance_m": 715.9,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        771.4,
+        -175.6
+      ],
+      "pyramid_only_refit_khafre_distance_m": 791.1,
+      "khafre_map_base_distance_m": 600.1
+    },
+    {
+      "name": "PZ8",
+      "xy_px": [
+        1592,
+        709
+      ],
+      "water_height_m_as_printed": [
+        15.7
+      ],
+      "e_n_epsg32636_m": [
+        320442.14,
+        3317529.62
+      ],
+      "lat_lon_wgs84_deg": [
+        29.975515,
+        31.138909
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        761.6,
+        -33.2
+      ],
+      "khafre_map_center_distance_m": 762.4,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        841.5,
+        -38.9
+      ],
+      "pyramid_only_refit_khafre_distance_m": 842.4,
+      "khafre_map_base_distance_m": 660.3
+    },
+    {
+      "name": "PZ7",
+      "xy_px": [
+        1423,
+        130
+      ],
+      "water_height_m_as_printed": [
+        19.4,
+        17.4
+      ],
+      "e_n_epsg32636_m": [
+        320301.77,
+        3318010.52
+      ],
+      "lat_lon_wgs84_deg": [
+        29.979833,
+        31.137374
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        621.3,
+        447.7
+      ],
+      "khafre_map_center_distance_m": 765.8,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        687.4,
+        493.3
+      ],
+      "pyramid_only_refit_khafre_distance_m": 846.1,
+      "khafre_map_base_distance_m": 626.6
+    },
+    {
+      "name": "PZ9",
+      "xy_px": [
+        1648,
+        945
+      ],
+      "water_height_m_as_printed": [
+        14.2,
+        16.3
+      ],
+      "e_n_epsg32636_m": [
+        320488.65,
+        3317333.61
+      ],
+      "lat_lon_wgs84_deg": [
+        29.973754,
+        31.139424
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        808.1,
+        -229.2
+      ],
+      "khafre_map_center_distance_m": 840.0,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        892.4,
+        -255.8
+      ],
+      "pyramid_only_refit_khafre_distance_m": 928.4,
+      "khafre_map_base_distance_m": 718.9
+    },
+    {
+      "name": "PZ6",
+      "xy_px": [
+        1729,
+        506
+      ],
+      "water_height_m_as_printed": [
+        15.9
+      ],
+      "e_n_epsg32636_m": [
+        320555.92,
+        3317698.23
+      ],
+      "lat_lon_wgs84_deg": [
+        29.977053,
+        31.14006
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        875.4,
+        135.4
+      ],
+      "khafre_map_center_distance_m": 885.8,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        967.8,
+        147.3
+      ],
+      "pyramid_only_refit_khafre_distance_m": 978.9,
+      "khafre_map_base_distance_m": 775.0
+    },
+    {
+      "name": "PZ10",
+      "xy_px": [
+        1727,
+        1124
+      ],
+      "water_height_m_as_printed": [
+        15.8
+      ],
+      "e_n_epsg32636_m": [
+        320554.26,
+        3317184.94
+      ],
+      "lat_lon_wgs84_deg": [
+        29.972423,
+        31.140129
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        873.8,
+        -377.9
+      ],
+      "khafre_map_center_distance_m": 952.0,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        964.6,
+        -420.4
+      ],
+      "pyramid_only_refit_khafre_distance_m": 1052.3,
+      "khafre_map_base_distance_m": 821.6
+    },
+    {
+      "name": "PZ1",
+      "xy_px": [
+        1826,
+        1554
+      ],
+      "water_height_m_as_printed": [
+        16.0
+      ],
+      "e_n_epsg32636_m": [
+        320636.49,
+        3316827.8
+      ],
+      "lat_lon_wgs84_deg": [
+        29.969214,
+        31.141041
+      ],
+      "khafre_map_center_east_north_m_grid": [
+        956.0,
+        -735.1
+      ],
+      "khafre_map_center_distance_m": 1205.9,
+      "pyramid_only_refit_xy_from_khafre_m": [
+        1054.7,
+        -815.6
+      ],
+      "pyramid_only_refit_khafre_distance_m": 1333.2,
+      "khafre_map_base_distance_m": 1066.0
+    }
+  ]
+}

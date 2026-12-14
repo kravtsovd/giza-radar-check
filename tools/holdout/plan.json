@@ -1,0 +1,41 @@
+{
+  "name": "Do the same radar rules predict a new set of surveyed shaft depths?",
+  "basis": [
+    "https://github.com/kravtsovd/giza-radar-check/issues/1",
+    "https://github.com/kravtsovd/giza-radar-check/issues/2"
+  ],
+  "predecessor_sha256": "94e14cb3a86a4d8269e1a3865d8263590ec8ce2b7fdf15faa590bcea05f2faef",
+  "time": "2026-12-13 09:23:02 UTC",
+  "design": "Before I receive either anonymous position file or any new depth. Two separate field investigators have been asked to work from plans and texts without radar. Their source pools are the Minor Cemetery and the Central Field. The original 30 and subsequent 80 labels, earlier failed forecasts and identities of the new collections are known. The satellite products have already been examined. These are new target labels, not a new acquisition.",
+  "field_protocols": {
+    "A": "371fec0289177708b1ce49bf466b0878514783c34b9bb17ff3595679862b9af7",
+    "B": "191c4c2417a896f369dbea7aca47fb15c12d85847e6be9f2ae92044b5549f1bb"
+  },
+  "roster": "Use both independently enrolled series, no more than 40 shafts each. If a collection has no qualifying records, document the exclusions and retain the other series. Do not open either key until forecasts are fixed for the whole enrolled roster. Prefix the anonymous target and building codes by source pool, A then B, retaining the supplied order in each. Retain original answers for the main decision. Check the register against older targets after unsealing. Report any eligibility or registration errors with a separate sensitivity analysis.",
+  "primary": "Reuse the signed method unchanged, including three-product verification, local height and geoid, 35-position stencil, uniform 850-bin masks, 88.57 Hz separation, 1 Hz step, 1,701 pairs, local geometric median, W=1,300, wavelength 0.0807481657 m, 0.25 to 50 m grid, 3 m smoothing, center average, max normalization in each scene and the pointwise median over the three dates. Use the open variant as the only primary forecast. There is no shape cut or run gate. Keep the original gated version and all first-trial extensions as secondary measures. Freeze by anonymous ID before any answer is read, one prediction per model and location. Exact ties use the original lower median peak rule. A missing depth counts as a miss and receives 25 m in all error and rank calculations.",
+  "geographic_controls": "In addition to the true coordinates make exactly two controls per shaft. Move 40.0 m along geodetic north or south on WGS84 from the supplied opening, derive surface height there, and repeat the same algorithm throughout with the same anonymous grouping. Do not optimize either direction. Use the average of their two absolute errors, not an average forecast. Keep all chance overlaps with monuments and report shared footprints. No substitute location is allowed. An unavailable product or decoy makes the association test inconclusive.",
+  "quality": "All three products and both shifted samples must be available. The same rotating-wave check after tracking as before must recover at least 80 percent within 3 m at the real locations. This checks software only. Require 20 eligible shafts and 10 buildings for a full trial. A smaller set is exploratory. Missing labels or an irreparable source error prevent a full decision. Label corrections discovered after unlocking never replace a failing primary result.",
+  "association": {
+    "statistic": "Mean over buildings of the mean absolute error per shaft within each building. The loss is computed at the open peak, without fitting any scale, offset, site or label.",
+    "reference": "Use 19,999 draws with numpy default_rng 121226. Within each excavation series (survey_area) and each building size, permute whole vectors of excavation depths among buildings and then shuffle labels among shafts inside each assigned vector. Sort IDs, groups and strata lexicographically with size numeric. If a stratum contains only one building, leave it in place and shuffle its members. Each building belongs to one source area. Use ties within 1e-12 m. Fraction = (one plus number of equal or better losses) / 20000. This restricted ranking is descriptive. Nearby openings share pixels, strata can be small and exchangeability is not guaranteed.",
+    "decision": "Call the selected association replicated only if all are true. Quality passes. The restricted fraction is strictly below 0.05. Spearman correlation across shafts is positive. Building-weighted error is strictly lower at the actual openings than the average loss of the two shifted controls. Report each component even if another fails. No secondary score can replace this rule."
+  },
+  "scale": "Separately call absolute prediction useful only if association replicates, at least half of shafts are within 3 m, and unweighted MAE is at least 20 percent lower than the median-depth benchmark that leaves out the entire target building. Use this benchmark solely to evaluate, never to predict from the test labels. A replicated association alone cannot validate a depth scale.",
+  "strata": "Use the two source pools for the survey_area strata. Keep the original weights, ties and cutoffs. Also report each available pool separately. The combined result is primary.",
+  "training": [
+    {
+      "trial": 1,
+      "n": 30,
+      "sha256": "478900d0189bf5c70e6a6bdf4e4414ca89aef17d23f746646f8f14ff863dc8c9"
+    },
+    {
+      "trial": 2,
+      "n": 80,
+      "sha256": "ea79fb733b39e9632fd90cab4552ffefc762edf351a5042be09a14dac7a4d988"
+    }
+  ],
+  "prior": "Separately check whether the entire curve adds predictive information. Use the 110 originally recorded values from the two earlier keys only. On the quarter-meter grid sum a unit-mass Gaussian of standard deviation 1.5 m around each older depth. Normalize each on that grid. Give each of the 75 previous groups the same weight and divide it among its shafts. Mix 95 percent of this distribution with 5 percent uniform mass on the grid. This fixed distribution and its lower median are a label-only forecast.",
+  "update": "For each anonymous location multiply that mass by (0.10 + C) / (0.10 + (N + S) / 2) and normalize again. C, N, S are the open response curves at the center, north and south, each already combined by the original algorithm. Do not tune the floor, curve amplitude, location or width. Companions for each shifted coordinate rotate the three roles. Keep those forecasts and the label-only baseline with the primary picks. No calibration on any new depth.",
+  "comparison": "Score a distribution X against measured depth y by CRPS in meters, E|X-y| minus 0.5 E|X-Xprime| for independent draws. Lower is better. Show the full score and median error with equal building weights. Require a lower CRPS than the label-only baseline and than the average shifted scores on the full set and in each enrolled pool with at least ten shafts. This secondary comparison cannot change the primary decision. It is a heuristic reweighting, not an inferred likelihood or a physical range estimate.",
+  "limits": "Targets are rock shafts with a documented reference and plan. Coordinates, cover and preservation can vary. An added wave in a tracked series checks the software only. Neither the presence of deep objects under Khafre nor another team's undisclosed processing can be decided by this trial."
+}
