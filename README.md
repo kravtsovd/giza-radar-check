@@ -2,7 +2,7 @@
 
 **[Open the public research index](https://dkravt.ai/giza-radar-check/) · [Открыть по-русски](https://dkravt.ai/giza-radar-check/?lang=ru)**
 
-Can satellite radar locate a known chamber? We test published methods against surveyed structures before interpreting the eight proposed shafts beneath Khafre. For a fixed method and supplied height, the King's Chamber passed on two of five follow-up scenes. A free height search missed on all six scenes, including the training scene. The proposed 648 m depth has no independent measurement in this project.
+Can satellite radar locate a known chamber? We test published methods against surveyed structures before interpreting the eight proposed shafts beneath Khafre. For a fixed method and supplied height, the King's Chamber passed on two of five follow-up scenes. A free height search missed on all six scenes, including the training scene. A sealed blind depth forecast for 80 further surveyed shaft entrances failed its pre-registered rule: radar came within 3 m at 23 entrances, a median of other buildings at 45 ([#2](https://github.com/kravtsovd/giza-radar-check/issues/2)). The proposed 648 m depth has no independent measurement in this project.
 
 | Explore | Contents |
 | --- | --- |
